@@ -17,8 +17,10 @@ artifacts remain protected by the workspace preservation contract.
 
 - [Initial research plan](docs/INITIAL-PLAN.md)
 - [Candidate panel coverage](docs/data-coverage.csv)
+- [Episode transfer: problem tree, pillars and tests](docs/EPISODE-TRANSFER-DESIGN.md)
+- [Provisional plausibility and Smith status](docs/PLAUSIBILITY-READBACK.md)
 
 This is an experimental Smith workspace for explainable clustering of
 country–time unemployment windows, separate from the Hamiltonian scenario
 study. The raw panels and thesis are not vendored. Local tooling and research
-files can be reviewed before any repository is published or shared.
+files can be reviewed locally without publishing the data, resolver cache, or Smith state.
