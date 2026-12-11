@@ -13,8 +13,9 @@ This paper workspace is managed by `papersmith` 0.90.0.
 Framework files are synchronized with `smith upgrade`; research
 artifacts remain protected by the workspace preservation contract.
 
-## Starting point
+## Research design
 
+- [Comparing unemployment episodes across countries: problem tree, hypotheses and proof of concept](docs/COMPARATIVE-UNEMPLOYMENT-DESIGN.md)
 - [Initial research plan](docs/INITIAL-PLAN.md)
 - [Candidate panel coverage](docs/data-coverage.csv)
 - [Episode transfer: problem tree, pillars and tests](docs/EPISODE-TRANSFER-DESIGN.md)
