@@ -1,0 +1,24 @@
+# Explainable Unemployment Patterns Across Countries
+
+This paper workspace is managed by `papersmith` 0.90.0.
+
+- **Project**: `ExplicableMLempleo`
+- **Research topic**: Explainable machine and deep learning for cross-country clustering of unemployment episodes
+- **Configuration**: `papersmith.yaml`
+- **Proposals**: `proposals/`
+- **Implementations**: `implementations/`
+- **Reference literature**: `guidance/reference-papers/`
+- **Execution drops**: `kaggle-inbox/`
+
+Framework files are synchronized with `smith upgrade`; research
+artifacts remain protected by the workspace preservation contract.
+
+## Starting point
+
+- [Initial research plan](docs/INITIAL-PLAN.md)
+- [Candidate panel coverage](docs/data-coverage.csv)
+
+This is an experimental Smith workspace for explainable clustering of
+country–time unemployment windows, separate from the Hamiltonian scenario
+study. The raw panels and thesis are not vendored. Local tooling and research
+files can be reviewed before any repository is published or shared.

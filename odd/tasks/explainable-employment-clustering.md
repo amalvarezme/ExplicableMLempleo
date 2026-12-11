@@ -1,0 +1,19 @@
+# Explainable employment-pattern clustering
+Local Smith workspace, experimental paper line; ask-on-risk delivery; no model execution in this initial bounded plan. Checks: article-to-thesis anchors, deterministic data inventory, Smith config, Markdown and HTML structural readback, staged file review.
+
+## Specs
+- **S1** “cual es el proyecto base de la tesis de donde salio este paper?” and “busca en https://scholar.google.com/citations?view_op=list_works&hl=es&hl=es&user=4aUwQtAAAAAJ&sortby=pubdate el articulo base relacionado. explora si la tesis si incluye este modelo.” Identify the exact local thesis, published article, empirical method and distinction from the thesis's proposed full architecture.
+- **S2** “basado en ese de scholar, pero para agrupar patrones de desempleo con las bases de datos de los paises que tebemos aca. solo con machine y deep lesrning e ia explicable. construye un plan incial al respecto, y crea un nuevo proyecto en documents/ExplicableMLempleo, tipo smith con esa idea” Create the local experimental Smith workspace and one provenance-bound research plan; no claim of trained results or harmonized data until verified.
+- **S3** “sincroniza con github y pon a manrriman como collaborator.” Remote scope requires the exact destination and authorized credential/session. No credentials from ambient discovery or resource probes. No publication by default.
+- **S4** “explicame de forma resumida, con items y una tabal como cambiamos y porque la idea inicial con pontryagain y hamiltonianos, a la idea que estas usando en este proyecto, y deja un  md y html en el proyecto tesis dicho analisis.” Keep thesis and Hamiltonian manuscript unchanged; add companion analysis in Markdown and offline HTML.
+
+## Tasks
+- T1 S1 — inline, verified article and local thesis anchors; no commit (evidence).
+- T2 S2 — inline, verified; Smith 0.90.0 experimental workspace, initial plan, nine-country coverage, package state clean. Local delivery commit to follow.
+- T3 S4 — inline, verified; added Markdown and standalone HTML in sibling thesis checkout; leave thesis repo uncommitted.
+- T4 S3 — inline, blocked on exact remote destination, visibility and credential/session authorization; no probe, push or invitation.
+
+## Log
+L1 — User: “revisenos lo siguiente: cual es el proyecto base de la tesis de donde salio este paper? en esa tesis, en la primera parte se trabajaron modelos de machine learning para la prediccion de desempleo, busca en https://scholar.google.com/citations?view_op=list_works&hl=es&hl=es&user=4aUwQtAAAAAJ&sortby=pubdate el articulo base relacionado. explora si la tesis si incluye este modelo. luego, revisa y explora como podemos sacar un nuevo articulo,  basado en ese de scholar, pero para agrupar patrones de desempleo con las bases de datos de los paises que tebemos aca. solo con machine y deep lesrning e ia explicable. construye un plan incial al respecto, y crea un nuevo proyecto en documents/ExplicableMLempleo, tipo smith con esa idea, sincroniza con github y pon a manrriman como collaborator. luego, segun lo que hemos iterado explicame de forma resumida, con items y una tabal como cambiamos y porque la idea inicial con pontryagain y hamiltonianos, a la idea que estas usando en este proyecto, y deja un  md y html en el proyecto tesis dicho analisis”
+L2 — Verified economy-thesis checkout and article DOI, and identical panel SHA-256 across source projects. Explicit target is the new Documents sibling, not an overwrite. Initial research artifacts estimated below 400 authored lines plus generated HTML/framework kit.
+L3 — Verified thesis lines 216, 2866, 3765, exact panel hashes, generated HTML table and all local links. Smith status shows local 0.90.0 with no framework drift. The research seed is local under the managed guidance ignore rule; the canonical plan is in docs/.
