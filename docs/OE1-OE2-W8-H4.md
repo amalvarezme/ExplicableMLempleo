@@ -1,6 +1,6 @@
 # W8–H4 | Common retrospective calendar for OE1 and OE2
 
-Local calendar annex to [OE1 protocol v01](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v01.md), E0, E5 and E5g. The [inventory](OE1-OE2-W8-H4.csv) and [input fingerprints](OE1-OE2-W8-H4.json) identify an existing evaluation universe, not new predictions. No result is used to choose a window. This annex does not amend a managed revision or authorize a run.
+Calendar annex for E0, E5 and E5g. [OE1 protocol v02](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md) incorporates the [shared calendar and paired scoring rules](OE1-OE2-W8-H4-PROTOCOL.md) in E5. The [inventory](OE1-OE2-W8-H4.csv) and [input fingerprints](OE1-OE2-W8-H4.json) identify an existing evaluation universe, not new predictions. No result is used to choose a window. This annex does not authorize a run.
 
 ## Which observations correspond?
 

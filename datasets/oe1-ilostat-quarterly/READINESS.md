@@ -30,6 +30,14 @@ The shock embargo covers the entire history and its warm-up. The separate shock 
 
 The Dominican Republic contributes no usable eight-quarter slot to this grid after warm-up. The four remaining slots in its two-country stratum all belong to Uruguay. With Uruguay withheld, that stratum therefore has no within-group donor on this grid. Preserve the fold and report unsupported comparisons; do not assign a donor from another stratum or interpret missing support as zero error.
 
+## Retrospective W8–H4 preparation (v02)
+
+[Protocol v02](../../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md) retains the v01 panel and split. The ignored local cache at `.papersmith/cache/oe1-r05/w8-h4-v02/` preserves the [crosswalk](../../docs/OE1-OE2-W8-H4.csv) order and all 252 country–origin keys. Its manifest records the protocol, source and output hashes. No auxiliary data, imputation, fitting or scoring is involved.
+
+- Build `inputs.csv` by looking up raw `une15` by country and quarter relative to each origin: lags 15–8 for seasonal context, then 7–0 for history. Copy only the two historical screens. The 26 missing values are all in the context of eight keys; keep them blank.
+- Build `targets.csv` separately from leads 1–4 and the two full-path screens. Do not join these fields to inputs before freezing assignment decisions. There are no missing W8 or H4 values, but breaks and survey changes still matter.
+- On ILOSTAT alone, 234 histories pass the W8 screen and 173 also pass the context screen. Extending each screen through H4 happens to preserve both counts in this snapshot. Neither count is the final scoring population.
+
 ## What blocks final E0
 
 The auxiliary source is subject to the [Eurostat notice](https://ec.europa.eu/eurostat/help/copyright-notice). The editorial licence is distinct from the statistical reuse rule. Smith does not classify the latter automatically. No override, auxiliary download or use of the auxiliary flags in this preparation has taken place. If authorized, add the quarterly flags by normalized country and period before forming histories and issue a new dated screen. Do not use this partial screen as a substitute.

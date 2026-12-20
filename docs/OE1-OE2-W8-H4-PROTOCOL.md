@@ -10,4 +10,4 @@ Local companion to [the crosswalk](OE1-OE2-W8-H4.md). Smith resolved E5 in [v01]
 
 ## Revision boundary
 
-The Smith successor preview for v02 returned awaiting_acceptance with two patches, no warnings, no lost or added tracked atoms, and zero mutations. This is not a published protocol revision. The current FG-TPL implementation remains pinned to v01. Resolve E5 against the current revision again before publication and refresh the implementation binding separately after acceptance. Do not treat the inventory as forecast results or an override of the E0 requirements.
+Smith registered [v02](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md) locally on 2026-12-20. The two changes from v01 are the insertion above in E5 and the revision summary. The [E0–E3 pilot](OE1-R05-PILOT-MAP.md) now identifies v02 and checks its digest during inventory. This does not implement E5 or E5g. The [prepared histories and separate targets](../datasets/oe1-ilostat-quarterly/READINESS.md) are not forecast results and do not override E0 requirements.
