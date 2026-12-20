@@ -48,6 +48,6 @@ The [Eurostat lookup](../oe1-eurostat-breaks/README.md) adds five distinct break
 
 ## What blocks final E0
 
-This is preparation only. The standard pilot inventory remains ILOSTAT-only. A scoped Smith override does not satisfy the model loader's separate allowed-source requirement. No fitting, model-input authorization or first-release evidence follows from these screens.
+The standard pilot inventory remains ILOSTAT-only. For explicit local inspection, call `FG_TPL.panel.load_checked_panel(workspace, auxiliary=EUROSTAT_V02)` using the pin from the same module. The result is `retrospective_break_union`, not an allowed training source. It reproduces the combined screens above. The training donor guard still rejects the override. No fitting, model-input authorization or first-release evidence follows from these screens.
 
 Only a retrospective inventory is possible here. Source editions, publication times, model timestamps, the actual calibration intervals and matured donor forecasts still need separate checks. The [prior forecast screen](../../docs/OE1-R05-E0-FEASIBILITY.md) counts overlapping origins with future targets under a different audit. Its denominators must not be mixed with these disjoint development histories. Keep the synthetic research generator separate from generic classification or EEG fixtures.
