@@ -34,9 +34,9 @@ The [registered v04 supplement](OE1-R05-V04-THREE-AXIS.md) adds secondary
 robust and economic diagnostics to the same frozen reconstructions. It
 preserves the v03 ablation decision, checkpoints and training provenance.
 
-The [proposed v05 study](OE1-R05-V05-DYNAMIC-LOSSES.md) separates change
-magnitude, direction, sign reflection and mask coverage. It is a local
-experimental design, not a new fit, a registered revision or a launch plan.
+The [registered v05 study](OE1-R05-V05-DYNAMIC-LOSSES.md) separates change
+magnitude, direction, sign reflection and mask coverage. The D-series uses
+its own protocol binding and does not supersede any saved v02–v04 evidence.
 
 ## Scope of the first verification
 

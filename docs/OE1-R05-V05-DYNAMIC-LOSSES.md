@@ -1,10 +1,10 @@
 # E2 | Magnitude and direction of quarterly changes
 
-**Proposed v05, not registered.** Append the block below inside E2 of [v04](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md), after the current E2 content and before E3. The [three-axis protocol](OE1-R05-V04-THREE-AXIS.md) and [r05 formulation](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) remain unchanged. This draft does not authorize training or evaluation.
+**Registered locally in [v05](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v05.md) on 20 December 2026.** The block below was appended to E2 of [v04](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md), immediately before E3. The [three-axis protocol](OE1-R05-V04-THREE-AXIS.md) and [r05 formulation](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) remain unchanged. Registration is not authorization to train or evaluate.
 
-[Six-page reading copy](OE1-R05-V05-DYNAMIC-LOSSES.pdf) · The exact insertion follows. The evidence notes and mathematical checks after it are not part of the insertion.
+[Six-page pre-registration reading copy](OE1-R05-V05-DYNAMIC-LOSSES.pdf) · The exact insertion follows. The evidence notes and mathematical checks after it are not part of the insertion.
 
-## Proposed insertion
+## Registered insertion
 
 ### D0–D5 | A secondary synthetic reconstruction study
 
