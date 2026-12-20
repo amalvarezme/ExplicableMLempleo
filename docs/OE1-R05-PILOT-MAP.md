@@ -26,8 +26,9 @@ The four-output forecasting probe, F6/F7 and reconciliation belong to later stag
 
 The [R0–R5 supplement](OE1-R05-REGULARIZATION.md) specifies the planned
 paired reconstruction ablation. It is separate from the v02 encoder pilot
-and its existing checkpoints. Smith has previewed but not published this
-addition. Preparing the matrix does not authorize fitting.
+and its existing checkpoints. Smith registered it in v03. The original
+pilot stays pinned to v02. The [v03 resource assessment](OE1-R05-V03-RESOURCES.md)
+separates the new workload from the prior pilot and does not authorize fitting.
 
 ## Scope of the first verification
 

@@ -1,8 +1,8 @@
 # E2 | Synthetic regularization ablation
 
-Local design supplement to [r05](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) and [protocol v02](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md). Insert the following block before **Selection.** in E2 only. This is a successor preview, not a change to the active protocol or permission to run. The earlier timing probe, single-seed pilot and mask diagnostics are development evidence, not independent tests.
+Smith registered this supplement in E2 of [protocol v03](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md) on 2026-12-20, retaining [r05](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md). The only changes from [v02](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md) are the block below before **Selection.** and the revision summary. See the [resource assessment](OE1-R05-V03-RESOURCES.md). Registration does not authorize a run. Earlier timing, pilot and mask diagnostics remain development evidence.
 
-## Proposed insertion
+## Registered insertion
 
 **Synthetic reconstruction ablation (R0–R5).** This secondary E2 diagnostic asks whether scale stabilization and regularization improve reconstruction on unseen synthetic panels. It does not change the primary encoder, H1a, the geographic split or the E5 calendar. No model is selected on the evaluation panels. Hold the convolutional and Transformer architectures, W8 (two adjacent hidden positions) and W4 (one hidden position), and ten paired fit seeds 1701 through 1710 fixed. Run one independent initialization per cell. This gives 240 planned fits and at most 19,200 epochs, excluding the separately reported dropout sensitivity. Measure cost before launch; do not extrapolate the tiny pilot to a full study.
 
