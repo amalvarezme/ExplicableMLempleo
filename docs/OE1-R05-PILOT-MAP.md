@@ -30,6 +30,10 @@ and its existing checkpoints. Smith registered it in v03. The original
 pilot stays pinned to v02. The [v03 resource assessment](OE1-R05-V03-RESOURCES.md)
 separates the new workload from the prior pilot and does not authorize fitting.
 
+The [v04 draft](OE1-R05-V04-THREE-AXIS.md) adds secondary robust and
+economic diagnostics to the same frozen reconstructions. It leaves v03
+active and does not replace the registered ablation decision.
+
 ## Scope of the first verification
 
 - **E0.** Consume the existing 28 country folds; do not regenerate them. Derive the four group exclusions from the same roster. Mask every reserved raw period before any fitting or draw library. The ILOSTAT-only calendar is an upper screen: never admit it as the final union. Retain zero-support countries in reports.
