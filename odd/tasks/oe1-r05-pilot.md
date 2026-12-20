@@ -24,6 +24,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S11. “¿Apruebas ejecutar una época de entrenamiento sintético por cada una de las 28 configuraciones en tu CPU local, sin iniciar todavía los 280 entrenamientos completos?” → “dale local , lanzalo”. Local CPU only. One epoch per configuration using the fixed development tensors and seed 1701. Do not run the campaign or open reserved evaluation panels.
 
+- S12. “las 28 configuraciones completas con una sola semilla, hasta 80 épocas y con parada temprana” and “¿Lo lanzamos localmente?” → “si”. Local single-seed synthetic development pilot only. Preserve all prior evidence; no ten-seed campaign or reserved-panel access.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -41,6 +43,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T13 [S10] checked (90547bc; Smith v03 76362adc) | delegated Smith publication; inline receipt, board and resource checks | prior measures preserved and sensitivity cost separated.
 
 - T14 [S11] checked (6fde86c, 3594731) | inline, local native timing sweep and resource estimates | bounded single-epoch measurements only.
+
+- T15 [S12] checked (8731f9e) | inline, existing v03 components, saved development curves and checkpoint verification | seed 1701.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -74,3 +78,6 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L29 2026-12-20 “dale local , lanzalo” to S11. Target fb4a530, protocol v03, design 4b75ff3f, four CPU threads. Baseline 82 passed, one optional device skip. Use isolated timing records for the 24 primary and four sensitivity cells. Check exact inputs, steps, finite scores and estimates, not behavioral RED for an existing experiment. No extra training or remote access. RDD off.
 - L30 Target 6fde86c and 3594731: 28/28, one epoch each, 1,778 updates, 1.8478 s total epoch time, 6.87 s process wall, 288 MiB peak. No weights saved or evaluation panels used. Paired input, mask, initialization and step checks passed. Recomputed native estimates relative to the individual benchmark roots to resolve stale references; numbers and raw timing hashes unchanged. Structure, audit, fidelity and validation OK; pre-existing report has no separate study fixture. Risk: none, new measurement records only. RDD disabled.
 - L31 R0–R5 16.90–25.35 minutes, sensitivity 2.84–4.27 minutes at the cap. Local placement not available for the main block. No measured cloud host, no launch permission. See implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/README.md.
+- L32 2026-12-20 “si” to S12. Target 3594731, v03. The one-seed upper projection is about three minutes, inside the local cap. Use the same training and validation tensors as the CPU probe, from scratch, one fixed validation mask per window, earliest minimum among trained epochs, patience 8. Record epoch zero separately. No code behavior changes; verify inputs, replay numeric states and inspect outputs. Baseline 82 tests passed, one optional skip. RDD off.
+- L33 Target 8731f9e: 28/28 CPU fits, 588 epochs, 35,509 updates, 38.04 s wall and 299,968 KiB peak. Patience triggered after 13–29 epochs. Verified epoch-one parity with the probe, all 28 NPZ reloads and all three selected scores, ledger hashes, 70,515 validation views, 750 panel rows and both figures. See implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/seed-1701/README.md.
+- L34 Development only. All-mask normalized improvements vs matched R0 were at most ~1%; eight W4 windows still account for ~84.5% of pooled error. No hypothesis verdict, reserved evaluation or further fit. Existing Smith report lacks its separate study fixture; structure, fidelity, validation and audit OK. Risk: none (new local artifacts only). RDD off.
