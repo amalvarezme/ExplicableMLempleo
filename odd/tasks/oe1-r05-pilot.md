@@ -26,6 +26,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S12. “las 28 configuraciones completas con una sola semilla, hasta 80 épocas y con parada temprana” and “¿Lo lanzamos localmente?” → “si”. Local single-seed synthetic development pilot only. Preserve all prior evidence; no ten-seed campaign or reserved-panel access.
 
+- S13. “¿Apruebas que prepare la v04 con esta evaluación tridimensional y la normalización reversible robusta, manteniendo intactos los resultados anteriores?” → “si”. Prepare the E2 supplement and local v04 preview without advancing Smith, changing the primary endpoint, training models or accessing reserved panels.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -45,6 +47,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T14 [S11] checked (6fde86c, 3594731) | inline, local native timing sweep and resource estimates | bounded single-epoch measurements only.
 
 - T15 [S12] checked (8731f9e) | inline, existing v03 components, saved development curves and checkpoint verification | seed 1701.
+
+- T16 [S13] checked (b9771f5) | delegated source validation; inline E2 design, preview and development-only consistency checks.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -81,3 +85,5 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L32 2026-12-20 “si” to S12. Target 3594731, v03. The one-seed upper projection is about three minutes, inside the local cap. Use the same training and validation tensors as the CPU probe, from scratch, one fixed validation mask per window, earliest minimum among trained epochs, patience 8. Record epoch zero separately. No code behavior changes; verify inputs, replay numeric states and inspect outputs. Baseline 82 tests passed, one optional skip. RDD off.
 - L33 Target 8731f9e: 28/28 CPU fits, 588 epochs, 35,509 updates, 38.04 s wall and 299,968 KiB peak. Patience triggered after 13–29 epochs. Verified epoch-one parity with the probe, all 28 NPZ reloads and all three selected scores, ledger hashes, 70,515 validation views, 750 panel rows and both figures. See implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/seed-1701/README.md.
 - L34 Development only. All-mask normalized improvements vs matched R0 were at most ~1%; eight W4 windows still account for ~84.5% of pooled error. No hypothesis verdict, reserved evaluation or further fit. Existing Smith report lacks its separate study fixture; structure, fidelity, validation and audit OK. Risk: none (new local artifacts only). RDD off.
+- L35 2026-12-20 “si” to S13. Baseline v03 76362adc; target 8731f9e. Local draft only. Check protocol, source hashes, reversible coordinates and a training-derived definition of abrupt change before opening any new evaluation. No runnable behavior change. RDD off.
+- L36 Draft docs/OE1-R05-V04-THREE-AXIS.md (SHA-256 222c54bca0f76fc1da1692bcf3f1031416d87f6e256fa766a9455b324e7b8a5d). Native E2 preview awaiting_acceptance with two patches, two added tables, no warnings, losses or mutations. Active revision still v03. Formula compilation, links, 4,701 validation views, training thresholds and hidden-value invariance checked. Maximum float64 round-trip error below 1e-12 pp. Protocols, receipts, state, design, results, benchmarks and checkpoints byte-identical. No model fit or reserved panel access. Risk: none (passive design only). Registration requires separate consent.
