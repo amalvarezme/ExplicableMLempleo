@@ -32,6 +32,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S15. “¿Apruebas que desarrolle la formulación matemática de estas pérdidas y prepare el diseño experimental v05, antes de ejecutar nuevos entrenamientos?” → “si”. Draft D0–D5 with reconstruction, first-difference magnitude, direction, reflection and position balancing; preserve v04. No training or publication.
 
+- S16. “¿Apruebas registrar oficialmente la v05 en Smith e implementar las seis variantes D0–D5 antes de comenzar el siguiente piloto?” → “si”. Publish the approved local E2 insertion and implement the six synthetic variants. No pilot launch, fitting, real inputs or reserved evaluation access.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -58,6 +60,9 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T18 [S14] checked (99053ff) | inline, depends on T17 | three-axis replay and independent arithmetic readback.
 
 - T19 [S15] checked (10dcaf5) | delegated source validation; inline mathematical design, derivation checks and Smith preview.
+
+- T20 [S16] checked (502e6ca; Smith 1eeed49c) | delegated Smith publication and inline receipt / board checks | v04 to v05.
+- T21 [S16] checked (94a570a) | inline, depends on T20 | D0–D5 implementation and offline checks, preserving prior targets and results.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -102,3 +107,6 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L40 Only Conv W4 R2 reversed among the 20 primary contrasts. The W4 visible mean had lower rise-change MAE than all 12 primary models; on falls all 12 had lower MAE than the control for both widths. Descriptive validation only, no test verdict. Prior revision, state, receipt, model, result, design and benchmark digests unchanged. See implementations/fg-tpl/FG-TPL/Benchmarks/three-axis-v04/README.md.
 - L41 2026-12-20 “si” to S15. Bind v04 d642bd6c and keep r05 and the target 99053ff unchanged. Check duplicate W4 difference penalties, W8 endpoint coverage and the sign-symmetry test before any run. Design-only: no production behavior change or executable launch. RDD disabled.
 - L42 Draft docs/OE1-R05-V05-DYNAMIC-LOSSES.md SHA-256 550a49a4902a5dccb34906ccb31d42dced9649313ee1ed9be4f48c6844bb345b. Native v05 preview awaiting_acceptance: insert at inside_end of resolved E2, not whole-section replacement (over the 20,000 limit). Three added tables, two patches, no warnings, removals or mutations. Prior digests unchanged; v04 still current. Checked 240 W4 identities, 49 sign pairs, 11 mask starts and 1,080 finite differences with max discrepancy 8.52e-8 or less. PDF six pages checked. Risk: none. No publication or training authorization.
+- L43 2026-12-20 “si” to S16. Baseline target 99053ff and parent 477b290. Extend only the synthetic benchmark. Review the launch boundary independently (risk item 2) if adding a gated training API. Forecast about 400 authored lines plus generated artifacts. RDD off.
+- L44 Smith v05 is the sole latest revision. Exact insertion and change summary verified, both audits and 13 validations passed. Board refreshed, 66/66 citation entries, Atlas complete. Baseline 86 tests passed, optional device check skipped. Preserve all v04 and earlier bindings; isolate v05 training and diagnostic components.
+- L45 Target 94a570a. Missing dynamic module and transition metric RED, 12 focused and 98 suite passes, one optional remote-device skip. No-fit checks on all 240 cells verified matching initialization and masks as applicable, finite gradients, hidden invariance and D0 parity. Optimizer steps were stubbed in the control-flow test. Both notebooks, dependency check, prior CLI parity, plan reproduction and Smith structure/fidelity/validation/audit OK; pre-existing conclusions lack a study fixture. Risk item 2 verified independently; explicit authorization guard rechecked. RDD off. About 550 authored lines to keep the paired losses and checks together. Prior evidence unchanged. The implementation adds a single-cell API, not campaign execution. New timing permission needed before any actual optimization.
