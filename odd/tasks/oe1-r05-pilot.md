@@ -22,6 +22,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S10. “¿Apruebas registrar oficialmente la v03 en Smith y preparar la estimación de recursos para ejecutar la ablación?” → “si”. Register the local E2 insertion and scope costs for the synthetic R0–R5 matrix. No campaign, held-out evaluation or remote operation.
 
+- S11. “¿Apruebas ejecutar una época de entrenamiento sintético por cada una de las 28 configuraciones en tu CPU local, sin iniciar todavía los 280 entrenamientos completos?” → “dale local , lanzalo”. Local CPU only. One epoch per configuration using the fixed development tensors and seed 1701. Do not run the campaign or open reserved evaluation panels.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -37,6 +39,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T12 [S9] checked (fb4a530) | inline, depends on T11 | synthetic matrix, model components and no-fit checks in the local target.
 
 - T13 [S10] checked (90547bc; Smith v03 76362adc) | delegated Smith publication; inline receipt, board and resource checks | prior measures preserved and sensitivity cost separated.
+
+- T14 [S11] checked (6fde86c, 3594731) | inline, local native timing sweep and resource estimates | bounded single-epoch measurements only.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -67,3 +71,6 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L26 T12: observed missing module and missing paired schedule before implementation. Eight focused tests, 82 suite passes, one optional device skip. Rebuilt both verification notebooks. Smith structure, fidelity, validation and audit OK; the existing report still has no study fixture. Reproduced the JSON manifest byte for byte. No-fit checks of all 240 primary and 40 sensitivity configurations verified matched weights, R0 parity, hidden-value invariance and finite objectives. None of the 100 reserved panels opened. No changed files under Models, Results or .remote-parallelism vs 8c47d4f. No launch interface, fitting or publication. Risk: none (isolated additive preparation module, prior interfaces and guards unchanged); RDD off. Before future execution, register the design with author consent, bind separately and measure the new workload.
 - L27 2026-12-20 “si” to S10. Approved v03 from v02 (b8aadd1b), exact preview supplement ba3fc37c. Use the target design ledger 4b75ff3f, not the previous tiny pilot's timing record as a measurement of this workload. No change to training permissions. RDD off.
 - L28 Smith v03 current, 13 validations and both audits passed; only E2 insertion and Changes differ. Board phase 5, all 66 citations present, Atlas complete. No native gates granted. Managed protocol, state and receipt remain local per repository policy. Unchanged target fb4a530. The 28 no-gradient capacity checks rebuilt the exact tensors, not evaluation data; 281.3 MiB process peak, no optimizer updates. Primary budget 1,219,200 updates at cap; optional R5b adds 203,200. Conditional pilot-rate scenarios are not measured v03 training times. Before placement, obtain separate approval for the matched timing probe. Structural and arithmetic checks passed, no behavior change. Risk: none. RDD disabled.
+- L29 2026-12-20 “dale local , lanzalo” to S11. Target fb4a530, protocol v03, design 4b75ff3f, four CPU threads. Baseline 82 passed, one optional device skip. Use isolated timing records for the 24 primary and four sensitivity cells. Check exact inputs, steps, finite scores and estimates, not behavioral RED for an existing experiment. No extra training or remote access. RDD off.
+- L30 Target 6fde86c and 3594731: 28/28, one epoch each, 1,778 updates, 1.8478 s total epoch time, 6.87 s process wall, 288 MiB peak. No weights saved or evaluation panels used. Paired input, mask, initialization and step checks passed. Recomputed native estimates relative to the individual benchmark roots to resolve stale references; numbers and raw timing hashes unchanged. Structure, audit, fidelity and validation OK; pre-existing report has no separate study fixture. Risk: none, new measurement records only. RDD disabled.
+- L31 R0–R5 16.90–25.35 minutes, sensitivity 2.84–4.27 minutes at the cap. Local placement not available for the main block. No measured cloud host, no launch permission. See implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/README.md.

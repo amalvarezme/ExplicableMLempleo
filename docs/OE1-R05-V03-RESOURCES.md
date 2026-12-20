@@ -2,8 +2,15 @@
 
 20 December 2026 · [Protocol v03](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md) · [Design](OE1-R05-REGULARIZATION.md) · [Counts, input hashes and no-fit measurements](OE1-R05-V03-RESOURCES.json)
 
-**Status: workload verified, training time unmeasured for v03.** No launch or
-placement decision. The [existing design ledger](../implementations/fg-tpl/FG-TPL/Design/regularization.json)
+**Update: [v03 single-epoch CPU timing completed](../implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/README.md).**
+All 28 configurations completed one epoch at seed 1701 (1,778 updates,
+6.87 s process wall time, 288 MiB peak). At the 80-epoch ceiling the
+measurement-based planning ranges are 16.90–25.35 minutes for R0–R5 and
+2.84–4.27 minutes for R5b. The primary upper bound exceeds the local
+20-minute threshold. No full run or external work was authorized.
+
+The conditional scenarios below preceded the measurement and are retained
+for provenance, not placement. The [existing design ledger](../implementations/fg-tpl/FG-TPL/Design/regularization.json)
 was prepared from v02 plus the approved insertion. Its digest and the
 published v03 digest are paired in the resource record. Do not change the
 v02 pilot binding or pool its timing rows with future v03 measurements.
@@ -58,7 +65,7 @@ optimizer steps and active dropout. They are not epoch timings.
   controls, diagnostics or formatting. Stream these by panel; do not assume
   every nominal history is supported.
 
-## Next measurement boundary
+## Original measurement boundary (now completed)
 
 Obtain separate approval for one fresh synthetic epoch per configuration
 before measuring actual updates. Use isolated v03 timing records for R0–R5
