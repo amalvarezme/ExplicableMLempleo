@@ -1,15 +1,21 @@
 [
   {
-    "files": [],
+    "files": [
+      ".papersmith/cache/oe1-r05/eurostat/breaks.csv"
+    ],
     "license": {
       "decided": "2026-12-20",
-      "decision": "refused",
+      "decision": "overridden",
       "host_license": "other",
+      "override": "Author approved local academic research only: OE1 v02 historical preparation using quarterly Eurostat LFS break flags (lfsq_agaed, lfsq_ugad, lfsq_urgaed, une_ltu_q). Credit Eurostat, document transformations and disclaimer. No redistribution, upload or model training. https://ec.europa.eu/eurostat/help/copyright-notice",
       "reason": "unrecognized terms: read them and decide with --override",
       "source_name": "Commission Decision of 12 December 2011 on the reuse of Commission documents (2011/833/EU); statistical data reuse is authorised provided the source is acknowledged."
     },
     "preparation": null,
-    "qc": null,
+    "qc": {
+      "report": "datasets/oe1-eurostat-breaks/qc.json",
+      "status": "warn"
+    },
     "remote": null,
     "role": "full",
     "slug": "oe1-eurostat-breaks",

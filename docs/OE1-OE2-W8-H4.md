@@ -31,9 +31,9 @@ For example, the origin 2023Q1 uses 2021Q2 through 2023Q1 and targets 2023Q2 thr
 | Calendar screen | W8 and H4 | Also requiring the previous eight quarters |
 |:--|--:|--:|
 | Main ILOSTAT snapshot only, this inventory | 234 | 173 |
-| Earlier feasibility note including auxiliary flags, not revalidated here | 232 | 155 |
+| Local v02 union of ILOSTAT and available Eurostat flags | 232 | 155 |
 
-The [earlier aggregate screen](OE1-R05-E0-FEASIBILITY.md) cannot identify which individual keys survive a new authorized union. Do not assign its totals to rows. Of the 79 excluded by the main extended screen, 62 have a break alone, nine have both a break and a survey change, and eight lack observations. The remaining 173 are an upper bound, not eligible forecasts. A new authorized audit must also check auxiliary breaks, the fitted transformations, issue-time evidence and donor maturity. No auxiliary observations or numerical forecast errors are included here.
+The [local v02 screen](../datasets/oe1-ilostat-quarterly/READINESS.md) independently reproduces the [earlier aggregate counts](OE1-R05-E0-FEASIBILITY.md) by key. Of the 79 excluded by the main extended screen, 62 have a break alone, nine have both a break and a survey change, and eight lack observations. The [Eurostat lookup](../datasets/oe1-eurostat-breaks/README.md) excludes another 18, nine each for North Macedonia and Montenegro. The remaining 155 span 20 economies and nine overlapping origins. These are calendar passes only. Check source coverage, fitted transformations, issue-time evidence and donor maturity separately. The original crosswalk retains the ILOSTAT-only snapshot; no auxiliary rows or forecast errors are included here.
 
 ## Comparison rule
 

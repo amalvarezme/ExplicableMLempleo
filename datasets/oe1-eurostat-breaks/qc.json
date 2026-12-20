@@ -1,0 +1,21 @@
+{
+  "rows": 22,
+  "columns": 5,
+  "missing": {},
+  "constant_columns": [
+    "freq",
+    "provider"
+  ],
+  "duplicates": 0,
+  "ranges": {},
+  "class_balance": null,
+  "groups": null,
+  "status": "warn",
+  "reasons": [
+    "constant columns ['freq', 'provider']"
+  ],
+  "file": ".papersmith/cache/oe1-r05/eurostat/breaks.csv",
+  "sha256": "c81587ac83dad445ea77760563f5166d8cfc2ed28f0ec426639a4c913048000c",
+  "checked": "2026-12-20",
+  "domain_checks": []
+}

@@ -38,8 +38,16 @@ The Dominican Republic contributes no usable eight-quarter slot to this grid aft
 - Build `targets.csv` separately from leads 1–4 and the two full-path screens. Do not join these fields to inputs before freezing assignment decisions. There are no missing W8 or H4 values, but breaks and survey changes still matter.
 - On ILOSTAT alone, 234 histories pass the W8 screen and 173 also pass the context screen. Extending each screen through H4 happens to preserve both counts in this snapshot. Neither count is the final scoring population.
 
+## Combined retrospective screen (v02, 20 December 2026)
+
+The [Eurostat lookup](../oe1-eurostat-breaks/README.md) adds five distinct break keys to the 34 ILOSTAT keys. Keep the original screens for comparison. The new local files under `.papersmith/cache/oe1-r05/e0-union-v02/` are separate from the main-only cache:
+
+- `e0-calendar.csv` retains all 1,092 rows and counts auxiliary break quarters separately in the prior and history intervals. Require the main candidate screen and no auxiliary flag in either interval, including the first quarter. Of the development slots, 425 W4 and 195 W8 pass; 369 and 157 remain outside the shock embargo. The separate shock and recovery checks retain 72 W4 and 16 W8. Do not pool the latter with development.
+- `inputs.csv` and `targets.csv` preserve all 252 ordered keys and raw fields. The combined W8 and extended screens cover [−7, 0] and [−15, 0] relative to origin. Only the target file extends each through +4. Use only historical fields for assignment. Both sets of screens yield 232 and 155 passes respectively; 155 is a calendar count across 20 economies, not an approved evaluation sample.
+- `manifest.json` binds every source and output by SHA-256, records coverage and marks training and redistribution false. Its SHA-256 is `4bab5359d19624828790ab4cb09c79abf9472ed2d3cca8b6b98c429316849473`.
+
 ## What blocks final E0
 
-The auxiliary source is subject to the [Eurostat notice](https://ec.europa.eu/eurostat/help/copyright-notice). The editorial licence is distinct from the statistical reuse rule. Smith does not classify the latter automatically. No override, auxiliary download or use of the auxiliary flags in this preparation has taken place. If authorized, add the quarterly flags by normalized country and period before forming histories and issue a new dated screen. Do not use this partial screen as a substitute.
+This is preparation only. The standard pilot inventory remains ILOSTAT-only. A scoped Smith override does not satisfy the model loader's separate allowed-source requirement. No fitting, model-input authorization or first-release evidence follows from these screens.
 
 Only a retrospective inventory is possible here. Source editions, publication times, model timestamps, the actual calibration intervals and matured donor forecasts still need separate checks. The [prior forecast screen](../../docs/OE1-R05-E0-FEASIBILITY.md) counts overlapping origins with future targets under a different audit. Its denominators must not be mixed with these disjoint development histories. Keep the synthetic research generator separate from generic classification or EEG fixtures.
