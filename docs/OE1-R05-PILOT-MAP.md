@@ -30,9 +30,9 @@ and its existing checkpoints. Smith registered it in v03. The original
 pilot stays pinned to v02. The [v03 resource assessment](OE1-R05-V03-RESOURCES.md)
 separates the new workload from the prior pilot and does not authorize fitting.
 
-The [v04 draft](OE1-R05-V04-THREE-AXIS.md) adds secondary robust and
-economic diagnostics to the same frozen reconstructions. It leaves v03
-active and does not replace the registered ablation decision.
+The [registered v04 supplement](OE1-R05-V04-THREE-AXIS.md) adds secondary
+robust and economic diagnostics to the same frozen reconstructions. It
+preserves the v03 ablation decision, checkpoints and training provenance.
 
 ## Scope of the first verification
 

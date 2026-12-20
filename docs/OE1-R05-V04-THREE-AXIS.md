@@ -1,8 +1,8 @@
 # E2 | Reversible reconstruction and three evaluation axes
 
-**Proposed v04, not registered.** Base: [v03](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md), E2. Insert the block below immediately before **Selection.** The [six-arm comparison](OE1-R05-REGULARIZATION.md) remains intact. No new arm, refit, retrospective model selection or change to the [r05 formulation](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) is proposed.
+**Registered locally in [v04](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md) on 20 December 2026.** The only changes from [v03](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md) are the following E2 block immediately before **Selection.** and the revision summary. The [six-arm comparison](OE1-R05-REGULARIZATION.md) remains intact. No new arm, refit, retrospective model selection or change to the [r05 formulation](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md).
 
-## Proposed insertion
+## Registered insertion
 
 **Three views of the same reconstruction.** This secondary E2 analysis separates geometric error, sensitivity to the visible scale and the economic magnitude of a missed change. The question is whether the direction of each registered contrast survives a change of units or weighting. Keep W8 primary and W4 a sensitivity. Freeze the v03 arms, inputs, seeds, masks, validation rule, checkpoints and visible-mean control. Use the same hidden predictions for all three views. The v03 normalized MSE remains the primary ablation endpoint. Its original-unit safeguard, 20 paired contrasts, uncertainty procedure and decision rule stay in force. Neither new diagnostic can rescue a failed contrast or select a dropout rate.
 
@@ -65,7 +65,7 @@ For an adjacent pair inside one window, use only masks hiding at least one endpo
 
 The [RevIN reference implementation](https://github.com/ts-kim/RevIN) [verified: 2026-12-20] motivates restoring instance coordinates. [De Paepe et al.](https://zenodo.org/records/3248699) [verified: 2026-12-20] discuss nearly flat subsequences in normalized distance comparisons. [Timer's imputation protocol](https://github.com/thuml/Large-Time-Series-Model/blob/main/scripts/imputation/README.md) [verified: 2026-12-20] illustrates scoring hidden segments. These are precedents, not evidence of an optimal fifth or 95th percentile for unemployment. Neither threshold may be retuned on the reserved evaluation panels.
 
-## Development preflight (outside the proposed insertion)
+## Development preflight (outside the registered insertion)
 
 The following checks are not part of the prospective protocol. They use only the training and validation replicas of the [v03 design](../implementations/fg-tpl/FG-TPL/Design/regularization.json), without training or scoring the reserved evaluation panels. The existing [single-seed pilot](../implementations/fg-tpl/FG-TPL/Benchmarks/regularization-v03/seed-1701/README.md) remains unchanged.
 
