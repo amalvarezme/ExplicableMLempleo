@@ -34,6 +34,10 @@ The [registered v04 supplement](OE1-R05-V04-THREE-AXIS.md) adds secondary
 robust and economic diagnostics to the same frozen reconstructions. It
 preserves the v03 ablation decision, checkpoints and training provenance.
 
+The [proposed v05 study](OE1-R05-V05-DYNAMIC-LOSSES.md) separates change
+magnitude, direction, sign reflection and mask coverage. It is a local
+experimental design, not a new fit, a registered revision or a launch plan.
+
 ## Scope of the first verification
 
 - **E0.** Consume the existing 28 country folds; do not regenerate them. Derive the four group exclusions from the same roster. Mask every reserved raw period before any fitting or draw library. The ILOSTAT-only calendar is an upper screen: never admit it as the final union. Retain zero-support countries in reports.
