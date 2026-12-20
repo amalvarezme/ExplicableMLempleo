@@ -1,0 +1,584 @@
+{
+  "system": {
+    "id": "proposal",
+    "title": "Faithfulness-gated temporal prototype learning",
+    "family": "Explainable Temporal Clustering & Counterfactuals",
+    "year": 2026,
+    "planets": [
+      {
+        "id": "sun",
+        "label": "Faithfulness-gated temporal prototype learning",
+        "slot": "sun",
+        "detail": "Faithfulness-gated temporal prototype learning",
+        "orbit": 0,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Faithfulness-gated temporal prototype learning",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "topic_app",
+        "label": "Unemployment episode analogies",
+        "slot": "topic_app",
+        "detail": "When to decline a cross-country unemployment analogy",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "When to decline a cross-country unemployment analogy",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "topic_ai",
+        "label": "Selective prototype assignment",
+        "slot": "topic_ai",
+        "detail": "The candidate contribution is a selective decision rule evaluated across representations.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "The candidate contribution is a selective decision rule evaluated across representations.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "problem",
+        "label": "Misleading matches",
+        "slot": "problem",
+        "detail": "Similar unemployment paths can reflect a shared shock date, a survey break or a seasonal pattern.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Similar unemployment paths can reflect a shared shock date, a survey break or a seasonal pattern.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "application",
+        "label": "Comparisons across 28 economies",
+        "slot": "application",
+        "detail": "28 European, Balkan and Latin American economies",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "28 European, Balkan and Latin American economies",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "family",
+        "label": "Explainable Temporal Clustering & Counterfactuals",
+        "slot": "family",
+        "detail": "The five pillars are temporal representation, explanation faithfulness, selective abstention, structural comparison and external forecast utility.",
+        "orbit": 2,
+        "provenance": "grouped",
+        "evidence": {
+          "quote": "The five pillars are temporal representation, explanation faithfulness, selective abstention, structural comparison and external forecast utility.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "novelty",
+        "label": "Should a defensible analogy change a forecast?",
+        "slot": "novelty",
+        "detail": "Separate the decision to report a match from the decision to correct the path. Test the contribution of agreement at matched activation rates.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "It asks when to act on an accepted analogy, not whether to accept it.",
+          "origin": "docs/OE1-R05-FORMULATION-PREVIEW.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "contribution1",
+        "label": "Temporal representation",
+        "slot": "contribution",
+        "detail": "Compare held-out shape gains, separation and stability with three simulated nulls.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Episode shapes transfer across economies, groups and periods with greater held-out representation gain, separation and stability than under autocorrelated noise, continuous recovery or shared nuisance variation.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "contribution2",
+        "label": "Explanation faithfulness",
+        "slot": "contribution",
+        "detail": "Audit matched perturbations and contrast temporal ordering against admissible reordered values on common support.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Before selection, decisive segments change assignments more often than matched controls and outperform a budget-matched placebo on the same auditable episodes.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "contribution3",
+        "label": "Selective abstention",
+        "slot": "contribution",
+        "detail": "Test the incremental value of GCTF against B7, a geometry-only control, a competitive segment selector and counterfactual distance.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "contribution4",
+        "label": "Structural comparison",
+        "slot": "contribution",
+        "detail": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "At comparable headline similarity, cross-group analogues diverge more than within-group analogues in age, education and participation or employment. Duration is a complementary sensitivity analysis.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "contribution5",
+        "label": "External forecast utility",
+        "slot": "contribution",
+        "detail": "Keep the lead-one test and compare F6 with F7 on the same complete proposals. Check accounting consistency separately for joint transfer.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "At one quarter, a common-donor correction of the frozen OE2 path is non-inferior to OE2 alone. Test superiority separately. Four-quarter level and change errors assess trajectory utility as secondary outcomes.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "result1",
+        "label": "Testable prediction, not a measured result",
+        "slot": "result",
+        "detail": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "conclusion1",
+        "label": "Fallback if discrete types fail",
+        "slot": "conclusion",
+        "detail": "If discrete types fail the transfer and continuous-recovery comparisons, report a continuum or evaluate pairwise analogues separately.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "If discrete types fail the transfer and continuous-recovery comparisons, report a continuum or evaluate pairwise analogues separately.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "result2",
+        "label": "H1f: prediction, not a measured gain",
+        "slot": "result",
+        "detail": "On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r04.md",
+          "retrieved": "2026-12-20"
+        }
+      },
+      {
+        "id": "result3",
+        "slot": "result",
+        "label": "H1g: proposed path test, not a finding",
+        "detail": "At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "origin": "docs/OE1-R05-FORMULATION-PREVIEW.md",
+          "quote": "At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.",
+          "retrieved": "2026-12-20"
+        }
+      }
+    ]
+  },
+  "links": [
+    {
+      "from": "contribution1",
+      "to_system": "perez2025biplots",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "hall2020recoveries",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "paparrizos2015kshape",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "yeh2019infidelity",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "schlegel2025deepcluster",
+      "to": "problem",
+      "rel": "addresses"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "geifman2017selective",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution4",
+      "to_system": "boda2026okun",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution5",
+      "to_system": "hewamalage2022eval",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "nguyen2024robustexplainer",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "meng2023meaningfulperturbation",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "klassen2022temporalstability",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution4",
+      "to_system": "fukui2022slowrecoveries",
+      "to": "problem",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "paparrizos2025clusteringstudy",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "hegelund2022bandspectrum",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "durso2026densityclustering",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "benevento2025triplec",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "lopezoriona2022fuzzyquantile",
+      "to": "problem",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "motlagh2024rejectoption",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "yildiz2022maskedimputation",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "zhang2026duetdiff",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "barna2026abstention",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "fragkathoulas2026galactic",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "bonsignori2026counterfactualabstention",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "marandon2025selectivemixtures",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "turbe2023interpretabilityevaluation",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "simic2025perturbationvalidation",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "romano2022permutationdependence",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "sood2022timefeatureimportance",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "voracek2022nearestprototype",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "carrizosa2026knncounterfactual",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution5",
+      "to_system": "jin2026murecast",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "lee2026hrx",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "result3",
+      "to_system": "choi2026prr",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "yue2021ts2vec",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "masood2026explanationaudits",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "ullah2026ozonecoclustering",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "peng2025protots",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution5",
+      "to_system": "li2026nvexplain",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution5",
+      "to_system": "he2026ratl",
+      "to": "novelty",
+      "rel": "about"
+    },
+    {
+      "from": "contribution5",
+      "to_system": "zhang2026echo",
+      "to": "novelty",
+      "rel": "about"
+    }
+  ],
+  "problem_tree": {
+    "central": {
+      "text": "Unreliable assignment of unemployment episodes to comparable trajectories across economies with different labor markets."
+    },
+    "causes": [
+      {
+        "id": "DC1",
+        "text": "Seasonal variation, survey breaks and simultaneous shocks can mimic a shared trajectory."
+      },
+      {
+        "id": "DC2",
+        "text": "Stable assignments can depend on quarters that an explanation fails to identify."
+      },
+      {
+        "id": "DC3",
+        "text": "Headline unemployment paths can conceal differences in who absorbs a shock."
+      },
+      {
+        "id": "DC4",
+        "text": "A credible historical match may suggest a correction in the wrong direction or at the wrong lead."
+      }
+    ],
+    "effects": [
+      {
+        "id": "EF1",
+        "text": "Economic analogies can fail in a different country or period.",
+        "caused_by": [
+          "DC1",
+          "DC2"
+        ]
+      },
+      {
+        "id": "EF2",
+        "text": "A headline match can misrepresent differences in labor-market adjustment.",
+        "caused_by": [
+          "DC3"
+        ]
+      },
+      {
+        "id": "EF3",
+        "text": "An adjustment can increase path error or disrupt agreement among labor rates.",
+        "caused_by": [
+          "DC2",
+          "DC4"
+        ]
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "id": "P1",
+      "label": "Temporal representation",
+      "detail": "Compare held-out shape gains, separation and stability with three simulated nulls.",
+      "contribution": "contribution1"
+    },
+    {
+      "id": "P2",
+      "label": "Explanation faithfulness",
+      "detail": "Audit matched perturbations and contrast temporal ordering against admissible reordered values on common support.",
+      "contribution": "contribution2"
+    },
+    {
+      "id": "P3",
+      "label": "Selective abstention",
+      "detail": "Test the incremental value of GCTF against B7, a geometry-only control, a competitive segment selector and counterfactual distance.",
+      "contribution": "contribution3"
+    },
+    {
+      "id": "P4",
+      "label": "Structural comparison",
+      "detail": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
+      "contribution": "contribution4"
+    },
+    {
+      "id": "P5",
+      "label": "External forecast utility",
+      "detail": "Keep the lead-one test and compare F6 with F7 on the same complete proposals. Check accounting consistency separately for joint transfer.",
+      "contribution": "contribution5"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1a",
+      "statement": "Episode shapes transfer across economies, groups and periods with greater held-out representation gain, separation and stability than under autocorrelated noise, continuous recovery or shared nuisance variation.",
+      "pillar": "P1",
+      "experiments": []
+    },
+    {
+      "id": "H1b",
+      "statement": "Before selection, decisive segments change assignments more often than matched controls and outperform a budget-matched placebo on the same auditable episodes.",
+      "pillar": "P2",
+      "experiments": []
+    },
+    {
+      "id": "H1c",
+      "statement": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+      "pillar": "P3",
+      "experiments": []
+    },
+    {
+      "id": "H1d",
+      "statement": "At comparable headline similarity, cross-group analogues diverge more than within-group analogues in age, education and participation or employment. Duration is a complementary sensitivity analysis.",
+      "pillar": "P4",
+      "experiments": []
+    },
+    {
+      "id": "H1e",
+      "statement": "At one quarter, a common-donor correction of the frozen OE2 path is non-inferior to OE2 alone. Test superiority separately. Four-quarter level and change errors assess trajectory utility as secondary outcomes.",
+      "pillar": "P5",
+      "experiments": []
+    },
+    {
+      "id": "H1f",
+      "statement": "On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.",
+      "pillar": "P3",
+      "experiments": []
+    },
+    {
+      "id": "H1g",
+      "statement": "At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.",
+      "pillar": "P5",
+      "experiments": []
+    }
+  ]
+}
