@@ -1,0 +1,201 @@
+{
+  "schema": "oe1.calendar-screen/v1",
+  "status": "provisional_ilostat_only",
+  "fit_authorized": false,
+  "proposal": "research-concept-faithfulness-gated-temporal-prototype-learning-r05.md",
+  "protocol": "experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v01.md",
+  "data_ref": {
+    "slug": "oe1-ilostat-quarterly",
+    "version": 1,
+    "sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+    "source": "../hamiltonianEconomia/datasets/mixed-panel/panel.csv",
+    "folds": "splits.json",
+    "folds_sha256": "8d5c143f71e97918578d91d6ba92b7d5c4e9120f4f5aacb440bd1551b9900637",
+    "group": "country",
+    "stratum": "group",
+    "class_target": null
+  },
+  "index": {
+    "file": "e0-calendar-v1.csv",
+    "sha256": "87ff4a5f97a4de110b70a0504ddbe373e230523895eb7ebd7c6c1ef0362c2c1a",
+    "contains_values": false,
+    "calendar": [
+      "2000Q1",
+      "2022Q4"
+    ],
+    "history": [
+      4,
+      8
+    ],
+    "warmup_quarters": 8,
+    "calendar_stride": "W from 2022Q4 backwards; shock screens separately",
+    "use": "Inventory only. Never use candidate_only as final admission."
+  },
+  "geographic_holdouts": [
+    {
+      "holdout": "Balkans",
+      "evaluation_countries": [
+        "MKD",
+        "MNE",
+        "SRB"
+      ],
+      "permitted_training_countries": [
+        "AUT",
+        "BEL",
+        "CHE",
+        "CHL",
+        "COL",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DOM",
+        "FIN",
+        "GRC",
+        "HUN",
+        "ITA",
+        "LTU",
+        "MEX",
+        "NLD",
+        "NOR",
+        "PER",
+        "POL",
+        "PRT",
+        "ROU",
+        "SVN",
+        "SWE",
+        "TUR",
+        "URY"
+      ]
+    },
+    {
+      "holdout": "Europe",
+      "evaluation_countries": [
+        "AUT",
+        "BEL",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "FIN",
+        "GRC",
+        "HUN",
+        "ITA",
+        "LTU",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SVN",
+        "SWE",
+        "TUR"
+      ],
+      "permitted_training_countries": [
+        "CHL",
+        "COL",
+        "DOM",
+        "MEX",
+        "MKD",
+        "MNE",
+        "PER",
+        "SRB",
+        "URY"
+      ]
+    },
+    {
+      "holdout": "Other Latin America",
+      "evaluation_countries": [
+        "DOM",
+        "URY"
+      ],
+      "permitted_training_countries": [
+        "AUT",
+        "BEL",
+        "CHE",
+        "CHL",
+        "COL",
+        "CYP",
+        "CZE",
+        "DEU",
+        "FIN",
+        "GRC",
+        "HUN",
+        "ITA",
+        "LTU",
+        "MEX",
+        "MKD",
+        "MNE",
+        "NLD",
+        "NOR",
+        "PER",
+        "POL",
+        "PRT",
+        "ROU",
+        "SRB",
+        "SVN",
+        "SWE",
+        "TUR"
+      ]
+    },
+    {
+      "holdout": "Pacific Alliance",
+      "evaluation_countries": [
+        "CHL",
+        "COL",
+        "MEX",
+        "PER"
+      ],
+      "permitted_training_countries": [
+        "AUT",
+        "BEL",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DOM",
+        "FIN",
+        "GRC",
+        "HUN",
+        "ITA",
+        "LTU",
+        "MKD",
+        "MNE",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SRB",
+        "SVN",
+        "SWE",
+        "TUR",
+        "URY"
+      ]
+    }
+  ],
+  "reserved_blocks": [
+    {
+      "history": 4,
+      "from": "2020Q2",
+      "through": "2021Q4",
+      "interpretation": "shock"
+    },
+    {
+      "history": 8,
+      "from": "2020Q2",
+      "through": "2022Q1",
+      "interpretation": "shock_recovery"
+    }
+  ],
+  "required_before_fit": [
+    "Resolve auxiliary source use and apply the break union before any windows, including warm-up.",
+    "Build geographic, chronological and shock exclusions separately; purge all intersecting histories, warm-up, outcomes and calibration rows.",
+    "Check published vintages and time of each decision before any live claim.",
+    "Fit training-only state and check residual assignment support and valid controls."
+  ],
+  "auxiliary_source": {
+    "slug": "oe1-eurostat-breaks",
+    "applied": false,
+    "reason": "Smith licence decision refused. No override recorded."
+  }
+}

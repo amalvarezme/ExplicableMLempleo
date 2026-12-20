@@ -1,0 +1,54 @@
+[
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-20",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "Commission Decision of 12 December 2011 on the reuse of Commission documents (2011/833/EU); statistical data reuse is authorised provided the source is acknowledged."
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "oe1-eurostat-breaks",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-20",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/employ_esms.htm"
+    },
+    "title": "Eurostat public quarterly series break flags"
+  },
+  {
+    "files": [
+      ".papersmith/cache/oe1-r05/ilostat/panel.csv"
+    ],
+    "license": {
+      "decided": "2026-12-20",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Creative Commons CC BY 4.0"
+    },
+    "preparation": {
+      "manifest": "datasets/oe1-ilostat-quarterly/PREPARATION.md",
+      "sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+      "splits": "datasets/oe1-ilostat-quarterly/splits.json",
+      "version": 1
+    },
+    "qc": {
+      "report": "datasets/oe1-ilostat-quarterly/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "oe1-ilostat-quarterly",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-20",
+      "url": "https://ilostat.ilo.org/data/"
+    },
+    "title": "ILOSTAT quarterly labour force aggregates"
+  }
+]

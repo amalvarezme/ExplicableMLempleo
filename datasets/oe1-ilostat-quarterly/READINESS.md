@@ -1,0 +1,37 @@
+# OE1 | Geographic preparation and provisional calendar
+
+20 December 2026. [Protocol v01](../../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v01.md) and [proposal r05](../../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md). No experiment was run. The native preparation entry covers the outer country partition only. It is not a training-ready E0 release.
+
+## What is ready
+
+The main statistical source is [ILOSTAT](https://ilostat.ilo.org/data/) (International Labour Organization, labour force survey aggregates). See [ILO reuse policy](https://www.ilo.org/rights-and-permissions) and [citation guidance](https://ilostat.ilo.org/about/dissemination-and-analysis/). Smith recorded CC BY 4.0 for this public source. The companion study selected and aligned published quarterly series. These checks use its dated local extract, not microdata, restricted records or a new download. The calendar and group summaries below are derived checks, not official statistics.
+
+The [QC record](qc.json) covers 2,712 rows and 22 columns. All 2,712 country-quarter keys are distinct. The headline field is observed on all available rows; this does not imply a continuous calendar. Fifteen fields have missing entries, including 324 in the duration indicator. Do not impute these or use secondary coverage to select headline matches. Keep layer-specific population counts.
+
+Use the official [country assignment](splits.json) as the outer fold key. Each of the 28 folds holds exactly one economy. Seed 1701 orders folds; it does not generate new observations. The native label called group is the existing geographic stratum, never an economic class, input target or clustering truth. The four group exclusions in the [scope file](e0-scope-v1.json) use the same roster, not another random split. An inner validation country must come only from the allowed training set. The source copy lives in an ignored local cache; restore it only from the pinned, authorized snapshot and only after checking its digest. Neither the source CSV nor any model is distributed here.
+
+## Availability is not eligibility
+
+[Calendar index](e0-calendar-v1.csv). Count disjoint histories on a common grid back from 2022Q4, including candidate slots without observations. Require every history position, then eight immediately preceding quarters for a past-only seasonal estimate. In this conservative screen reject any main-panel break flag in either interval, including the first observation, and any survey-source switch. There were 34 main-panel flags across the source snapshot. Counts below precede auxiliary breaks, holdout-specific purges, flatness, model checks and edit admissibility.
+
+| History | Grid slots | Complete history, no main flag | Plus prior history and same source | Of those outside the shock embargo |
+|:--|--:|--:|--:|--:|
+| Four quarters | 644 | 527 | 437 | 376 |
+| Eight quarters | 308 | 242 | 202 | 161 |
+
+The shock embargo covers the entire history and its warm-up. The separate shock rows enumerate all four possible four-quarter starts in 2020Q2 to 2021Q4, and the sole eight-quarter start in 2020Q2 to 2022Q1. The latter is shock and recovery. Do not append these rows to the disjoint sample, count them as independent events or admit them to the corresponding training split.
+
+| Stratum | Economies | Four-quarter candidates | Eight-quarter candidates |
+|:--|--:|--:|--:|
+| Europe | 19 | 353 | 167 |
+| Balkans | 3 | 29 | 14 |
+| Pacific Alliance | 4 | 42 | 17 |
+| Other Latin America | 2 | 13 | 4 |
+
+The Dominican Republic contributes no usable eight-quarter slot to this grid after warm-up. The four remaining slots in its two-country stratum all belong to Uruguay. With Uruguay withheld, that stratum therefore has no within-group donor on this grid. Preserve the fold and report unsupported comparisons; do not assign a donor from another stratum or interpret missing support as zero error.
+
+## What blocks final E0
+
+The auxiliary source is subject to the [Eurostat notice](https://ec.europa.eu/eurostat/help/copyright-notice). The editorial licence is distinct from the statistical reuse rule. Smith does not classify the latter automatically. No override, auxiliary download or use of the auxiliary flags in this preparation has taken place. If authorized, add the quarterly flags by normalized country and period before forming histories and issue a new dated screen. Do not use this partial screen as a substitute.
+
+Only a retrospective inventory is possible here. Source editions, publication times, model timestamps, the actual calibration intervals and matured donor forecasts still need separate checks. The [prior forecast screen](../../docs/OE1-R05-E0-FEASIBILITY.md) counts overlapping origins with future targets under a different audit. Its denominators must not be mixed with these disjoint development histories. Keep the synthetic research generator separate from generic classification or EEG fixtures.
