@@ -22,6 +22,13 @@ Local target: `implementations/fg-tpl`, product `FG-TPL/`, package `src/FG_TPL/`
 
 The four-output forecasting probe, F6/F7 and reconciliation belong to later stages. Do not interpret nonlinear encoder distances as the analytic radius in the identity space. Real label-free data can test H1b and support diagnostics, not H1c mismatch.
 
+## Synthetic E2 follow-up
+
+The [R0–R5 supplement](OE1-R05-REGULARIZATION.md) specifies the planned
+paired reconstruction ablation. It is separate from the v02 encoder pilot
+and its existing checkpoints. Smith has previewed but not published this
+addition. Preparing the matrix does not authorize fitting.
+
 ## Scope of the first verification
 
 - **E0.** Consume the existing 28 country folds; do not regenerate them. Derive the four group exclusions from the same roster. Mask every reserved raw period before any fitting or draw library. The ILOSTAT-only calendar is an upper screen: never admit it as the final union. Retain zero-support countries in reports.
