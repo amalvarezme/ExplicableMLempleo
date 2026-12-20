@@ -20,6 +20,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S9. “si y explora tambien regularizadores o estrategias para evitar sobreajuste” and “¿Apruebas que incorpore estas seis variantes al diseño experimental y prepare su ablación sintética, manteniendo intactos los resultados anteriores?” → “si”. R0 current, R1 adaptive scale floor, R2 Huber, R3 both, R4 plus AdamW, R5 plus dropout. Both encoders, W4/W8, ten paired seeds, independent synthetic evaluation panels. Prepare without fitting, changing existing results, modifying the active protocol or publishing a successor.
 
+- S10. “¿Apruebas registrar oficialmente la v03 en Smith y preparar la estimación de recursos para ejecutar la ablación?” → “si”. Register the local E2 insertion and scope costs for the synthetic R0–R5 matrix. No campaign, held-out evaluation or remote operation.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -33,6 +35,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T10 [S8] checked (8c47d4f) | inline, four bounded synthetic encoder fits, curve checks and checkpoint replay.
 - T11 [S9] checked (38cc757) | inline E2 supplement and native preview after delegated evidence check | preserve v02.
 - T12 [S9] checked (fb4a530) | inline, depends on T11 | synthetic matrix, model components and no-fit checks in the local target.
+
+- T13 [S10] checked (90547bc; Smith v03 76362adc) | delegated Smith publication; inline receipt, board and resource checks | prior measures preserved and sensitivity cost separated.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -61,3 +65,5 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L24 2026-12-20 “si” to S9. Local preparation only: bound E2 under v02 and keep the original r05/v02 metadata. Prior diagnostics already inspected generator replicas through 2147483670. Reserve fresh streams. Baseline target 8c47d4f: 74 passed, one optional skip; report still has no study fixture. Forecast 350 authored lines plus a generated manifest. RDD disabled.
 - L25 E2 preview awaiting_acceptance: two patches, one new report table, no removals or warnings, zero mutations. Status remains v02. R5 uses dropout 0.1; 0.2 is a separate sensitivity, not a seventh primary arm or a selection opportunity.
 - L26 T12: observed missing module and missing paired schedule before implementation. Eight focused tests, 82 suite passes, one optional device skip. Rebuilt both verification notebooks. Smith structure, fidelity, validation and audit OK; the existing report still has no study fixture. Reproduced the JSON manifest byte for byte. No-fit checks of all 240 primary and 40 sensitivity configurations verified matched weights, R0 parity, hidden-value invariance and finite objectives. None of the 100 reserved panels opened. No changed files under Models, Results or .remote-parallelism vs 8c47d4f. No launch interface, fitting or publication. Risk: none (isolated additive preparation module, prior interfaces and guards unchanged); RDD off. Before future execution, register the design with author consent, bind separately and measure the new workload.
+- L27 2026-12-20 “si” to S10. Approved v03 from v02 (b8aadd1b), exact preview supplement ba3fc37c. Use the target design ledger 4b75ff3f, not the previous tiny pilot's timing record as a measurement of this workload. No change to training permissions. RDD off.
+- L28 Smith v03 current, 13 validations and both audits passed; only E2 insertion and Changes differ. Board phase 5, all 66 citations present, Atlas complete. No native gates granted. Managed protocol, state and receipt remain local per repository policy. Unchanged target fb4a530. The 28 no-gradient capacity checks rebuilt the exact tensors, not evaluation data; 281.3 MiB process peak, no optimizer updates. Primary budget 1,219,200 updates at cap; optional R5b adds 203,200. Conditional pilot-rate scenarios are not measured v03 training times. Before placement, obtain separate approval for the matched timing probe. Structural and arithmetic checks passed, no behavior change. Risk: none. RDD disabled.
