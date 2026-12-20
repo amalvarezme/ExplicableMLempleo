@@ -28,6 +28,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S13. “¿Apruebas que prepare la v04 con esta evaluación tridimensional y la normalización reversible robusta, manteniendo intactos los resultados anteriores?” → “si”. Prepare the E2 supplement and local v04 preview without advancing Smith, changing the primary endpoint, training models or accessing reserved panels.
 
+- S14. “¿Apruebas registrar oficialmente la v04 en Smith y aplicar la evaluación tridimensional a los 28 modelos ya entrenados, sin reentrenarlos?” → “si”. Register the approved E2 addition locally and replay frozen seed-1701 checkpoints on synthetic development validation only. Preserve prior evidence and reserved panels.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -49,6 +51,9 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T15 [S12] checked (8731f9e) | inline, existing v03 components, saved development curves and checkpoint verification | seed 1701.
 
 - T16 [S13] checked (b9771f5) | delegated source validation; inline E2 design, preview and development-only consistency checks.
+
+- T17 [S14] checked (9f6bcd2; Smith d642bd6c) | delegated Smith publication, inline registry and board checks | exact v04 block only.
+- T18 [S14] checked (99053ff) | inline, depends on T17 | three-axis replay and independent arithmetic readback.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -87,3 +92,7 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L34 Development only. All-mask normalized improvements vs matched R0 were at most ~1%; eight W4 windows still account for ~84.5% of pooled error. No hypothesis verdict, reserved evaluation or further fit. Existing Smith report lacks its separate study fixture; structure, fidelity, validation and audit OK. Risk: none (new local artifacts only). RDD off.
 - L35 2026-12-20 “si” to S13. Baseline v03 76362adc; target 8731f9e. Local draft only. Check protocol, source hashes, reversible coordinates and a training-derived definition of abrupt change before opening any new evaluation. No runnable behavior change. RDD off.
 - L36 Draft docs/OE1-R05-V04-THREE-AXIS.md (SHA-256 222c54bca0f76fc1da1692bcf3f1031416d87f6e256fa766a9455b324e7b8a5d). Native E2 preview awaiting_acceptance with two patches, two added tables, no warnings, losses or mutations. Active revision still v03. Formula compilation, links, 4,701 validation views, training thresholds and hidden-value invariance checked. Maximum float64 round-trip error below 1e-12 pp. Protocols, receipts, state, design, results, benchmarks and checkpoints byte-identical. No model fit or reserved panel access. Risk: none (passive design only). Registration requires separate consent.
+- L37 2026-12-20 “si” to S14. Base d78b0e0, frozen target 8731f9e, v03 hash 76362adc. No optimization, threshold changes, remote transfer, extra seeds or test access. Verify v03 scores and raw time coordinates before interpreting v04; controls and R5b separate. RDD off.
+- L38 Registered v04: 13 validations, audit and self-audit passed. Exact E2 addition plus revision summary. Coverage 66/66 and atlas complete. Baseline target 82 tests passed with optional device check skipped. Prepare a separate frozen replay with fixed evidence hashes, signed predictions and transition summaries. No change to the fitted implementation or its inputs.
+- L39 Target 99053ff. Missing replay module RED, four focused tests passed. Replayed 28 checkpoints and two mean controls under inference mode. All 70,515 prior views matched exactly. Verified signed reversals, 2,805 transition records, family-balanced scores, both figures and refusal to overwrite. Moved the standalone replay under the target benchmark package to satisfy the structure check. Both notebooks, structure, fidelity, audit and validation OK. 86 passed, optional device check skipped. Existing report lacks its separate study fixture. RDD off. Risk: none; new offline analysis, no shared method changes.
+- L40 Only Conv W4 R2 reversed among the 20 primary contrasts. The W4 visible mean had lower rise-change MAE than all 12 primary models; on falls all 12 had lower MAE than the control for both widths. Descriptive validation only, no test verdict. Prior revision, state, receipt, model, result, design and benchmark digests unchanged. See implementations/fg-tpl/FG-TPL/Benchmarks/three-axis-v04/README.md.

@@ -2,6 +2,8 @@
 
 **Registered locally in [v04](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md) on 20 December 2026.** The only changes from [v03](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md) are the following E2 block immediately before **Selection.** and the revision summary. The [six-arm comparison](OE1-R05-REGULARIZATION.md) remains intact. No new arm, refit, retrospective model selection or change to the [r05 formulation](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md).
 
+The [frozen validation replay](../implementations/fg-tpl/FG-TPL/Benchmarks/three-axis-v04/README.md) is reported separately from the protocol. It uses the 28 existing seed-1701 checkpoints, not the reserved evaluation panels.
+
 ## Registered insertion
 
 **Three views of the same reconstruction.** This secondary E2 analysis separates geometric error, sensitivity to the visible scale and the economic magnitude of a missed change. The question is whether the direction of each registered contrast survives a change of units or weighting. Keep W8 primary and W4 a sensitivity. Freeze the v03 arms, inputs, seeds, masks, validation rule, checkpoints and visible-mean control. Use the same hidden predictions for all three views. The v03 normalized MSE remains the primary ablation endpoint. Its original-unit safeguard, 20 paired contrasts, uncertainty procedure and decision rule stay in force. Neither new diagnostic can rescue a failed contrast or select a dropout rate.
