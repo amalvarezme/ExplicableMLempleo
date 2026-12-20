@@ -36,6 +36,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S17. “¿Lanzamos localmente una época de entrenamiento sintético para las 24 configuraciones D0–D5, con ambas arquitecturas, W4 y W8, y una semilla?” → “si”. Only one epoch per configuration on local CPU; no other seed, reserved evaluation, real data or full campaign.
 
+- S18. “¿Lanzamos ahora las 24 configuraciones completas en CPU local, con una semilla, máximo 80 épocas y parada temprana de 8?” → “si”. Run the bounded synthetic v05 pilot at seed 1701. No reserved evaluation, real data, extra seeds or remote operation.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -67,6 +69,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T21 [S16] checked (94a570a) | inline, depends on T20 | D0–D5 implementation and offline checks, preserving prior targets and results.
 
 - T22 [S17] checked (b07875b) | inline, bounded native local timing, gradient and pairing checks | 24 cells with seed 1701.
+
+- T23 [S18] checked (d7af842) | inline local run and frozen validation readback using the approved fit API and separate records.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -116,3 +120,6 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L45 Target 94a570a. Missing dynamic module and transition metric RED, 12 focused and 98 suite passes, one optional remote-device skip. No-fit checks on all 240 cells verified matching initialization and masks as applicable, finite gradients, hidden invariance and D0 parity. Optimizer steps were stubbed in the control-flow test. Both notebooks, dependency check, prior CLI parity, plan reproduction and Smith structure/fidelity/validation/audit OK; pre-existing conclusions lack a study fixture. Risk item 2 verified independently; explicit authorization guard rechecked. RDD off. About 550 authored lines to keep the paired losses and checks together. Prior evidence unchanged. The implementation adds a single-cell API, not campaign execution. New timing permission needed before any actual optimization.
 - L46 2026-12-20 “si” to S17. Baseline target 94a570a and v05. Four CPU threads, one fresh epoch per D arm, width and encoder. Isolate measurements from v03. Baseline tests 98 passed, one optional remote-device skip. Execution of existing code: verify output ledgers and guard boundaries instead of adding behavior tests. RDD off.
 - L47 Target b07875b in FG-TPL/Benchmarks/dynamic-v05. Verified 24/24 one-epoch CPU fits and 1,524 updates. D0 reproduced R0 exactly. 10.39 s process, 4.4984 s summed epochs, 298,612 KiB peak. D3 change MAE was 0.06–1.15% lower than D0 on development validation only. Native projection at 80 epochs: 4.8–7.2 minutes for one seed, 48–72 minutes for ten. No weights saved, reserved panels, real inputs or further execution. Prior evidence unchanged. Structure, audit, validation and fidelity OK; pre-existing study fixture absent. Risk: none, local records only. RDD off.
+- L48 2026-12-20 “si” to S18. Baseline b07875b. Local estimate at cap 4.8–7.2 minutes. Use fresh initializations, four CPU threads, earliest trained minimum on fixed validation masks. Verify epoch-one parity, numeric checkpoint restoration, stopping and change metrics. Baseline 98 tests passed, optional device check skipped. Existing code and new evidence only. RDD off.
+- L49 Target d7af842. 24/24 fresh fits, seed 1701, 684 epochs, 42,667 updates, 131.30 seconds process wall and 298,284 KiB peak. Patience triggered at 13–63 epochs. All first epochs matched the probe, all restored checkpoint scores verified. Checked 650 panel rows, mask cycles, abrupt errors, prior evidence and both plots. Native structure, fidelity, audit and validation OK; existing conclusions still lack a separate study fixture. Risk: none (new local observations only). RDD off.
+- L50 D3 vs D0 lowered all-transition MAE by 0.33% and 0.41% on W4 and 0.50% and 4.90% on W8 for convolution and Transformer respectively. W8 convolution geometric MSE increased; W8 Transformer did not improve abrupt rises or falls. These are one-seed validation observations, not test conclusions. No reserved panels, real data or remote work. See implementations/fg-tpl/FG-TPL/Benchmarks/dynamic-v05/seed-1701/README.md.
