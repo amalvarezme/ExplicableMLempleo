@@ -1,6 +1,31 @@
 # FG-TPL | Local pilot implementation map
 
-**Scope.** [r05](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) and [v02](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md), E0 to E3 only. This is a map of the local code and tests, not a result or an authorization to launch. The official [data preparation status](../datasets/oe1-ilostat-quarterly/READINESS.md) is partial.
+**Scope.** [r05](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) and [current protocol v05](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v05.md). The original local pilot covers E0–E3. This map sets research priorities, not launch permission. The [data preparation status](../datasets/oe1-ilostat-quarterly/READINESS.md) is partial.
+
+## Priority: explain or decline a historical analogy
+
+The next question is whether the explanation identifies what the **assignment actually depends on** and whether withholding unsupported analogies reduces mismatch at the same coverage. These are the co-primary H1b and H1c questions in E3. The D0–D5 losses in E2 are auxiliary representation diagnostics. Retain those results; do not choose an encoder from one validation seed or introduce extra weight for crises. Use shocks as stress tests. A common shock date alone should not establish a match.
+
+### Post-hoc route to assess before any new training
+
+1. **Fix what is being explained.** Start with W8 (W4 sensitivity). For a development feasibility test, use the registered convolutional reference and a direct normalized-shape control on identical histories. A saved encoder maps histories to coordinates, not to an observed analogue. Select the number of medoids and the observed representatives on training data only. Freeze the preprocessing, encoder, reference bank, distance and tie rule. Keep the nearest competitor and margin. Do not use masked reconstruction error as an assignment score.
+2. **Audit the frozen assignment (H1b).** Replace plausible interior segments with compatible earlier training histories. Recompute normalization and call the same assignment, never refitting after an edit. Compare the selected segment against nonoverlapping controls matched on length, season, boundary change and displacement, and against a random selector with the same budget. Separate discovery, decision and independent audit draws. Audit all commonly supported queries before rejection. A large response everywhere is fragility, not a faithful explanation.
+3. **Test refusal (H1c).** Use training-only, aligned resamples for stability. Calibrate decision thresholds on development and lock them before held-out use. B7 requires margin, stability and selective response. Compare it with B4 (margin and stability), B5 (general resistance to edits) and the matched placebo over the same supported coverage grid. Distinguish missing evidence from a failed test. Only labelled simulation identifies mismatch; development checks cannot confirm either hypothesis.
+4. **Interpret the match (E4).** Show the observed query, medoid, runner-up and decisive quarters, with the raw level and changes in percentage points. Add age, education, participation and employment only after matching. Similar headline trajectories may reflect different labour-market adjustments. Report the difference and any refusal reasons, not a causal narrative.
+
+This separates three operations: reading frozen weights, fitting a reference bank and calibrating a reporting policy. Only the first is immediately available from the encoder files. The second and third need their own training-side evidence but need not update encoder weights. A fixed-encoder bootstrap measures stability conditional on that encoder, not end-to-end retraining stability. Keep selection folds independent of encoder training for any confirmatory claim.
+
+### Continuity with the two papers
+
+- **Colombia.** [Pérez-Rosero et al., Figure 13](https://www.mdpi.com/2079-3197/13/5/116) [verified: 2026-12-20] compare supervised GP relevance with unsupervised UL-Biplot relevance. The kernel parameters are learned; comparison of the two readings follows fitting. A local biplot can locate similar episodes and contextual variables, but proximity in the display does not verify the original assignment.
+- **HamiltonianoEconomía.** The [PSANH manuscript](../../hamiltonianEconomia/paper/main.tex) separates its forecasting objective from its later Shapley attribution and observed-cycle analysis. E5g is an optional bridge: compare segment responses of the assignment with those of each of the four frozen forecast outputs on aligned inputs, against matched other episodes. Grouped Shapley totals or archived forecasts alone cannot answer that question. Require a callable forecaster and adequate temporal support; the W4 interior cannot supply the three positions required by E5g. No correction is justified by agreement alone.
+- **Contribution to test.** [GALACTIC](https://arxiv.org/abs/2603.05318) [verified: 2026-12-20] already studies counterfactual explanations for time-series clustering. The research question here is the incremental value of an independently audited explanation for deciding when to report an economic analogy, not whether a cluster can be explained post hoc.
+
+### Feasibility boundary
+
+At target revision d7af842 the 28 R-series and 24 D-series checkpoints loaded without optimization. Four D0/R0 pairs have identical named tensors. All 52 files accepted a query, interior edits and the unchanged query again using two fixed toy references. This is an interface check only, not a fitted prototype bank or a faithfulness result. W8 has five interior two-quarter starts; W4 has two interior singleton starts and no disjoint pair of interior two-quarter blocks.
+
+The [frozen assignment and audit](../implementations/fg-tpl/src/FG_TPL_Benchmark/wiring.py) already separate explanation from fitting. Use the [E3 contract](../implementations/fg-tpl/FG-TPL/Selection-design.md) for admissibility and audit. Do not call the existing deep `fit_fold` path to reuse weights: it initializes and fits an encoder. A future pilot needs a frozen-checkpoint path, verified medoids, training-only donor support and separate calibration. No such pilot is reported here.
 
 ## Decision and boundary
 
