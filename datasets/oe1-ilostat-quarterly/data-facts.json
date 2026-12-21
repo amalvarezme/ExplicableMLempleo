@@ -1,0 +1,11 @@
+{
+  "slug": "oe1-ilostat-quarterly",
+  "version": 1,
+  "file": ".papersmith/cache/oe1-r05/ilostat/panel.csv",
+  "sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+  "rows": 2712,
+  "groups": 28,
+  "classes": 4,
+  "views": null,
+  "features": null
+}

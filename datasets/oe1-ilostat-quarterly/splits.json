@@ -1,0 +1,351 @@
+{
+  "slug": "oe1-ilostat-quarterly",
+  "version": 1,
+  "file": ".papersmith/cache/oe1-r05/ilostat/panel.csv",
+  "sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+  "label": "group",
+  "group": "country",
+  "folds": 28,
+  "seed": 1701,
+  "method": "stratified group k-fold (greedy, seeded): a row's fold is its group's fold",
+  "assignment": {
+    "AUT": 6,
+    "BEL": 11,
+    "CHE": 23,
+    "CHL": 25,
+    "COL": 18,
+    "CYP": 19,
+    "CZE": 7,
+    "DEU": 21,
+    "DOM": 24,
+    "FIN": 8,
+    "GRC": 0,
+    "HUN": 5,
+    "ITA": 13,
+    "LTU": 16,
+    "MEX": 15,
+    "MKD": 20,
+    "MNE": 26,
+    "NLD": 2,
+    "NOR": 12,
+    "PER": 17,
+    "POL": 9,
+    "PRT": 10,
+    "ROU": 4,
+    "SRB": 27,
+    "SVN": 1,
+    "SWE": 3,
+    "TUR": 22,
+    "URY": 14
+  },
+  "folds_summary": [
+    {
+      "fold": 0,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 1,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 2,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 3,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 4,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 5,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 6,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 7,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 8,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 9,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 10,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 11,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 12,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 13,
+      "n_rows": 107,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 107,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 14,
+      "n_rows": 106,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 106,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 15,
+      "n_rows": 106,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 106
+      }
+    },
+    {
+      "fold": 16,
+      "n_rows": 103,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 103,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 17,
+      "n_rows": 102,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 102
+      }
+    },
+    {
+      "fold": 18,
+      "n_rows": 98,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 98
+      }
+    },
+    {
+      "fold": 19,
+      "n_rows": 94,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 94,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 20,
+      "n_rows": 91,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 91,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 21,
+      "n_rows": 88,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 88,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 22,
+      "n_rows": 82,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 82,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 23,
+      "n_rows": 77,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 77,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 24,
+      "n_rows": 76,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 76,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 25,
+      "n_rows": 66,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 0,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 66
+      }
+    },
+    {
+      "fold": 26,
+      "n_rows": 64,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 64,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    },
+    {
+      "fold": 27,
+      "n_rows": 61,
+      "n_groups": 1,
+      "class_counts": {
+        "Balkans": 61,
+        "Europe": 0,
+        "Other Latin America": 0,
+        "Pacific Alliance": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "idea": "We investigate whether comparable 4- and 8-quarter unemployment episodes across 28 European, Balkan, and Latin American economies exhibit recurrent, transferable shape patterns once level, seasonality, survey breaks, and shared shock dates are separated from the trajectory. Because clustering assignments and explanations can appear stable while depending on irrelevant quarters or nuisance variation, we propose faithfulness-gated temporal prototype learning (FG-TPL): an observed historical analogy is reported only when perturbing its purportedly decisive segment flips the frozen assignment more often than boundary-compatible matched controls and a budget-matched placebo across disjoint discovery, decision, and audit draws, and the system explicitly abstains with typed refusal reasons otherwise. Secondary extensions audit structural differences across age, education, participation/employment, and duration after matching, evaluate analogy-assisted four-quarter corrections against an independently estimated public-source forecast ladder (pooled direct ridge F0, Elastic Net, GP, MLP, N-HiTS, TFT, and iTransformer), and compare episode-level explanation alignment (F6 vs. F7) and directed source-country contributions without borrowing weights, forecasts, or eligibility lists from any unpublished companion study.",
+ "idea_sha256": "24fdc4fb71f3b8208fccaf50d94974e3f3dd30445850a15bcebfbaf2c911ce95",
+ "accepted_by": "operator",
+ "accepted_at": "2026-12-21T01:16:37Z",
+ "pool_sha256": "3bcb6633a7a0ca155135b6f7ccc4426ae813ce2e8f3815b9fc4bd0ff5bf942e2",
+ "top5": [
+  "2603.05318",
+  "10.3390/sym18091485",
+  "2608.23221",
+  "2609.12639",
+  "2610.16433"
+ ]
+}

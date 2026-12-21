@@ -1,0 +1,253 @@
+country,stratum,oe1_country_fold,origin,origin_index,season_start,season_end,history_start,history_end,target_1,target_2,target_3,target_4,e16_fit_year,archive_key,e10_spans_folds,ilostat_w8,ilostat_prior_w8,ilostat_w8_h4,ilostat_prior_w8_h4,auxiliary,common_eligibility,evidence
+AUT,Europe,6,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,AUT|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,BEL|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,CHE|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,CHL|8091,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+COL,Pacific Alliance,18,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,COL|8091,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,CYP|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,CZE|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,DEU|8091,0,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,DOM|8091,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+FIN,Europe,8,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,FIN|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,GRC|8091,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,HUN|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,ITA|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,LTU|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,MEX|8091,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,MKD|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,MNE|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,NLD|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,NOR|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,PER|8091,0,break+survey_change,break+survey_change,break+survey_change,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,POL|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,PRT|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,ROU|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,SRB|8091,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,SVN|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,SWE|8091,0,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,TUR|8091,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2022Q4,8091,2019Q1,2020Q4,2021Q1,2022Q4,2023Q1,2023Q2,2023Q3,2023Q4,2023,URY|8091,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,AUT|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,BEL|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,CHE|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,CHL|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+COL,Pacific Alliance,18,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,COL|8092,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,CYP|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,CZE|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,DEU|8092,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,DOM|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+FIN,Europe,8,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,FIN|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,GRC|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,HUN|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,ITA|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,LTU|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,MEX|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,MKD|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,MNE|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,NLD|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,NOR|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,PER|8092,1,break+survey_change,break+survey_change,break+survey_change,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,POL|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,PRT|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,ROU|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,SRB|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,SVN|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,SWE|8092,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,TUR|8092,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2023Q1,8092,2019Q2,2021Q1,2021Q2,2023Q1,2023Q2,2023Q3,2023Q4,2024Q1,2023,URY|8092,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,AUT|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,BEL|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,CHE|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,CHL|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+COL,Pacific Alliance,18,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,COL|8093,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,CYP|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,CZE|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,DEU|8093,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,DOM|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+FIN,Europe,8,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,FIN|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,GRC|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,HUN|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,ITA|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,LTU|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,MEX|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,MKD|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,MNE|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,NLD|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,NOR|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,PER|8093,1,break+survey_change,break+survey_change,break+survey_change,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,POL|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,PRT|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,ROU|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,SRB|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,SVN|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,SWE|8093,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,TUR|8093,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2023Q2,8093,2019Q3,2021Q2,2021Q3,2023Q2,2023Q3,2023Q4,2024Q1,2024Q2,2023,URY|8093,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,AUT|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,BEL|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,CHE|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,CHL|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+COL,Pacific Alliance,18,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,COL|8094,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,CYP|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,CZE|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,DEU|8094,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,DOM|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+FIN,Europe,8,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,FIN|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,GRC|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,HUN|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,ITA|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,LTU|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,MEX|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,MKD|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,MNE|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,NLD|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,NOR|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,PER|8094,1,break+survey_change,break+survey_change,break+survey_change,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,POL|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,PRT|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,ROU|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,SRB|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,SVN|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,SWE|8094,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,TUR|8094,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2023Q3,8094,2019Q4,2021Q3,2021Q4,2023Q3,2023Q4,2024Q1,2024Q2,2024Q3,2023,URY|8094,1,break,break,break,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,AUT|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,BEL|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,CHE|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,CHL|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+COL,Pacific Alliance,18,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,COL|8095,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,CYP|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,CZE|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,DEU|8095,0,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,DOM|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+FIN,Europe,8,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,FIN|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,GRC|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,HUN|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,ITA|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,LTU|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,MEX|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,MKD|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,MNE|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,NLD|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,NOR|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,PER|8095,0,break,break+survey_change,break,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,POL|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,PRT|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,ROU|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,SRB|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,SVN|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,SWE|8095,0,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,TUR|8095,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2023Q4,8095,2020Q1,2021Q4,2022Q1,2023Q4,2024Q1,2024Q2,2024Q3,2024Q4,2024,URY|8095,0,break,break,break,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,AUT|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,BEL|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,CHE|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,CHL|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+COL,Pacific Alliance,18,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,COL|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,CYP|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,CZE|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,DEU|8096,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,DOM|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+FIN,Europe,8,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,FIN|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,GRC|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,HUN|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,ITA|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,LTU|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,MEX|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,MKD|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,MNE|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,NLD|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,NOR|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,PER|8096,1,clear,break+survey_change,clear,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,POL|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,PRT|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,ROU|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,SRB|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,SVN|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,SWE|8096,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,TUR|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2024Q1,8096,2020Q2,2022Q1,2022Q2,2024Q1,2024Q2,2024Q3,2024Q4,2025Q1,2024,URY|8096,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,AUT|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,BEL|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,CHE|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,CHL|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+COL,Pacific Alliance,18,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,COL|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,CYP|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,CZE|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,DEU|8097,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,DOM|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+FIN,Europe,8,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,FIN|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,GRC|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,HUN|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,ITA|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,LTU|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,MEX|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+MKD,Balkans,20,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,MKD|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,MNE|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,NLD|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,NOR|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,PER|8097,1,clear,break+survey_change,clear,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,POL|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,PRT|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,ROU|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,SRB|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,SVN|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,SWE|8097,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,TUR|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2024Q2,8097,2020Q3,2022Q2,2022Q3,2024Q2,2024Q3,2024Q4,2025Q1,2025Q2,2024,URY|8097,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,AUT|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,BEL|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,CHE|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,CHL|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+COL,Pacific Alliance,18,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,COL|8098,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,CYP|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,CZE|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,DEU|8098,1,clear,missing,clear,missing,pending,excluded_main_calendar,retrospective
+DOM,Other Latin America,24,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,DOM|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+FIN,Europe,8,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,FIN|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,GRC|8098,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,HUN|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,ITA|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,LTU|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,MEX|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+MKD,Balkans,20,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,MKD|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,MNE|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,NLD|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,NOR|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,PER|8098,1,clear,break+survey_change,clear,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,POL|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,PRT|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,ROU|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,SRB|8098,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,SVN|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,SWE|8098,1,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,TUR|8098,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2024Q3,8098,2020Q4,2022Q3,2022Q4,2024Q3,2024Q4,2025Q1,2025Q2,2025Q3,2024,URY|8098,1,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+AUT,Europe,6,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,AUT|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+BEL,Europe,11,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,BEL|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+CHE,Europe,23,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,CHE|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+CHL,Pacific Alliance,25,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,CHL|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+COL,Pacific Alliance,18,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,COL|8099,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+CYP,Europe,19,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,CYP|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+CZE,Europe,7,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,CZE|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+DEU,Europe,21,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,DEU|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+DOM,Other Latin America,24,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,DOM|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+FIN,Europe,8,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,FIN|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+GRC,Europe,0,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,GRC|8099,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+HUN,Europe,5,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,HUN|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+ITA,Europe,13,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,ITA|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+LTU,Europe,16,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,LTU|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+MEX,Pacific Alliance,15,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,MEX|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+MKD,Balkans,20,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,MKD|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+MNE,Balkans,26,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,MNE|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+NLD,Europe,2,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,NLD|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+NOR,Europe,12,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,NOR|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+PER,Pacific Alliance,17,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,PER|8099,0,clear,break+survey_change,clear,break+survey_change,pending,excluded_main_calendar,retrospective
+POL,Europe,9,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,POL|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+PRT,Europe,10,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,PRT|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+ROU,Europe,4,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,ROU|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+SRB,Balkans,27,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,SRB|8099,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+SVN,Europe,1,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,SVN|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+SWE,Europe,3,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,SWE|8099,0,clear,clear,clear,clear,pending,pending,retrospective
+TUR,Europe,22,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,TUR|8099,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective
+URY,Other Latin America,14,2024Q4,8099,2021Q1,2022Q4,2023Q1,2024Q4,2025Q1,2025Q2,2025Q3,2025Q4,2025,URY|8099,0,clear,break,clear,break,pending,excluded_main_calendar,retrospective

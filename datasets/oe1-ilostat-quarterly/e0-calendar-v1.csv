@@ -1,0 +1,1093 @@
+country,geographic_stratum,outer_fold,series,history_quarters,prior_start,history_start,history_end,missing_history,flagged_history,missing_prior,flagged_prior,source_switch,ilostat_screen,shock_relation
+AUT,Europe,6,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+AUT,Europe,6,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+AUT,Europe,6,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2002Q1,2004Q1,2004Q4,0,1,0,0,0,history_break,outside
+AUT,Europe,6,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,1,0,prior_break,outside
+AUT,Europe,6,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,1,0,prior_break,outside
+AUT,Europe,6,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+AUT,Europe,6,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+AUT,Europe,6,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+AUT,Europe,6,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+AUT,Europe,6,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+AUT,Europe,6,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+AUT,Europe,6,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+AUT,Europe,6,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+AUT,Europe,6,dev_grid,8,2001Q1,2003Q1,2004Q4,0,1,0,0,0,history_break,outside
+AUT,Europe,6,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,1,0,prior_break,outside
+AUT,Europe,6,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+AUT,Europe,6,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+AUT,Europe,6,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+AUT,Europe,6,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+BEL,Europe,11,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+BEL,Europe,11,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+BEL,Europe,11,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+BEL,Europe,11,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+BEL,Europe,11,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+BEL,Europe,11,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+BEL,Europe,11,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+BEL,Europe,11,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+BEL,Europe,11,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,dev_grid,4,1998Q1,2000Q1,2000Q4,3,0,8,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,1999Q1,2001Q1,2001Q4,3,0,7,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2000Q1,2002Q1,2002Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2001Q1,2003Q1,2003Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2002Q1,2004Q1,2004Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2003Q1,2005Q1,2005Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2004Q1,2006Q1,2006Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2005Q1,2007Q1,2007Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2006Q1,2008Q1,2008Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2007Q1,2009Q1,2009Q4,3,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,4,2008Q1,2010Q1,2010Q4,0,1,6,0,0,history_break,outside
+CHE,Europe,23,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,3,1,0,prior_gap,outside
+CHE,Europe,23,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,1,0,prior_break,outside
+CHE,Europe,23,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CHE,Europe,23,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+CHE,Europe,23,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CHE,Europe,23,dev_grid,8,1999Q1,2001Q1,2002Q4,6,0,7,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,8,2001Q1,2003Q1,2004Q4,6,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,8,2003Q1,2005Q1,2006Q4,6,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,8,2005Q1,2007Q1,2008Q4,6,0,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,8,2007Q1,2009Q1,2010Q4,3,1,6,0,0,history_gap,outside
+CHE,Europe,23,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,3,1,0,prior_gap,outside
+CHE,Europe,23,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CHE,Europe,23,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CHE,Europe,23,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+CHE,Europe,23,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+CHL,Pacific Alliance,25,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,1999Q1,2001Q1,2001Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2000Q1,2002Q1,2002Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2001Q1,2003Q1,2003Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2002Q1,2004Q1,2004Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2003Q1,2005Q1,2005Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2004Q1,2006Q1,2006Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2005Q1,2007Q1,2007Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2006Q1,2008Q1,2008Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2007Q1,2009Q1,2009Q4,4,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2008Q1,2010Q1,2010Q4,0,1,8,0,0,history_break,outside
+CHL,Pacific Alliance,25,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,4,1,0,prior_gap,outside
+CHL,Pacific Alliance,25,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,1,0,prior_break,outside
+CHL,Pacific Alliance,25,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,4,2015Q1,2017Q1,2017Q4,0,1,0,0,0,history_break,outside
+CHL,Pacific Alliance,25,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,1,0,prior_break,outside
+CHL,Pacific Alliance,25,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,1,0,prior_break,outside
+CHL,Pacific Alliance,25,dev_grid,4,2018Q1,2020Q1,2020Q4,0,1,0,0,0,history_break,history_overlap
+CHL,Pacific Alliance,25,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,1,0,prior_break,contained
+CHL,Pacific Alliance,25,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,1,0,prior_break,prior_overlap
+CHL,Pacific Alliance,25,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,1,0,prior_break,contained
+CHL,Pacific Alliance,25,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,1,0,prior_break,contained
+CHL,Pacific Alliance,25,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,1,0,prior_break,contained
+CHL,Pacific Alliance,25,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,1,0,prior_break,contained
+CHL,Pacific Alliance,25,dev_grid,8,1999Q1,2001Q1,2002Q4,8,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2001Q1,2003Q1,2004Q4,8,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2003Q1,2005Q1,2006Q4,8,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2005Q1,2007Q1,2008Q4,8,0,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2007Q1,2009Q1,2010Q4,4,1,8,0,0,history_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,4,1,0,prior_gap,outside
+CHL,Pacific Alliance,25,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CHL,Pacific Alliance,25,dev_grid,8,2015Q1,2017Q1,2018Q4,0,1,0,0,0,history_break,outside
+CHL,Pacific Alliance,25,dev_grid,8,2017Q1,2019Q1,2020Q4,0,1,0,1,0,history_break,history_overlap
+CHL,Pacific Alliance,25,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,1,0,prior_break,history_overlap
+CHL,Pacific Alliance,25,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,1,0,prior_break,contained
+COL,Pacific Alliance,18,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,1999Q1,2001Q1,2001Q4,2,0,8,0,0,history_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,6,0,0,prior_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,2,0,0,prior_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2004Q1,2006Q1,2006Q4,2,0,0,0,0,history_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,2005Q1,2007Q1,2007Q4,0,1,2,0,1,history_break,outside
+COL,Pacific Alliance,18,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,2,1,1,prior_gap,outside
+COL,Pacific Alliance,18,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,1,0,prior_break,outside
+COL,Pacific Alliance,18,dev_grid,4,2008Q1,2010Q1,2010Q4,0,1,0,0,0,history_break,outside
+COL,Pacific Alliance,18,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,1,0,prior_break,outside
+COL,Pacific Alliance,18,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,1,0,prior_break,outside
+COL,Pacific Alliance,18,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+COL,Pacific Alliance,18,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+COL,Pacific Alliance,18,dev_grid,4,2020Q1,2022Q1,2022Q4,0,1,0,0,0,history_break,prior_overlap
+COL,Pacific Alliance,18,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+COL,Pacific Alliance,18,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+COL,Pacific Alliance,18,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+COL,Pacific Alliance,18,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+COL,Pacific Alliance,18,dev_grid,8,1999Q1,2001Q1,2002Q4,2,0,8,0,0,history_gap,outside
+COL,Pacific Alliance,18,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,2,0,0,prior_gap,outside
+COL,Pacific Alliance,18,dev_grid,8,2003Q1,2005Q1,2006Q4,2,0,0,0,0,history_gap,outside
+COL,Pacific Alliance,18,dev_grid,8,2005Q1,2007Q1,2008Q4,0,1,2,0,1,history_break,outside
+COL,Pacific Alliance,18,dev_grid,8,2007Q1,2009Q1,2010Q4,0,1,0,1,0,history_break,outside
+COL,Pacific Alliance,18,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,1,0,prior_break,outside
+COL,Pacific Alliance,18,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+COL,Pacific Alliance,18,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+COL,Pacific Alliance,18,dev_grid,8,2019Q1,2021Q1,2022Q4,0,1,0,0,0,history_break,history_overlap
+COL,Pacific Alliance,18,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,1,0,0,0,history_break,contained
+CYP,Europe,19,dev_grid,4,1998Q1,2000Q1,2000Q4,3,0,8,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,4,1999Q1,2001Q1,2001Q4,3,0,7,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,4,2000Q1,2002Q1,2002Q4,3,0,6,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,4,2001Q1,2003Q1,2003Q4,3,0,6,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,4,2002Q1,2004Q1,2004Q4,1,0,6,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,4,0,0,prior_gap,outside
+CYP,Europe,19,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,1,0,0,prior_gap,outside
+CYP,Europe,19,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CYP,Europe,19,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CYP,Europe,19,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+CYP,Europe,19,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+CYP,Europe,19,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+CYP,Europe,19,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+CYP,Europe,19,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CYP,Europe,19,dev_grid,8,1999Q1,2001Q1,2002Q4,6,0,7,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,8,2001Q1,2003Q1,2004Q4,4,0,6,0,0,history_gap,outside
+CYP,Europe,19,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,4,0,0,prior_gap,outside
+CYP,Europe,19,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CYP,Europe,19,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CYP,Europe,19,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+CYP,Europe,19,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,dev_grid,4,1998Q1,2000Q1,2000Q4,0,1,8,0,0,history_break,outside
+CZE,Europe,7,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,1,0,prior_gap,outside
+CZE,Europe,7,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,1,0,prior_break,outside
+CZE,Europe,7,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CZE,Europe,7,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+CZE,Europe,7,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+CZE,Europe,7,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,1,0,prior_gap,outside
+CZE,Europe,7,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+CZE,Europe,7,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+CZE,Europe,7,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+CZE,Europe,7,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+DEU,Europe,21,dev_grid,4,1998Q1,2000Q1,2000Q4,3,0,8,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,4,1999Q1,2001Q1,2001Q4,3,0,7,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,4,2000Q1,2002Q1,2002Q4,3,0,6,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,4,2001Q1,2003Q1,2003Q4,3,0,6,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,4,2002Q1,2004Q1,2004Q4,3,0,6,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,6,0,0,prior_gap,outside
+DEU,Europe,21,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,3,0,0,prior_gap,outside
+DEU,Europe,21,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,4,2018Q1,2020Q1,2020Q4,4,0,0,0,0,history_gap,history_overlap
+DEU,Europe,21,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,4,0,0,prior_gap,contained
+DEU,Europe,21,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,4,0,0,prior_gap,prior_overlap
+DEU,Europe,21,shock,4,2018Q2,2020Q2,2021Q1,3,0,1,0,0,history_gap,contained
+DEU,Europe,21,shock,4,2018Q3,2020Q3,2021Q2,2,0,2,0,0,history_gap,contained
+DEU,Europe,21,shock,4,2018Q4,2020Q4,2021Q3,1,0,3,0,0,history_gap,contained
+DEU,Europe,21,shock,4,2019Q1,2021Q1,2021Q4,0,0,4,0,0,prior_gap,contained
+DEU,Europe,21,dev_grid,8,1999Q1,2001Q1,2002Q4,6,0,7,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,8,2001Q1,2003Q1,2004Q4,6,0,6,0,0,history_gap,outside
+DEU,Europe,21,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,6,0,0,prior_gap,outside
+DEU,Europe,21,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+DEU,Europe,21,dev_grid,8,2017Q1,2019Q1,2020Q4,4,0,0,0,0,history_gap,history_overlap
+DEU,Europe,21,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,4,0,0,prior_gap,history_overlap
+DEU,Europe,21,shock_recovery,8,2018Q2,2020Q2,2022Q1,3,0,1,0,0,history_gap,contained
+DOM,Other Latin America,24,dev_grid,4,1998Q1,2000Q1,2000Q4,2,1,8,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,1999Q1,2001Q1,2001Q4,2,0,6,1,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2000Q1,2002Q1,2002Q4,2,0,4,1,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2001Q1,2003Q1,2003Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2002Q1,2004Q1,2004Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2003Q1,2005Q1,2005Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2004Q1,2006Q1,2006Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2005Q1,2007Q1,2007Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2006Q1,2008Q1,2008Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2007Q1,2009Q1,2009Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2008Q1,2010Q1,2010Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2009Q1,2011Q1,2011Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2010Q1,2012Q1,2012Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2011Q1,2013Q1,2013Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2012Q1,2014Q1,2014Q4,2,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2013Q1,2015Q1,2015Q4,0,1,4,0,1,history_break,outside
+DOM,Other Latin America,24,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,2,1,1,prior_gap,outside
+DOM,Other Latin America,24,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,1,0,prior_break,outside
+DOM,Other Latin America,24,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+DOM,Other Latin America,24,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+DOM,Other Latin America,24,dev_grid,4,2018Q1,2020Q1,2020Q4,0,1,0,0,0,history_break,history_overlap
+DOM,Other Latin America,24,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,1,0,prior_break,contained
+DOM,Other Latin America,24,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,1,0,prior_break,prior_overlap
+DOM,Other Latin America,24,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,1,0,prior_break,contained
+DOM,Other Latin America,24,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,1,0,prior_break,contained
+DOM,Other Latin America,24,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,1,0,prior_break,contained
+DOM,Other Latin America,24,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,1,0,prior_break,contained
+DOM,Other Latin America,24,dev_grid,8,1999Q1,2001Q1,2002Q4,4,0,6,1,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2001Q1,2003Q1,2004Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2003Q1,2005Q1,2006Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2005Q1,2007Q1,2008Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2007Q1,2009Q1,2010Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2009Q1,2011Q1,2012Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2011Q1,2013Q1,2014Q4,4,0,4,0,0,history_gap,outside
+DOM,Other Latin America,24,dev_grid,8,2013Q1,2015Q1,2016Q4,0,1,4,0,1,history_break,outside
+DOM,Other Latin America,24,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,1,0,prior_break,outside
+DOM,Other Latin America,24,dev_grid,8,2017Q1,2019Q1,2020Q4,0,1,0,0,0,history_break,history_overlap
+DOM,Other Latin America,24,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,1,0,prior_break,history_overlap
+DOM,Other Latin America,24,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,1,0,prior_break,contained
+FIN,Europe,8,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+FIN,Europe,8,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+FIN,Europe,8,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+FIN,Europe,8,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+FIN,Europe,8,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+FIN,Europe,8,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+FIN,Europe,8,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+FIN,Europe,8,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+FIN,Europe,8,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+FIN,Europe,8,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+FIN,Europe,8,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+FIN,Europe,8,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+FIN,Europe,8,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+FIN,Europe,8,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+GRC,Europe,0,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+GRC,Europe,0,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+GRC,Europe,0,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+GRC,Europe,0,dev_grid,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+GRC,Europe,0,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,1,0,prior_break,prior_overlap
+GRC,Europe,0,shock,4,2018Q2,2020Q2,2021Q1,0,1,0,0,0,history_break,contained
+GRC,Europe,0,shock,4,2018Q3,2020Q3,2021Q2,0,1,0,0,0,history_break,contained
+GRC,Europe,0,shock,4,2018Q4,2020Q4,2021Q3,0,1,0,0,0,history_break,contained
+GRC,Europe,0,shock,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+GRC,Europe,0,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+GRC,Europe,0,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+GRC,Europe,0,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+GRC,Europe,0,dev_grid,8,2019Q1,2021Q1,2022Q4,0,1,0,0,0,history_break,history_overlap
+GRC,Europe,0,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,1,0,0,0,history_break,contained
+HUN,Europe,5,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+HUN,Europe,5,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+HUN,Europe,5,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+HUN,Europe,5,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+HUN,Europe,5,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+HUN,Europe,5,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+HUN,Europe,5,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+HUN,Europe,5,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+HUN,Europe,5,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+HUN,Europe,5,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+HUN,Europe,5,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+HUN,Europe,5,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+HUN,Europe,5,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+HUN,Europe,5,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+ITA,Europe,13,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+ITA,Europe,13,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+ITA,Europe,13,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+ITA,Europe,13,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+ITA,Europe,13,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+ITA,Europe,13,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+ITA,Europe,13,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+ITA,Europe,13,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+ITA,Europe,13,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,dev_grid,4,1998Q1,2000Q1,2000Q4,2,0,8,0,0,history_gap,outside
+LTU,Europe,16,dev_grid,4,1999Q1,2001Q1,2001Q4,2,0,6,0,0,history_gap,outside
+LTU,Europe,16,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+LTU,Europe,16,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,2,0,0,prior_gap,outside
+LTU,Europe,16,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+LTU,Europe,16,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+LTU,Europe,16,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+LTU,Europe,16,dev_grid,8,1999Q1,2001Q1,2002Q4,2,0,6,0,0,history_gap,outside
+LTU,Europe,16,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,2,0,0,prior_gap,outside
+LTU,Europe,16,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+LTU,Europe,16,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+LTU,Europe,16,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+LTU,Europe,16,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+MEX,Pacific Alliance,15,dev_grid,4,1998Q1,2000Q1,2000Q4,1,0,8,0,0,history_gap,outside
+MEX,Pacific Alliance,15,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,5,0,0,prior_gap,outside
+MEX,Pacific Alliance,15,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,1,0,0,prior_gap,outside
+MEX,Pacific Alliance,15,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2003Q1,2005Q1,2005Q4,0,1,0,0,0,history_break,outside
+MEX,Pacific Alliance,15,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,1,0,prior_break,outside
+MEX,Pacific Alliance,15,dev_grid,4,2005Q1,2007Q1,2007Q4,0,1,0,1,0,history_break,outside
+MEX,Pacific Alliance,15,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,1,0,prior_break,outside
+MEX,Pacific Alliance,15,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,1,0,prior_break,outside
+MEX,Pacific Alliance,15,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,4,2018Q1,2020Q1,2020Q4,0,2,0,0,0,history_break,history_overlap
+MEX,Pacific Alliance,15,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,2,0,prior_break,contained
+MEX,Pacific Alliance,15,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,2,0,prior_break,prior_overlap
+MEX,Pacific Alliance,15,shock,4,2018Q2,2020Q2,2021Q1,0,2,0,0,0,history_break,contained
+MEX,Pacific Alliance,15,shock,4,2018Q3,2020Q3,2021Q2,0,1,0,1,0,history_break,contained
+MEX,Pacific Alliance,15,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,2,0,prior_break,contained
+MEX,Pacific Alliance,15,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,2,0,prior_break,contained
+MEX,Pacific Alliance,15,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,5,0,0,prior_gap,outside
+MEX,Pacific Alliance,15,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,8,2003Q1,2005Q1,2006Q4,0,1,0,0,0,history_break,outside
+MEX,Pacific Alliance,15,dev_grid,8,2005Q1,2007Q1,2008Q4,0,1,0,1,0,history_break,outside
+MEX,Pacific Alliance,15,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,1,0,prior_break,outside
+MEX,Pacific Alliance,15,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MEX,Pacific Alliance,15,dev_grid,8,2017Q1,2019Q1,2020Q4,0,2,0,0,0,history_break,history_overlap
+MEX,Pacific Alliance,15,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,2,0,prior_break,history_overlap
+MEX,Pacific Alliance,15,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,2,0,0,0,history_break,contained
+MKD,Balkans,20,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,4,1999Q1,2001Q1,2001Q4,4,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,4,2000Q1,2002Q1,2002Q4,4,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,4,2001Q1,2003Q1,2003Q4,4,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,8,0,0,prior_gap,outside
+MKD,Balkans,20,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,4,0,0,prior_gap,outside
+MKD,Balkans,20,dev_grid,4,2004Q1,2006Q1,2006Q4,0,1,0,0,0,history_break,outside
+MKD,Balkans,20,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,1,0,prior_break,outside
+MKD,Balkans,20,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,1,0,prior_break,outside
+MKD,Balkans,20,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+MKD,Balkans,20,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+MKD,Balkans,20,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+MKD,Balkans,20,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+MKD,Balkans,20,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+MKD,Balkans,20,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+MKD,Balkans,20,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+MKD,Balkans,20,dev_grid,8,1999Q1,2001Q1,2002Q4,8,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,8,2001Q1,2003Q1,2004Q4,4,0,8,0,0,history_gap,outside
+MKD,Balkans,20,dev_grid,8,2003Q1,2005Q1,2006Q4,0,1,4,0,0,history_break,outside
+MKD,Balkans,20,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,1,0,prior_break,outside
+MKD,Balkans,20,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MKD,Balkans,20,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+MKD,Balkans,20,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+MKD,Balkans,20,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,1999Q1,2001Q1,2001Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2000Q1,2002Q1,2002Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2001Q1,2003Q1,2003Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2002Q1,2004Q1,2004Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2003Q1,2005Q1,2005Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2004Q1,2006Q1,2006Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2005Q1,2007Q1,2007Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2006Q1,2008Q1,2008Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2007Q1,2009Q1,2009Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,8,0,0,prior_gap,outside
+MNE,Balkans,26,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,4,0,0,prior_gap,outside
+MNE,Balkans,26,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+MNE,Balkans,26,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+MNE,Balkans,26,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+MNE,Balkans,26,dev_grid,8,1999Q1,2001Q1,2002Q4,8,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,8,2001Q1,2003Q1,2004Q4,8,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,8,2003Q1,2005Q1,2006Q4,8,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,8,2005Q1,2007Q1,2008Q4,8,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,8,2007Q1,2009Q1,2010Q4,4,0,8,0,0,history_gap,outside
+MNE,Balkans,26,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,4,0,0,prior_gap,outside
+MNE,Balkans,26,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+MNE,Balkans,26,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+MNE,Balkans,26,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+MNE,Balkans,26,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+NLD,Europe,2,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+NLD,Europe,2,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+NLD,Europe,2,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+NLD,Europe,2,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+NLD,Europe,2,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+NLD,Europe,2,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+NLD,Europe,2,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+NLD,Europe,2,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+NLD,Europe,2,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+NOR,Europe,12,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+NOR,Europe,12,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+NOR,Europe,12,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+NOR,Europe,12,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+NOR,Europe,12,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+NOR,Europe,12,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+NOR,Europe,12,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+NOR,Europe,12,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+NOR,Europe,12,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+PER,Pacific Alliance,17,dev_grid,4,1999Q1,2001Q1,2001Q4,1,1,8,0,0,history_gap,outside
+PER,Pacific Alliance,17,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,5,1,0,prior_gap,outside
+PER,Pacific Alliance,17,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,1,1,0,prior_gap,outside
+PER,Pacific Alliance,17,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2009Q1,2011Q1,2011Q4,0,1,0,0,1,history_break,outside
+PER,Pacific Alliance,17,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,1,1,prior_break,outside
+PER,Pacific Alliance,17,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,1,0,prior_break,outside
+PER,Pacific Alliance,17,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+PER,Pacific Alliance,17,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,dev_grid,4,2020Q1,2022Q1,2022Q4,0,1,0,0,1,history_break,prior_overlap
+PER,Pacific Alliance,17,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+PER,Pacific Alliance,17,dev_grid,8,1999Q1,2001Q1,2002Q4,1,1,8,0,0,history_gap,outside
+PER,Pacific Alliance,17,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,1,1,0,prior_gap,outside
+PER,Pacific Alliance,17,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,8,2009Q1,2011Q1,2012Q4,0,1,0,0,1,history_break,outside
+PER,Pacific Alliance,17,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,1,0,prior_break,outside
+PER,Pacific Alliance,17,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+PER,Pacific Alliance,17,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+PER,Pacific Alliance,17,dev_grid,8,2019Q1,2021Q1,2022Q4,0,1,0,0,1,history_break,history_overlap
+PER,Pacific Alliance,17,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,1,0,0,1,history_break,contained
+POL,Europe,9,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+POL,Europe,9,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+POL,Europe,9,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2013Q1,2015Q1,2015Q4,0,1,0,0,0,history_break,outside
+POL,Europe,9,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,1,0,prior_break,outside
+POL,Europe,9,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,1,0,prior_break,outside
+POL,Europe,9,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+POL,Europe,9,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+POL,Europe,9,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+POL,Europe,9,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+POL,Europe,9,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+POL,Europe,9,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+POL,Europe,9,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+POL,Europe,9,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+POL,Europe,9,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+POL,Europe,9,dev_grid,8,2013Q1,2015Q1,2016Q4,0,1,0,0,0,history_break,outside
+POL,Europe,9,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,1,0,prior_break,outside
+POL,Europe,9,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+POL,Europe,9,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+POL,Europe,9,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+PRT,Europe,10,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+PRT,Europe,10,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+PRT,Europe,10,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+PRT,Europe,10,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+PRT,Europe,10,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+PRT,Europe,10,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+PRT,Europe,10,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+PRT,Europe,10,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+PRT,Europe,10,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+ROU,Europe,4,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+ROU,Europe,4,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+ROU,Europe,4,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+ROU,Europe,4,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+ROU,Europe,4,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+ROU,Europe,4,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+ROU,Europe,4,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+ROU,Europe,4,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+ROU,Europe,4,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+SRB,Balkans,27,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,1999Q1,2001Q1,2001Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2000Q1,2002Q1,2002Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2001Q1,2003Q1,2003Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2002Q1,2004Q1,2004Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2003Q1,2005Q1,2005Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2004Q1,2006Q1,2006Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2005Q1,2007Q1,2007Q4,4,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2006Q1,2008Q1,2008Q4,2,1,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2007Q1,2009Q1,2009Q4,2,0,6,1,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2008Q1,2010Q1,2010Q4,2,0,4,1,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2009Q1,2011Q1,2011Q4,2,0,4,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2010Q1,2012Q1,2012Q4,2,0,4,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2011Q1,2013Q1,2013Q4,2,0,4,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,4,2012Q1,2014Q1,2014Q4,0,1,4,0,0,history_break,outside
+SRB,Balkans,27,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,2,1,0,prior_gap,outside
+SRB,Balkans,27,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,1,0,prior_break,outside
+SRB,Balkans,27,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+SRB,Balkans,27,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SRB,Balkans,27,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+SRB,Balkans,27,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SRB,Balkans,27,dev_grid,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+SRB,Balkans,27,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,1,0,prior_break,prior_overlap
+SRB,Balkans,27,shock,4,2018Q2,2020Q2,2021Q1,0,1,0,0,0,history_break,contained
+SRB,Balkans,27,shock,4,2018Q3,2020Q3,2021Q2,0,1,0,0,0,history_break,contained
+SRB,Balkans,27,shock,4,2018Q4,2020Q4,2021Q3,0,1,0,0,0,history_break,contained
+SRB,Balkans,27,shock,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+SRB,Balkans,27,dev_grid,8,1999Q1,2001Q1,2002Q4,8,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2001Q1,2003Q1,2004Q4,8,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2003Q1,2005Q1,2006Q4,8,0,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2005Q1,2007Q1,2008Q4,6,1,8,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2007Q1,2009Q1,2010Q4,4,0,6,1,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2009Q1,2011Q1,2012Q4,4,0,4,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2011Q1,2013Q1,2014Q4,2,1,4,0,0,history_gap,outside
+SRB,Balkans,27,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,2,1,0,prior_gap,outside
+SRB,Balkans,27,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SRB,Balkans,27,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SRB,Balkans,27,dev_grid,8,2019Q1,2021Q1,2022Q4,0,1,0,0,0,history_break,history_overlap
+SRB,Balkans,27,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,1,0,0,0,history_break,contained
+SVN,Europe,1,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+SVN,Europe,1,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+SVN,Europe,1,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SVN,Europe,1,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+SVN,Europe,1,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+SVN,Europe,1,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+SVN,Europe,1,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+SVN,Europe,1,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+SVN,Europe,1,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+SVN,Europe,1,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+SVN,Europe,1,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SVN,Europe,1,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SVN,Europe,1,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+SVN,Europe,1,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+SWE,Europe,3,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+SWE,Europe,3,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2002Q1,2004Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SWE,Europe,3,dev_grid,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,0,0,candidate_only,prior_overlap
+SWE,Europe,3,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,shock,4,2018Q3,2020Q3,2021Q2,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,shock,4,2018Q4,2020Q4,2021Q3,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,shock,4,2019Q1,2021Q1,2021Q4,0,0,0,0,0,candidate_only,contained
+SWE,Europe,3,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+SWE,Europe,3,dev_grid,8,2001Q1,2003Q1,2004Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2011Q1,2013Q1,2014Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+SWE,Europe,3,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+SWE,Europe,3,dev_grid,8,2019Q1,2021Q1,2022Q4,0,0,0,0,0,candidate_only,history_overlap
+SWE,Europe,3,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,0,0,0,0,candidate_only,contained
+TUR,Europe,22,dev_grid,4,1998Q1,2000Q1,2000Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,1999Q1,2001Q1,2001Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,2000Q1,2002Q1,2002Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,2001Q1,2003Q1,2003Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,2002Q1,2004Q1,2004Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,2003Q1,2005Q1,2005Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,8,0,0,prior_gap,outside
+TUR,Europe,22,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,4,0,0,prior_gap,outside
+TUR,Europe,22,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2011Q1,2013Q1,2013Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2012Q1,2014Q1,2014Q4,0,1,0,0,0,history_break,outside
+TUR,Europe,22,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,1,0,prior_break,outside
+TUR,Europe,22,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,1,0,prior_break,outside
+TUR,Europe,22,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2017Q1,2019Q1,2019Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,4,2018Q1,2020Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+TUR,Europe,22,dev_grid,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+TUR,Europe,22,dev_grid,4,2020Q1,2022Q1,2022Q4,0,0,0,1,0,prior_break,prior_overlap
+TUR,Europe,22,shock,4,2018Q2,2020Q2,2021Q1,0,1,0,0,0,history_break,contained
+TUR,Europe,22,shock,4,2018Q3,2020Q3,2021Q2,0,1,0,0,0,history_break,contained
+TUR,Europe,22,shock,4,2018Q4,2020Q4,2021Q3,0,1,0,0,0,history_break,contained
+TUR,Europe,22,shock,4,2019Q1,2021Q1,2021Q4,0,1,0,0,0,history_break,contained
+TUR,Europe,22,dev_grid,8,1999Q1,2001Q1,2002Q4,8,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,8,2001Q1,2003Q1,2004Q4,8,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,8,2003Q1,2005Q1,2006Q4,4,0,8,0,0,history_gap,outside
+TUR,Europe,22,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,4,0,0,prior_gap,outside
+TUR,Europe,22,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,8,2011Q1,2013Q1,2014Q4,0,1,0,0,0,history_break,outside
+TUR,Europe,22,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,1,0,prior_break,outside
+TUR,Europe,22,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+TUR,Europe,22,dev_grid,8,2017Q1,2019Q1,2020Q4,0,0,0,0,0,candidate_only,history_overlap
+TUR,Europe,22,dev_grid,8,2019Q1,2021Q1,2022Q4,0,1,0,0,0,history_break,history_overlap
+TUR,Europe,22,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,1,0,0,0,history_break,contained
+URY,Other Latin America,14,dev_grid,4,1998Q1,2000Q1,2000Q4,0,0,8,0,0,prior_gap,outside
+URY,Other Latin America,14,dev_grid,4,1999Q1,2001Q1,2001Q4,0,0,4,0,0,prior_gap,outside
+URY,Other Latin America,14,dev_grid,4,2000Q1,2002Q1,2002Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2001Q1,2003Q1,2003Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2002Q1,2004Q1,2004Q4,0,1,0,0,0,history_break,outside
+URY,Other Latin America,14,dev_grid,4,2003Q1,2005Q1,2005Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,4,2004Q1,2006Q1,2006Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,4,2005Q1,2007Q1,2007Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2006Q1,2008Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2007Q1,2009Q1,2009Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2008Q1,2010Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2009Q1,2011Q1,2011Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2010Q1,2012Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2011Q1,2013Q1,2013Q4,0,1,0,0,0,history_break,outside
+URY,Other Latin America,14,dev_grid,4,2012Q1,2014Q1,2014Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,4,2013Q1,2015Q1,2015Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,4,2014Q1,2016Q1,2016Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2015Q1,2017Q1,2017Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2016Q1,2018Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,4,2017Q1,2019Q1,2019Q4,0,1,0,0,0,history_break,outside
+URY,Other Latin America,14,dev_grid,4,2018Q1,2020Q1,2020Q4,0,1,0,1,0,history_break,history_overlap
+URY,Other Latin America,14,dev_grid,4,2019Q1,2021Q1,2021Q4,0,1,0,2,0,history_break,contained
+URY,Other Latin America,14,dev_grid,4,2020Q1,2022Q1,2022Q4,0,1,0,2,0,history_break,prior_overlap
+URY,Other Latin America,14,shock,4,2018Q2,2020Q2,2021Q1,0,0,0,2,0,prior_break,contained
+URY,Other Latin America,14,shock,4,2018Q3,2020Q3,2021Q2,0,1,0,2,0,history_break,contained
+URY,Other Latin America,14,shock,4,2018Q4,2020Q4,2021Q3,0,1,0,2,0,history_break,contained
+URY,Other Latin America,14,shock,4,2019Q1,2021Q1,2021Q4,0,1,0,2,0,history_break,contained
+URY,Other Latin America,14,dev_grid,8,1999Q1,2001Q1,2002Q4,0,0,4,0,0,prior_gap,outside
+URY,Other Latin America,14,dev_grid,8,2001Q1,2003Q1,2004Q4,0,1,0,0,0,history_break,outside
+URY,Other Latin America,14,dev_grid,8,2003Q1,2005Q1,2006Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,8,2005Q1,2007Q1,2008Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,8,2007Q1,2009Q1,2010Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,8,2009Q1,2011Q1,2012Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,8,2011Q1,2013Q1,2014Q4,0,1,0,0,0,history_break,outside
+URY,Other Latin America,14,dev_grid,8,2013Q1,2015Q1,2016Q4,0,0,0,1,0,prior_break,outside
+URY,Other Latin America,14,dev_grid,8,2015Q1,2017Q1,2018Q4,0,0,0,0,0,candidate_only,outside
+URY,Other Latin America,14,dev_grid,8,2017Q1,2019Q1,2020Q4,0,2,0,0,0,history_break,history_overlap
+URY,Other Latin America,14,dev_grid,8,2019Q1,2021Q1,2022Q4,0,2,0,2,0,history_break,history_overlap
+URY,Other Latin America,14,shock_recovery,8,2018Q2,2020Q2,2022Q1,0,2,0,2,0,history_break,contained

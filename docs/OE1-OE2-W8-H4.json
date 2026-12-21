@@ -1,0 +1,67 @@
+{
+  "scope": "Nominal retrospective E16 keys, not an admission or results file",
+  "panel_sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+  "folds_sha256": "8d5c143f71e97918578d91d6ba92b7d5c4e9120f4f5aacb440bd1551b9900637",
+  "results_root": "hamiltonianEconomia/implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/runs",
+  "files_sha256": {
+    "2023/rows.csv": "0ba6b9e3af826efe38651b3431c85c1c05aa1a8a46e1f4c140a756fcf45ae50d",
+    "2023/unrounded.npz": "9cf6cfcf104f857a00d8d690a922cef9b73d479451faea32b873884fb6016ba1",
+    "2024/rows.csv": "b604330af5f311ce2252c361e310e98abb737a20aaf90952f5c7699fff9521ca",
+    "2024/unrounded.npz": "03410e8c720395b40b086467b5cd9fb545eb9b5dc4d6f19ce6082ed983014a31",
+    "2025/rows.csv": "79848324b7f9d47d95fa94ca54fee46bfae4b12164275d35dfbf52455e36628d",
+    "2025/unrounded.npz": "ef66b14994f9b6a3a3d3b24246fd66fa6935653ddcdaf5b1afafbf81afade5ac"
+  },
+  "inventory_sha256": "04bc9c46931fa8a88e3b8d8eade24658b48d9586a392467aa2e4ea2bbcb77453",
+  "keys": 252,
+  "distinct_country_origins_e10": 420,
+  "summary": {
+    "stratum": {
+      "Europe": 171,
+      "Pacific Alliance": 36,
+      "Other Latin America": 18,
+      "Balkans": 27
+    },
+    "origin": {
+      "2022Q4": 28,
+      "2023Q1": 28,
+      "2023Q2": 28,
+      "2023Q3": 28,
+      "2023Q4": 28,
+      "2024Q1": 28,
+      "2024Q2": 28,
+      "2024Q3": 28,
+      "2024Q4": 28
+    },
+    "e16_fit_year": {
+      "2023": 112,
+      "2024": 112,
+      "2025": 28
+    },
+    "e10_spans_folds": {
+      "0": 84,
+      "1": 168
+    },
+    "ilostat_w8": {
+      "clear": 234,
+      "break": 14,
+      "break+survey_change": 4
+    },
+    "ilostat_prior_w8": {
+      "clear": 173,
+      "break": 62,
+      "missing": 8,
+      "break+survey_change": 9
+    },
+    "ilostat_w8_h4": {
+      "clear": 234,
+      "break": 14,
+      "break+survey_change": 4
+    },
+    "ilostat_prior_w8_h4": {
+      "clear": 173,
+      "break": 62,
+      "missing": 8,
+      "break+survey_change": 9
+    }
+  }
+}

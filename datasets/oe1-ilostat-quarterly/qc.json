@@ -1,0 +1,112 @@
+{
+  "rows": 2712,
+  "columns": 22,
+  "missing": {
+    "une1524": 12,
+    "une25": 12,
+    "part15": 4,
+    "emp15": 4,
+    "pop15": 22,
+    "lf15": 18,
+    "unemp15": 245,
+    "ltu12": 324,
+    "share_adv": 52,
+    "share_int": 72,
+    "share_bas": 52,
+    "share_ltb": 1196,
+    "une_adv": 52,
+    "une_int": 72,
+    "une_bas": 52
+  },
+  "constant_columns": [],
+  "duplicates": 0,
+  "ranges": {
+    "quarter": {
+      "min": 8000.0,
+      "max": 8106.0
+    },
+    "brk": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "une15": {
+      "min": 1.811,
+      "max": 38.827
+    },
+    "une1524": {
+      "min": 3.363,
+      "max": 66.549
+    },
+    "une25": {
+      "min": 1.433,
+      "max": 34.87
+    },
+    "part15": {
+      "min": 43.3,
+      "max": 79.089
+    },
+    "emp15": {
+      "min": 31.601,
+      "max": 75.314
+    },
+    "pop15": {
+      "min": 479.756,
+      "max": 104923.306
+    },
+    "lf15": {
+      "min": 224.954,
+      "max": 63151.187
+    },
+    "unemp15": {
+      "min": 10.881,
+      "max": 4738.946
+    },
+    "ltu12": {
+      "min": 0.19782863432994816,
+      "max": 97.79123302629601
+    },
+    "share_adv": {
+      "min": 1.016552470717809,
+      "max": 55.969129900286845
+    },
+    "share_int": {
+      "min": 10.76860183981456,
+      "max": 76.86788350885534
+    },
+    "share_bas": {
+      "min": 2.185493785002049,
+      "max": 79.58420896620473
+    },
+    "share_ltb": {
+      "min": 0.016892609036652045,
+      "max": 39.0657598164263
+    },
+    "une_adv": {
+      "min": 0.447,
+      "max": 21.511
+    },
+    "une_int": {
+      "min": 1.127,
+      "max": 35.833
+    },
+    "une_bas": {
+      "min": 0.928,
+      "max": 45.359
+    }
+  },
+  "class_balance": null,
+  "groups": {
+    "count": 28,
+    "min_size": 61,
+    "max_size": 107,
+    "single_class_groups": 0
+  },
+  "status": "warn",
+  "reasons": [
+    "missing values in ['emp15', 'lf15', 'ltu12', 'part15', 'pop15', 'share_adv', 'share_bas', 'share_int', 'share_ltb', 'une1524', 'une25', 'une_adv', 'une_bas', 'une_int', 'unemp15']"
+  ],
+  "file": ".papersmith/cache/oe1-r05/ilostat/panel.csv",
+  "sha256": "2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50",
+  "checked": "2026-12-20",
+  "domain_checks": []
+}
