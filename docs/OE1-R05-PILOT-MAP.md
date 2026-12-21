@@ -4,6 +4,10 @@
 
 ## Priority: explain or decline a historical analogy
 
+The [proposed v06 module](OE1-R05-V06-POSTHOC.md) gives the mathematical
+and experimental design for the E3 audit and the optional E5g comparison.
+It is not a registered successor, a fitted bank or an execution approval.
+
 The next question is whether the explanation identifies what the **assignment actually depends on** and whether withholding unsupported analogies reduces mismatch at the same coverage. These are the co-primary H1b and H1c questions in E3. The D0–D5 losses in E2 are auxiliary representation diagnostics. Retain those results; do not choose an encoder from one validation seed or introduce extra weight for crises. Use shocks as stress tests. A common shock date alone should not establish a match.
 
 ### Post-hoc route to assess before any new training
