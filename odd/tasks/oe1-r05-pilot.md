@@ -40,6 +40,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S19. “¿Reorientamos el proyecto hacia esta línea de robustez, explicabilidad y analogías económicas confiables, dejando la v05 como evaluación auxiliar de las representaciones?” → “si, y explora tambien poder hacerlo poshoc, no necedariamente durante el mismo entrenamiento, siguiendo la misma linea del paper empleo colombia mdpi y hamiltoniano economia”. Restore H1b/H1c priority in the working map; explore a post-hoc route, not a new training or publication.
 
+- S20. “¿Avanzamos con la formulación matemática y el diseño experimental del módulo post hoc, incluyendo la comparación entre explicabilidad supervisada y no supervisada como en el artículo colombiano?” → “si”. Draft the local mathematical and experimental supplement only. Preserve current r05/v05, fits and evaluation splits.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -75,6 +77,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T23 [S18] checked (d7af842) | inline local run and frozen validation readback using the approved fit API and separate records.
 
 - T24 [S19] checked (71e86e9) | inline, cross-paper alignment and read-only feasibility checks | local map only, no managed revision, fitting or test access.
+
+- T25 [S20] checked (5d51ef0) | delegated source validation, inline formulation, native preview and mathematical checks | no publication or fitting.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -129,3 +133,5 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L50 D3 vs D0 lowered all-transition MAE by 0.33% and 0.41% on W4 and 0.50% and 4.90% on W8 for convolution and Transformer respectively. W8 convolution geometric MSE increased; W8 Transformer did not improve abrupt rises or falls. These are one-seed validation observations, not test conclusions. No reserved panels, real data or remote work. See implementations/fg-tpl/FG-TPL/Benchmarks/dynamic-v05/seed-1701/README.md.
 - L51 2026-12-20 “si, y explora tambien poder hacerlo poshoc, no necedariamente durante el mismo entrenamiento, siguiendo la misma linea del paper empleo colombia mdpi y hamiltoniano economia”. The approved priority shift concerns the D-series within E2. The rest of v05, including co-primary E3, stays current. No new objective or model changes.
 - L52 71e86e9 restores H1b/H1c and E3 as the priority. Read-only assay smoke on two artificial references verified 52 frozen encoder files and 182 edited calls without optimization. Four D0/R0 pairs share identical tensors, leaving 48 distinct parameter states. No empirical analogy, fitted medoid bank, calibrated refusal, test exposure or new forecast. Checked all ten local links and the two paper sources. Risk: none (planning documentation only). RDD off.
+- L53 2026-12-20 “si” to S20. Bind the outer E3 and E5g sections of v05. Separate the original E3 explanation and refusal tests from the conditional PSANH comparison. Do not claim that a contextual variable explains an input that the assignment never consumed. RDD disabled.
+- L54 Local docs/OE1-R05-V06-POSTHOC.md SHA-256 d59249443aee75c2c7dd7feaf80772a60bbd73cc0fa33e9c84453b1f8ac7b244 and seven-page PDF. Native two-locus preview awaiting_acceptance: three patches, three report tables, no removals, warnings or writes. Verified 1,000 weighted profile identities, 196 top-set combinations, worked controls, links and typesetting. Current revision remains v05, prior evidence unchanged. Risk: none (design only). Separate permission needed to register v06.
