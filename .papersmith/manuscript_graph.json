@@ -315,7 +315,7 @@
     ".papersmith/model_spec.json": "8ede24fe488e467a8eced2d62f3e91c63064887b32519fc8622657ab0d1c992d",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "0656e68e53debf9c29fb66eb0389b5eaf3f3ddf133e801b19b7215dcb480bc65",
+    "paper/main.tex": "f70fce3e8f4cee139eb8143a10de1c22fd4981ce5b605c71daa8c80e4ae7a2a7",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r09.md": "d7e7774ad273e3dfe143bdd7fa7ea49e6b6ca310c36bec872c7617d7e1796813",
@@ -1886,6 +1886,23 @@
       "type": "novelty_concept"
     },
     {
+      "concept_kind": "equation",
+      "detail": "\\hat{r}_i=\\sigma\\bigl(\\beta_0+\\boldsymbol{\\beta}^{\\top}\\mathbf{z}_i\\bigr),\\qquad \\sigma(u)=\\frac{1}{1+e^{-u}},",
+      "id": "novelty_concept:eq:learned",
+      "label": "eq:learned",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 8",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
       "detail": "Success criterion: zero conflicting keys, forward-dependent statistics, mixed-fit paths or post-issue releases in the admitted set. Inject a late donor, a revised input, an unknown vintage, a constant history and a break as rejection fixtures. Require each to produce its intended exclusion or retrospective-only status. Unsupported inputs must not be silently imputed.",
       "id": "experiment:E0",
       "label": "| Which histories and issues are observable?",
@@ -2030,7 +2047,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, so a positive score describes how FG-TPL responds to the selected quarters and not a shared economic mechanism, and the prototypes followed the calendar more than geography. The gate gave a mixed result. Under generator shift, margin drop was a better gating signal than label flips. Adding faithfulness and edit resistance to margin + stability nevertheless increased mismatch risk by 0.046 to 0.071. An explanation can be informative about an assignment without indicating whether that assignment is correct. Exact Shapley values and integrated gradients located the planted event less often than margin drop, itself below chance with the identity representation, but gave safer gates; this separation between explanation quality and assignment reliability agrees with the audit of Masood et al. . The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. No cluster statistic met both the size and the power criteria on synthetic panels, so the discreteness of episode types was not established. In forecasting, accuracy depended more on whether a model was shared across economies than on which pooled model was used. One ridge model for all economies had an error of 0.408 pp, against 0.617 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.393 pp), with no detectable difference, and it was the best model outside Europe at almost every horizon. Used with the forecasters, the g",
+      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, so a positive score describes how FG-TPL responds to the selected quarters and not a shared economic mechanism, and the prototypes followed the calendar more than geography. The gate result separates two roles. Under generator shift, margin drop was a better gating signal than label flips, yet the conjunctive gate that added faithfulness and edit resistance to margin + stability increased mismatch risk by 0.046 to 0.071. A learned score of margin and stability, fitted on unshifted synthetic panels, lowered risk by 0.050 to 0.090 relative to that gate, and by 0.055 to 0.087 when margin drop was included. Most of this gain comes from dropping the added conditions, learning adds 0.005 to 0.017 over margin + stability, a benefit that is not established, and margin drop added nothing to the learned score. Margin drop did explain, in one-quarter, window-anchored edits on synthetic panels: against the quarters that separate the true class from its rival, it exceeded chance by 0.283 with the identity representation, as did Shapley values and integrated gradients, and by 0.073 with the masked Transformer, below both. The declared test against the planted event, whose mask omits the onset quarter, placed all three methods far below chance. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. No cluster statistic met both the size and the power criteria on synthetic panels, so the discreteness of episode types was not established. In forecasting, accuracy depended more on whether a model was shared across economies than on which pooled model was used. One ridge model for all economies had an error o",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy.",
       "paper_blocks": [
@@ -2046,7 +2063,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused on the basis of margin + stability, with margin drop reported next to the value expected under a null, and structural layers should accompany every analogy that is shown.",
+      "detail": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused with margin + stability; a learned score of the same two features is worth fitting only when labeled calibration panels exist, because its gain was small. Margin drop should be reported as an explanation of the supporting quarters, next to the value expected under a null, and structural layers should accompany every analogy that is shown.",
       "id": "conclusion:conclusions.concl-block-3",
       "label": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest.",
       "paper_blocks": [
@@ -2062,9 +2079,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "Future work should first test real-panel selectivity against fitted nulls, using disjoint windows and resampling by economy and calendar block to respect temporal dependence . Prospective evaluation on archived labor-force releases from 2026Q4 onward would remove the reliance on one revised data vintage . Transfer to subnational series would provide more units than the 28 economies studied here .",
+      "detail": "Future work should fit the learned score on episodes with known outcomes and repeat the discriminative localization test with a ground truth declared in advance. It should also test real-panel selectivity against fitted nulls, using disjoint windows and resampling by economy and calendar block to respect temporal dependence . Prospective evaluation on archived labor-force releases from 2026Q4 onward would remove the reliance on one revised data vintage . Transfer to subnational series would provide more units than the 28 economies studied here .",
       "id": "conclusion:conclusions.concl-block-4",
-      "label": "Future work should first test real-panel selectivity against fitted nulls, using disjoint windows and resampling by economy and calendar block to respect temporal dependence .",
+      "label": "Future work should fit the learned score on episodes with known outcomes and repeat the discriminative localization test with a ground truth declared in advance.",
       "paper_blocks": [
         "conclusions.concl-block-4"
       ],
@@ -2087,7 +2104,7 @@
       "experiment": 8,
       "finding": 0,
       "hypothesis": 7,
-      "novelty_concept": 7,
+      "novelty_concept": 8,
       "pillar": 5,
       "problem": 1,
       "sota": 65,
