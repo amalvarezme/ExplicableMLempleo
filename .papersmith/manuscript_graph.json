@@ -305,8 +305,8 @@
     ".papersmith/model_spec.json": "8ede24fe488e467a8eced2d62f3e91c63064887b32519fc8622657ab0d1c992d",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "730995908561bb2713773f8e705548f52e61359278339ff1ce8413baa0ca7110",
-    "paper/refs.bib": "3e522b0bba1914446177f4ec53f51f58d7e10b315b7e98d5d4510dc29bf9912f",
+    "paper/main.tex": "63f4342ad7be90c611e407440946d7e81cbee6876d958099878151ec4645bdef",
+    "paper/refs.bib": "3a2789194a7aa303cce13afc7c5ea15dd913f50b581651cfb6d92a42a2608dfa",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r09.md": "d7e7774ad273e3dfe143bdd7fa7ea49e6b6ca310c36bec872c7617d7e1796813",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r09.sky.json": "77fd5335c9fca07e240a32a260400e4f3b1f140e1793b671bab2565847950b51",
@@ -1372,6 +1372,24 @@
     },
     {
       "cite_keys": [
+        "lundberg2017unified"
+      ],
+      "detail": "",
+      "id": "sota:cite:lundberg2017unified",
+      "label": "A Unified Approach to Interpreting Model Predictions",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "lundberg2017unified",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "luxburg2010clustering"
       ],
       "detail": "",
@@ -1489,6 +1507,24 @@
       "paper_blocks": [],
       "source": {
         "locator": "schlegel2025explainable",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "sundararajan2017axiomatic"
+      ],
+      "detail": "",
+      "id": "sota:cite:sundararajan2017axiomatic",
+      "label": "Axiomatic Attribution for Deep Networks",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "sundararajan2017axiomatic",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1900,9 +1936,9 @@
       "type": "finding"
     },
     {
-      "detail": "This paper studied two uses of machine learning and deep learning in unemployment monitoring: forecasting the next four quarters and finding past episodes that resemble the present one. For the second, it proposed FG-TPL, which learns prototypes, measures the quarters that support each assignment through a continuous margin drop, and abstains when the evidence is weak.",
+      "detail": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, measures the quarters that support each assignment through a continuous margin drop, and abstains when the evidence is weak. It also examined how such analogies relate to machine and deep learning forecasts of the next four quarters.",
       "id": "conclusion:conclusions.concl-block-1",
-      "label": "This paper studied two uses of machine learning and deep learning in unemployment monitoring: forecasting the next four quarters and finding past episodes that resemble the present one.",
+      "label": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, measures the quarters that support each assignment through a continuous margin drop, and abstains when the evidence is weak.",
       "paper_blocks": [
         "conclusions.concl-block-1"
       ],
@@ -1916,7 +1952,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, and the prototypes followed the calendar more than geography. A positive score therefore describes how FG-TPL responds to the selected quarters and cannot be read as evidence of a shared economic mechanism. The reporting rule gave a mixed result. Under generator shift, margin drop was a better gating signal than binary flips. Adding faithfulness and edit resistance to margin + stability nevertheless increased mismatch risk by 0.046 to 0.071. An explanation can thus be informative about an assignment without indicating whether that assignment is correct. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. In forecasting, the training scope mattered more than the choice among pooled models. One ridge model for all economies had an error of 0.41 pp, against 0.62 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.39 pp), with no detectable difference. With a few dozen quarterly windows per economy, the most accurate models either shared their parameters across economies or had few of them.",
+      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, and the prototypes followed the calendar more than geography. A positive score therefore describes how FG-TPL responds to the selected quarters and cannot be read as evidence of a shared economic mechanism. The reporting rule gave a mixed result. Under generator shift, margin drop was a better gating signal than binary flips. Adding faithfulness and edit resistance to margin + stability nevertheless increased mismatch risk by 0.046 to 0.071. An explanation can thus be informative about an assignment without indicating whether that assignment is correct. Exact Shapley values and integrated gradients located the planted event less often than margin drop but gave safer gates, which separates the quality of an explanation from the reliability of the assignment it explains. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. In forecasting, the training scope mattered more than the choice among pooled models. One ridge model for all economies had an error of 0.408 pp, against 0.617 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.393 pp), with no detectable difference, and it was the best model outside Europe at almost every horizon. Used with the forecasters, the gate marked origins with slightly lower errors, and corrections based on analogies changed the errors of ridge and SARIMA by less than 0.003 pp. With a few dozen quarterly windows per economy, the mo",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy.",
       "paper_blocks": [
@@ -1976,7 +2012,7 @@
       "novelty_concept": 7,
       "pillar": 5,
       "problem": 1,
-      "sota": 59,
+      "sota": 61,
       "topic": 1
     },
     "edges": 60,
