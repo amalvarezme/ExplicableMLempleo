@@ -24,6 +24,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - T3 commit declarations, execute both runs — inline
 - T2b S6 done (b84bd21)
 - T4 paper update by outcome (S5), recompile, review round 3 — inline/delegated
+- T7 review round 5 and one correction batch — inline, done
 
 ## Log
 - L1 2026-12-21 "itera incluyendo pruebas si es necesario, no podemos quedarnos con resultado negativo"
@@ -39,3 +40,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L11 2026-12-21 "quita la parte explaining is not reporting del titulo". Title now "Margin-Drop Faithfulness for Temporal Prototype Analogies of Unemployment Across Countries" in main.tex, arXiv metadata and package; both compile clean.
 - L12 2026-12-21 "revisa tareas y explora e implementa lo pendiente respecto a [S9] para dejarlo incorporado en la version de arxiv".
 - L13 S9 run. Conjunctive rerun reproduces the stored summary exactly. Margin + stability: 68 of 155 origins reported (18 conjunctive), 20 economies with both arms; path MAE lower at reported origins for 9/9 forecasters, declared criterion met only for TFT (-0.064 [-0.112, -0.018], p_Holm 0.032); SARIMA -0.053 [-0.113, 0.007], N-HiTS -0.049 p_Holm 0.298. Correction does not help: ridge path +0.0026, SARIMA +0.0054 (intervals include zero; SARIMA h4 +0.0149 unadjusted). Paper: intro, Methods, Set-up, Results (table 11), Limitations, Conclusions, Appendix A; abstract unchanged; 36 pages clean; style 0.05 clear, flow 0.362 uneven (unchanged). arxiv-source.tar.gz and arxiv-preprint.pdf rebuilt; the package compiles in isolation. Full suite 179 passed, 1 skipped. Not pushed.
+- L14 2026-12-21 "si, aplica el cambio y reconstruye el paquete de arxiv luego lanza juez y pasame puntaje, revision de estilo y redundancia"; then "si" to applying the corrections. Round 5: overall 3 (Q3 C2 S2 O2, conf 3); after one correction batch and recheck Q3 C3 S2 O2, overall 3. Text no longer limits the score; a 4 likely needs a predeclared localization test on a second generator and a confidence comparison stratified by year with a volatility baseline (left for the journal version). Style 0.05 clear, flow 0.362 uneven. 57 origins without a decision explained (16 vs 12 contiguous quarters). Abstract about 300 words; arXiv abstract 1918 characters. arXiv package rebuilt, 36 pages, clean. Not pushed.
