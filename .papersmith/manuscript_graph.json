@@ -196,6 +196,11 @@
       "to": "pillar:P5"
     },
     {
+      "from": "sota:nguyen2024robustexplainer",
+      "rel": "about",
+      "to": "pillar:P2"
+    },
+    {
       "from": "sota:klassen2022temporalstability",
       "rel": "about",
       "to": "pillar:P3"
@@ -234,6 +239,11 @@
       "from": "sota:marandon2025selectivemixtures",
       "rel": "about",
       "to": "pillar:P3"
+    },
+    {
+      "from": "sota:turbe2023interpretabilityevaluation",
+      "rel": "about",
+      "to": "pillar:P2"
     },
     {
       "from": "sota:simic2025perturbationvalidation",
@@ -305,8 +315,8 @@
     ".papersmith/model_spec.json": "8ede24fe488e467a8eced2d62f3e91c63064887b32519fc8622657ab0d1c992d",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "6374293234a38d83e9b591e741ac1e8c3c1f022d64cf3e1b51810b0da95882ca",
-    "paper/refs.bib": "3a2789194a7aa303cce13afc7c5ea15dd913f50b581651cfb6d92a42a2608dfa",
+    "paper/main.tex": "0656e68e53debf9c29fb66eb0389b5eaf3f3ddf133e801b19b7215dcb480bc65",
+    "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r09.md": "d7e7774ad273e3dfe143bdd7fa7ea49e6b6ca310c36bec872c7617d7e1796813",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r09.sky.json": "77fd5335c9fca07e240a32a260400e4f3b1f140e1793b671bab2565847950b51",
@@ -769,6 +779,40 @@
     },
     {
       "cite_keys": [
+        "schlegel2023deep"
+      ],
+      "detail": "",
+      "id": "sota:schlegel2023perturbations",
+      "label": "A Deep Dive into Perturbations as Evaluation Technique for Time Series XAI",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[schlegel2023perturbations]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hooker2019benchmark"
+      ],
+      "detail": "",
+      "id": "sota:hooker2018roar",
+      "label": "A Benchmark for Interpretability Methods in Deep Neural Networks",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[hooker2018roar]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "geifman2017selective"
       ],
       "detail": "",
@@ -811,6 +855,23 @@
       "paper_blocks": [],
       "source": {
         "locator": "systems[hewamalage2022eval]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "nguyen2024robust"
+      ],
+      "detail": "",
+      "id": "sota:nguyen2024robustexplainer",
+      "label": "Robust explainer recommendation for time series classification",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[nguyen2024robustexplainer]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -930,6 +991,23 @@
       "paper_blocks": [],
       "source": {
         "locator": "systems[marandon2025selectivemixtures]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "turbe2023evaluation"
+      ],
+      "detail": "",
+      "id": "sota:turbe2023interpretabilityevaluation",
+      "label": "Evaluation of post-hoc interpretability methods in time-series classification",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[turbe2023interpretabilityevaluation]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -1936,9 +2014,9 @@
       "type": "finding"
     },
     {
-      "detail": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, measures the quarters that support each assignment through a continuous margin drop, and abstains when the evidence is weak. It also examined how such analogies relate to machine and deep learning forecasts of the next four quarters.",
+      "detail": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, scores them with a continuous margin drop, and withholds unsupported analogies. It also examined how such analogies relate to machine and deep learning forecasts of the next four quarters.",
       "id": "conclusion:conclusions.concl-block-1",
-      "label": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, measures the quarters that support each assignment through a continuous margin drop, and abstains when the evidence is weak.",
+      "label": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, scores them with a continuous margin drop, and withholds unsupported analogies.",
       "paper_blocks": [
         "conclusions.concl-block-1"
       ],
@@ -1952,7 +2030,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, and the prototypes followed the calendar more than geography. A positive score therefore describes how FG-TPL responds to the selected quarters and cannot be read as evidence of a shared economic mechanism. The reporting rule gave a mixed result. Under generator shift, margin drop was a better gating signal than binary flips. Adding faithfulness and edit resistance to margin + stability nevertheless increased mismatch risk by 0.046 to 0.071. An explanation can thus be informative about an assignment without indicating whether that assignment is correct. Exact Shapley values and integrated gradients located the planted event less often than margin drop but gave safer gates, which separates the quality of an explanation from the reliability of the assignment it explains. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. In forecasting, the training scope mattered more than the choice among pooled models. One ridge model for all economies had an error of 0.408 pp, against 0.617 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.393 pp), with no detectable difference, and it was the best model outside Europe at almost every horizon. Used with the forecasters, the gate marked origins with slightly lower errors, and corrections based on analogies changed the errors of ridge and SARIMA by less than 0.003 pp. With a few dozen quarterly windows per economy, the mo",
+      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, so a positive score describes how FG-TPL responds to the selected quarters and not a shared economic mechanism, and the prototypes followed the calendar more than geography. The gate gave a mixed result. Under generator shift, margin drop was a better gating signal than label flips. Adding faithfulness and edit resistance to margin + stability nevertheless increased mismatch risk by 0.046 to 0.071. An explanation can be informative about an assignment without indicating whether that assignment is correct. Exact Shapley values and integrated gradients located the planted event less often than margin drop, itself below chance with the identity representation, but gave safer gates; this separation between explanation quality and assignment reliability agrees with the audit of Masood et al. . The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. No cluster statistic met both the size and the power criteria on synthetic panels, so the discreteness of episode types was not established. In forecasting, accuracy depended more on whether a model was shared across economies than on which pooled model was used. One ridge model for all economies had an error of 0.408 pp, against 0.617 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.393 pp), with no detectable difference, and it was the best model outside Europe at almost every horizon. Used with the forecasters, the g",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy.",
       "paper_blocks": [
@@ -1968,7 +2046,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused on the basis of margin and stability, with margin drop reported next to the value expected under a null, and structural layers should accompany every analogy that is shown.",
+      "detail": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused on the basis of margin + stability, with margin drop reported next to the value expected under a null, and structural layers should accompany every analogy that is shown.",
       "id": "conclusion:conclusions.concl-block-3",
       "label": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest.",
       "paper_blocks": [
@@ -2012,10 +2090,10 @@
       "novelty_concept": 7,
       "pillar": 5,
       "problem": 1,
-      "sota": 61,
+      "sota": 65,
       "topic": 1
     },
-    "edges": 60,
+    "edges": 62,
     "missing": [
       "finding"
     ]
