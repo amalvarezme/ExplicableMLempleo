@@ -1,0 +1,266 @@
+{
+  "title": "Faithfulness-gated temporal prototype learning",
+  "project": "ExplicableMLempleo",
+  "authors": "",
+  "target_journal": "",
+  "summary": "FG-TPL separates two decisions: when to report a historical unemployment analogy and when to use it to adjust a frozen forecast. F6 and F7 compare the same four-lead correction at matched use rates. Territorial transfer requires reconciliation of both alternatives.",
+  "nodes": [
+    {
+      "id": "core",
+      "group": "core",
+      "label": "FG-TPL",
+      "category": "core",
+      "badge": "r05",
+      "desc": "FG-TPL separates two decisions: when to report a historical unemployment analogy and when to use it to adjust a frozen forecast. F6 and F7 compare the same four-lead correction at matched use rates. Territorial transfer requires reconciliation of both alternatives.",
+      "rhetorical_question": "Should an accepted analogy change the forecast?",
+      "paragraph_text": "FG-TPL separates two decisions: when to report a historical unemployment analogy and when to use it to adjust a frozen forecast. F6 and F7 compare the same four-lead correction at matched use rates. Territorial transfer requires reconciliation of both alternatives.",
+      "metrics": [],
+      "novelty_claim": "Whether lead-specific agreement beyond matched decoy histories improves decisions at equal correction coverage is an open question.",
+      "thesis_ref": "OE1",
+      "section_ref": "research-concept-faithfulness-gated-temporal-prototype-learning-r05.md",
+      "paper_blocks": []
+    },
+    {
+      "id": "problem",
+      "group": "problem",
+      "label": "Unreliable analogies",
+      "category": "problem",
+      "badge": "r05",
+      "desc": "Unreliable assignment of unemployment episodes to comparable trajectories across economies with different labor markets.",
+      "rhetorical_question": "",
+      "paragraph_text": "Unreliable assignment of unemployment episodes to comparable trajectories across economies with different labor markets.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "OE1",
+      "section_ref": "research-concept-faithfulness-gated-temporal-prototype-learning-r05.md",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC1",
+      "group": "problem",
+      "label": "Seasonal variation, survey breaks and simultaneous shocks…",
+      "category": "Proposed cause",
+      "badge": "DC1",
+      "desc": "Seasonal variation, survey breaks and simultaneous shocks can mimic a shared trajectory.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC2",
+      "group": "problem",
+      "label": "Stable assignments can depend on quarters that an…",
+      "category": "Proposed cause",
+      "badge": "DC2",
+      "desc": "Stable assignments can depend on quarters that an explanation fails to identify.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC3",
+      "group": "problem",
+      "label": "Headline unemployment paths can conceal differences in who…",
+      "category": "Proposed cause",
+      "badge": "DC3",
+      "desc": "Headline unemployment paths can conceal differences in who absorbs a shock.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "EF1",
+      "group": "problem",
+      "label": "Economic analogies can fail in a different country or period",
+      "category": "Potential consequence",
+      "badge": "EF1",
+      "desc": "Economic analogies can fail in a different country or period.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "EF2",
+      "group": "problem",
+      "label": "A headline match can misrepresent differences in…",
+      "category": "Potential consequence",
+      "badge": "EF2",
+      "desc": "A headline match can misrepresent differences in labor-market adjustment.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P1",
+      "group": "novelty",
+      "label": "Temporal representation",
+      "category": "Pillar",
+      "badge": "P1",
+      "desc": "Compare held-out shape gains, separation and stability with three simulated nulls.",
+      "rhetorical_question": "",
+      "paragraph_text": "Compare held-out shape gains, separation and stability with three simulated nulls.",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P2",
+      "group": "novelty",
+      "label": "Explanation faithfulness",
+      "category": "Pillar",
+      "badge": "P2",
+      "desc": "Audit matched perturbations and contrast temporal ordering against admissible reordered values on common support.",
+      "rhetorical_question": "",
+      "paragraph_text": "Audit matched perturbations and contrast temporal ordering against admissible reordered values on common support.",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P3",
+      "group": "novelty",
+      "label": "Selective abstention",
+      "category": "Pillar",
+      "badge": "P3",
+      "desc": "Test the incremental value of GCTF against B7, a geometry-only control, a competitive segment selector and counterfactual distance.",
+      "rhetorical_question": "",
+      "paragraph_text": "Test the incremental value of GCTF against B7, a geometry-only control, a competitive segment selector and counterfactual distance.",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P4",
+      "group": "novelty",
+      "label": "Structural comparison",
+      "category": "Pillar",
+      "badge": "P4",
+      "desc": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
+      "rhetorical_question": "",
+      "paragraph_text": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P5",
+      "group": "novelty",
+      "label": "Out-of-sample forecast utility",
+      "category": "Pillar",
+      "badge": "P5",
+      "desc": "Keep the lead-one test against internal F0 ridge, compare F6 with F7 at matched use, and report coupled ridge (Eq. 38) and directed country links (Eq. 39).",
+      "rhetorical_question": "",
+      "paragraph_text": "Correct the frozen four-quarter OE2 path with one set of mature analogues. Keep the one-quarter test primary.",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "EF3",
+      "group": "problem",
+      "label": "A plausible match can worsen a forecast or disrupt…",
+      "category": "Potential consequence",
+      "badge": "EF3",
+      "desc": "A plausible match can worsen a forecast or disrupt consistency among labor rates when used for correction.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r05",
+      "section_ref": "",
+      "paper_blocks": []
+    }
+  ],
+  "links": [
+    {
+      "source": "core",
+      "target": "problem",
+      "relation": "addresses"
+    },
+    {
+      "source": "DC1",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "DC2",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "DC3",
+      "target": "problem",
+      "relation": "causes"
+    },
+    {
+      "source": "problem",
+      "target": "EF1",
+      "relation": "leads to"
+    },
+    {
+      "source": "problem",
+      "target": "EF2",
+      "relation": "leads to"
+    },
+    {
+      "source": "P1",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P2",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P3",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P4",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P5",
+      "target": "core",
+      "relation": "pillar of"
+    },
+    {
+      "source": "problem",
+      "target": "EF3",
+      "relation": "leads to"
+    }
+  ]
+}

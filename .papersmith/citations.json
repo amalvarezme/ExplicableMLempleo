@@ -1,0 +1,1097 @@
+{
+  "schema": 1,
+  "ideas": {
+    "layer:Episode representation": [
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "we present k-Shape, a novel algorithm for time-series clustering",
+        "why": "Identifies the shape-based comparator. It does not establish the existence of economic types."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection (UMAP) method",
+        "why": "Supplies the Colombian reference for an alternative geometric representation, not a replication of its forecast."
+      }
+    ],
+    "layer:Prototypes and geometry": [
+      {
+        "id": "10.1016/j.mlwa.2020.100001",
+        "quote": "three types of distance measures (Euclidean, dynamic time warping, and shape-based)",
+        "why": "Motivates testing alternative distances on trajectories, not the choice of a unique metric."
+      },
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "we present k-Shape, a novel algorithm for time-series clustering",
+        "why": "Identifies the shape-based comparator. It does not establish the existence of economic types."
+      }
+    ],
+    "layer:Counterfactual evidence": [
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates measuring whether the frozen assignment changes after a temporal intervention."
+      },
+      {
+        "id": "2307.05104",
+        "quote": "using perturbations to evaluate attributions extracted from time series models",
+        "why": "Motivates testing segment attributions by interventions on the input."
+      },
+      {
+        "id": "1901.09392",
+        "quote": "the optimal explanation for sensitivity is a vacuous constant explanation",
+        "why": "Explains why low sensitivity alone cannot validate a proposed explanation."
+      }
+    ],
+    "layer:Selective assignment": [
+      {
+        "id": "1705.08500",
+        "quote": "a method to construct a selective classifier given a trained neural network",
+        "why": "Provides a precedent for a reject rule applied to an existing predictor. No supervised risk guarantee is transferred."
+      },
+      {
+        "id": "1901.09192",
+        "quote": "the problem of selective prediction (also known as reject option) in deep neural networks",
+        "why": "Places the selective decision in context. The proposed three criteria concern unlabeled episodes."
+      }
+    ],
+    "equation:4": [
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "we present k-Shape, a novel algorithm for time-series clustering",
+        "why": "Identifies the shape-based comparator. It does not establish the existence of economic types."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection (UMAP) method",
+        "why": "Supplies the Colombian reference for an alternative geometric representation, not a replication of its forecast."
+      },
+      {
+        "id": "10.14778/3749646.3749700",
+        "quote": "84 time-series clustering methods across 10 method classes",
+        "why": "Motivates testing classical and learned representations on common splits rather than assuming that a deep encoder wins."
+      }
+    ],
+    "equation:7": [
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates measuring whether the frozen assignment changes after a temporal intervention."
+      },
+      {
+        "id": "2307.05104",
+        "quote": "using perturbations to evaluate attributions extracted from time series models",
+        "why": "Motivates testing segment attributions by interventions on the input."
+      },
+      {
+        "id": "10.1016/j.ins.2023.119334",
+        "quote": "perturbations force the data outside their original distribution",
+        "why": "Motivates the explicit plausibility test on counterfactual replacements."
+      }
+    ],
+    "equation:8": [
+      {
+        "id": "2307.05104",
+        "quote": "using perturbations to evaluate attributions extracted from time series models",
+        "why": "Motivates testing segment attributions by interventions on the input."
+      },
+      {
+        "id": "1901.09392",
+        "quote": "the optimal explanation for sensitivity is a vacuous constant explanation",
+        "why": "Explains why low sensitivity alone cannot validate a proposed explanation."
+      }
+    ],
+    "equation:9": [
+      {
+        "id": "1007.1075",
+        "quote": "A popular method for selecting the number of clusters is based on stability arguments",
+        "why": "Motivates examining assignment stability, without specifying the resampling scheme."
+      },
+      {
+        "id": "10.1198/106186005X59243",
+        "quote": "how many groups can be predicted from the data, and how well",
+        "why": "Motivates checking whether groups recur beyond the estimation sample."
+      },
+      {
+        "id": "10.1007/s10489-022-04231-7",
+        "quote": "a general evaluation measure that examines clusterings with respect to their temporal stability",
+        "why": "Motivates testing stability in time-dependent data, without prescribing our bootstrap design."
+      }
+    ],
+    "equation:10": [
+      {
+        "id": "1705.08500",
+        "quote": "a method to construct a selective classifier given a trained neural network",
+        "why": "Provides a precedent for a reject rule applied to an existing predictor. No supervised risk guarantee is transferred."
+      },
+      {
+        "id": "1901.09192",
+        "quote": "the problem of selective prediction (also known as reject option) in deep neural networks",
+        "why": "Places the selective decision in context. The proposed three criteria concern unlabeled episodes."
+      }
+    ],
+    "equation:11": [
+      {
+        "id": "1705.08500",
+        "quote": "improve DNNs prediction performance by trading-off coverage",
+        "why": "Explains the need to compare models at common coverage instead of rewarding rejection alone."
+      },
+      {
+        "id": "1901.09192",
+        "quote": "a consistently improved risk-coverage trade-off over several well-known classification and regression datasets",
+        "why": "Gives a supervised precedent for a coverage curve, not a claim about unemployment episodes."
+      }
+    ],
+    "layer:Validation and uncertainty": [
+      {
+        "id": "10.1198/106186005X59243",
+        "quote": "Prediction strength performs well in simulation studies",
+        "why": "Provides a precedent for using simulations to test cluster validation. It does not prescribe the synthetic generator."
+      },
+      {
+        "id": "2307.05104",
+        "quote": "using perturbations to evaluate attributions extracted from time series models",
+        "why": "Supports checking attribution through temporal interventions, not treating the proposed flip-rate threshold as established."
+      },
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Motivates paired comparisons with time-respecting splits. The non-inferiority margin is a study choice, not a published result."
+      },
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "A chronological calibration split provides an empirical one-sided lower score",
+        "why": "Motivates preserving the base path when evidence is weak. The proposed policy uses calibrated expected gain, not that lower score."
+      }
+    ],
+    "equation:2": [
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "a normalized version of the cross-correlation measure in order to consider the shapes of time series",
+        "why": "Motivates normalizing a trajectory to compare shapes. The level and intensity definitions here are explicit design choices."
+      },
+      {
+        "id": "10.1016/j.mlwa.2020.100001",
+        "quote": "Euclidean, dynamic time warping, and shape-based",
+        "why": "Motivates the contrast between shape-based and Euclidean distances. The unit-norm identity follows algebraically."
+      }
+    ],
+    "equation:5": [
+      {
+        "id": "10.1007/s00357-025-09535-0",
+        "quote": "partitioning around medoids (PAM)",
+        "why": "Direct precedent for observed medoid selection in time-series clustering, although the input representations differ."
+      },
+      {
+        "id": "10.1016/j.mlwa.2020.100001",
+        "quote": "partitional, hierarchical and density-based",
+        "why": "Places the partitional baseline within a broader benchmark. The observed-medoid objective is a design choice here."
+      },
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "we develop a method to compute cluster centroids",
+        "why": "Identifies the centroid-based alternative against which the use of observed medoids is tested. It is not a source for the medoid objective."
+      },
+      {
+        "id": "10.1198/106186005X59243",
+        "quote": "assessing the number of groups or clusters in a dataset",
+        "why": "Supports assessing the number of prototypes rather than assuming it is known."
+      }
+    ],
+    "equation:6": [
+      {
+        "id": "2409.12632",
+        "quote": "a novel soft-scoring method that captures the spatial information utilised by clustering models",
+        "why": "Motivates recording spatial ambiguity rather than reporting only a label. The two-distance margin is specified here."
+      },
+      {
+        "id": "1901.09192",
+        "quote": "a threshold over the prediction confidence of a pre-trained network",
+        "why": "Provides the precedent for confidence-based rejection. A geometric margin is not a calibrated probability."
+      },
+      {
+        "id": "10.1016/j.mlwa.2020.100001",
+        "quote": "three types of distance measures (Euclidean, dynamic time warping, and shape-based)",
+        "why": "Motivates comparing distance choices under the same clustering benchmark. It does not choose a medoid for this panel."
+      },
+      {
+        "id": "10.1016/j.fss.2022.02.015",
+        "quote": "the overlapping nature of series located equidistant from well-defined clusters",
+        "why": "Motivates marking the closest-prototype tie as ambiguous rather than interpreting distance as calibrated confidence."
+      }
+    ],
+    "equation:12": [
+      {
+        "id": "10.3386/w28111",
+        "quote": "unemployment declines slowly and smoothly at a near-constant proportional rate",
+        "why": "Motivates a continuous-recovery negative control. This quote is from the NBER pool entry, not the later FRBSF edition."
+      },
+      {
+        "id": "10.1198/106186005X59243",
+        "quote": "Prediction strength performs well in simulation studies",
+        "why": "Provides a precedent for using simulations to test cluster validation. It does not prescribe the synthetic generator."
+      },
+      {
+        "id": "2402.12921",
+        "quote": "their tendency to rely on spurious correlations",
+        "why": "Motivates varying nuisance factors separately from the true class during simulation."
+      }
+    ],
+    "equation:13": [
+      {
+        "id": "1705.08500",
+        "quote": "At test time, the classifier rejects instances as needed",
+        "why": "Provides the supervised precedent for restricting evaluation to accepted instances. No supervised risk guarantee is assumed for unlabeled episodes."
+      },
+      {
+        "id": "1901.09192",
+        "quote": "optimized over the covered domain",
+        "why": "The covered domain motivates conditioning the denominator on acceptance. Error requires known synthetic correspondences."
+      }
+    ],
+    "equation:14": [
+      {
+        "id": "1901.09192",
+        "quote": "a consistently improved risk-coverage trade-off over several well-known classification and regression datasets",
+        "why": "Motivates examining risk conditional on coverage. This does not establish improved performance for FG-TPL."
+      },
+      {
+        "id": "1705.08500",
+        "quote": "improve DNNs prediction performance by trading-off coverage",
+        "why": "Motivates comparing the rules at matched coverage, not assuming that a smaller accepted set implies better decisions."
+      },
+      {
+        "id": "10.3390/app162110568",
+        "quote": "top-two-margin baselines",
+        "why": "A supervised example of testing abstention against a margin baseline. FG-TPL instead compares synthetic episode error."
+      }
+    ],
+    "equation:15": [
+      {
+        "id": "2307.05104",
+        "quote": "using perturbations to evaluate attributions extracted from time series models",
+        "why": "Supports checking attribution through temporal interventions, not treating the proposed flip-rate threshold as established."
+      },
+      {
+        "id": "1901.09392",
+        "quote": "varying the perturbation distribution that defines infidelity",
+        "why": "Motivates reporting the perturbation law used in the audit. The paired control contrast is specific to this study."
+      },
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates assignment flips as an observable response to intervention. It does not validate the proposed confidence bound."
+      },
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "including random and oracle explainers",
+        "why": "Motivates a placebo test on the same pre-gate support. Does not establish the proposed paired contrast in unemployment data."
+      }
+    ],
+    "equation:16": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "labour market flows into and outside the labour force that are associated with informal sector size",
+        "why": "Motivates inspecting participation and adjustment margins after matching. No demographic effect or weighting scheme is inferred."
+      },
+      {
+        "id": "10.3386/w18668",
+        "quote": "This variation is partly explained by idiosyncratic features of national labor markets",
+        "why": "Supports studying differences across national labor markets. The weighted distance is a proposed diagnostic, not an estimate taken from this paper."
+      },
+      {
+        "id": "10.1257/mac.20200312",
+        "quote": "women’s employment rates converged toward men’s",
+        "why": "The study links recovery speed to employment composition. The weighting of structural differences remains a study choice."
+      }
+    ],
+    "equation:17": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Motivates paired comparisons with time-respecting splits. The non-inferiority margin is a study choice, not a published result."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "a comparative analysis between traditional statistical techniques and modern machine learning methods",
+        "why": "Provides the labor forecasting comparison context. Neither a paired non-inferiority result nor the chosen margin follows from this study."
+      }
+    ],
+    "problem:central": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "countries do not synchronize in their business cycle dynamics",
+        "why": "Shows why cross-country resemblance cannot be taken for granted. The underlying paths are Okun coefficients, not episode assignments."
+      },
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "the saliency maps can and often disagree",
+        "why": "An explanation can depend on the chosen method. This motivates checking model behavior rather than accepting a visual match."
+      },
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "quote": "Taking potential structural breaks into consideration in each of the ten countries",
+        "why": "A comparative unemployment analysis explicitly considers breaks. The present study separately screens for survey changes."
+      }
+    ],
+    "cause:DC1": [
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "quote": "short-run, medium-run, and long-run variations",
+        "why": "Separating time scales in unemployment data motivates controlling for variation unrelated to the episode of interest."
+      },
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "the different forms of non-stationarities associated with time series",
+        "why": "Identifies evaluation risks under changing temporal distributions. Whether common shock dates drive matches remains a test."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "non-stationary and non-linear characteristics of labor data",
+        "why": "Documents this modeling concern for unemployment data. It does not establish the specific break dates in our panel."
+      }
+    ],
+    "cause:DC2": [
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "the saliency maps can and often disagree",
+        "why": "Different attribution maps need not identify the same parts of the series."
+      },
+      {
+        "id": "10.1016/j.ins.2023.119334",
+        "quote": "poor identification of critical features, and hence misleading explanations",
+        "why": "Describes an explanation failure caused by unrealistic perturbations. Bootstrap agreement alone does not test for this failure."
+      }
+    ],
+    "cause:DC3": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "labour market flows into and outside the labour force that are associated with informal sector size",
+        "why": "Shows why participation flows matter when interpreting the aggregate unemployment response."
+      },
+      {
+        "id": "10.1257/mac.20200312",
+        "quote": "This slowdown comes entirely from female employment",
+        "why": "The authors attribute an aggregate recovery slowdown to one demographic component in their setting. This is not a youth or duration estimate."
+      }
+    ],
+    "pillar:P1": [
+      {
+        "id": "10.1007/s00357-025-09535-0",
+        "quote": "transforming the series into probability density functions",
+        "why": "Illustrates how the representation determines what features enter clustering. The density approach assumes stationarity; FG-TPL instead retains quarter order."
+      },
+      {
+        "id": "10.1002/env.70047",
+        "quote": "capture comovements among time series without requiring explicit modeling of their marginal distributions",
+        "why": "Provides a contrast between shared movements and marginal levels. It does not prescribe our window sizes."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "an unsupervised representation of non-stationary and non-linear data patterns",
+        "why": "Grounds the local biplot comparison in a published unemployment application."
+      }
+    ],
+    "pillar:P2": [
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "data perturbation is added to the input time series guided by each explanation",
+        "why": "Direct precedent for intervening on the time points nominated by an explanation."
+      },
+      {
+        "id": "10.1016/j.ins.2023.119334",
+        "quote": "a generative model is trained to create within-distribution perturbations of the input",
+        "why": "Supports realistic replacements rather than arbitrary corruption. Our matched control comparison is a separate design choice."
+      }
+    ],
+    "pillar:P3": [
+      {
+        "id": "10.1007/s00138-024-01620-5",
+        "quote": "learn per-class softmax thresholds using a validation set",
+        "why": "Motivates separating rejection calibration from evaluation; no supervised guarantee is imported."
+      },
+      {
+        "id": "10.3390/app162110568",
+        "quote": "a quantitative risk–coverage analysis",
+        "why": "Illustrates a multi-indicator abstention rule tested against simpler confidence scores. The evidence comes from images, not labor data."
+      },
+      {
+        "id": "10.1007/s10489-022-04231-7",
+        "quote": "the temporal stability of clusters with respect to their composition",
+        "why": "Motivates a separate stability diagnostic rather than using distance as the sole acceptance criterion."
+      }
+    ],
+    "pillar:P4": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "lesser sensitivity of official labour market variables across the business cycle",
+        "why": "Motivates checking whether similar aggregate responses conceal different participation margins."
+      },
+      {
+        "id": "10.1257/mac.20200312",
+        "quote": "women’s employment rates converged toward men’s during the past half-century",
+        "why": "Establishes the relevance of demographic composition for recovery dynamics. The proposed indicators require independent measurement."
+      }
+    ],
+    "pillar:P5": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Supports the use of time-respecting partitions and explicit forecast comparisons. Release-date eligibility is the project safeguard."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "unemployment rate prediction and input feature importance analysis",
+        "why": "Connects predictive utility to the Colombian forecasting study, while leaving forecasts out of episode formation."
+      },
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "applying the proposal or retaining the base forecast",
+        "why": "A utility selector is a direct competitor. The traffic study does not test cross-task alignment for unemployment."
+      }
+    ],
+    "hypothesis:H1a": [
+      {
+        "id": "10.1007/s10489-022-04231-7",
+        "quote": "temporal stability of time series with respect to their cluster neighbors",
+        "why": "Supports studying repeatable neighborhoods; it does not establish transfer across economies."
+      },
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "time-series clustering is applied to identify groups of economies with synchronous business cycle characteristics",
+        "why": "Provides a cross-country precedent for the comparison, not evidence for discrete unemployment types."
+      },
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "quote": "Taking potential structural breaks into consideration in each of the ten countries",
+        "why": "Motivates a break-aware test of cross-country patterns."
+      }
+    ],
+    "hypothesis:H1b": [
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "perturbing discriminative parts of the time series leads to significant changes in classification accuracy",
+        "why": "An analogous supervised result motivates testing assignment changes. The proposed effect size and audit threshold remain untested."
+      },
+      {
+        "id": "10.1016/j.ins.2023.119334",
+        "quote": "reliably evaluate whether a set of features is critical",
+        "why": "Motivates testing a selected segment with plausible replacement data. This does not establish a positive flip-rate contrast."
+      }
+    ],
+    "hypothesis:H1c": [
+      {
+        "id": "10.1007/s00138-024-01620-5",
+        "quote": "constraints on the accuracy or coverage of the selected predictions",
+        "why": "Supports comparisons conditional on coverage. The synthetic correspondence error is specific to FG-TPL."
+      },
+      {
+        "id": "10.3390/app162110568",
+        "quote": "orders predictions for abstention better than the maximum-softmax-probability and top-two-margin baselines",
+        "why": "Motivates a margin-based ablation in a different task, not a claim that a faithfulness gate improves clustering."
+      },
+      {
+        "id": "10.1016/j.fss.2022.02.015",
+        "quote": "series located equidistant from well-defined clusters",
+        "why": "Gives an example of ambiguous time series under known simulation conditions, where errors can be studied explicitly."
+      }
+    ],
+    "hypothesis:H1d": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "flows into and outside the labour force",
+        "why": "Provides a participation mechanism to examine after matching. No causal inference follows from the proposed dispersion statistic."
+      },
+      {
+        "id": "10.1257/mac.20200312",
+        "quote": "slowdown in the growth of female employment rates",
+        "why": "Motivates comparing demographic and aggregate recovery patterns. Evidence for age, education and duration in this panel is still needed."
+      }
+    ],
+    "hypothesis:H1e": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "valid and suitable error measures",
+        "why": "Supports a prespecified forecast error comparison. The one-sided 0.05 percentage-point margin is a thesis criterion, not a literature result."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "comparative analysis between traditional statistical techniques and modern machine learning methods",
+        "why": "Provides an unemployment forecast comparison precedent. It does not test historical analogues or establish non-inferiority."
+      }
+    ],
+    "equation:1": [
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "quote": "decompose time series covering ten countries 1913–2016",
+        "why": "Supports separating temporal components of economic series, not a specific quarterly estimator."
+      },
+      {
+        "id": "10.1007/s44443-026-01530-8",
+        "quote": "short-term previous-period and long-term seasonal priors",
+        "why": "A precedent for using past seasonal information in time series. Here we subtract a prior seasonal profile and do not impute survey gaps."
+      },
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "common pitfalls in forecast evaluation",
+        "why": "Motivates restricting preprocessing to information available before the episode. The exact seasonality estimator must be prespecified."
+      }
+    ],
+    "equation:3": [
+      {
+        "id": "10.1109/LSP.2022.3224880",
+        "quote": "jointly reconstructing and imputing stochastically-masked inputs",
+        "why": "A direct precedent for masked reconstruction. Visible-only centering in this proposal prevents a zero-sum shortcut."
+      },
+      {
+        "id": "10.1007/s44443-026-01530-8",
+        "quote": "point-missing and block-missing settings",
+        "why": "Supports distinguishing point and block masks when testing reconstruction. The scale floor is a numerical safeguard, not a result from this study."
+      }
+    ],
+    "equation:18": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Motivates using only historical out-of-sample errors available at the issue. It does not specify the common-donor vector correction."
+      },
+      {
+        "id": "10.1007/s00138-024-01620-5",
+        "quote": "select/reject uncertain classifier predictions",
+        "why": "The reject option motivates switching off an unsupported correction. Returning the frozen forecast instead is the proposed design, not a published result."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "a comparative analysis between traditional statistical techniques and modern machine learning methods",
+        "why": "The Colombian precedent motivates isolating added forecast value against a fixed reference. It does not validate the residual weights."
+      }
+    ],
+    "equation:19": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "selecting valid and suitable error measures depending on the specific characteristics of the dataset at hand",
+        "why": "Supports matching the loss to the target. The proposed path and step MAEs distinguish level accuracy from the accuracy of changes."
+      },
+      {
+        "id": "10.3386/w28111",
+        "quote": "unemployment declines slowly and smoothly at a near-constant proportional rate",
+        "why": "The recovery pattern motivates measuring changes between adjacent quarters as well as levels. The source does not define these metrics."
+      }
+    ],
+    "hypothesis:H1f": [
+      {
+        "id": "10.1038/s41598-025-09538-2",
+        "quote": "the influence and importance of perturbation methods and region size selection",
+        "why": "Motivates varying the intervention mechanism and restricting comparisons to blocks with adequate support. No gain for FG-TPL is assumed."
+      },
+      {
+        "id": "10.1109/ACCESS.2026.3705102",
+        "quote": "leverages the distance between an instance and its counterfactuals as a proxy for prediction uncertainty",
+        "why": "Direct precedent for the distance-based competitor B10. The proposed test asks whether temporal order adds decision value beyond this proxy."
+      },
+      {
+        "id": "10.1111/sjos.70017",
+        "quote": "one can decide to classify only a part of the sample",
+        "why": "Motivates an explicit selective risk comparison for ambiguous clusters. Mixture-model guarantees do not transfer to short dependent episodes."
+      },
+      {
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "a synthetic dataset with known discriminative features and tunable complexity",
+        "why": "Motivates checking known decisive segments on synthetic data. Generalization to unseen families remains a prediction."
+      }
+    ],
+    "equation:20": [
+      {
+        "id": "10.48550/arXiv.2207.07208",
+        "quote": "the nearest prototype with respect to a chosen distance metric",
+        "why": "Provides the nearest-prototype setting. The sign identity here follows by expanding squared distances for centered unit medoids."
+      },
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "a normalized version of the cross-correlation measure",
+        "why": "Provides comparison context for measuring shape rather than level. The identity in (20) presumes fixed alignment and Euclidean assignment, not shifted k-Shape."
+      }
+    ],
+    "equation:21": [
+      {
+        "id": "10.48550/arXiv.2207.07208",
+        "quote": "computation of the minimal adversarial perturbation",
+        "why": "Motivates exact nearest-boundary analysis. The restricted-normal expression is derived for the current fixed-segment setting, not a nonlinear certificate."
+      },
+      {
+        "id": "10.1016/j.ejor.2026.06.041",
+        "quote": "the smallest perturbation necessary to have the perturbed record",
+        "why": "Motivates separating a formal shortest perturbation from a feasible intervention. Their uncertain k-NN setting differs from fixed unit medoids."
+      }
+    ],
+    "equation:22": [
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates original-model flips as the measured event, without transferring a surrogate classifier result."
+      },
+      {
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "the shift in the data distribution when occluding samples",
+        "why": "Motivates conditioning both mechanisms on valid interventions and monitoring support."
+      },
+      {
+        "id": "10.1038/s41598-025-09538-2",
+        "quote": "leveraging a set of diverse perturbation methods",
+        "why": "Provides a precedent for comparing perturbation mechanisms rather than interpreting one replacement rule as ground truth."
+      }
+    ],
+    "equation:23": [
+      {
+        "id": "10.1609/aaai.v36i8.20810",
+        "quote": "temporal ordering as well as localized windows of influence",
+        "why": "The TIME study motivates testing order inside a fixed temporal window. It does not propose this difference of two matched flip contrasts."
+      },
+      {
+        "id": "10.1111/jtsa.12638",
+        "quote": "the null hypothesis of an i.i.d. (or, more generally, exchangeable) distribution",
+        "why": "Explains the distinction between a permutation reference and an exact test for a dependent economic series."
+      },
+      {
+        "id": "10.1016/j.ins.2023.119334",
+        "quote": "a generative model is trained to create within-distribution perturbations of the input",
+        "why": "Provides a precedent for a plausible replacement arm. Exchangeability between the ordered and randomized arms is not assumed."
+      }
+    ],
+    "equation:24": [
+      {
+        "id": "10.1109/ACCESS.2026.3705102",
+        "quote": "The resulting abstention policy is locally interpretable",
+        "why": "Provides a contrasting counterfactual rejection policy. The extra order requirement is an untested extension of B7."
+      },
+      {
+        "id": "10.1111/sjos.70017",
+        "quote": "the approach is revisited in an unsupervised mixture‐model framework",
+        "why": "Supports treating partial assignment as an unsupervised decision. This design does not import a mixture-model error guarantee."
+      }
+    ],
+    "equation:25": [
+      {
+        "id": "10.3390/app162110568",
+        "quote": "orders predictions for abstention better than the maximum-softmax-probability and top-two-margin baselines",
+        "why": "Motivates comparison against simpler confidence rankings. A gain on images is not evidence of a gain on unemployment episodes."
+      },
+      {
+        "id": "10.1109/ACCESS.2026.3705102",
+        "quote": "selective classifier matches or exceeds the performance of state-of-the-art baselines",
+        "why": "Motivates counterfactual distance as a competitive control at matched coverage rather than just random rejection."
+      },
+      {
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "a synthetic dataset with known discriminative features and tunable complexity",
+        "why": "Supports synthetic evaluation when feature relevance is known. Correct query-to-medoid correspondence is defined here, not by that study."
+      }
+    ],
+    "equation:26": [
+      {
+        "id": "2106.10466",
+        "quote": "A linear regression trained on top of the learned representations",
+        "why": "Motivates a diagnostic readout on frozen temporal features. The four-row ridge probe here is a design choice."
+      },
+      {
+        "id": "1912.09363",
+        "quote": "high-performance multi-horizon forecasting",
+        "why": "Motivates joint outputs; the proposed readout is not a replication of TFT."
+      }
+    ],
+    "equation:27": [
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates assignment-flip sensitivity for an observed history."
+      },
+      {
+        "id": "2609.12639",
+        "quote": "every forecast step receives its own importance map",
+        "why": "Supports evaluating response by lead rather than averaging the predictor before attribution."
+      },
+      {
+        "id": "10.1038/s41598-025-09538-2",
+        "quote": "ensuring that explanation methods provide faithful and trustworthy explanations requires rigorous validation",
+        "why": "Motivates independent perturbation draws and explicit validity checks."
+      }
+    ],
+    "equation:28": [
+      {
+        "id": "10.1007/s10489-026-07278-y",
+        "quote": "features and time instances into co-clusters",
+        "why": "Precedent for linking features to temporal groups, not the proposed rank contrast."
+      },
+      {
+        "id": "2609.12639",
+        "quote": "different forecast steps depend on different past values",
+        "why": "Justifies keeping the same lead when comparing other episodes. The placebo subtraction is proposed here."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "kernel-based feature relevance analysis",
+        "why": "The original comparison of relevance motivates the cross-task question, not a claim about the proposed estimator."
+      }
+    ],
+    "equation:29": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "utility-weighted top-K aggregation forms a multi-horizon proposal",
+        "why": "Whole-vector aggregation is a precedent. The centered lead weights summarize a proposed change and are not donor weights."
+      },
+      {
+        "id": "2609.12639",
+        "quote": "every forecast step receives its own importance map",
+        "why": "The proposed alignment contrasts forecast leads. The formula and its bound are our derivations, not an HRX result."
+      }
+    ],
+    "equation:30": [
+      {
+        "id": "10.1111/jtsa.12638",
+        "quote": "permutation tests are not necessarily level",
+        "why": "Warns against treating dependent observations as exchangeable. The finite variance here is a direct identity, not a p-value."
+      },
+      {
+        "id": "10.1609/aaai.v36i8.20810",
+        "quote": "their temporal ordering as well as localized windows of influence",
+        "why": "Ordering motivates a sensitivity control. The 24 permutations concern leads, not a test imported from TIME."
+      }
+    ],
+    "equation:31": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "historical residuals as candidate interventions",
+        "why": "The forecast-loss improvement target adapts the intervention utility in Eq. 10 of MURECAST. The inequality is elementary."
+      },
+      {
+        "id": "2608.23221",
+        "quote": "predictive relevance and forecast utility are empirically distinct objectives",
+        "why": "Motivates measuring actual forecast improvement rather than retrieval fit."
+      }
+    ],
+    "equation:32": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "corrections that increase error",
+        "why": "Motivates the direction check. The piecewise gain formula is derived algebraically here."
+      },
+      {
+        "id": "2609.03937",
+        "quote": "limits residual over-injection",
+        "why": "Motivates accounting for excessive adjustment size. This paper does not prove the normalized-gain identity."
+      }
+    ],
+    "equation:33": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "a forecast-visible utility estimator re-ranks them",
+        "why": "Precedent for learning utility from visible features. The nested ridge comparison is our adaptation."
+      },
+      {
+        "id": "2608.23221",
+        "quote": "using validation-calibrated trust",
+        "why": "Motivates an independent calibration stage after training the utility models."
+      }
+    ],
+    "equation:34": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "A chronological calibration split provides an empirical one-sided lower score",
+        "why": "Motivates preserving the base path when evidence is weak. The proposed policy uses calibrated expected gain, not that lower score."
+      },
+      {
+        "id": "10.1007/s44163-026-02012-6",
+        "quote": "group-aware explanation audits provide complementary evidence",
+        "why": "Motivates separating an explanation audit from a per-instance action rule."
+      }
+    ],
+    "equation:35": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Motivates paired loss evaluation on matched test sets. The swap equality follows by subtraction."
+      },
+      {
+        "id": "2608.23221",
+        "quote": "predictive relevance and forecast utility are empirically distinct objectives",
+        "why": "Supports comparing realized gains across policies. No causal or mechanistic claim follows from a swap."
+      }
+    ],
+    "equation:36": [
+      {
+        "id": "2510.21249",
+        "quote": "variables that are formed as ratios such as mortality rates and unemployment rates",
+        "why": "Supports treating unemployment as a nonlinear ratio. The change of residual by d is a direct algebraic identity."
+      },
+      {
+        "id": "2508.12514",
+        "quote": "hierarchical reconciliation under exact accounting identities",
+        "why": "Colombian labor-accounting context, not evidence that a scalar correction will remain coherent."
+      }
+    ],
+    "equation:37": [
+      {
+        "id": "2510.21249",
+        "quote": "adjusts forecasts that fail to meet non-linear constraints",
+        "why": "Motivates evaluating the effective correction after reconciliation, without assuming improved accuracy."
+      },
+      {
+        "id": "2508.12514",
+        "quote": "Every record states whether it is observed, anchored, reconstructed or modelled",
+        "why": "Motivates separation of reconstructed data and observed targets in the Colombian transfer. It is not forecast validation."
+      }
+    ],
+    "hypothesis:H1g": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "applying the proposal or retaining the base forecast",
+        "why": "A utility selector is a direct competitor. The traffic study does not test cross-task alignment for unemployment."
+      },
+      {
+        "id": "10.1007/s10489-026-07278-y",
+        "quote": "simultaneously partitions features and time instances into co-clusters",
+        "why": "Connects structured time and feature explanations with forecasting; no claim of independent decision value."
+      },
+      {
+        "id": "10.1007/s44163-026-02012-6",
+        "quote": "confidence-derived scores are effective for pointwise screening",
+        "why": "Motivates testing against a strong per-origin signal rather than inferring utility from aggregate drift."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "integrating unsupervised and supervised machine learning",
+        "why": "Colombian precedent for comparing the two branches. Figure 13 compares variables, not the lead-specific correction decision."
+      }
+    ],
+    "experiment:E0": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "data partitioning, error calculation, statistical testing",
+        "why": "Grounds the separation of fitting cutoffs and forecast evaluation; availability must still be proven from the local ledger."
+      },
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "quote": "Taking potential structural breaks into consideration in each of the ten countries",
+        "why": "Motivates checking discontinuities before window extraction. The union of survey flags is panel-specific."
+      },
+      {
+        "id": "2508.12514",
+        "quote": "departments have annual figures, and cities and informality are published as moving windows",
+        "why": "Motivates explicit time units. Reconstructed indicators do not certify first-release availability."
+      }
+    ],
+    "experiment:E1": [
+      {
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "a synthetic dataset with known discriminative features and tunable complexity",
+        "why": "Supports planted segments and independent tests of recovery."
+      },
+      {
+        "id": "10.3386/w28111",
+        "quote": "unemployment declines slowly and smoothly at a near-constant proportional rate",
+        "why": "Motivates the continuous-recovery null without invented classes."
+      },
+      {
+        "id": "2402.12921",
+        "quote": "their tendency to rely on spurious correlations",
+        "why": "Motivates nuisance-preserving shifts and class-independent calendar cues."
+      }
+    ],
+    "experiment:E2": [
+      {
+        "id": "10.1145/2723372.2737793",
+        "quote": "a normalized version of the cross-correlation measure",
+        "why": "Basis for the k-Shape comparison, not evidence for economic clusters."
+      },
+      {
+        "id": "2106.10466",
+        "quote": "A linear regression trained on top of the learned representations",
+        "why": "Supports measuring predictive content without using forecast labels to create the embedding."
+      },
+      {
+        "id": "10.1007/s10489-022-04231-7",
+        "quote": "temporal stability of time series with respect to their cluster neighbors",
+        "why": "Supports stability as a distinct measure from distortion."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "quote": "local affine transformations as an unsupervised representation",
+        "why": "Motivates the matched local-biplot adaptation rather than transferring national monthly labels."
+      }
+    ],
+    "experiment:E3": [
+      {
+        "id": "10.1007/s10618-024-01045-8",
+        "quote": "perturbing discriminative parts of the time series",
+        "why": "Motivates independent decisive-block checks against matched controls."
+      },
+      {
+        "id": "10.1007/s00138-024-01620-5",
+        "quote": "constraints on the accuracy or coverage of the selected predictions",
+        "why": "Motivates comparing selection on a common coverage grid."
+      },
+      {
+        "id": "2603.05318",
+        "quote": "the transitions that move an instance across cluster boundaries",
+        "why": "Motivates a competing segment selector evaluated on the original assignment."
+      },
+      {
+        "id": "10.1609/aaai.v36i8.20810",
+        "quote": "their temporal ordering as well as localized windows of influence",
+        "why": "Motivates a randomized-order reference apart from the original fidelity condition."
+      },
+      {
+        "id": "10.1109/ACCESS.2026.3705102",
+        "quote": "the distance between an instance and its counterfactuals",
+        "why": "Supports the distance control without interpreting failed search as robustness."
+      }
+    ],
+    "experiment:E4": [
+      {
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "labour market flows into and outside the labour force",
+        "why": "Motivates comparing participation and employment after selecting on headline unemployment."
+      },
+      {
+        "id": "10.3386/w18668",
+        "quote": "This variation is partly explained by idiosyncratic features of national labor markets",
+        "why": "Motivates within-group and cross-group comparisons without attributing causal effects."
+      },
+      {
+        "id": "10.1257/mac.20200312",
+        "quote": "slowdown in the growth of female employment rates",
+        "why": "Motivates looking behind aggregate recovery paths. The demographic variables and triplet design are specific to this protocol."
+      }
+    ],
+    "experiment:E5": [
+      {
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "selecting valid and suitable error measures",
+        "why": "Supports distinct lead, level and change errors; the non-inferiority margin needs separate justification."
+      },
+      {
+        "id": "2609.03937",
+        "quote": "retrieves residual trajectories from similar historical contexts",
+        "why": "Supports a mature historical residual library, not the specific donor weighting rule."
+      },
+      {
+        "id": "2608.23221",
+        "quote": "predictive relevance and forecast utility are empirically distinct objectives",
+        "why": "Motivates measuring realized gains and fallbacks rather than retrieval quality alone."
+      }
+    ],
+    "experiment:E5g": [
+      {
+        "id": "10.3390/sym18091485",
+        "quote": "applying the proposal or retaining the base forecast",
+        "why": "Supports the calibrated utility comparison. F6 adapts the principle; it is not a reproduction of MURECAST."
+      },
+      {
+        "id": "2609.12639",
+        "quote": "every forecast step receives its own importance map",
+        "why": "Motivates preserving lead labels when contrasting matched episodes and using wrong-lead controls."
+      },
+      {
+        "id": "10.1007/s44163-026-02012-6",
+        "quote": "confidence-derived scores are effective for pointwise screening",
+        "why": "Motivates a competitive comparator and a separate check of individual decisions."
+      },
+      {
+        "id": "10.1007/s10489-026-07278-y",
+        "quote": "simultaneously partitions features and time instances into co-clusters",
+        "why": "Structured interpretation precedent. It does not establish a forecast benefit from cross-task agreement."
+      }
+    ],
+    "experiment:E6": [
+      {
+        "id": "2608.23221",
+        "quote": "a retrieval function that remains strictly past-only at inference",
+        "why": "Motivates transfer under a past-only retrieval restriction."
+      },
+      {
+        "id": "10.1111/jtsa.12638",
+        "quote": "permutation tests are not necessarily level",
+        "why": "Motivates preserving time dependence rather than shuffling dates as independent evidence."
+      },
+      {
+        "id": "2510.21249",
+        "quote": "variables that are formed as ratios such as mortality rates and unemployment rates",
+        "why": "Motivates the constructed joint-rate consistency test; not evidence of actual territorial improvement."
+      },
+      {
+        "id": "2508.12514",
+        "quote": "hierarchical reconciliation under exact accounting identities",
+        "why": "Motivates checking both alternatives under common reconciliation and separating reconstructed data from observed targets."
+      }
+    ],
+    "equation:38": [
+      {
+        "id": "2008.00444",
+        "why": "Motivates using a pooled global linear ridge baseline across economies before evaluating nonlinear architectures.",
+        "quote": "In particular, global linear models can provide competitive accuracy with two orders of magnitude fewer parameters than local methods."
+      },
+      {
+        "id": "2205.13504",
+        "why": "Motivates benchmarking direct linear multi-horizon predictors against deep neural forecasters under controlled inputs.",
+        "quote": "LTSF-Linear surprisingly outperforms existing sophisticated Transformer-based LTSF models in all cases, and often by a large margin."
+      }
+    ],
+    "equation:39": [
+      {
+        "id": "2609.03937",
+        "why": "Supports separating historical-error residual contributions per donor source from raw target similarity.",
+        "quote": "Overall, RATL shifts the retrieved object from historical target values to base-model-specific historical forecast errors, providing a plug-in, residual-memory-based paradigm for learned feedback correction in continuous-output forecasting."
+      },
+      {
+        "id": "2608.23221",
+        "why": "Supports measuring each source economy’s realized deletion loss separately from its selection frequency.",
+        "quote": "These results show that predictive relevance and forecast utility are empirically distinct objectives."
+      }
+    ],
+    "equation:40": [
+      {
+        "id": "2409.12632",
+        "why": "Motivates continuous spatial margin scoring relative to the nearest competing cluster prototype.",
+        "quote": "a novel soft-scoring method that captures the spatial information utilised by clustering models"
+      },
+      {
+        "id": "10.3390/app162110568",
+        "why": "Motivates combining geometric distance cues with top-two margin signals rather than raw confidence alone.",
+        "quote": "orders predictions for abstention better than the maximum-softmax-probability and top-two-margin baselines"
+      },
+      {
+        "id": "10.1016/j.fss.2022.02.015",
+        "why": "Supports placing equidistant boundary points at zero signed margin instead of treating hard labels as certain.",
+        "quote": "the overlapping nature of series located equidistant from well-defined clusters"
+      }
+    ],
+    "equation:41": [
+      {
+        "id": "2307.05104",
+        "why": "Supports measuring continuous sensitivity under systematic input perturbations for time-series explanations.",
+        "quote": "using perturbations to evaluate attributions extracted from time series models"
+      },
+      {
+        "id": "1901.09392",
+        "why": "Supports evaluating paired fidelity and perturbation sensitivity jointly so vacuous explanations are not favored.",
+        "quote": "we could simultaneously improve both sensitivity as well as fidelity"
+      }
+    ],
+    "equation:42": [
+      {
+        "id": "10.1111/sjos.70017",
+        "why": "Motivates calibrating unsupervised clustering abstention thresholds to bound false selection rates.",
+        "quote": "develop a method that guarantees the false selection rate (FSR) does not exceed a predefined level"
+      },
+      {
+        "id": "10.1111/jtsa.12638",
+        "why": "Highlights why null calibration must respect serial dependence rather than assuming exchangeable observations.",
+        "quote": "when the null hypothesis of interest is that the underlying process is an uncorrelated sequence, permutation tests are not necessarily level"
+      },
+      {
+        "id": "10.1109/ACCESS.2026.3705102",
+        "why": "Supports interpretable post-hoc abstention policies grounded in local perturbation sensitivity.",
+        "quote": "clarifying whether a closed-box predictor is sufficiently stable to issue a decision or should refrain from doing so"
+      }
+    ]
+  }
+}

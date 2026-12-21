@@ -1,0 +1,162 @@
+{
+ "scores": [
+  {
+   "type": "applied-ai",
+   "status": "available",
+   "line": "experimental",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "machine learning",
+    "deep learning",
+    "architecture",
+    "transformer",
+    "outperform",
+    "classifier",
+    "algorithm",
+    "baseline",
+    "network",
+    "propos",
+    "neural",
+    "model"
+   ],
+   "variant": null
+  },
+  {
+   "type": "review",
+   "status": "available",
+   "line": "review",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "state of the art",
+    "literature",
+    "systematic",
+    "survey of",
+    "review"
+   ],
+   "variant": null
+  },
+  {
+   "type": "observational-measurement",
+   "status": "available",
+   "line": "observational-measurement",
+   "score": 100,
+   "raw": 2.0,
+   "matched": [
+    "survey"
+   ],
+   "pool_matched": [
+    "sensitivity",
+    "econometric",
+    "prediction",
+    "validation",
+    "regression",
+    "indicator",
+    "accuracy",
+    "patients",
+    "diagnos",
+    "ranking",
+    "policy",
+    "index"
+   ],
+   "variant": "observational"
+  },
+  {
+   "type": "experiment-intervention",
+   "status": "available",
+   "line": "experiment-intervention",
+   "score": 25,
+   "raw": 0.5,
+   "matched": [],
+   "pool_matched": [
+    "intervention",
+    "treatment"
+   ],
+   "variant": "human-trial"
+  },
+  {
+   "type": "qualitative-participatory",
+   "status": "available",
+   "line": "qualitative-participatory",
+   "score": 38,
+   "raw": 0.75,
+   "matched": [],
+   "pool_matched": [
+    "qualitative",
+    "case study",
+    "scenario"
+   ],
+   "variant": "qualitative-mixed"
+  },
+  {
+   "type": "hardware",
+   "status": "available",
+   "line": "hardware",
+   "score": 88,
+   "raw": 1.75,
+   "matched": [
+    "prototype"
+   ],
+   "pool_matched": [
+    "prototype",
+    "embedded",
+    "iot"
+   ],
+   "variant": null
+  },
+  {
+   "type": "lab-simulation",
+   "status": "available",
+   "line": "lab-simulation",
+   "score": 25,
+   "raw": 0.5,
+   "matched": [],
+   "pool_matched": [
+    "monte carlo",
+    "simulation"
+   ],
+   "variant": "modelling-simulation"
+  },
+  {
+   "type": "data-resource",
+   "status": "available",
+   "line": "data-resource",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "repository",
+    "benchmark",
+    "challenge",
+    "database",
+    "dataset"
+   ],
+   "variant": null
+  },
+  {
+   "type": "restructured-draft",
+   "status": "available",
+   "line": "restructure",
+   "score": 0,
+   "raw": 0.0,
+   "matched": [],
+   "pool_matched": [],
+   "variant": null
+  }
+ ],
+ "suggested": "observational-measurement",
+ "confidence": "medium",
+ "idea_sha256": "0603fec333a13a18830f487a353f32fde77509bb1043b9da044512bbed810870",
+ "pool_sha256": "1079ece19853ac36fa4c8d3bca239a090cf4ce24d5613db5d595359c1f02f5a2",
+ "computed_at": "2026-12-20T16:11:49Z",
+ "agreed": "applied-ai",
+ "agreed_variant": null,
+ "agreed_by": "operator",
+ "agreed_at": "2026-12-19T20:44:04Z",
+ "agreed_idea_sha256": "0603fec333a13a18830f487a353f32fde77509bb1043b9da044512bbed810870",
+ "agreed_rationale": "Core contribution is a selective faithfulness-gated episode-analogue algorithm evaluated via synthetic sanity checks and controlled empirical comparisons against baselines under economy, group, and shock-block shift.",
+ "agreed_stale": false
+}
