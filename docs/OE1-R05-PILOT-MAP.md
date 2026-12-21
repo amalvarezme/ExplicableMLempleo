@@ -1,12 +1,12 @@
 # FG-TPL | Local pilot implementation map
 
-**Scope.** [r05](../proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r05.md) and [current protocol v05](../experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v05.md). The original local pilot covers E0–E3. This map sets research priorities, not launch permission. The [data preparation status](../datasets/oe1-ilostat-quarterly/READINESS.md) is partial.
+**Research direction.** Review the independent [r06 proposal](independent-r06-v06/r06-proposal.md) and [v06 experimental design](independent-r06-v06/v06-experiments.md) before further work. The earlier registered r05/v05 and the historical pilot bindings below document previous work only. They are not instructions to reuse those forecast inputs. Only definitions and dates may be harmonized with other projects. This article must build its own source ledger and fit all of its own models. No data access, fitting or publication is authorized here.
 
 ## Priority: explain or decline a historical analogy
 
-The [proposed v06 module](OE1-R05-V06-POSTHOC.md) gives the mathematical
-and experimental design for the E3 audit and the optional E5g comparison.
-It is not a registered successor, a fitted bank or an execution approval.
+The [independent v06 draft](independent-r06-v06/v06-experiments.md)
+retains E3 and separates it from the E5/E5g forecasting extension. The
+previous two-section preview is withdrawn and must not be registered.
 
 The next question is whether the explanation identifies what the **assignment actually depends on** and whether withholding unsupported analogies reduces mismatch at the same coverage. These are the co-primary H1b and H1c questions in E3. The D0–D5 losses in E2 are auxiliary representation diagnostics. Retain those results; do not choose an encoder from one validation seed or introduce extra weight for crises. Use shocks as stress tests. A common shock date alone should not establish a match.
 
@@ -19,10 +19,10 @@ The next question is whether the explanation identifies what the **assignment ac
 
 This separates three operations: reading frozen weights, fitting a reference bank and calibrating a reporting policy. Only the first is immediately available from the encoder files. The second and third need their own training-side evidence but need not update encoder weights. A fixed-encoder bootstrap measures stability conditional on that encoder, not end-to-end retraining stability. Keep selection folds independent of encoder training for any confirmatory claim.
 
-### Continuity with the two papers
+### Published motivation and independent extension
 
 - **Colombia.** [Pérez-Rosero et al., Figure 13](https://www.mdpi.com/2079-3197/13/5/116) [verified: 2026-12-20] compare supervised GP relevance with unsupervised UL-Biplot relevance. The kernel parameters are learned; comparison of the two readings follows fitting. A local biplot can locate similar episodes and contextual variables, but proximity in the display does not verify the original assignment.
-- **HamiltonianoEconomía.** The [PSANH manuscript](../../hamiltonianEconomia/paper/main.tex) separates its forecasting objective from its later Shapley attribution and observed-cycle analysis. E5g is an optional bridge: compare segment responses of the assignment with those of each of the four frozen forecast outputs on aligned inputs, against matched other episodes. Grouped Shapley totals or archived forecasts alone cannot answer that question. Require a callable forecaster and adequate temporal support; the W4 interior cannot supply the three positions required by E5g. No correction is justified by agreement alone.
+- **Independent forecast.** E5 uses an internally estimated direct ridge anchor, the quarterly GP adaptation, N-HiTS, TFT and matched controls. Compare iTransformer within the multivariate track. E5g compares the assignment with each lead of the same internally generated forecast. E5 separates donor contributions, removal effects and foreign-information value from historical similarity. An attribution vector is not a causal effect.
 - **Contribution to test.** [GALACTIC](https://arxiv.org/abs/2603.05318) [verified: 2026-12-20] already studies counterfactual explanations for time-series clustering. The research question here is the incremental value of an independently audited explanation for deciding when to report an economic analogy, not whether a cluster can be explained post hoc.
 
 ### Feasibility boundary
@@ -31,7 +31,7 @@ At target revision d7af842 the 28 R-series and 24 D-series checkpoints loaded wi
 
 The [frozen assignment and audit](../implementations/fg-tpl/src/FG_TPL_Benchmark/wiring.py) already separate explanation from fitting. Use the [E3 contract](../implementations/fg-tpl/FG-TPL/Selection-design.md) for admissibility and audit. Do not call the existing deep `fit_fold` path to reuse weights: it initializes and fits an encoder. A future pilot needs a frozen-checkpoint path, verified medoids, training-only donor support and separate calibration. No such pilot is reported here.
 
-## Decision and boundary
+## Historical implementation boundary (not the new forecasting specification)
 
 Local target: `implementations/fg-tpl`, product `FG-TPL/`, package `src/FG_TPL/`, harness `src/FG_TPL_Benchmark/`. Isolate dependencies in the new target's own virtual environment. Prefer CPU PyTorch for the masked convolutional encoder and optional Transformer, NumPy for the reference path and reservoir. Check availability before adding dependencies. No use of the Hamiltonian training environment. Do not change the r04 code, copy old results as new evidence, override a source licence or launch a run.
 

@@ -8,7 +8,7 @@ Faithfulness-gated temporal prototype learning. When to decline a cross-country 
 
 Similar unemployment paths can reflect a shared shock date, a survey break or a seasonal pattern. Even a stable assignment can depend on quarters other than those an explanation identifies. Two economies with similar headline movements may also differ in who absorbs the adjustment. The study asks whether independent tests of a proposed explanation can help decide which episode comparisons to report across 28 European, Balkan and Latin American economies.
 
-FG-TPL is a working name. The candidate contribution is a selective decision rule evaluated across representations. The proposal does not claim novelty for clustering, counterfactuals, recurrent networks or abstention in isolation. The method concerns the behavior of a model, not the causal effects of labor-market policies.
+FG-TPL is a working name. The candidate contribution is a selective decision rule evaluated across representations: unlike time-series clustering counterfactuals, prototype forecasters, residual-retrieval correctors or horizon-resolved attributions considered alone, it gates whether to *report* a historical episode analogy on an independent perturbation-selectivity audit (decisive segment versus boundary-compatible matched controls and a budget-matched placebo across disjoint discovery, decision and audit draws) before any downstream forecasting utility is evaluated. The proposal does not claim novelty for clustering, counterfactuals, recurrent networks or abstention in isolation. The method concerns the behavior of a model, not the causal effects of labor-market policies.
 
 ## Research questions and predictions
 
@@ -22,7 +22,7 @@ The five pillars are temporal representation, explanation faithfulness, selectiv
 - H1f. On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.
 - H1g. At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.
 
-The independent paper asks whether a reported analogy is defensible, not which network wins a leaderboard. H1b and H1c remain co-primary. Separate three objects: resemblance of past episodes, the signed contribution of a source economy to a forecast adjustment, and the out-of-sample value of using that source. None entails either of the others. No external model, checkpoint, forecast archive, ranking, residual, explanation or eligibility list is an input. Rebuild the study from public series with a dedicated release ledger. Shared definitions and calendars do not authorize borrowing predictions or test cases.
+The independent paper asks whether a reported analogy is defensible, not which network wins a leaderboard. **Phase boundary:** the co-primary concept study centers on `E0`–`E3` (`H1a`, `H1b`, `H1c`), while `E4` (`H1d`), `E5`/`E5g` (`H1e`, `H1g`, coupled ridge and directed country links) and `H1f` are secondary extensions that cannot block or substitute for the primary explanation-and-abstention tests. Separate three objects: resemblance of past episodes, the signed contribution of a source economy to a forecast adjustment, and the out-of-sample value of using that source. None entails either of the others. No external model, checkpoint, forecast archive, ranking, residual, explanation or eligibility list is an input. Rebuild the study from public series with a dedicated release ledger. Shared definitions and calendars do not authorize borrowing predictions or test cases.
 
 H1f is a candidate extension of H1b and H1c. Its explanatory and decision tests are separate. Neither is an assumption of the original FG-TPL rule.
 
@@ -111,12 +111,14 @@ Select the segment and its controls without using the gate or audit outcomes. Ru
 
 ## 4. Selective assignment and typed abstention
 
-To estimate stability, resample economies and temporal blocks while respecting dependence. Refit the model in each replicate. Align its labels to the reference using training observations only. For $R$ aligned bootstrap replicates, estimate
+To estimate full stability, resample economies and temporal blocks while respecting dependence, refit the representation and prototypes in each replicate, and align labels to the reference using training observations only. For $R$ aligned bootstrap replicates, estimate
 
 $$
 B_i=\frac{1}{R}\sum_{b=1}^{R}\mathbf{1}\{\pi_b(g^{(b)}(\mathbf{x}_i))=g(\mathbf{x}_i)\}.
 \tag{9}
 $$
+
+When a frozen-checkpoint pilot resamples only the training prototype bank without refitting the encoder, denote the resulting quantity $B_i^{\mathrm{cond}}$ and label it as conditional stability: it diagnoses assignment sensitivity given fixed coordinates and never substitutes for full-refit $B_i$ in confirmatory `B7` claims.
 
 For admissible episodes with all three measurements available, require each criterion separately. All thresholds are calibrated on development data and frozen before held-out evaluation.
 
@@ -188,7 +190,7 @@ $$
 \tag{14}
 $$
 
-Hold the representation, training medoids, admissibility rules and evaluation episodes fixed. B0 always assigns. B1 rejects at random. B2 uses distance alone, B3 the margin, and B4 margin plus bootstrap stability. B5 measures general sensitivity to random perturbations without selecting explanatory segments. B6 uses faithfulness alone and B7 applies (10). A separate placebo keeps the B7 margin and stability checks but replaces the proposed explanation with the random selector from Section 3. Match perturbation budgets across methods that use them.
+Hold the representation, training medoids, admissibility rules and evaluation episodes fixed. B0 always assigns. B1 rejects at random. B2 uses distance alone, B3 the margin, and B4 margin plus bootstrap stability. B5 scores general resistance to random perturbations (one minus the random-block flip rate, so higher favors acceptance) without selecting explanatory segments. B6 uses faithfulness alone and B7 applies (10). A separate placebo keeps the B7 margin and stability checks but replaces the proposed explanation with the random selector from Section 3. Match perturbation budgets across methods that use them.
 
 Use the target coverage grid $\{0.3,0.4,0.5,0.6,0.7,0.8,0.9\}$. Freeze rankings, threshold paths, rounding, tie handling and minimum common support in development. For matched-coverage comparisons select the same number of episodes from each ordering at supported grid points, never using test errors. This diagnostic does not change the deployed thresholds. Report native coverage separately. B0 is a reference at full coverage only.
 
@@ -589,7 +591,13 @@ $$
 \tag{38}
 $$
 
-Use $\alpha_{\rm rid}>0$ and $\gamma_{\rm lead}\geq 0$. At zero coupling this is exactly four direct ridge problems with a common penalty and support. A vector output alone is not evidence of sharing across leads. A positive coupling penalizes differences between adjacent slope vectors, not changes in the observed unemployment rate. Compare this restriction with four single-lead fits and with a shared neural encoder returning four outputs. Never choose the coupling by the final trajectory.
+Use $\alpha_{\rm rid}>0$ and $\gamma_{\rm lead}\geq 0$. With $B\in\mathbb{R}^{p\times H}$ and first-difference matrix $D_H\in\mathbb{R}^{(H-1)\times H}$, setting the matrix gradient to zero yields the unique vectorized normal equation
+
+$$
+\left(I_H\otimes X^\top W_{\rm row}X+\alpha_{\rm rid}I_{pH}+\gamma_{\rm lead}(D_H^\top D_H\otimes I_p)\right)\operatorname{vec}(B)=\operatorname{vec}(X^\top W_{\rm row}Y).
+$$
+
+Because $X^\top W_{\rm row}X\succeq 0$, $D_H^\top D_H\succeq 0$, $\gamma_{\rm lead}\geq 0$ and $\alpha_{\rm rid}>0$, the coefficient matrix is strictly symmetric positive definite, guaranteeing a unique global minimizer (of dimension $pH\times pH=40\times 40$ on the F0 track). At zero coupling this reduces exactly to four direct ridge problems with a common penalty and support. A vector output alone is not evidence of sharing across leads. A positive coupling penalizes differences between adjacent slope vectors, not changes in the observed unemployment rate. Compare this restriction with four single-lead fits and with a shared neural encoder returning four outputs. Never choose the coupling by the final trajectory.
 
 Keep an independent post-hoc comparison at two resolutions. At each origin, query the same admissible historical positions in the prototype and forecast pipelines as in (27). At cohort level, compare between-cluster shares of labour-indicator variation with group contributions to a separately fitted multivariate predictor. Context is not an input attribution of the univariate assignment. Neither comparison can change the gate. A forecast trained on the same representation is a probe, not independent corroboration.
 
@@ -607,7 +615,7 @@ V_{b\to a,h}
 \tag{39}
 $$
 
-Set contributions to zero on fallback. Their sum over sources is exactly the adjustment in (18). Removing a term without renormalizing asks what that contribution did on the issued path. Positive values of (39) indicate lower absolute loss with the source present. Effects on absolute loss do not add. A separate removal that rebuilds the donor set asks about replacement, and a training-country exclusion asks about pooling. Neither is (39). Report counts alongside every edge; no eligible exposure is not a measured zero effect. These are directed predictive relationships, never causal flows.
+Set contributions to zero on fallback. Their sum over sources is exactly the adjustment in (18). Removing a term without renormalizing asks what that contribution did on the issued path. Positive values of (39) indicate lower absolute loss with the source present. Effects on absolute loss do not add across sources. Require a prespecified minimum exposure count $n_{b\to a,h}\geq n_{\min}$ before reporting a numerical edge value; below that floor report only counts and mark the edge sparse/unresolved. A separate removal that rebuilds the donor set asks about replacement, and a training-country exclusion asks about pooling. Neither is (39). Report counts alongside every edge; no eligible exposure is not a measured zero effect. These are directed predictive relationships, never causal flows.
 
 The historical guide below supplies background only. The current design does not assume that discrete clusters exist.
 
