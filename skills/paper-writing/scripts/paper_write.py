@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -41,6 +42,9 @@ import paper_bindings  # noqa: E402
 import paper_block  # noqa: E402
 import paper_evidence  # noqa: E402
 import paper_frame  # noqa: E402
+import paper_identifiers  # noqa: E402
+import paper_verdicts  # noqa: E402
+import paper_method_name  # noqa: E402
 import paper_language  # noqa: E402
 import paper_latex  # noqa: E402
 import paper_verify  # noqa: E402
@@ -185,12 +189,12 @@ def _stage_readiness(contract: BlockContract) -> None:
         )
 
 
-def _stage_evidence_audit(contract: BlockContract, draft: dict) -> list:
+def _stage_evidence_audit(contract: BlockContract, draft: dict, own_names: frozenset = frozenset()) -> list:
     bindings = paper_bindings.reconcile(draft["latex"], draft["bindings"])
     evidence_ids = {entry["id"] for entry in contract.evidence_set}
     facts = set(contract.requires_facts)
     paper_bindings.resolve_bindings(bindings, evidence_ids, facts, contract.licensed_declarations)
-    paper_bindings.type_structural(bindings, contract.contract_prose)
+    paper_bindings.type_structural(bindings, contract.contract_prose, own_names)
     paper_bindings.check_declarations(bindings, contract.declared, contract.contract_prose)
     evidence_by_id = {entry["id"]: entry for entry in contract.evidence_set}
     paper_bindings.check_mode_admissibility(bindings, contract.mode, evidence_by_id)
@@ -227,6 +231,84 @@ def check_lead_ins(block_id: str, latex: str) -> None:
             f"the {section} section opens no paragraph or item on bold or a run-in heading ({lines}); "
             "start the paragraph with a sentence that carries the transition from the previous one, "
             "and name a contribution item in plain text",
+        )
+
+
+def check_workflow_identifiers(block_id: str, latex: str) -> None:
+    """Refuse `DRAFT_WORKFLOW_IDENTIFIER` for a draft whose prose names a
+    papersmith workflow identifier (H11, P2, E14, a binding marker, a gate
+    name, "protocol v05"); shared by `write`, `write --precheck` and
+    `humanize --apply`. The reader does not know the workflow's codes."""
+    hits = paper_identifiers.scan(latex)
+    if hits:
+        found = ", ".join(f"line {hit['line']}: {hit['token']!r}" for hit in hits[:5])
+        raise Refused(
+            "DRAFT_WORKFLOW_IDENTIFIER",
+            f"{block_id} names a workflow identifier ({found}); the reader does not know the "
+            "workflow's codes. Name what the identifier stands for in plain words (the "
+            "hypothesis's claim, the experiment, the property) and redraft",
+        )
+
+
+def check_hypothesis_verdicts(block_id: str, latex: str) -> None:
+    """Refuse `DRAFT_HYPOTHESIS_VERDICT` for a results-and-discussion or
+    conclusions draft with a sentence that pairs a hypothesis with a verdict
+    (supported, not supported, inconclusive...); shared by `write`,
+    `write --precheck` and `humanize --apply`. Other sections are exempt: the
+    experimental setup states the hypotheses it tests."""
+    if not paper_verdicts.applies_to(block_id):
+        return
+    hits = paper_verdicts.scan(latex)
+    if hits:
+        found = ", ".join(f"line {hit['line']}: {hit['token']!r}" for hit in hits[:5])
+        raise Refused(
+            "DRAFT_HYPOTHESIS_VERDICT",
+            f"{block_id} states a hypothesis verdict ({found}); the results and the conclusions "
+            "report the measured result, what is new in it and its contrast with the comparators, "
+            "never whether a hypothesis held. State the measured result and its contrast with the "
+            "comparators instead, and leave restrictions to the limitations section; then redraft",
+        )
+
+
+def own_names(paper_dir: Path) -> frozenset:
+    """The proposal's acronym and the words of its full name, as `main.tex`
+    on disk gives them: its own name, never an external object in a
+    structural sentence."""
+    try:
+        main_tex = paper_block.resolve_main_tex(Path(paper_dir)).read_text(encoding="utf-8", errors="replace")
+    except (Refused, OSError):
+        return frozenset()
+    name = paper_method_name.proposal_name(main_tex)
+    if name is None:
+        return frozenset()
+    return frozenset({name[1], *re.findall(r"[A-Za-z0-9]+", name[0])})
+
+
+def check_method_name(paper_dir: Path, block_id: str, latex: str) -> None:
+    """Refuse `DRAFT_METHOD_NAME_INCONSISTENT` for a draft of the methods, the
+    experimental setup, the results, the limitations or the conclusions that
+    refers to the proposal by a generic noun (`the proposed forecaster`) or
+    writes its full name out again, once the paper's `main.tex` gives the
+    proposal a name and an acronym; shared by `write`, `write --precheck` and
+    `humanize --apply`. Without a name on disk there is nothing to hold the
+    prose to."""
+    if not paper_method_name.applies_to(block_id):
+        return
+    try:
+        main_tex = paper_block.resolve_main_tex(Path(paper_dir)).read_text(encoding="utf-8", errors="replace")
+    except (Refused, OSError):
+        return
+    name = paper_method_name.proposal_name(main_tex)
+    if name is None:
+        return
+    hits = paper_method_name.scan(latex, name, methods=block_id.split(".")[0] == "materials-and-methods")
+    if hits:
+        found = ", ".join(f"line {hit['line']}: {hit['token']!r}" for hit in hits[:5])
+        raise Refused(
+            "DRAFT_METHOD_NAME_INCONSISTENT",
+            f"{block_id} does not refer to the proposal by its acronym ({found}); the introduction names it "
+            f"{name[0]} ({name[1]}). Refer to the proposal as {name[1]} once the methods define it, "
+            "in the text, the tables and the figures; then redraft",
         )
 
 
@@ -299,6 +381,9 @@ def _stage_prose_checks(paper_dir: Path, contract: BlockContract, draft: dict) -
     copy of a cited source. Returns the language report."""
     language = _stage_language(paper_dir, draft)
     check_lead_ins(contract.block_id, draft["latex"])
+    check_workflow_identifiers(contract.block_id, draft["latex"])
+    check_hypothesis_verdicts(contract.block_id, draft["latex"])
+    check_method_name(paper_dir, contract.block_id, draft["latex"])
     check_body_headings(contract.block_id, draft["latex"])
     import paper_consistency  # noqa: PLC0415
     paper_consistency.check_draft(paper_dir, draft["latex"], section=contract.block_id.split(".")[0])
@@ -366,7 +451,7 @@ def precheck_block(paper_dir: Path, contract: BlockContract, draft: dict) -> dic
     _stage_readiness(contract)
     _check_draft_shape(draft)
     language = _stage_prose_checks(paper_dir, contract, draft)
-    bindings = _stage_evidence_audit(contract, draft)
+    bindings = _stage_evidence_audit(contract, draft, own_names(paper_dir))
     every_bullet = paper_audit.extract_disqualifiers(contract.contract_prose, source_name=contract.contract_source)
     bullets = paper_audit.applicable_disqualifiers(every_bullet, contract.block_id, contract.declared_blocks)
     attempt = _next_attempt(contract, paper_dir, _attempt_key(contract))
@@ -428,7 +513,7 @@ def write_block(
     if not isinstance(audit_account, dict) or "verdicts" not in audit_account or not isinstance(audit_account["verdicts"], list):
         raise Refused("AUDIT_UNREADABLE", "audit_account must be a dict with list 'verdicts'")
     language = _stage_prose_checks(paper_dir, contract, draft)
-    bindings = _stage_evidence_audit(contract, draft)
+    bindings = _stage_evidence_audit(contract, draft, own_names(paper_dir))
 
     key = _attempt_key(contract)
     attempt = _next_attempt(contract, paper_dir, key)

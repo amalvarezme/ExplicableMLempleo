@@ -147,6 +147,8 @@ COHERENCE_CHECKS: tuple[str, ...] = (
     "symbol-redefinition",
     "naming-consistency",
     "iteration-history",
+    "workflow-identifiers",
+    "method-name",
     "future-work-uncited",
 )
 _COHERENCE_VERDICTS = ("pass", "warn", "unmeasured")

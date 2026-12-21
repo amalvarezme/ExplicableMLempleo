@@ -460,6 +460,7 @@ explícita. Las subsecciones cierran con una síntesis *Taken together*; ninguna
 
 ## Descalificadores
 
+- La propuesta designada con algo distinto de su acrónimo una vez que los métodos la definen —un sustantivo genérico como el modelo, el híbrido o nuestro método, o de nuevo su nombre completo—, o una tabla o figura que la reporta bajo otra etiqueta.
 - Un desempeño agregado mostrado antes de cualquier resultado ilustrativo de la novedad.
 - Una tabla de dos columnas o dos filas cuyos valores podría llevar un diagrama de barras o de pastel, o la oración.
 - Un mecanismo interpretativo, un análisis de línea base o un argumento de interpretabilidad
@@ -483,7 +484,8 @@ explícita. Las subsecciones cierran con una síntesis *Taken together*; ninguna
 - Una discusión escrita enteramente en el registro asertivo.
 - Una explicación ubicada en un párrafo distinto del número que explica.
 - Una pérdida concedida emparejada con una ganancia afirmada en lugar de una medida.
-- Una deficiencia justificada aquí y ausente de las limitaciones.
+- Una deficiencia o restricción desarrollada aquí en lugar de en la sección de limitaciones.
+- Un veredicto sobre una hipótesis (respaldada, parcialmente respaldada, no respaldada, no concluyente) enunciado en lugar del resultado medido en que se apoya.
 - Una cita acreditada a un resultado.
 - Una tabla usada para un patrón, o una tabla usada para una comparación que una figura podría llevar cuando ningún lector debe consultar sus valores con exactitud.
 - Las limitaciones ubicadas en cualquier lugar que no sea el final.
