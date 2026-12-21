@@ -38,6 +38,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 
 - S18. “¿Lanzamos ahora las 24 configuraciones completas en CPU local, con una semilla, máximo 80 épocas y parada temprana de 8?” → “si”. Run the bounded synthetic v05 pilot at seed 1701. No reserved evaluation, real data, extra seeds or remote operation.
 
+- S19. “¿Reorientamos el proyecto hacia esta línea de robustez, explicabilidad y analogías económicas confiables, dejando la v05 como evaluación auxiliar de las representaciones?” → “si, y explora tambien poder hacerlo poshoc, no necedariamente durante el mismo entrenamiento, siguiendo la misma linea del paper empleo colombia mdpi y hamiltoniano economia”. Restore H1b/H1c priority in the working map; explore a post-hoc route, not a new training or publication.
+
 ## Tasks
 - T1 [S1,S4,S5] checked for local retrospective preparation (afc7e4e, 2076526, e350957) | delegated datasets curation; inline registration, consistency checks and documentation | 28 country folds, separate W8–H4 matrices, not training-ready E0.
 - T2 [S2,S3] checked (35586d7 to 1877eb0) | inline Smith scaffold, metadata and integration, local target git | approved, no training.
@@ -71,6 +73,8 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - T22 [S17] checked (b07875b) | inline, bounded native local timing, gradient and pairing checks | 24 cells with seed 1701.
 
 - T23 [S18] checked (d7af842) | inline local run and frozen validation readback using the approved fit API and separate records.
+
+- T24 [S19] checked (71e86e9) | inline, cross-paper alignment and read-only feasibility checks | local map only, no managed revision, fitting or test access.
 
 ## Log
 - L1 “si” to “¿Continuamos con la preparación de datos y la implementación del nuevo piloto E0–E3, incorporando ya las arquitecturas profundas?”
@@ -123,3 +127,5 @@ Checks: Smith dataset records and cohort invariants; target-only Python pytest, 
 - L48 2026-12-20 “si” to S18. Baseline b07875b. Local estimate at cap 4.8–7.2 minutes. Use fresh initializations, four CPU threads, earliest trained minimum on fixed validation masks. Verify epoch-one parity, numeric checkpoint restoration, stopping and change metrics. Baseline 98 tests passed, optional device check skipped. Existing code and new evidence only. RDD off.
 - L49 Target d7af842. 24/24 fresh fits, seed 1701, 684 epochs, 42,667 updates, 131.30 seconds process wall and 298,284 KiB peak. Patience triggered at 13–63 epochs. All first epochs matched the probe, all restored checkpoint scores verified. Checked 650 panel rows, mask cycles, abrupt errors, prior evidence and both plots. Native structure, fidelity, audit and validation OK; existing conclusions still lack a separate study fixture. Risk: none (new local observations only). RDD off.
 - L50 D3 vs D0 lowered all-transition MAE by 0.33% and 0.41% on W4 and 0.50% and 4.90% on W8 for convolution and Transformer respectively. W8 convolution geometric MSE increased; W8 Transformer did not improve abrupt rises or falls. These are one-seed validation observations, not test conclusions. No reserved panels, real data or remote work. See implementations/fg-tpl/FG-TPL/Benchmarks/dynamic-v05/seed-1701/README.md.
+- L51 2026-12-20 “si, y explora tambien poder hacerlo poshoc, no necedariamente durante el mismo entrenamiento, siguiendo la misma linea del paper empleo colombia mdpi y hamiltoniano economia”. The approved priority shift concerns the D-series within E2. The rest of v05, including co-primary E3, stays current. No new objective or model changes.
+- L52 71e86e9 restores H1b/H1c and E3 as the priority. Read-only assay smoke on two artificial references verified 52 frozen encoder files and 182 edited calls without optimization. Four D0/R0 pairs share identical tensors, leaving 48 distinct parameter states. No empirical analogy, fitted medoid bank, calibrated refusal, test exposure or new forecast. Checked all ten local links and the two paper sources. Risk: none (planning documentation only). RDD off.
