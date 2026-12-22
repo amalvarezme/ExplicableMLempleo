@@ -4,9 +4,11 @@
    "type": "applied-ai",
    "status": "available",
    "line": "experimental",
-   "score": 50,
-   "raw": 1.0,
-   "matched": [],
+   "score": 100,
+   "raw": 2.0,
+   "matched": [
+    "model"
+   ],
    "pool_matched": [
     "machine learning",
     "deep learning",
@@ -43,11 +45,9 @@
    "type": "observational-measurement",
    "status": "available",
    "line": "observational-measurement",
-   "score": 100,
-   "raw": 2.0,
-   "matched": [
-    "survey"
-   ],
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
    "pool_matched": [
     "sensitivity",
     "econometric",
@@ -57,12 +57,14 @@
     "indicator",
     "accuracy",
     "patients",
+    "territor",
     "diagnos",
     "ranking",
     "policy",
+    "survey",
     "index"
    ],
-   "variant": "observational"
+   "variant": null
   },
   {
    "type": "experiment-intervention",
@@ -95,11 +97,9 @@
    "type": "hardware",
    "status": "available",
    "line": "hardware",
-   "score": 88,
-   "raw": 1.75,
-   "matched": [
-    "prototype"
-   ],
+   "score": 38,
+   "raw": 0.75,
+   "matched": [],
    "pool_matched": [
     "prototype",
     "embedded",
@@ -147,16 +147,16 @@
    "variant": null
   }
  ],
- "suggested": "observational-measurement",
+ "suggested": "applied-ai",
  "confidence": "medium",
- "idea_sha256": "0603fec333a13a18830f487a353f32fde77509bb1043b9da044512bbed810870",
- "pool_sha256": "1079ece19853ac36fa4c8d3bca239a090cf4ce24d5613db5d595359c1f02f5a2",
- "computed_at": "2026-12-20T16:11:49Z",
+ "idea_sha256": "259dde3b4c1712fa4ec50c3dfca96abd68e35c98ff3e23f390918700ebb0494c",
+ "pool_sha256": "3bcb6633a7a0ca155135b6f7ccc4426ae813ce2e8f3815b9fc4bd0ff5bf942e2",
+ "computed_at": "2026-12-22T20:06:56Z",
  "agreed": "applied-ai",
  "agreed_variant": null,
  "agreed_by": "operator",
  "agreed_at": "2026-12-19T20:44:04Z",
  "agreed_idea_sha256": "0603fec333a13a18830f487a353f32fde77509bb1043b9da044512bbed810870",
  "agreed_rationale": "Core contribution is a selective faithfulness-gated episode-analogue algorithm evaluated via synthetic sanity checks and controlled empirical comparisons against baselines under economy, group, and shock-block shift.",
- "agreed_stale": false
+ "agreed_stale": true
 }
