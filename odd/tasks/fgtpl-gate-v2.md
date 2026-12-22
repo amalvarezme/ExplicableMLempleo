@@ -32,7 +32,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - T8 S10 four modules, tests, declarations (fg-tpl f957c4d), runs and results (66c7c50) — inline, done
 - T9 S10 paper update, arXiv package, review round 6 and one text correction batch — inline, done
 - T10 S11 corpus, packets, annotation module and tests, declaration (fg-tpl 2657df9), Claude pilot — inline, done, no-go
-- T11 S11 same packets with GPT Astra 6.3 and Google Helium — after T10
+- T11 S11 same packets with GPT Astra 6.3 (fg-tpl 440a562 declaration; done) and Google Helium (blocked: no Gemini CLI session) — inline, partial
 
 ## Log
 - L1 2026-12-21 "itera incluyendo pruebas si es necesario, no podemos quedarnos con resultado negativo"
@@ -54,3 +54,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L17 Round 6: overall 3 (Q3 C2 S2 O2, conf 3) before corrections; all checked values match the JSON files. Text items W1-W6 corrected (causal wording, estimator change, disclosure of prior knowledge, tab:secondary with undisclosed secondaries); not re-judged. Open: W7 title (user decision), W9 expert labels for real analogies (judge: the change most likely to raise the score), W10 ablation with rank-normalized conditions, W11 block-resampled null and youth/adult series. Commits are local; push and Pages need a new authorization.
 - L18 2026-12-22 User messages quoted in S11. Corpus: IMF raw text files (doi 10.7910/DVN/CN0PR9, CC0, 28 economies, checksums verified); EC European Economic Forecasts spring 2023 to autumn 2025; ECLAC country notes 2023-2025 editions. imf.org refuses automated downloads (403) and was not used.
 - L19 S11 Claude pilot. Coverage 0.786 (44/56, threshold 0.80: fails by one), kappa 0.83 [0.73, 0.92], largest cause 0.39; 10/10 decoys rejected by each run; quotes verified 98.7-100%; direction correct 83-85% when unemployment moved. IMF text archive has many misfiled documents (Peru 49 of 70 mostly about another country), so assignment is by content; EC forecasts 2004-2016 added for the gap. Unlabelled include COL-recent (one ECLAC note). `domestic_demand` is nearly residual. Next: user decision on GPT Astra 6.3 / Google Helium access; a second pilot with national sources (Banco de la Republica) needs a new sample and declaration.
+- L20 "si, usa mis sesiones de codex y gemini". GPT Astra 6.3 against Claude Opus 5.6: kappa 0.67 [0.52, 0.80], criterion met; same cause in 31 of 39 episodes labelled by both; same verified cause in 31 of 56. Codex ran isolated from personal instructions and without tools. Gemini CLI has no auth method set; Antigravity (`agy`) is a different client and needs its own authorization.
