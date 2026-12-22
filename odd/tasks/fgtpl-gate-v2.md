@@ -14,6 +14,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 
 - S9 (user, verbatim): "el revisor pide repetir el análisis de confianza del panel real con la regla de margen + estabilidad en vez del filtro conjuntivo. En el paper quedó anotado como trabajo futuro; conviene hacerlo antes de adaptar el paper a una revista Q1" ... "para dejarlo incorporado en la version de arxiv". Same episodes, forecasts, calibration and bootstrap as forecast-gate-link; only the reporting rule changes (B4). Declaration committed before the run; result reported whatever its sign; conjunctive result kept next to it. arXiv package rebuilt.
 
+- S10 (user, verbatim): "si, implementa las cuatro pruebas". The four tests: pre-declared localization on a second generator; confidence layer controlled for economy, quarter and recent volatility; gate ablation; real-panel selectivity against fitted nulls. Declarations are committed before the runs and results are published whatever their sign.
+
 ## Tasks
 - T5 S9 margin + stability rerun: --rule option, tests, declaration, run — inline, done (fg-tpl 16b2b3f declaration, ee03d24 results)
 - T6 S9 paper update, compile, arXiv package — inline, done
@@ -25,6 +27,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - T2b S6 done (b84bd21)
 - T4 paper update by outcome (S5), recompile, review round 3 — inline/delegated
 - T7 review round 5 and one correction batch — inline, done
+- T8 S10 four modules, tests, declarations (fg-tpl f957c4d), runs and results (66c7c50) — inline, done
+- T9 S10 paper update, arXiv package, review round 6 and one text correction batch — inline, done
 
 ## Log
 - L1 2026-12-21 "itera incluyendo pruebas si es necesario, no podemos quedarnos con resultado negativo"
@@ -41,3 +45,6 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L12 2026-12-21 "revisa tareas y explora e implementa lo pendiente respecto a [S9] para dejarlo incorporado en la version de arxiv".
 - L13 S9 run. Conjunctive rerun reproduces the stored summary exactly. Margin + stability: 68 of 155 origins reported (18 conjunctive), 20 economies with both arms; path MAE lower at reported origins for 9/9 forecasters, declared criterion met only for TFT (-0.064 [-0.112, -0.018], p_Holm 0.032); SARIMA -0.053 [-0.113, 0.007], N-HiTS -0.049 p_Holm 0.298. Correction does not help: ridge path +0.0026, SARIMA +0.0054 (intervals include zero; SARIMA h4 +0.0149 unadjusted). Paper: intro, Methods, Set-up, Results (table 11), Limitations, Conclusions, Appendix A; abstract unchanged; 36 pages clean; style 0.05 clear, flow 0.362 uneven (unchanged). arxiv-source.tar.gz and arxiv-preprint.pdf rebuilt; the package compiles in isolation. Full suite 179 passed, 1 skipped. Not pushed.
 - L14 2026-12-21 "si, aplica el cambio y reconstruye el paquete de arxiv luego lanza juez y pasame puntaje, revision de estilo y redundancia"; then "si" to applying the corrections. Round 5: overall 3 (Q3 C2 S2 O2, conf 3); after one correction batch and recheck Q3 C3 S2 O2, overall 3. Text no longer limits the score; a 4 likely needs a predeclared localization test on a second generator and a confidence comparison stratified by year with a volatility baseline (left for the journal version). Style 0.05 clear, flow 0.362 uneven. 57 origins without a decision explained (16 vs 12 contiguous quarters). Abstract about 300 words; arXiv abstract 1918 characters. arXiv package rebuilt, 36 pages, clean. Not pushed.
+- L15 2026-12-21 "explora que falraria para subir puntaje de juez a 4"; then "si, implementa las cuatro pruebas". This entry was written after the runs, not before the first write; the declarations themselves preceded the runs.
+- L16 S10 results. Localization: margin drop confirmed above chance (+0.164 identity, +0.086 Transformer), below Shapley and IG in both. Confidence: no effect for any forecaster after economy and quarter effects (p_Holm >= 0.878); lowest-volatility rule has lower average error, no within effect. Ablation: margin drop +0.045/+0.073, resistance +0.002/+0.012. Fitted null: selectivity not above null (0.033 vs 0.045; 0.104 vs 0.111; p_Holm 1.0). Suite: 188 passed, 1 skipped. Paper 38 pages, 0 warnings.
+- L17 Round 6: overall 3 (Q3 C2 S2 O2, conf 3) before corrections; all checked values match the JSON files. Text items W1-W6 corrected (causal wording, estimator change, disclosure of prior knowledge, tab:secondary with undisclosed secondaries); not re-judged. Open: W7 title (user decision), W9 expert labels for real analogies (judge: the change most likely to raise the score), W10 ablation with rank-normalized conditions, W11 block-resampled null and youth/adult series. Commits are local; push and Pages need a new authorization.
