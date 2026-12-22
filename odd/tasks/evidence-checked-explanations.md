@@ -16,6 +16,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - S10 (user, verbatim, 2026-12-22): "ajusta la idea y repite la evaluación buscando que en un mismo local biplots podamos incluir informacion de los informes, del pronostico y shap, contrastando paises". Second round in sota-pool/rounds/joint-local-biplot (ignored by git). The user did not accept the first report. The paper stays unchanged.
 - S11 (assumption) Prototype with stored answers only, exploratory, no new model calls. SHAP axes by input; forecast axis as their sum; reports as a second point of the same economy, from the forecaster evaluated on what the reports state; contrasts between economies of the same year. It reports the fidelity of the local fit and compares it with one global biplot.
 - S12 (user, verbatim, 2026-12-22): "deja las variables asi cueste un poco de error". The six inputs stay in the forecaster; the paper states what they cost (0.067 points of error, [0.019, 0.115], against total unemployment alone).
+- S13 (user, verbatim, 2026-12-22): "explora modelos de deep learning y transformesrd que aprovechen las variables de entrada, mira las usadas en hamiltonianoeconomia y explora en estado del arte para predicciin multisalida. queremos un buen forecaster que aproveche las entredas y luego aprovechar shap, local biplots y documentos para la explicabilidad". hamiltonianEconomia is read only. The outline and the test on origin 2025 were neither approved nor rejected.
 
 ## Tasks
 - [x] T1 S1, S3, S4 module evidence_rag.py with tests: cases, forecast with exact SHAP, retrieval cut by date, reading, verdicts — inline — fg-tpl 10018b4
@@ -33,6 +34,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T13 S10 second plausibility round: scout, constellation, screen, report for acceptance — delegated to the three agents of the skill
 
 - [x] T14 S10, S12 checks before the paper relies on the biplot, without model calls: rival planes on left-out economies and a nonlinear forecaster with exact Shapley values — inline
+
+- [ ] T15 S13 explore multi-output forecasters that gain from the inputs: models of hamiltonianEconomia, state of the art, and a benchmark on the panel with and without the extra inputs, chosen on development origins only — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
