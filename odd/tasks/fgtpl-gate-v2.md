@@ -18,6 +18,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 
 - S11 (user, verbatim): "no contamos con personas, usa solo llms [...] la idea es etiquetar los eventos de las 28 economias, incluida colombia, para que sea consistente con el paper haniltnoniano economia"; "si, descarga los textos y haz el piloto con claude"; "puedes luego contrastar con gpt astra 6.3 y google helium? ademas de claude opus 5.6". Pilot: one historical and one recent episode per economy, public texts only, documented causes with verified quotes, declared go/no-go criteria. Labels are "documented causes extracted by LLMs", never expert judgment.
 - S12 (user, verbatim): "si", in reply to: "¿Preparo ese segundo piloto, enviando los nuevos textos públicos con tus sesiones de Codex y Antigravity?" The proposal: national sources, domestic demand divided, new episodes, cause decided by the majority of the three providers, declared before annotation.
+- S13 (user, verbatim): "si, prepara el tercer piloto con dos niveles", in reply to: "¿Preparo el tercer piloto con dos niveles, usando las mismas sesiones de Codex y Antigravity?" The proposal: the proximate cause and the documented origin of the change in activity, macroeconomic passages in the packets, and a declared ceiling on chance matches.
 
 ## Tasks
 - T5 S9 margin + stability rerun: --rule option, tests, declaration, run — inline, done (fg-tpl 16b2b3f declaration, ee03d24 results)
@@ -35,6 +36,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - T10 S11 corpus, packets, annotation module and tests, declaration (fg-tpl 2657df9), Claude pilot — inline, done, no-go
 - T11 S11 same packets with GPT Astra 6.3 (fg-tpl 440a562 declaration; done) and Google Helium (fg-tpl d06f4bb declaration) — inline, done
 - T12 S12 second pilot: sample and source rule fixed first, national reports, declaration, three providers, score — inline; source search delegated to four parallel read-and-download workers by region; declaration fg-tpl 9e3acb0; done
+- T13 S13 third pilot: new sample and source rule first, two-level schema, development on pilot 2 episodes only, declaration, three providers, score — inline; source search delegated to the four workers of T12, in progress
 
 ## Log
 - L1 2026-12-21 "itera incluyendo pruebas si es necesario, no podemos quedarnos con resultado negativo"
