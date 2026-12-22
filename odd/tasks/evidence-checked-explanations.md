@@ -11,10 +11,11 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - S5 (assumption, written before any answer was read) Main measure: share of |SHAP| on variables whose direction the reports confirm, own reports minus reports of other economies in the same year, mean over cases, interval by resampling economies. By economy it is descriptive (4 to 8 cases each). Secondary: direction by variable, error of the forecast by support and by gap to the official projection, groups of economies by SHAP profile with a relabelling test, and stability of the profiles between odd and even years.
 
 ## Tasks
-- T1 S1, S3, S4 module evidence_rag.py with tests: cases, forecast with exact SHAP, retrieval cut by date, reading, verdicts — inline
-- T2 S1 run retrieval on the GPU and reading with Claude — inline
-- T3 S2 analysis by economy and group: support, similarity of profiles, stability — inline
-- T4 S2 compact figure with local biplot over the SHAP space, documents and events as supplementary variables — inline
+- [x] T1 S1, S3, S4 module evidence_rag.py with tests: cases, forecast with exact SHAP, retrieval cut by date, reading, verdicts — inline — fg-tpl 10018b4
+- [x] T2 S1 run retrieval on the GPU and reading with Claude — inline — fg-tpl 8aca2c8
+- [x] T3 S2 analysis by economy and group: support, similarity of profiles, stability — inline — fg-tpl 8aca2c8
+- [x] T4 S2 compact figure with local biplot over the SHAP space, documents and events as supplementary variables — inline — fg-tpl 8aca2c8
 
 ## Log
 - L1 2026-12-22 Requests in S1 and S2. Background: fgtpl-gate-v2.md L28 (labels of cause discarded) and exploratory probes of the same day: projections flag bad analogues; mentions match SHAP only weakly; direction of total unemployment is confirmed 0.76 against 0.63 for other economies.
+- L2 2026-12-22 Result, exploratory: own reports confirm 0.237 of SHAP against 0.167 for other economies of the year, gain 0.070 [0.034, 0.105], stable to the tolerance and to leaving out any economy. Largest gains ITA, MKD, TUR, PRT, LTU, CHL; none or negative MNE, COL, ROU, NOR. Profiles differ by group (p 0.001), mainly long-term unemployment in Europe. Support does not predict lower error. The gain of the official projection seen in the table probe did not repeat with the 26 projections read by the model. The figure script is in paper/scripts, which git ignores, with a copy beside the results. Next: decision of the user on the declared test.
