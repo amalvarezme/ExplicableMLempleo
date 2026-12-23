@@ -2,8 +2,8 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r12 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast is explained with three post hoc methods coupled by role: Shapley values between inputs, integrated gradients and layer-wise relevance inside each input. The coupled parts add up to the forecast, separate where an economy stands from what moved in the last year, and are set against dated public reports in two linked local biplots.",
+  "trl": "Proposal r13 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Integrated gradients and layer-wise relevance read the sign of each relation again. Each last-year reason carries the quote, document and date of a public report that states the movement behind it, or the note that none does, in two linked local biplots.",
   "novelty": {
     "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
@@ -21,7 +21,7 @@
         },
         {
           "id": "DC3",
-          "text": "Explanations of forecasts are not set against what was published about each economy."
+          "text": "The reasons of a forecast are given without the documents published about each economy."
         }
       ],
       "effects": [
@@ -34,7 +34,7 @@
         },
         {
           "id": "EF2",
-          "text": "Opposite movements inside one input cancel, and its relation with unemployment stays hidden.",
+          "text": "Opposite movements inside one input cancel, and its relation with the forecast stays hidden.",
           "caused_by": [
             "DC2"
           ]
@@ -51,20 +51,20 @@
     "pillars": [
       {
         "id": "P1",
-        "name": "Coupled explanation",
-        "summary": "Explains an acceptable forecaster that uses the six inputs with Shapley values between them and integrated gradients and relevance inside them, and checks the result against an exact reference.",
+        "name": "Exact parts read by three principles",
+        "summary": "Explains an acceptable forecaster with exact Shapley values between and inside the six inputs, and reads the sign of each relation again with integrated gradients and relevance.",
         "contribution": "contribution1"
       },
       {
         "id": "P2",
-        "name": "Relations with the inputs",
+        "name": "Level and movement",
         "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
         "contribution": "contribution2"
       },
       {
         "id": "P3",
-        "name": "Contrast with reports",
-        "summary": "Sets the last-year part of each input against the direction stated in dated reports and shows both in linked local biplots.",
+        "name": "Documented reasons",
+        "summary": "Gives each last-year part the quote, document and date of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
         "contribution": "contribution3"
       }
     ],
@@ -76,56 +76,56 @@
           "P1"
         ],
         "experiments": [],
-        "title": "Acceptable forecaster",
-        "status": "Holds over economies",
-        "evidence": "Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, over economies."
+        "title": "Acceptable forecaster (precondition)",
+        "status": "Holds over economies, not with years resampled",
+        "evidence": "Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, over economies; with years resampled both intervals include zero."
       },
       {
         "id": "H2",
-        "statement": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
+        "statement": "Four quarters ahead, exact Shapley values, integrated gradients and relevance give the level of each input the same sign of relation with the forecast, in both forecasters.",
         "pillars": [
           "P1"
         ],
         "experiments": [],
-        "title": "The coupling explains better",
-        "status": "Holds, exploratory",
-        "evidence": "Error over size in the transformer: coupled 0.37, path 0.43, relevance 0.62; in the trees coupled 0.18, path 0.23. All differences exclude zero with economies and years resampled."
+        "title": "Three principles, one sign",
+        "status": "Holds in five of six inputs, exploratory",
+        "evidence": "At four quarters the seven readings give one sign in five of six inputs; in employment the trees give +0.004. 21 of 24 pairs of input and horizon are firm."
       },
       {
         "id": "H3",
-        "statement": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
+        "statement": "In total unemployment and in that of people with low education, a high level lowers the forecast and a rise during the last year raises it.",
         "pillars": [
           "P2"
         ],
         "experiments": [],
-        "title": "Relations that do not depend on the method",
-        "status": "Holds in five of six inputs, exploratory",
-        "evidence": "Level relations firm in 21 of 24 pairs of input and horizon; at four quarters in five of six inputs. In employment the trees give no relation."
+        "title": "Level and movement act in opposite directions",
+        "status": "Holds in total unemployment, exploratory",
+        "evidence": "Total: level -0.30 [-0.43, -0.23], last-year change +0.18 [0.14, 0.23], both firm. Low education: +0.08 [0.04, 0.13], not in every reading."
       },
       {
         "id": "H4",
-        "statement": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
+        "statement": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Reports go with the explanation",
-        "status": "Holds, exploratory",
-        "evidence": "Correlation 0.33 [0.15, 0.50], without total 0.26 [0.02, 0.45], p 0.0005. With reports dated up to September only 0.17 [-0.02, 0.36], p 0.01."
+        "title": "Reports describe the economy of the forecast",
+        "status": "Holds, declared test",
+        "evidence": "Declared test, 66 cases: gain 0.101 [0.051, 0.154] and 0.088 [0.034, 0.146], one for each reader. Weights without a forecaster give 0.087 and 0.080."
       },
       {
         "id": "H5",
-        "statement": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
+        "statement": "Reports of the economy document a larger share of the weight of its last-year parts than reports of other economies do, also with documents dated before the forecast.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Separating the last year helps the contrast",
-        "status": "Holds over economies only, added after the results",
-        "evidence": "Without total: last-year parts 0.26, whole parts 0.09; difference 0.175 [0.053, 0.317] over economies, [-0.016, 0.381] with years resampled as well."
+        "title": "The last-year reasons can be documented",
+        "status": "Holds, exploratory",
+        "evidence": "Documented share 0.30 against 0.21 with reports of others: 0.092 [0.048, 0.144]; dated up to September 0.042 [0.008, 0.080]. Weights without a forecaster give 0.085."
       }
     ],
-    "source_revision": "r12",
+    "source_revision": "r13",
     "retired": {
       "causes": [
         {
@@ -284,6 +284,30 @@
           "status": "Exploratory support",
           "evidence": "Share of the level 0.38 at one quarter and 0.66 at four, 0.29 more [0.21, 0.36]; above zero in the three members.",
           "last_revision": "r11"
+        },
+        {
+          "id": "H2",
+          "statement": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "title": "The coupling explains better",
+          "status": "Holds, not useful: sampling is better at the same cost",
+          "evidence": "With eight moments and the same passes, sampling 0.15 against 0.44 in the trees and 0.44 against 0.50 in the transformer.",
+          "last_revision": "r12"
+        },
+        {
+          "id": "H5",
+          "statement": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
+          "pillars": [
+            "P3"
+          ],
+          "experiments": [],
+          "title": "Separating the last year helps the contrast",
+          "status": "Holds over economies only",
+          "evidence": "Difference 0.175 [0.053, 0.317] over economies, [-0.016, 0.381] with years resampled as well.",
+          "last_revision": "r12"
         }
       ]
     }
@@ -291,20 +315,20 @@
   "conceptual_map": {
     "layers": [
       {
-        "name": "Coupled explanation",
-        "description": "Mean of boosted trees and a transformer with six inputs, explained with Shapley values between inputs and integrated gradients and relevance inside them, checked against nested Shapley values (Eqs. 1 to 8).",
+        "name": "Exact parts read by three principles",
+        "description": "Mean of boosted trees and a transformer with six inputs, explained with exact Shapley values nested by input and moment; integrated gradients and relevance as other readings (Eqs. 1 to 6).",
         "tag": "Block 1",
         "nodes": []
       },
       {
-        "name": "Relations with the inputs",
-        "description": "Slope of each piece on the level and the last-year change of its input, by horizon and group of economies (Eq. 9).",
+        "name": "Level and movement",
+        "description": "Slope of each part on the level and the last-year change of its input, by horizon and group of economies, and when it is firm (Eqs. 7 and 8).",
         "tag": "Block 2",
         "nodes": []
       },
       {
-        "name": "Contrast with reports",
-        "description": "Last-year parts set against the direction stated in dated reports, contrast of two economies and two linked local biplots (Eqs. 10 to 12).",
+        "name": "Documented reasons",
+        "description": "Share of the last-year weight that dated reports document, contrast of two economies and two linked local biplots (Eqs. 9 to 11).",
         "tag": "Block 3",
         "nodes": []
       }

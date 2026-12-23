@@ -77,20 +77,20 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "7945ac60d9675f9f3542e3304eeb4adc518171544a1b0b7697dea2c8af6b89bd",
+    ".papersmith/model_spec.json": "1c41a84b65ac327989a5b2a44dfacfbb5bb35866d3150f378122e7c6dfd94d98",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.md": "02099378186854037e6063062e8402f78cba951b0e72fb5d81d527f27c36e8cb",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json": "7a4b1ad70e21ce08ac30e1f96c479b1a6f397c46d066db6520f9aa8521d9b392",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.md": "deee0d9edd7a55874657c133fb138560d6cd9c7192f9cd55af435fd0af3af1b9",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json": "d51a8c9830d468f0184bafb683438dce3153a695ef71ccb83194ce541a165aa3",
     "sota-pool/atlas.json": "6aa77ea85fc6441e60560ae42fb1f835e719a500b0954ad248cc24934400f41d",
-    "sota-pool/candidates.json": "abfb256622c915caf65667ba3ee303f3a70b3b3bba93180eff1d3ae09e2dfd0f"
+    "sota-pool/candidates.json": "f2555113039eb96195b21b61eb4b1da5c7f3bab5c39c23fa1bfa2bf697feb70a"
   },
   "nodes": [
     {
-      "detail": "Unemployment forecasts for 28 economies; Coupled post hoc explanation",
+      "detail": "Unemployment forecasts for 28 economies; Exact Shapley parts and two more principles",
       "id": "topic",
       "label": "Explainable machine and deep learning for cross-country clustering of unemployment episodes",
       "paper_blocks": [],
@@ -110,7 +110,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
@@ -119,13 +119,13 @@
     },
     {
       "contribution": "contribution1",
-      "detail": "Explains an acceptable forecaster that uses the six inputs with Shapley values between them and integrated gradients and relevance inside them, and checks the result against an exact reference.",
+      "detail": "Explains an acceptable forecaster with exact Shapley values between and inside the six inputs, and reads the sign of each relation again with integrated gradients and relevance.",
       "id": "pillar:P1",
-      "label": "Coupled explanation",
+      "label": "Exact parts read by three principles",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
@@ -136,11 +136,11 @@
       "contribution": "contribution2",
       "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
       "id": "pillar:P2",
-      "label": "Relations with the inputs",
+      "label": "Level and movement",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
@@ -149,13 +149,13 @@
     },
     {
       "contribution": "contribution3",
-      "detail": "Sets the last-year part of each input against the direction stated in dated reports and shows both in linked local biplots.",
+      "detail": "Gives each last-year part the quote, document and date of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
       "id": "pillar:P3",
-      "label": "Contrast with reports",
+      "label": "Documented reasons",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
@@ -170,76 +170,76 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Acceptable forecaster",
+      "title": "Acceptable forecaster (precondition)",
       "type": "hypothesis"
     },
     {
-      "detail": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
+      "detail": "Four quarters ahead, exact Shapley values, integrated gradients and relevance give the level of each input the same sign of relation with the forecast, in both forecasters.",
       "id": "hypothesis:H2",
-      "label": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
+      "label": "Four quarters ahead, exact Shapley values, integrated gradients and relevance give the level of each input the same sign of relation with the forecast, in both forecasters.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "The coupling explains better",
+      "title": "Three principles, one sign",
       "type": "hypothesis"
     },
     {
-      "detail": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
+      "detail": "In total unemployment and in that of people with low education, a high level lowers the forecast and a rise during the last year raises it.",
       "id": "hypothesis:H3",
-      "label": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
+      "label": "In total unemployment and in that of people with low education, a high level lowers the forecast and a rise during the last year raises it.",
       "paper_blocks": [],
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Relations that do not depend on the method",
+      "title": "Level and movement act in opposite directions",
       "type": "hypothesis"
     },
     {
-      "detail": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
+      "detail": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
       "id": "hypothesis:H4",
-      "label": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
+      "label": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Reports go with the explanation",
+      "title": "Reports describe the economy of the forecast",
       "type": "hypothesis"
     },
     {
-      "detail": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
+      "detail": "Reports of the economy document a larger share of the weight of its last-year parts than reports of other economies do, also with documents dated before the forecast.",
       "id": "hypothesis:H5",
-      "label": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
+      "label": "Reports of the economy document a larger share of the weight of its last-year parts than reports of other economies do, also with documents dated before the forecast.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r13.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Separating the last year helps the contrast",
+      "title": "The last-year reasons can be documented",
       "type": "hypothesis"
     },
     {
