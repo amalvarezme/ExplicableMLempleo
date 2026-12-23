@@ -310,30 +310,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r11",
+  "contribution_type_revision": "r12",
   "contribution_type": {
-    "type": "Negative Results",
-    "why": "The claim that carries r11 is that common signs of trust fail a control: untrained responses (10) repeat the profiles as much as the trained forecaster (H4 rejected, 0.55 to 0.65 of draws) and agree as much between sums. H2, H3 and H6 are not established either. The exact sum (1)-(3) with H1 is the instrument: its form and its link to Shapley values are known. The result needs deeper analysis (X1, a second setting) to be a strong negative result.",
+    "type": "Use-Inspired",
+    "why": "The use decides it: an analyst who must say why a country's unemployment forecast moves, for 28 economies, with six labour inputs and dated reports. Equations (10) to (12) and H4 are built for that reader. The coupling (5) recombines known attributions, and H2 shows it only where the exact values (7) can be computed.",
     "affinity": {
-      "Negative Results": {
-        "score": 70,
-        "why": "H4 is rejected and H2, H3 and H6 are not established, with a control that explains why profiles repeat. Missing: non-linear and exchanged-outcome controls, and a second panel or target that shows the failure is not particular to this one."
-      },
-      "Use-Inspired": {
-        "score": 56,
-        "why": "A real task, 28 economies over four quarters, with SARIMA and no change as references and a report made for an analyst. Missing: a reading task with people (X4), data as published at each date, and a use where the five inputs improve the forecast."
-      },
       "General": {
-        "score": 40,
-        "why": "The control of explanations with untrained responses could serve any forecaster, but it is tested on one panel, one target and one forecaster, and the block-additive form is taken from earlier work."
-      },
-      "Concept & Feasibility": {
-        "score": 34,
-        "why": "Joining an exact sum, an opened own history and controls for trust is a workable concept shown on real data. It does not yet change how forecasts are explained, and most hypotheses on its use fail or stay open."
+        "score": 45,
+        "why": "It has a method (5), an exact reference (7) and tests with intervals. But the gain in H2 comes mostly from sharing the totals of the reference, and it is shown for one forecaster and one panel."
       },
       "Theory": {
-        "score": 12,
-        "why": "Equations (1) to (12) are definitions and known identities: additive parts equal to Shapley values and to path attributions, and the split of squared error. No new theorem or proof is offered."
+        "score": 8,
+        "why": "The additive identities (2), (6), (7) and (11) are correct but standard. There is no theorem on the error of (5), not even the projection argument that explains most of H2."
+      },
+      "Use-Inspired": {
+        "score": 68,
+        "why": "Real public data, a named reader, a non-ML comparator (SARIMA) and a contrast with official reports fit the type. Missing: evidence that analysts gain from it (X4) and a contrast that tests the explanation."
+      },
+      "Concept & Feasibility": {
+        "score": 52,
+        "why": "Setting attributions against reports read blind to the data is a new idea at pilot scale, exploratory by its own account. The type asks for strong support, and a model-free rule agrees with the reports at least as well."
+      },
+      "Negative Results": {
+        "score": 22,
+        "why": "Voting between methods, the gain of relevance and the documented origin all fail, but they stand in the scope section as limits. The hypotheses are positive and no surprising failure is analysed."
       }
     }
   }

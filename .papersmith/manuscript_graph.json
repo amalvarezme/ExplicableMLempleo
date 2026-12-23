@@ -77,7 +77,7 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "13566ff2f55de6408951ccdcfb372cb4bb7bf6a31b5f7d59e00599aec3cb4147",
+    ".papersmith/model_spec.json": "7945ac60d9675f9f3542e3304eeb4adc518171544a1b0b7697dea2c8af6b89bd",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
@@ -85,7 +85,7 @@
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.md": "02099378186854037e6063062e8402f78cba951b0e72fb5d81d527f27c36e8cb",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json": "7a4b1ad70e21ce08ac30e1f96c479b1a6f397c46d066db6520f9aa8521d9b392",
-    "sota-pool/atlas.json": "7e1514151ee80ad67858db6d86c8e214ea736231c8a1156d1fe33b2f9be5a557",
+    "sota-pool/atlas.json": "6aa77ea85fc6441e60560ae42fb1f835e719a500b0954ad248cc24934400f41d",
     "sota-pool/candidates.json": "abfb256622c915caf65667ba3ee303f3a70b3b3bba93180eff1d3ae09e2dfd0f"
   },
   "nodes": [
