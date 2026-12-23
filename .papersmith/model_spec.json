@@ -334,30 +334,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r12",
+  "contribution_type_revision": "r13",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's unemployment forecast moves, for 28 economies, with six labour inputs and dated reports. Equations (10) to (12) and H4 are built for that reader. The coupling (5) recombines known attributions, and H2 shows it only where the exact values (7) can be computed.",
+    "why": "The use decides it: an analyst who must say why a country's unemployment forecast moves and which reasons a report describes. Contribution (iii), the status in (9) and the contrast (10) are built for that reader, on real data for 28 economies. The exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 45,
-        "why": "It has a method (5), an exact reference (7) and tests with intervals. But the gain in H2 comes mostly from sharing the totals of the reference, and it is shown for one forecaster and one panel."
+        "score": 40,
+        "why": "It joins exact parts, relations and documents with intervals, but the attribution method is known and the results cover one forecaster and one panel."
       },
       "Theory": {
-        "score": 8,
-        "why": "The additive identities (2), (6), (7) and (11) are correct but standard. There is no theorem on the error of (5), not even the projection argument that explains most of H2."
+        "score": 6,
+        "why": "Equations (2), (3) and (10) are correct standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
-        "score": 68,
-        "why": "Real public data, a named reader, a non-ML comparator (SARIMA) and a contrast with official reports fit the type. Missing: evidence that analysts gain from it (X4) and a contrast that tests the explanation."
+        "score": 74,
+        "why": "Real public data, a named reader, SARIMA as a non-ML rival and a document beside each reason fit the type; still missing are documents of the same period and a test with analysts (X4)."
       },
       "Concept & Feasibility": {
-        "score": 52,
-        "why": "Setting attributions against reports read blind to the data is a new idea at pilot scale, exploratory by its own account. The type asks for strong support, and a model-free rule agrees with the reports at least as well."
+        "score": 55,
+        "why": "Giving each exact part a dated quote or a recorded silence is a new idea at pilot scale, but the type asks for strong support and the period of the quotes is not matched."
       },
       "Negative Results": {
-        "score": 22,
-        "why": "Voting between methods, the gain of relevance and the documented origin all fail, but they stand in the scope section as limits. The hypotheses are positive and no surprising failure is analysed."
+        "score": 30,
+        "why": "Reports do not test the explanation, voting fails and the joined reading loses to sampling, which is useful, but the hypotheses are positive and these failures are not the centre."
       }
     }
   }
