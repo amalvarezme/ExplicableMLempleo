@@ -233,10 +233,10 @@
     {
       "id": "H5",
       "group": "novelty",
-      "label": "Reports that look back saw the recent movements of their own economy",
+      "label": "When a report states a recent movement, it is that of its own economy",
       "category": "Hypothesis",
       "badge": "H5",
-      "desc": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
+      "desc": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
       "rhetorical_question": "",
       "paragraph_text": "",
       "metrics": "",

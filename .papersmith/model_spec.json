@@ -299,15 +299,15 @@
         },
         {
           "id": "H5",
-          "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
+          "statement": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
           "pillars": [
             "P3"
           ],
           "experiments": [],
-          "title": "Reports saw the recent movements of their own economy",
-          "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
-          "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088].",
-          "last_revision": "r15"
+          "title": "Reports that look back saw the recent movements of their own economy",
+          "status": "Holds for ECLAC and national reports; not established for the European Commission; limited after seeing the split; exploratory",
+          "evidence": "Own minus others: ECLAC and national reports, 99 cases, 0.200 [0.127, 0.272]; European Commission, 381 cases, 0.009 [-0.025, 0.046]. All 0.048 [0.009, 0.091]; no forecaster 0.051.",
+          "last_revision": "r16"
         },
         {
           "id": "H3",
@@ -320,18 +320,6 @@
           "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
           "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01.",
           "last_revision": "r15"
-        },
-        {
-          "id": "H5",
-          "statement": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
-          "pillars": [
-            "P3"
-          ],
-          "experiments": [],
-          "title": "Reports that look back saw the recent movements of their own economy",
-          "status": "Holds for ECLAC and national reports; not established for the European Commission; limited after seeing the split; exploratory",
-          "evidence": "Own minus others: ECLAC and national reports, 99 cases, 0.200 [0.127, 0.272]; European Commission, 381 cases, 0.009 [-0.025, 0.046]. All 0.048 [0.009, 0.091]; no forecaster 0.051.",
-          "last_revision": "r16"
         }
       ]
     }
@@ -358,30 +346,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r16",
+  "contribution_type_revision": "r17",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report saw. The record of contribution (iii), the share (9) and the contrast (10) serve that reader on public data for 28 economies. The exact parts (2) are a known method applied well.",
+    "why": "The use decides it: an analyst who must say why a country's forecast moves and tell a documented reason from one only the forecaster gives. Contribution (iii), H5, the documented share (9) and the contrast (10) serve that reader on public data for 28 economies; the exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
         "score": 48,
-        "why": "H3 holds in two forecasters and under every check tried, but the attribution method and the recovery fact are known and the evidence is one panel."
+        "why": "H3 holds in two forecasters and in almost every split tried, but the attribution method and the recovery fact are known, no linear reference is read and the evidence is one panel."
       },
       "Theory": {
         "score": 5,
-        "why": "Equations (2), (3) and (10) are standard identities, and there is no theorem or new proof."
+        "why": "Equations (2), (3), (6) and (10) are standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
         "score": 80,
-        "why": "Real public data, a named reader, SARIMA as a non-ML rival and a clear definition of document fit the type; a test with analysts (X4) is missing."
+        "why": "Real public data, a named reader, SARIMA as a non-ML rival and dated reports beside each reason fit the type; a test with analysts (X4) is missing."
       },
       "Concept & Feasibility": {
-        "score": 56,
-        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and no one has used it."
+        "score": 57,
+        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and nobody has used it."
       },
       "Negative Results": {
         "score": 27,
-        "why": "Reports do not test the explanation and joining principles loses to sampling, but the central claims on level, recent rise and documents are positive."
+        "why": "Reports do not test the explanation and joining principles loses to sampling, but the central claims on level, recent rise and reports are positive."
       }
     }
   }
