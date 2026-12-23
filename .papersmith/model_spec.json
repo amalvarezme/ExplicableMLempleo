@@ -2,8 +2,8 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r10 published locally on 2026-12-23. Owed: citations of the new ideas, contribution type of r10, protocol for X1, X3 and X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead as its own history plus one reason per labour input, an exact sum whose error matches the best unrestricted combination over economies. Each sign of trust in those reasons (saved error, agreement between models, repetition over time) is set against a control. Repeated profiles do not exceed those of untrained responses; part of the agreement does.",
+  "trl": "Proposal r11 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead as the parts of its own history plus one reason per labour input, an exact sum whose error matches the best unrestricted combination over economies. Between inputs the parts do not depend on the attribution method. Each sign of trust is set against a control: repeated profiles do not exceed those of untrained responses, part of the agreement does, and the error saved by each part is not firm with years resampled.",
   "novelty": {
     "problem_statement": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
@@ -52,7 +52,7 @@
       {
         "id": "P1",
         "name": "Forecast as a sum",
-        "summary": "Build the forecast from its own history and one part per input, and measure what the restriction costs and what the inputs add.",
+        "summary": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
         "contribution": "contribution1"
       },
       {
@@ -123,9 +123,31 @@
         "title": "Something learned is shared",
         "status": "Exploratory support after the control",
         "evidence": "After removing the untrained profile the three sums correlate by 0.24 to 0.76, p 0.02 or less within regions."
+      },
+      {
+        "id": "H6",
+        "statement": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+        "pillars": [
+          "P1"
+        ],
+        "experiments": [],
+        "title": "The own history saves error",
+        "status": "Not established",
+        "evidence": "Share of squared error saved with economies and years resampled: level 0.070 [-0.012, 0.174], last year 0.041 [-0.172, 0.187], older 0.022 [-0.012, 0.058]."
+      },
+      {
+        "id": "H7",
+        "statement": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+        "pillars": [
+          "P1"
+        ],
+        "experiments": [],
+        "title": "The level takes over",
+        "status": "Exploratory support",
+        "evidence": "Share of the level 0.38 at one quarter and 0.66 at four, 0.29 more [0.21, 0.36]; above zero in the three members."
       }
     ],
-    "source_revision": "r10",
+    "source_revision": "r11",
     "retired": {
       "causes": [
         {
@@ -268,19 +290,19 @@
     "layers": [
       {
         "name": "Forecast as a sum",
-        "description": "Mean of a tabular foundation model and a transformer on the total rate and boosted trees that never join two groups of inputs (Eqs. 1 to 4).",
+        "description": "Mean of a tabular foundation model and a transformer on the total rate and boosted trees that never join two groups of inputs, with the own history opened (Eqs. 1 to 6).",
         "tag": "Block 1",
         "nodes": []
       },
       {
         "name": "Reasons at a date",
-        "description": "Reasons with the same sign in three exact sums, against saved error and size (Eqs. 5 and 6).",
+        "description": "Reasons with the same sign in three exact sums, against saved error and size (Eqs. 7 and 8).",
         "tag": "Block 2",
         "nodes": []
       },
       {
         "name": "Reasons of an economy",
-        "description": "Profile of the five inputs by economy, set against untrained responses, and contrast of two economies (Eqs. 7 to 9).",
+        "description": "Profile of the five inputs by economy, set against untrained responses, and contrast of two economies in two linked local biplots (Eqs. 9 to 12).",
         "tag": "Block 3",
         "nodes": []
       }

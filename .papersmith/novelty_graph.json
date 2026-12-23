@@ -116,7 +116,7 @@
       "label": "Forecast as a sum",
       "category": "Pillar",
       "badge": "P1",
-      "desc": "Build the forecast from its own history and one part per input, and measure what the restriction costs and what the inputs add.",
+      "desc": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
       "rhetorical_question": "",
       "paragraph_text": "Compare held-out shape gains, separation and stability with three simulated nulls.",
       "metrics": "",
@@ -244,6 +244,36 @@
       "thesis_ref": "proposal r10",
       "section_ref": "",
       "paper_blocks": []
+    },
+    {
+      "id": "H6",
+      "group": "novelty",
+      "label": "The own history saves error",
+      "category": "Hypothesis",
+      "badge": "H6",
+      "desc": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r11",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H7",
+      "group": "novelty",
+      "label": "The level takes over",
+      "category": "Hypothesis",
+      "badge": "H7",
+      "desc": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r11",
+      "section_ref": "",
+      "paper_blocks": []
     }
   ],
   "links": [
@@ -320,6 +350,16 @@
     {
       "source": "H5",
       "target": "P3",
+      "relation": "tests"
+    },
+    {
+      "source": "H6",
+      "target": "P1",
+      "relation": "tests"
+    },
+    {
+      "source": "H7",
+      "target": "P1",
       "relation": "tests"
     }
   ]

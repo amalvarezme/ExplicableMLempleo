@@ -26,6 +26,16 @@
       "to": "hypothesis:H5"
     },
     {
+      "from": "pillar:P1",
+      "rel": "predicts",
+      "to": "hypothesis:H6"
+    },
+    {
+      "from": "pillar:P1",
+      "rel": "predicts",
+      "to": "hypothesis:H7"
+    },
+    {
       "from": "topic",
       "rel": "frames",
       "to": "problem"
@@ -77,14 +87,14 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "426473b8570a7b2c538971e84f619125fb94c8c1cb0ca9cae46e3d4b1c35db7a",
+    ".papersmith/model_spec.json": "9b27f8a911d0d959b26a2ea54776a4a03abb88806698a805842b9b3b234f99bd",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.md": "445b16e15964278a23724ab6d871fcc8849044f1c8ff2ed41d41fda12c08f5a0",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json": "31727bb7b386d9da9d6cb91050847bf6e8c12b6d1d88f46143ab1a53d8821d34",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.md": "4e13fb881e7885cca7946e6d59dfca402004db21da0d1a446dab39b186b5ba98",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json": "01da9322808d871877b31fd9fa3c7a36e44e1229db492bba8a06ff8ebf186e14",
     "sota-pool/atlas.json": "10e625094f47a9a8504c9911254c67df7f3883e80385046e97add02b6cff07eb",
     "sota-pool/candidates.json": "3bcb6633a7a0ca155135b6f7ccc4426ae813ce2e8f3815b9fc4bd0ff5bf942e2"
   },
@@ -110,7 +120,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -119,13 +129,13 @@
     },
     {
       "contribution": "contribution1",
-      "detail": "Build the forecast from its own history and one part per input, and measure what the restriction costs and what the inputs add.",
+      "detail": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
       "id": "pillar:P1",
       "label": "Forecast as a sum",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -140,7 +150,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -155,7 +165,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -170,7 +180,7 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -186,7 +196,7 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -202,7 +212,7 @@
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -218,7 +228,7 @@
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
@@ -234,12 +244,44 @@
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r10.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
       },
       "status": {
         "state": "present"
       },
       "title": "Something learned is shared",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+      "id": "hypothesis:H6",
+      "label": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+      "paper_blocks": [],
+      "pillar": "P1",
+      "source": {
+        "locator": "hypotheses[5]",
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "The own history saves error",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+      "id": "hypothesis:H7",
+      "label": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+      "paper_blocks": [],
+      "pillar": "P1",
+      "source": {
+        "locator": "hypotheses[6]",
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "The level takes over",
       "type": "hypothesis"
     },
     {
@@ -1806,14 +1848,14 @@
       "conclusion": 4,
       "experiment": 8,
       "finding": 0,
-      "hypothesis": 5,
+      "hypothesis": 7,
       "novelty_concept": 8,
       "pillar": 3,
       "problem": 1,
       "sota": 65,
       "topic": 1
     },
-    "edges": 15,
+    "edges": 17,
     "missing": [
       "finding"
     ]
