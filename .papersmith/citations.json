@@ -1164,6 +1164,11 @@
         "id": "10.1057/s41294-026-00286-4",
         "why": "Partial support: reports of another economy should fit worse, since countries do not move together. Counting right statements, own against others, is ours.",
         "quote": "countries do not synchronize in their business cycle dynamics"
+      },
+      {
+        "id": "10.1073/pnas.2305016120",
+        "why": "Supports the reading of direction with language models. It speaks of tweets and news.",
+        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks"
       }
     ],
     "layer:Level and movement": [
@@ -1213,6 +1218,11 @@
         "id": "2609.38869",
         "why": "Precedent of checking what is said of a forecast against linked evidence; the evidence there is the attribution, here an outside report.",
         "quote": "Each generated claim is verified against provenance-linked evidence"
+      },
+      {
+        "id": "2601.02224",
+        "why": "Written explanations of time series forecasts, scored by a model judge; here nothing is written and the evidence is an outside report.",
+        "quote": "LLM choice dominates all other factors"
       }
     ],
     "layer:Exact parts in two forecasters": [
