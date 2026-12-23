@@ -61,6 +61,9 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T35 Read the autumn corpus with three readers and the exact window of the reason (L70) — inline; authorized in L70
 - [x] T36 Draft r14 (N1 to N5 and minors of the review of r13), shown before publishing — inline; docs/EXPLAINED-FORECAST-r14-DRAFT.md and TREE; L74, L75
 - [x] T37 After the author accepts r14: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [ ] T38 X2 and X3: relations with other past origins, another replacement, and every quarter without season (L81) — inline; local
+- [ ] T39 Reports with the observed movement as the document (L82), record and figures again — inline
+- [ ] T40 Draft r15 (R1 to R3 and minors of the review of r14, X2, X3), shown before publishing — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -166,3 +169,11 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
   - R3: gain with the forecaster's weights minus gain without a forecaster 0.022 [0.001, 0.045]; observed only -0.003 [-0.020, 0.015]. H5 describes the reports, not the forecaster.
   - Also held: of 138 three-quarter statements where the annual mean and the third-quarter change differ, 67 match the annual mean and 38 the third quarter. 2609.38869 and 2603.15821 exist and are to be cited.
 - L79 Next, not authorized yet: r15 with R1 to R3 in the text, plus X2 and X3 (local, hours).
+- L80 2026-12-23 User, verbatim: "si, prepara r15 y lanza X2 y X3", to the question whether to prepare r15 with the observed movement as the main rule and to launch X2 and X3 (local, hours, no paid readings).
+- L81 2026-12-23 Rule of X2 and X3, fixed before computing. Same trained models, exact nested Shapley values (2), 2008-2025, each forecaster apart, slopes (7), intervals over economies and years.
+  - X2, third-quarter origins. *Draws*: three other samples of 16 past third quarters. *Near*: another replacement; the pieces left out come from the 16 past third quarters nearest to the case in the pieces kept (standardised), so the mixed windows are like observed ones; with nothing kept, the sample of r14. *Own*: the past third quarters of the same economy, at least three, and slopes on the distance to their mean; it asks another question (the economy against its own past), so it is reported apart.
+  - X3, origins of the four quarters, each with 16 past origins of its own quarter. Season removed from level, change, part, base and forecast: each loses the mean of its economy in that quarter and takes back the mean of its economy.
+  - A relation of r14 that is clear in both forecasters (24: 19 levels, 5 last-year changes) survives X2 if it is clear in both with the same sign in the three draws and in near; it survives X3 if it is so with every quarter. r15 states only the relations that survive both; the others are listed. H2 is read as the number of the 24 levels with one sign in both, in every reading. H3 as in r14.
+  - Beside the parts, the slope of the base and of the whole forecast (R2).
+  - Check: the sample of r14 is computed again and has to give the stored parts.
+- L82 2026-12-23 Rule for the reports in r15, fixed after the review of r14 and therefore not a test: a document is a statement of an observed movement that covers at least two of the four quarters, outside tables. Estimates for the year and table rows are counted apart. H5 speaks of the reports; the gain without a forecaster and the difference stand beside it.
