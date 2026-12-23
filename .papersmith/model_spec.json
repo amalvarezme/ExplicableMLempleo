@@ -287,42 +287,6 @@
         },
         {
           "id": "H2",
-          "statement": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
-          "pillars": [
-            "P1"
-          ],
-          "experiments": [],
-          "title": "Two forecasters, one sign",
-          "status": "Holds in five of six inputs from two quarters on, exploratory",
-          "evidence": "Same sign in 21 of 24 relations, clear in both in 19, never clearly opposite. Within economies, four quarters ahead, both negative in the five inputs other than employment.",
-          "last_revision": "r14"
-        },
-        {
-          "id": "H5",
-          "statement": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
-          "pillars": [
-            "P3"
-          ],
-          "experiments": [],
-          "title": "The last-year reasons can be documented",
-          "status": "Holds, rule fixed before reading",
-          "evidence": "480 cases, three readers: documented share 0.29 against 0.20 with reports of others, 0.093 [0.058, 0.131]; without the total 0.032 [0.009, 0.059]. Weights without a forecaster give 0.071.",
-          "last_revision": "r14"
-        },
-        {
-          "id": "H3",
-          "statement": "In total unemployment and in that of people with low education, a high level lowers the forecast and a rise during the last year raises it.",
-          "pillars": [
-            "P2"
-          ],
-          "experiments": [],
-          "title": "Level and movement act in opposite directions",
-          "status": "Holds in total unemployment, exploratory",
-          "evidence": "Total: level -0.30 [-0.43, -0.23], last-year change +0.18 [0.14, 0.23], both firm. Low education: +0.08 [0.04, 0.13], not in every reading.",
-          "last_revision": "r13"
-        },
-        {
-          "id": "H2",
           "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
           "pillars": [
             "P1"
@@ -331,18 +295,6 @@
           "title": "Two forecasters, one sign",
           "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
           "evidence": "Firm in both forecasters in 14 of 16 levels of the four unemployment inputs: total and low education at every horizon, youth and long-term from two quarters on. The levels of participation and employment are not firm.",
-          "last_revision": "r15"
-        },
-        {
-          "id": "H3",
-          "statement": "In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.",
-          "pillars": [
-            "P2"
-          ],
-          "experiments": [],
-          "title": "A high level lowers the forecast and a recent rise raises it",
-          "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
-          "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01.",
           "last_revision": "r15"
         },
         {
@@ -355,6 +307,18 @@
           "title": "Reports saw the recent movements of their own economy",
           "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
           "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088].",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H3",
+          "statement": "In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.",
+          "pillars": [
+            "P2"
+          ],
+          "experiments": [],
+          "title": "A high level lowers the forecast and a recent rise raises it",
+          "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
+          "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01.",
           "last_revision": "r15"
         }
       ]
@@ -382,30 +346,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r15",
+  "contribution_type_revision": "r16",
   "contribution_type": {
     "type": "Use-Inspired",
     "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report saw. The record of contribution (iii), the share (9) and the contrast (10) serve that reader on public data for 28 economies. The exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 45,
-        "why": "Relations checked under other origins, another replacement and every quarter are solid work, but the attribution method is known and the evidence is one panel."
+        "score": 48,
+        "why": "H3 holds in two forecasters and under every check tried, but the attribution method and the recovery fact are known and the evidence is one panel."
       },
       "Theory": {
         "score": 5,
-        "why": "Equations (2), (3) and (10) are correct standard identities, and there is no theorem or new proof."
+        "why": "Equations (2), (3) and (10) are standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
-        "score": 79,
+        "score": 80,
         "why": "Real public data, a named reader, SARIMA as a non-ML rival and a clear definition of document fit the type; a test with analysts (X4) is missing."
       },
       "Concept & Feasibility": {
-        "score": 55,
-        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and its gain rests on Latin American reports."
+        "score": 56,
+        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and no one has used it."
       },
       "Negative Results": {
-        "score": 33,
-        "why": "Reports do not test the explanation, joining principles loses to sampling and H3 fails as stated, but the central claims on level and documents are positive."
+        "score": 27,
+        "why": "Reports do not test the explanation and joining principles loses to sampling, but the central claims on level, recent rise and documents are positive."
       }
     }
   }

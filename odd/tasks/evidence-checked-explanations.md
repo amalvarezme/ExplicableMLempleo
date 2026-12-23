@@ -67,7 +67,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 - [x] T42 Recent rise for the whole forecast and the three rates in every reading; H5 by source; marks of the weak quotes — inline
 - [x] T43 Draft r16 (B1 to B3 and minors of the review of r15), shown before publishing — inline
-- [ ] T44 After the author accepts r16: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [x] T44 After the author accepts r16: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 - [ ] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
 
 ## Resume
@@ -198,3 +198,6 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L92 2026-12-23 T43: draft r16 and TREE complete. H2, H3 and H5 changed after seeing results and each says so where it is stated. Labels of the figure no longer overlap in (a). Waits for the author before publishing.
 - L93 2026-12-23 User, verbatim: "si, publica r16 en local, completa las citas y lanza el juez, liego sincroniza con github, actualiza github pages y smith ui". It authorizes the push of this work to its GitHub repositories and the update of its Pages.
 - L94 2026-12-23 T44: r16 published locally, audit PASS PASS; H2, H3 and H5 changed and their r15 statements retired. Citations checked by the gate; the inexorable recoveries (10.3386/w28111) and explanation multiplicity (2601.12654) support a layer and an equation. Judge and constellation launched.
+- L95 2026-12-23 Constellation green: 125 systems, 1,166 planets, 439 links. Judge on r16: 4 of 6, confidence 4 (quality 3, clarity 3, significance 2, originality 3), Use-Inspired 80; stored in docs/EXPLAINED-FORECAST-r16-REVIEW.md. B1 and B3 of r15 closed, B2 partly.
+- L96 2026-12-23 The three new blockers recomputed by the parent and confirmed; all need text and stored results only. N1: r16 dropped two nulls (2017-2025 0.034 [-0.015, 0.088]; by December 0.033 [-0.007, 0.077]); all 59 late reports are among the 99 of ECLAC and national offices; the 40 in time give 0.260 [0.130, 0.395] and 0.152 [0.024, 0.278] against the same source. N2: the split is by source, and mixes how often a report speaks with how often it is right; when it speaks, own minus others is clear in both sources (own estimate: Commission 0.228 [0.135, 0.320], ECLAC and national 0.234 [0.102, 0.368]). N3: slopes within economies were in another unit (deviation 0.545 of that of the panel); with level and change together the forecast falls with the level within economies too, except the trees at one quarter. Not authorized yet: r17.
+- L97 2026-12-23 T45: board of smith ui refreshed. The push waits: the gh session of the author, which git uses for GitHub, is no longer valid.
