@@ -67,6 +67,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 - [x] T42 Recent rise for the whole forecast and the three rates in every reading; H5 by source; marks of the weak quotes — inline
 - [x] T43 Draft r16 (B1 to B3 and minors of the review of r15), shown before publishing — inline
+- [ ] T44 After the author accepts r16: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [ ] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -194,3 +196,5 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L90 2026-12-23 User, verbatim: "si", to the question whether to prepare r16 with these changes: H3 stated for the whole forecast and the division between rates apart; H5 by source and limited to reports that describe the past year; H2 on the three unemployment rates, the long-term share apart, with a note on when and why it changed; two works more; the comparison with outcomes within economies removed. No paid readings, no long computation. All of it is chosen after seeing the results, so r16 presents it as description.
 - L91 2026-12-23 T42: with level and last-year change of the total in one regression, both are clear at the four horizons in each forecaster (level -0.06 to -0.31, change +0.06 to +0.31). Three rates together: clear in both from three quarters on in the seven readings. H5 by source: ECLAC and national 0.200 [0.127, 0.272], Commission 0.009 [-0.025, 0.046]. Without the six weak quotes 0.047 [0.010, 0.089]; without employment quotes that name no rate 0.038 [0.002, 0.077]. 17 of 18 firm relations stay within economies.
 - L92 2026-12-23 T43: draft r16 and TREE complete. H2, H3 and H5 changed after seeing results and each says so where it is stated. Labels of the figure no longer overlap in (a). Waits for the author before publishing.
+- L93 2026-12-23 User, verbatim: "si, publica r16 en local, completa las citas y lanza el juez, liego sincroniza con github, actualiza github pages y smith ui". It authorizes the push of this work to its GitHub repositories and the update of its Pages.
+- L94 2026-12-23 T44: r16 published locally, audit PASS PASS; H2, H3 and H5 changed and their r15 statements retired. Citations checked by the gate; the inexorable recoveries (10.3386/w28111) and explanation multiplicity (2601.12654) support a layer and an equation. Judge and constellation launched.

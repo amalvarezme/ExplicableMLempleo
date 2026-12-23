@@ -103,6 +103,11 @@
         "id": "2603.15821",
         "why": "Reason to ask for the relation in two classes of forecaster.",
         "quote": "models with identical predictive behavior can produce substantially different feature attributions"
+      },
+      {
+        "id": "2601.12654",
+        "why": "Reason to ask for the relation under other past origins.",
+        "quote": "substantial disagreement arises even within SHAP across reruns of the same estimator on the same trained model and instance"
       }
     ],
     "equation:9": [
@@ -1122,19 +1127,14 @@
     ],
     "hypothesis:H3": [
       {
-        "id": "10.1016/j.jmoneco.2025.103766",
-        "why": "Partial support: large rises of unemployment are later undone, with US data.",
-        "quote": "increases in unemployment are followed by decreases of similar amplitude"
-      },
-      {
         "id": "10.1086/718588",
         "why": "Partial support for the level: in US recoveries the yearly fall depends on it.",
         "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
       },
       {
-        "id": "10.1016/j.strueco.2022.11.009",
-        "why": "Partial support: variations of different length relate differently with unemployment.",
-        "quote": "short-run, medium-run, and long-run variations"
+        "id": "10.1016/j.heliyon.2022.e08898",
+        "why": "Partial support for the recent rise: unemployment is persistent in the 27 EU members, so a movement lasts. It does not speak of forecasters.",
+        "quote": "The obtained evidence points to high levels of persistence in all cases"
       }
     ],
     "hypothesis:H4": [
@@ -1162,7 +1162,7 @@
       },
       {
         "id": "10.1057/s41294-026-00286-4",
-        "why": "Partial support: reports of another economy should fit worse, since countries do not move together.",
+        "why": "Partial support: reports of another economy should fit worse, since countries do not move together. The split by kind of report is ours.",
         "quote": "countries do not synchronize in their business cycle dynamics"
       }
     ],
@@ -1178,11 +1178,6 @@
         "quote": "different forecast steps depend on different past values"
       },
       {
-        "id": "10.3390/computation13050116",
-        "why": "Precedent for unemployment indicators in one economy.",
-        "quote": "the importance of input samples and feature selection"
-      },
-      {
         "id": "10.1007/978-3-030-66891-4_3",
         "why": "Precedent of inference on Shapley values of an unemployment forecast.",
         "quote": "the ability to perform statistical inference"
@@ -1191,6 +1186,11 @@
         "id": "2603.15821",
         "why": "Reason to read each forecaster apart: the class of the model changes the attributions.",
         "quote": "the hypothesis class chosen for deployment can determine which features are attributed responsibility for a decision"
+      },
+      {
+        "id": "10.3386/w28111",
+        "why": "The fall from a high level is known, in the US and six other advanced countries; what is ours is that both forecasters expect it.",
+        "quote": "similar properties hold for other measures of the US unemployment rate and for the unemployment rates of six other advanced countries"
       }
     ],
     "layer:Documented reasons": [

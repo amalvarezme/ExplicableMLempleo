@@ -2,8 +2,8 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r15 published locally on 2026-12-23. X2 and X3 done. Owed: protocol for X1 and X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Relations with the inputs are read in each of its two members and kept only if they stay under other past origins, another way to replace an input and the origins of every quarter: 18 do. High unemployment lowers the forecast at every horizon, as it does in the outcomes. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
+  "trl": "Proposal r16 published locally on 2026-12-23. Owed: protocol for X1 and X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Its two members, of different families, agree on what they expect: high unemployment lowers the forecast and a recent rise raises it, at every horizon. They differ only on which unemployment rate carries the rise. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
   "novelty": {
     "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
@@ -82,25 +82,25 @@
       },
       {
         "id": "H2",
-        "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+        "statement": "The level of each of the three unemployment rates (total, youth, low education) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
         "pillars": [
           "P1"
         ],
         "experiments": [],
         "title": "Two forecasters, one sign",
-        "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
-        "evidence": "Firm in both forecasters in 14 of 16 levels of the four unemployment inputs: total and low education at every horizon, youth and long-term from two quarters on. The levels of participation and employment are not firm."
+        "status": "Holds in 11 of 12 under the choices tried; reworded after seeing results; exploratory",
+        "evidence": "Firm in both forecasters in 11 of 12 levels of the three unemployment rates; youth at one quarter is the exception. With the six inputs of r14, 14 of 24."
       },
       {
         "id": "H3",
-        "statement": "In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.",
+        "statement": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two forecasters.",
         "pillars": [
           "P2"
         ],
         "experiments": [],
         "title": "A high level lowers the forecast and a recent rise raises it",
-        "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
-        "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01."
+        "status": "Holds for the whole forecast at every horizon in both forecasters, without season; read this way after a review; exploratory",
+        "evidence": "Whole forecast, level and last-year change together. Level: trees -0.06 to -0.30, transformer -0.07 to -0.31. Change: trees +0.06 to +0.31, transformer +0.12 to +0.30. All clear."
       },
       {
         "id": "H4",
@@ -115,17 +115,17 @@
       },
       {
         "id": "H5",
-        "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
+        "statement": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Reports saw the recent movements of their own economy",
-        "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
-        "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088]."
+        "title": "Reports that look back saw the recent movements of their own economy",
+        "status": "Holds for ECLAC and national reports; not established for the European Commission; limited after seeing the split; exploratory",
+        "evidence": "Own minus others: ECLAC and national reports, 99 cases, 0.200 [0.127, 0.272]; European Commission, 381 cases, 0.009 [-0.025, 0.046]. All 0.048 [0.009, 0.091]; no forecaster 0.051."
       }
     ],
-    "source_revision": "r15",
+    "source_revision": "r16",
     "retired": {
       "causes": [
         {
@@ -320,6 +320,42 @@
           "status": "Holds in total unemployment, exploratory",
           "evidence": "Total: level -0.30 [-0.43, -0.23], last-year change +0.18 [0.14, 0.23], both firm. Low education: +0.08 [0.04, 0.13], not in every reading.",
           "last_revision": "r13"
+        },
+        {
+          "id": "H2",
+          "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "title": "Two forecasters, one sign",
+          "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
+          "evidence": "Firm in both forecasters in 14 of 16 levels of the four unemployment inputs: total and low education at every horizon, youth and long-term from two quarters on. The levels of participation and employment are not firm.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H3",
+          "statement": "In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.",
+          "pillars": [
+            "P2"
+          ],
+          "experiments": [],
+          "title": "A high level lowers the forecast and a recent rise raises it",
+          "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
+          "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H5",
+          "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
+          "pillars": [
+            "P3"
+          ],
+          "experiments": [],
+          "title": "Reports saw the recent movements of their own economy",
+          "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
+          "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088].",
+          "last_revision": "r15"
         }
       ]
     }
