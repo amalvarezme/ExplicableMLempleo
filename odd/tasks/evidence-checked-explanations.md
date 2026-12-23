@@ -60,7 +60,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T34 Complementary documents: catalogue, scripted downloads, manual list — inline; fg-tpl `autumn_corpus.py`; L69
 - [x] T35 Read the autumn corpus with three readers and the exact window of the reason (L70) — inline; authorized in L70
 - [x] T36 Draft r14 (N1 to N5 and minors of the review of r13), shown before publishing — inline; docs/EXPLAINED-FORECAST-r14-DRAFT.md and TREE; L74, L75
-- [ ] T37 After the author accepts r14: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [x] T37 After the author accepts r14: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -160,3 +160,9 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L75 2026-12-23 L70 read and scored once: 1,500 answers, no failures, the model of every answer is the one asked. H5 holds: 0.093 [0.058, 0.131], every reader alone above zero, without the total 0.032 [0.009, 0.059], no forecaster 0.071. After scoring it was seen that the mark of L71 misses blocks of tables with many words (0.12 to 0.23 of the quotes); a contrast without them was added, 0.067 [0.025, 0.110], and no earlier result changed. Example of r14: the r13 rule gave Germany minus Italy, whose quote for Italy is a projection to 2026, so the rule now asks for total unemployment documented by an observed movement in both: Germany minus Cyprus. This choice was made after seeing the quotes; it is an illustration. r14 written complete with its tree and figure. Suite in four parts: 296 passed, 1 skipped. Risk: none. Nothing published or pushed; r14 waits for the author.
 - L76 2026-12-23 User, verbatim: "si", to the question whether r14 is accepted, to publish it locally, complete the citations and launch the judge.
 - L77 2026-12-23 r14 published locally (audit PASS; the former (8) and (9) stay in r13). Statement of H3 reworded before publishing, same content. Four records added to the pool (2607.18271, 2608.04547, 10.1002/for.3220, 10.1007/978-3-030-66891-4_3), cited in layers and equations; the tree nodes keep references that the gate accepts. Check 34 of 34. Partial support only, said so in each reason: DC3, H2, H3, H4, H5. Judge and constellation launched.
+- L78 2026-12-23 Judge on r14: 3 of 6, confidence 4 (docs/EXPLAINED-FORECAST-r14-REVIEW.md); r13 blockers N2 to N5 closed, N1 mostly. Constellation: 122 systems, checker and renderer green. The three new blockers were recomputed apart from the judge's scripts and hold:
+  - R1: of 601 documented reasons 299 rest on an observed movement (200 cases), the others on estimates (176) or tables (126). Observed only: share 0.137 [0.092, 0.186], gain 0.048 [0.009, 0.091].
+  - R2: the level part of total unemployment is negative at every horizon, but the slope of the whole forecast is +0.06 [-0.05, 0.16], +0.04 [-0.08, 0.27], -0.21 [-0.36, -0.08], -0.30 [-0.49, -0.17]; the base rises with the level. The sentence on one quarter in r14 is wrong.
+  - R3: gain with the forecaster's weights minus gain without a forecaster 0.022 [0.001, 0.045]; observed only -0.003 [-0.020, 0.015]. H5 describes the reports, not the forecaster.
+  - Also held: of 138 three-quarter statements where the annual mean and the third-quarter change differ, 67 match the annual mean and 38 the third quarter. 2609.38869 and 2603.15821 exist and are to be cited.
+- L79 Next, not authorized yet: r15 with R1 to R3 in the text, plus X2 and X3 (local, hours).

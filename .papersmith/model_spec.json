@@ -346,30 +346,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r13",
+  "contribution_type_revision": "r14",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's unemployment forecast moves and which reasons a report describes. Contribution (iii), the status in (9) and the contrast (10) are built for that reader, on real data for 28 economies. The exact parts (2) are a known method applied well.",
+    "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report describes. The documentary record of contribution (iii), the share (9) and the contrast (10) serve that reader on real data for 28 economies. The exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 40,
-        "why": "It joins exact parts, relations and documents with intervals, but the attribution method is known and the results cover one forecaster and one panel."
+        "score": 42,
+        "why": "It joins exact parts, relations in two forecasters and documents with intervals, but the attribution method is known and the evidence is one panel."
       },
       "Theory": {
-        "score": 6,
+        "score": 5,
         "why": "Equations (2), (3) and (10) are correct standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
-        "score": 74,
-        "why": "Real public data, a named reader, SARIMA as a non-ML rival and a document beside each reason fit the type; still missing are documents of the same period and a test with analysts (X4)."
+        "score": 77,
+        "why": "Real public data, a named reader, SARIMA as a non-ML rival and one report for each case fit the type; a cleaner definition of document and a test with analysts (X4) are missing."
       },
       "Concept & Feasibility": {
-        "score": 55,
-        "why": "Giving each exact part a dated quote or a recorded silence is a new idea at pilot scale, but the type asks for strong support and the period of the quotes is not matched."
+        "score": 56,
+        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but half of the documents are projections or table rows and its use is untested."
       },
       "Negative Results": {
-        "score": 30,
-        "why": "Reports do not test the explanation, voting fails and the joined reading loses to sampling, which is useful, but the hypotheses are positive and these failures are not the centre."
+        "score": 32,
+        "why": "Reports do not test the explanation, the two forecasters disagree on recent changes and the joined reading loses to sampling, but the central hypotheses are positive."
       }
     }
   }
