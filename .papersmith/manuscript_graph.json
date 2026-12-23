@@ -87,7 +87,7 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "9b27f8a911d0d959b26a2ea54776a4a03abb88806698a805842b9b3b234f99bd",
+    ".papersmith/model_spec.json": "4eb3c616eed736776f6aa43c43c46f484b4670ce1844135143821b10ccd59164",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
@@ -95,8 +95,8 @@
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.md": "4e13fb881e7885cca7946e6d59dfca402004db21da0d1a446dab39b186b5ba98",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json": "01da9322808d871877b31fd9fa3c7a36e44e1229db492bba8a06ff8ebf186e14",
-    "sota-pool/atlas.json": "10e625094f47a9a8504c9911254c67df7f3883e80385046e97add02b6cff07eb",
-    "sota-pool/candidates.json": "3bcb6633a7a0ca155135b6f7ccc4426ae813ce2e8f3815b9fc4bd0ff5bf942e2"
+    "sota-pool/atlas.json": "7e1514151ee80ad67858db6d86c8e214ea736231c8a1156d1fe33b2f9be5a557",
+    "sota-pool/candidates.json": "4776838f87b0f617f1653cec63f529b6588fbd6891cf00a2890b4ec571cf0079"
   },
   "nodes": [
     {
@@ -1051,16 +1051,15 @@
     },
     {
       "cite_keys": [
-        "aas2019explaining"
+        "challu2022n"
       ],
       "detail": "",
-      "id": "sota:cite:aas2019explaining",
-      "label": "Explaining individual predictions when features are dependent: More accurate approximations to Shapley values",
-      "outside_pool": true,
+      "id": "sota:challu2022nhits",
+      "label": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
       "paper_blocks": [],
       "source": {
-        "locator": "aas2019explaining",
-        "path": "paper/refs.bib"
+        "locator": "systems[challu2022nhits]",
+        "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
         "state": "present"
@@ -1069,16 +1068,49 @@
     },
     {
       "cite_keys": [
-        "challu2022n"
+        "liu2023itransformer"
       ],
       "detail": "",
-      "id": "sota:cite:challu2022n",
-      "label": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
-      "outside_pool": true,
+      "id": "sota:liu2023itransformer",
+      "label": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
       "paper_blocks": [],
       "source": {
-        "locator": "challu2022n",
-        "path": "paper/refs.bib"
+        "locator": "systems[liu2023itransformer]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "nie2022time"
+      ],
+      "detail": "",
+      "id": "sota:nie2022patchtst",
+      "label": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[nie2022patchtst]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "aas2019explaining"
+      ],
+      "detail": "",
+      "id": "sota:aas2019dependent",
+      "label": "Explaining individual predictions when features are dependent: More accurate approximations to Shapley values",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[aas2019dependent]",
+        "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
         "state": "present"
@@ -1177,24 +1209,6 @@
     },
     {
       "cite_keys": [
-        "liu2023itransformer"
-      ],
-      "detail": "",
-      "id": "sota:cite:liu2023itransformer",
-      "label": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
-      "outside_pool": true,
-      "paper_blocks": [],
-      "source": {
-        "locator": "liu2023itransformer",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
         "lundberg2017unified"
       ],
       "detail": "",
@@ -1222,24 +1236,6 @@
       "paper_blocks": [],
       "source": {
         "locator": "luxburg2010clustering",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "nie2022time"
-      ],
-      "detail": "",
-      "id": "sota:cite:nie2022time",
-      "label": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
-      "outside_pool": true,
-      "paper_blocks": [],
-      "source": {
-        "locator": "nie2022time",
         "path": "paper/refs.bib"
       },
       "status": {

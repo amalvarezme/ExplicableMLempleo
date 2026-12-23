@@ -308,30 +308,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r09",
+  "contribution_type_revision": "r11",
   "contribution_type": {
-    "type": "Use-Inspired",
-    "why": "FG-TPL r09 frames an applied-AI selective-reporting rule (H1b, H1c, Eq. 10, B7+B5) extended with incumbent-anchored continuous margin-drop faithfulness and continuous resistance (Eqs. 40-42, B7_margin+B5_M) to address the zero-flip certainty paradox on a 28-economy unemployment analogy task with public-source multi-horizon comparators (F0 ridge, Eqs. 38-39).",
+    "type": "Negative Results",
+    "why": "The claim that carries r11 is that common signs of trust fail a control: untrained responses (10) repeat the profiles as much as the trained forecaster (H4 rejected, 0.55 to 0.65 of draws) and agree as much between sums. H2, H3 and H6 are not established either. The exact sum (1)-(3) with H1 is the instrument: its form and its link to Shapley values are known. The result needs deeper analysis (X1, a second setting) to be a strong negative result.",
     "affinity": {
-      "General": {
-        "score": 81,
-        "why": "Continuous margin-drop faithfulness (Eqs. 40-41) and null-quantile calibration (Eq. 42) address a general zero-flip failure mode in selective retrieval, though evaluated on quarterly labor series."
-      },
-      "Theory": {
-        "score": 32,
-        "why": "Provides exact geometric radius (Eqs. 20-21), permutation moments (Eq. 30), SPD normal equations (Eq. 38), and scale-free margin identities (Eq. 40) rather than generalization theorems."
+      "Negative Results": {
+        "score": 70,
+        "why": "H4 is rejected and H2, H3 and H6 are not established, with a control that explains why profiles repeat. Missing: non-linear and exchanged-outcome controls, and a second panel or target that shows the failure is not particular to this one."
       },
       "Use-Inspired": {
-        "score": 96,
-        "why": "Directly targets a real 28-economy macro-labor decision problem with explicit survey breaks, typed abstention, continuous selective control, and independent public-source evaluation."
+        "score": 56,
+        "why": "A real task, 28 economies over four quarters, with SARIMA and no change as references and a report made for an analyst. Missing: a reading task with people (X4), data as published at each date, and a use where the five inputs improve the forecast."
+      },
+      "General": {
+        "score": 40,
+        "why": "The control of explanations with untrained responses could serve any forecaster, but it is tested on one panel, one target and one forecaster, and the block-additive form is taken from earlier work."
       },
       "Concept & Feasibility": {
-        "score": 68,
-        "why": "Synthetic E3 pilots (including R=200 full-refit and paired flip vs margin-drop checks) validate mechanisms and surface null tradeoffs, while full E1 and real-panel validation remain planned."
+        "score": 34,
+        "why": "Joining an exact sum, an opened own history and controls for trust is a workable concept shown on real data. It does not yet change how forecasts are explained, and most hypotheses on its use fail or stay open."
       },
-      "Negative Results": {
-        "score": 24,
-        "why": "Documents the zero-flip certainty paradox and ConvAE null fragility as diagnostic motivations alongside N0-N2 falsification controls, without presenting a completed negative empirical study."
+      "Theory": {
+        "score": 12,
+        "why": "Equations (1) to (12) are definitions and known identities: additive parts equal to Shapley values and to path attributions, and the split of squared error. No new theorem or proof is offered."
       }
     }
   }
