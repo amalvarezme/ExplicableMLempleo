@@ -64,6 +64,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T38 X2 and X3: relations with other past origins, another replacement, and every quarter without season (L81) — inline; local
 - [x] T39 Reports with the observed movement as the document (L82), record and figures again — inline
 - [x] T40 Draft r15 (R1 to R3 and minors of the review of r14, X2, X3), shown before publishing — inline
+- [ ] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -180,3 +181,5 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L83 2026-12-23 T39 done, `observed.py`: 293 reasons in 194 cases have an observed sentence (the count of the review), 182 only an estimate, 126 only a table row. Share 0.135 [0.090, 0.184], own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071], without the total 0.025 [0.003, 0.052], no forecaster 0.051 [0.016, 0.092], difference -0.003 [-0.020, 0.015]. Not established in 2017-2025, 0.034 [-0.015, 0.088], nor with reports issued by December, 0.033 [-0.007, 0.077]. Figure redone: marks by class and the part of each forecaster; 4 of 28 economies with a document in 2024. Draft r15 started; the marks T38 wait for `robust.py`, running.
 - L84 2026-12-23 T38 done; the sample of r14 is reproduced to 4e-16. By L81, of the 24 relations clear in both forecasters 19 survive X2, 23 survive X3 and 18 both (14 levels, 4 last-year changes). Lost: level of participation at the four horizons, level of youth at one quarter, last-year change of long-term unemployment at three. Without season the whole forecast falls with the level of the total at the four horizons, -0.07 to -0.30, and so do the outcomes, -0.09 to -0.36 (outcomes and within-economy slopes added after scoring). With the past of the same economy as reference the forecast does not fall with the level, +0.06 [-0.16, 0.23] at four quarters.
 - L85 2026-12-23 T40: draft r15 and TREE complete. H2 reworded from six inputs to the four of unemployment after these results, and said so in the text; H3 kept, not supported as stated. Waits for the author before publishing. Full suite in five parts: 302 passed, 1 skipped.
+- L86 2026-12-23 User, verbatim: "si, publica r15 en local, completa las citas y lanza el juez".
+- L87 2026-12-23 r15 published locally (audit PASS, no formula lost). Two records added to the pool, 2609.38869 and 2603.15821, cited in layers and equation (8). Check 34 of 34. The literature supports H2, H3, H5 and DC3 only in part, and each reason says so. Judge and constellation launched.

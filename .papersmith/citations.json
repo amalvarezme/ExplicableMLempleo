@@ -98,6 +98,11 @@
         "id": "10.1007/978-3-030-66891-4_3",
         "why": "Precedent of an interval for what Shapley values say.",
         "quote": "the ability to perform statistical inference"
+      },
+      {
+        "id": "2603.15821",
+        "why": "Reason to ask for the relation in two classes of forecaster.",
+        "quote": "models with identical predictive behavior can produce substantially different feature attributions"
       }
     ],
     "equation:9": [
@@ -1181,6 +1186,11 @@
         "id": "10.1007/978-3-030-66891-4_3",
         "why": "Precedent of inference on Shapley values of an unemployment forecast.",
         "quote": "the ability to perform statistical inference"
+      },
+      {
+        "id": "2603.15821",
+        "why": "Reason to read each forecaster apart: the class of the model changes the attributions.",
+        "quote": "the hypothesis class chosen for deployment can determine which features are attributed responsibility for a decision"
       }
     ],
     "layer:Documented reasons": [
@@ -1198,6 +1208,11 @@
         "id": "10.1093/biomet/58.3.453",
         "why": "Source of the biplot.",
         "quote": "one may display it approximately by a biplot of a matrix of rank two"
+      },
+      {
+        "id": "2609.38869",
+        "why": "Precedent of checking what is said of a forecast against linked evidence; the evidence there is the attribution, here an outside report.",
+        "quote": "Each generated claim is verified against provenance-linked evidence"
       }
     ],
     "layer:Exact parts in two forecasters": [
