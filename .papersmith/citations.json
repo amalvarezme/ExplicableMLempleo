@@ -81,6 +81,11 @@
         "id": "2610.33330",
         "why": "Precedent of asking how the influence of a feature changes with the horizon.",
         "quote": "how much its influence changes across the forecast horizon"
+      },
+      {
+        "id": "10.1007/978-3-030-66891-4_3",
+        "why": "Precedent of a regression on Shapley values.",
+        "quote": "The latter is achieved by the Shapley regression framework"
       }
     ],
     "equation:8": [
@@ -90,16 +95,21 @@
         "quote": "consistent across all models with good empirical performance"
       },
       {
-        "id": "2202.01602",
-        "why": "Reason to ask for one sign in every reading.",
-        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output"
+        "id": "10.1007/978-3-030-66891-4_3",
+        "why": "Precedent of an interval for what Shapley values say.",
+        "quote": "the ability to perform statistical inference"
       }
     ],
     "equation:9": [
       {
         "id": "10.1073/pnas.2305016120",
-        "why": "Supports taking the stated direction from a language model.",
-        "quote": "including relevance, stance, topics, and frame detection"
+        "why": "Supports taking the stated direction from a language model, and a rule of agreement between readers.",
+        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks"
+      },
+      {
+        "id": "2607.18271",
+        "why": "Reason to keep only what a passage supports.",
+        "quote": "The design explicitly constrains generation to verifiable evidence, reducing unsupported claims"
       },
       {
         "id": "2612.05165",
@@ -117,6 +127,11 @@
         "id": "1705.07874",
         "why": "Additive values can be subtracted between two predictions.",
         "quote": "a new class of additive feature importance measures"
+      },
+      {
+        "id": "2608.04547",
+        "why": "Closest precedent: the change between two forecasts divided between its inputs.",
+        "quote": "This paper formulates forecast-gap attribution as a cooperative game"
       }
     ],
     "equation:11": [
@@ -1090,19 +1105,14 @@
     ],
     "hypothesis:H2": [
       {
-        "id": "10.1007/s10618-024-01045-8",
-        "why": "The claim is not trivial: methods often disagree on series.",
-        "quote": "the saliency maps can and often disagree, so it is unclear which one to use"
-      },
-      {
         "id": "10.1007/s10994-023-06312-1",
         "why": "Partial support: different models can share the inputs they use, for images.",
         "quote": "some common features might be used by the majority of models"
       },
       {
-        "id": "10.1007/s12065-026-01145-y",
-        "why": "Partial support: reading methods together improves reliability.",
-        "quote": "improves the reliability and interpretability of XAI outputs"
+        "id": "10.1086/718588",
+        "why": "Partial support for the sign: in US recoveries the yearly fall depends on the level.",
+        "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
       }
     ],
     "hypothesis:H3": [
@@ -1113,7 +1123,7 @@
       },
       {
         "id": "10.1086/718588",
-        "why": "Partial support: in US recoveries the yearly fall depends on the level.",
+        "why": "Partial support for the level: in US recoveries the yearly fall depends on it.",
         "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
       },
       {
@@ -1151,7 +1161,46 @@
         "quote": "countries do not synchronize in their business cycle dynamics"
       }
     ],
-    "layer:Exact parts read by three principles": [
+    "layer:Level and movement": [
+      {
+        "id": "2408.16987",
+        "why": "Limits the reading: explanations are not evidence of relations in the data.",
+        "quote": "the explanations they generate are treated as evidence about underlying data relationships"
+      },
+      {
+        "id": "2609.12639",
+        "why": "Reason to read each quarter apart.",
+        "quote": "different forecast steps depend on different past values"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Precedent for unemployment indicators in one economy.",
+        "quote": "the importance of input samples and feature selection"
+      },
+      {
+        "id": "10.1007/978-3-030-66891-4_3",
+        "why": "Precedent of inference on Shapley values of an unemployment forecast.",
+        "quote": "the ability to perform statistical inference"
+      }
+    ],
+    "layer:Documented reasons": [
+      {
+        "id": "2608.08126",
+        "why": "Shows the inverse direction, text written from attributions, and how it can contradict them.",
+        "quote": "the model named three factors as risk-increasing"
+      },
+      {
+        "id": "10.1073/pnas.2305016120",
+        "why": "Supports reading direction with language models.",
+        "quote": "ChatGPT outperforms crowd workers for several annotation tasks"
+      },
+      {
+        "id": "10.1093/biomet/58.3.453",
+        "why": "Source of the biplot.",
+        "quote": "one may display it approximately by a biplot of a matrix of rank two"
+      }
+    ],
+    "layer:Exact parts in two forecasters": [
       {
         "id": "2106.12228",
         "why": "Shapley values between a few groups of series.",
@@ -1171,40 +1220,11 @@
         "id": "2202.07304",
         "why": "Source of the relevance used in the transformer.",
         "quote": "a proper extension of the well-established LRP method to Transformers"
-      }
-    ],
-    "layer:Level and movement": [
-      {
-        "id": "2408.16987",
-        "why": "Limits the reading: explanations are not evidence of relations in the data.",
-        "quote": "the explanations they generate are treated as evidence about underlying data relationships"
       },
       {
-        "id": "2609.12639",
-        "why": "Reason to read each quarter apart.",
-        "quote": "different forecast steps depend on different past values"
-      },
-      {
-        "id": "10.3390/computation13050116",
-        "why": "Precedent for unemployment indicators in one economy.",
-        "quote": "the importance of input samples and feature selection"
-      }
-    ],
-    "layer:Documented reasons": [
-      {
-        "id": "2608.08126",
-        "why": "Shows the inverse direction, text written from attributions, and how it can contradict them.",
-        "quote": "the model named three factors as risk-increasing"
-      },
-      {
-        "id": "10.1073/pnas.2305016120",
-        "why": "Supports reading direction with language models.",
-        "quote": "ChatGPT outperforms crowd workers for several annotation tasks"
-      },
-      {
-        "id": "10.1093/biomet/58.3.453",
-        "why": "Source of the biplot.",
-        "quote": "one may display it approximately by a biplot of a matrix of rank two"
+        "id": "10.1002/for.3220",
+        "why": "Precedent of one value for all the lags of a variable.",
+        "quote": "the proposed vector SHAP measures the contribution of the vector of the lags of each variable"
       }
     ]
   }
