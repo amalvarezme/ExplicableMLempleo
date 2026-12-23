@@ -26,16 +26,6 @@
       "to": "hypothesis:H5"
     },
     {
-      "from": "pillar:P1",
-      "rel": "predicts",
-      "to": "hypothesis:H6"
-    },
-    {
-      "from": "pillar:P1",
-      "rel": "predicts",
-      "to": "hypothesis:H7"
-    },
-    {
       "from": "topic",
       "rel": "frames",
       "to": "problem"
@@ -87,20 +77,20 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "4eb3c616eed736776f6aa43c43c46f484b4670ce1844135143821b10ccd59164",
+    ".papersmith/model_spec.json": "13566ff2f55de6408951ccdcfb372cb4bb7bf6a31b5f7d59e00599aec3cb4147",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.md": "4e13fb881e7885cca7946e6d59dfca402004db21da0d1a446dab39b186b5ba98",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json": "01da9322808d871877b31fd9fa3c7a36e44e1229db492bba8a06ff8ebf186e14",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.md": "02099378186854037e6063062e8402f78cba951b0e72fb5d81d527f27c36e8cb",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json": "7a4b1ad70e21ce08ac30e1f96c479b1a6f397c46d066db6520f9aa8521d9b392",
     "sota-pool/atlas.json": "7e1514151ee80ad67858db6d86c8e214ea736231c8a1156d1fe33b2f9be5a557",
-    "sota-pool/candidates.json": "4776838f87b0f617f1653cec63f529b6588fbd6891cf00a2890b4ec571cf0079"
+    "sota-pool/candidates.json": "abfb256622c915caf65667ba3ee303f3a70b3b3bba93180eff1d3ae09e2dfd0f"
   },
   "nodes": [
     {
-      "detail": "Unemployment forecasts for 28 economies; Block-additive combination",
+      "detail": "Unemployment forecasts for 28 economies; Coupled post hoc explanation",
       "id": "topic",
       "label": "Explainable machine and deep learning for cross-country clustering of unemployment episodes",
       "paper_blocks": [],
@@ -114,13 +104,13 @@
       "type": "topic"
     },
     {
-      "detail": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
+      "detail": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
       "id": "problem",
       "label": "Low traceability of forecasts",
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
@@ -129,13 +119,13 @@
     },
     {
       "contribution": "contribution1",
-      "detail": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
+      "detail": "Explains an acceptable forecaster that uses the six inputs with Shapley values between them and integrated gradients and relevance inside them, and checks the result against an exact reference.",
       "id": "pillar:P1",
-      "label": "Forecast as a sum",
+      "label": "Coupled explanation",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
@@ -144,13 +134,13 @@
     },
     {
       "contribution": "contribution2",
-      "detail": "Separate the reasons that three exact sums share and set them against outcomes and size.",
+      "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
       "id": "pillar:P2",
-      "label": "Reasons at a date",
+      "label": "Relations with the inputs",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
@@ -159,13 +149,13 @@
     },
     {
       "contribution": "contribution3",
-      "detail": "Compare the profile of each economy across periods and forecasters with that of untrained responses, and contrast pairs.",
+      "detail": "Sets the last-year part of each input against the direction stated in dated reports and shows both in linked local biplots.",
       "id": "pillar:P3",
-      "label": "Reasons of an economy",
+      "label": "Contrast with reports",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
@@ -173,115 +163,83 @@
       "type": "pillar"
     },
     {
-      "detail": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
+      "detail": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
       "id": "hypothesis:H1",
-      "label": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
+      "label": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "No loss of accuracy",
+      "title": "Acceptable forecaster",
       "type": "hypothesis"
     },
     {
-      "detail": "That error is lower than the error of the two members that see the total rate only.",
+      "detail": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
       "id": "hypothesis:H2",
-      "label": "That error is lower than the error of the two members that see the total rate only.",
+      "label": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "The inputs add",
+      "title": "The coupling explains better",
       "type": "hypothesis"
     },
     {
-      "detail": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
+      "detail": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
       "id": "hypothesis:H3",
-      "label": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
+      "label": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
       "paper_blocks": [],
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Shared reasons hold",
+      "title": "Relations that do not depend on the method",
       "type": "hypothesis"
     },
     {
-      "detail": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
+      "detail": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
       "id": "hypothesis:H4",
-      "label": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
+      "label": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Profiles repeat because of what was learned",
+      "title": "Reports go with the explanation",
       "type": "hypothesis"
     },
     {
-      "detail": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
+      "detail": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
       "id": "hypothesis:H5",
-      "label": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
+      "label": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r12.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Something learned is shared",
-      "type": "hypothesis"
-    },
-    {
-      "detail": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
-      "id": "hypothesis:H6",
-      "label": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
-      "paper_blocks": [],
-      "pillar": "P1",
-      "source": {
-        "locator": "hypotheses[5]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "title": "The own history saves error",
-      "type": "hypothesis"
-    },
-    {
-      "detail": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
-      "id": "hypothesis:H7",
-      "label": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
-      "paper_blocks": [],
-      "pillar": "P1",
-      "source": {
-        "locator": "hypotheses[6]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r11.sky.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "title": "The level takes over",
+      "title": "Separating the last year helps the contrast",
       "type": "hypothesis"
     },
     {
@@ -1844,14 +1802,14 @@
       "conclusion": 4,
       "experiment": 8,
       "finding": 0,
-      "hypothesis": 7,
+      "hypothesis": 5,
       "novelty_concept": 8,
       "pillar": 3,
       "problem": 1,
       "sota": 65,
       "topic": 1
     },
-    "edges": 17,
+    "edges": 15,
     "missing": [
       "finding"
     ]

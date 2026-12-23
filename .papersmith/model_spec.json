@@ -2,46 +2,46 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r11 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead as the parts of its own history plus one reason per labour input, an exact sum whose error matches the best unrestricted combination over economies. Between inputs the parts do not depend on the attribution method. Each sign of trust is set against a control: repeated profiles do not exceed those of untrained responses, part of the agreement does, and the error saved by each part is not firm with years resampled.",
+  "trl": "Proposal r12 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast is explained with three post hoc methods coupled by role: Shapley values between inputs, integrated gradients and layer-wise relevance inside each input. The coupled parts add up to the forecast, separate where an economy stands from what moved in the last year, and are set against dated public reports in two linked local biplots.",
   "novelty": {
-    "problem_statement": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
+    "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
       "central": {
-        "text": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+        "text": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
       },
       "causes": [
         {
           "id": "DC1",
-          "text": "Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present."
+          "text": "Forecasters that use the labour inputs join them, and each method divides the forecast in its own way."
         },
         {
           "id": "DC2",
-          "text": "Forecasters of similar accuracy give different reasons for the same date."
+          "text": "One number for each input mixes where the economy stands with what moved lately."
         },
         {
           "id": "DC3",
-          "text": "Panel averages hide which labour inputs move the forecast of each economy."
+          "text": "Explanations of forecasts are not set against what was published about each economy."
         }
       ],
       "effects": [
         {
           "id": "EF1",
-          "text": "The reasons given for a forecast can change with the inputs taken as present.",
+          "text": "The reasons given for a forecast change with the method chosen.",
           "caused_by": [
             "DC1"
           ]
         },
         {
           "id": "EF2",
-          "text": "An analyst can act on a reason that another equally accurate forecaster would not give.",
+          "text": "Opposite movements inside one input cancel, and its relation with unemployment stays hidden.",
           "caused_by": [
             "DC2"
           ]
         },
         {
           "id": "EF3",
-          "text": "Two economies with the same forecast can be read as alike when different inputs move them.",
+          "text": "An analyst cannot tell a documented reason from one that only the forecaster gives.",
           "caused_by": [
             "DC3"
           ]
@@ -51,103 +51,81 @@
     "pillars": [
       {
         "id": "P1",
-        "name": "Forecast as a sum",
-        "summary": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
+        "name": "Coupled explanation",
+        "summary": "Explains an acceptable forecaster that uses the six inputs with Shapley values between them and integrated gradients and relevance inside them, and checks the result against an exact reference.",
         "contribution": "contribution1"
       },
       {
         "id": "P2",
-        "name": "Reasons at a date",
-        "summary": "Separate the reasons that three exact sums share and set them against outcomes and size.",
+        "name": "Relations with the inputs",
+        "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
         "contribution": "contribution2"
       },
       {
         "id": "P3",
-        "name": "Reasons of an economy",
-        "summary": "Compare the profile of each economy across periods and forecasters with that of untrained responses, and contrast pairs.",
+        "name": "Contrast with reports",
+        "summary": "Sets the last-year part of each input against the direction stated in dated reports and shows both in linked local biplots.",
         "contribution": "contribution3"
       }
     ],
     "hypotheses": [
       {
         "id": "H1",
-        "statement": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
+        "statement": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
         "pillars": [
           "P1"
         ],
         "experiments": [],
-        "title": "No loss of accuracy",
-        "status": "Exploratory support",
-        "evidence": "Path error 0.697 against 0.700 in 2012-2021 and 0.411 against 0.415 in 2022-2025; with economies and years resampled the later period passes the margin by 0.002."
+        "title": "Acceptable forecaster",
+        "status": "Holds over economies",
+        "evidence": "Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, over economies."
       },
       {
         "id": "H2",
-        "statement": "That error is lower than the error of the two members that see the total rate only.",
+        "statement": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
         "pillars": [
           "P1"
         ],
         "experiments": [],
-        "title": "The inputs add",
-        "status": "Not firm: over economies only",
-        "evidence": "-0.009 [-0.016, -0.001] over economies; [-0.021, 0.002] with years resampled as well."
+        "title": "The coupling explains better",
+        "status": "Holds, exploratory",
+        "evidence": "Error over size in the transformer: coupled 0.37, path 0.43, relevance 0.62; in the trees coupled 0.18, path 0.23. All differences exclude zero with economies and years resampled."
       },
       {
         "id": "H3",
-        "statement": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
+        "statement": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
         "pillars": [
           "P2"
         ],
         "experiments": [],
-        "title": "Shared reasons hold",
-        "status": "Not established",
-        "evidence": "0.007 [0.000, 0.015] over economies; [-0.005, 0.019] with years resampled as well."
+        "title": "Relations that do not depend on the method",
+        "status": "Holds in five of six inputs, exploratory",
+        "evidence": "Level relations firm in 21 of 24 pairs of input and horizon; at four quarters in five of six inputs. In employment the trees give no relation."
       },
       {
         "id": "H4",
-        "statement": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
+        "statement": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Profiles repeat because of what was learned",
-        "status": "Rejected",
-        "evidence": "Between 0.55 and 0.65 of 200 untrained responses repeat at least as much as the trained profiles."
+        "title": "Reports go with the explanation",
+        "status": "Holds, exploratory",
+        "evidence": "Correlation 0.33 [0.15, 0.50], without total 0.26 [0.02, 0.45], p 0.0005. With reports dated up to September only 0.17 [-0.02, 0.36], p 0.01."
       },
       {
         "id": "H5",
-        "statement": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
+        "statement": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Something learned is shared",
-        "status": "Exploratory support after the control",
-        "evidence": "After removing the untrained profile the three sums correlate by 0.24 to 0.76, p 0.02 or less within regions."
-      },
-      {
-        "id": "H6",
-        "statement": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
-        "pillars": [
-          "P1"
-        ],
-        "experiments": [],
-        "title": "The own history saves error",
-        "status": "Not established",
-        "evidence": "Share of squared error saved with economies and years resampled: level 0.070 [-0.012, 0.174], last year 0.041 [-0.172, 0.187], older 0.022 [-0.012, 0.058]."
-      },
-      {
-        "id": "H7",
-        "statement": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
-        "pillars": [
-          "P1"
-        ],
-        "experiments": [],
-        "title": "The level takes over",
-        "status": "Exploratory support",
-        "evidence": "Share of the level 0.38 at one quarter and 0.66 at four, 0.29 more [0.21, 0.36]; above zero in the three members."
+        "title": "Separating the last year helps the contrast",
+        "status": "Holds over economies only, added after the results",
+        "evidence": "Without total: last-year parts 0.26, whole parts 0.09; difference 0.175 [0.053, 0.317] over economies, [-0.016, 0.381] with years resampled as well."
       }
     ],
-    "source_revision": "r11",
+    "source_revision": "r12",
     "retired": {
       "causes": [
         {
@@ -282,6 +260,30 @@
           "status": "Proposed",
           "evidence": "Secondary decision-value comparison on internal F0 forecasts (r06); no fitted result yet.",
           "last_revision": "r09"
+        },
+        {
+          "id": "H6",
+          "statement": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "title": "The own history saves error",
+          "status": "Not established",
+          "evidence": "Share of squared error saved with economies and years resampled: level 0.070 [-0.012, 0.174], last year 0.041 [-0.172, 0.187], older 0.022 [-0.012, 0.058].",
+          "last_revision": "r11"
+        },
+        {
+          "id": "H7",
+          "statement": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "title": "The level takes over",
+          "status": "Exploratory support",
+          "evidence": "Share of the level 0.38 at one quarter and 0.66 at four, 0.29 more [0.21, 0.36]; above zero in the three members.",
+          "last_revision": "r11"
         }
       ]
     }
@@ -289,20 +291,20 @@
   "conceptual_map": {
     "layers": [
       {
-        "name": "Forecast as a sum",
-        "description": "Mean of a tabular foundation model and a transformer on the total rate and boosted trees that never join two groups of inputs, with the own history opened (Eqs. 1 to 6).",
+        "name": "Coupled explanation",
+        "description": "Mean of boosted trees and a transformer with six inputs, explained with Shapley values between inputs and integrated gradients and relevance inside them, checked against nested Shapley values (Eqs. 1 to 8).",
         "tag": "Block 1",
         "nodes": []
       },
       {
-        "name": "Reasons at a date",
-        "description": "Reasons with the same sign in three exact sums, against saved error and size (Eqs. 7 and 8).",
+        "name": "Relations with the inputs",
+        "description": "Slope of each piece on the level and the last-year change of its input, by horizon and group of economies (Eq. 9).",
         "tag": "Block 2",
         "nodes": []
       },
       {
-        "name": "Reasons of an economy",
-        "description": "Profile of the five inputs by economy, set against untrained responses, and contrast of two economies in two linked local biplots (Eqs. 9 to 12).",
+        "name": "Contrast with reports",
+        "description": "Last-year parts set against the direction stated in dated reports, contrast of two economies and two linked local biplots (Eqs. 10 to 12).",
         "tag": "Block 3",
         "nodes": []
       }
