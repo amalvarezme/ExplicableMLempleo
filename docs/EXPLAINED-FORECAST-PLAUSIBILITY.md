@@ -1,6 +1,30 @@
 # Plausibility of the explained forecast
 
-Third round, 2026-12-22. Status: waits for the user's acceptance. Every grade is provisional and comes mostly from abstracts. Pool (25 references, none repeated) and constellation: `sota-pool/rounds/explained-forecast/`. Argument: `EXPLAINED-FORECAST-r10-DRAFT.md`.
+## Fourth round: the explained forecast as an exact sum
+
+2026-12-22. Status: waits for the user's acceptance. It grades only the claims that changed when the author returned to an explained forecast; the third round, below, was on weight against need. Provisional: abstracts, one working paper read in part, and a short search.
+
+**Reading.** An empirical study built on known parts. The structure is not new.
+
+| Claim | Grade | Closest work | What is left |
+|---|---|---|---|
+| C1 Black boxes on the past of the target, mixed with a sum by group | provisional-known as a structure; narrow as an assembly | Bank of England WP 1,144 (2025): "BAMs group predictors into economically meaningful blocks and impose additivity across blocks, while permitting non-linearities and interactions within them". Also WP 1,143, 2605.09740, 2209.04012 | Black boxes, one of them a tabular foundation model, confined to one block |
+| C2 The restriction costs no accuracy here | provisional-known as an effect | WP 1,144, p. 18: "restrictions do not necessarily come at the expense of predictive performance" | 28 economies, unemployment, a path of four quarters |
+| C3 Parts tested against outcomes | provisional-known | 10.29338/wp2022-16 | Reporting by input, horizon and economy |
+| C4 Profiles of economies that repeat | withdrawn | 10.3390/jrfm19120986, reported by the screen; a later search did not find it, so it is not cited | Untrained responses to the same series repeat as much |
+| C5 Reasons shared by several exact sums, tested against outcomes and against size | provisional-novel, narrow (own search of two queries) | 2110.13369 (JMLR 2023), consensus of attributions over good models; 2408.16987, agreement and true effects in simulations | The test against realised outcomes and size; its result is not established |
+| C6 Repeated and shared profiles set against untrained responses in a forecast | provisional-novel, narrow (own search of one query) | 1810.03292 (NeurIPS 2018), trained against untrained models for image explanations | The control applied to profiles of economies and to agreement between accurate forecasters |
+
+**Not supported.** A new model class, a new decomposition, "first", "no accuracy cost" in general, a fully transparent forecast (the part of the total stays a black box inside), or parts read as causes.
+
+**Top 5 for ingestion, only after acceptance.** WP 1,144, WP 1,143, 10.29338/wp2022-16, 2110.13369, 2209.04012.
+
+---
+
+# Third round: weight against need
+
+
+2026-12-22. Superseded as the centre of the proposal by the fourth round; kept as a record. Every grade is provisional and comes mostly from abstracts. Pool (25 references, none repeated) and constellation: `sota-pool/rounds/explained-forecast/`. Argument: third version of `EXPLAINED-FORECAST-r10-DRAFT.md`, commit `c8db355`.
 
 **Reading.** The proposal stands as an empirical study, not as a method.
 

@@ -1,24 +1,135 @@
 {
- "note": "Problem tree, pillars and hypotheses of the r10 draft. They reach .papersmith/model_spec.json through the overlay of the published revision, after the author accepts it.",
+ "note": "Problem tree, pillars and hypotheses of the r10 draft, sixth version. They reach .papersmith/model_spec.json through the overlay of the published revision, after the author accepts it.",
  "problem_tree": {
-  "central": {"text": "Low correspondence between the weight of labour inputs in unemployment forecasts and the error those inputs save across 28 economies."},
+  "central": {
+   "text": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+  },
   "causes": [
-   {"id": "DC1", "text": "The forecaster gives weight to labour inputs whose information it can replace or whose movements it follows too far."},
-   {"id": "DC2", "text": "Model families of similar accuracy assign different weights to the same labour inputs."},
-   {"id": "DC3", "text": "Panel averages hide a saving of error concentrated in a few economies."}],
+   {
+    "id": "DC1",
+    "text": "Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present."
+   },
+   {
+    "id": "DC2",
+    "text": "Forecasters of similar accuracy give different reasons for the same date."
+   },
+   {
+    "id": "DC3",
+    "text": "Panel averages hide which labour inputs move the forecast of each economy."
+   }
+  ],
   "effects": [
-   {"id": "EF1", "text": "An analyst can keep or drop a labour series for its weight and not for its need.", "caused_by": ["DC1", "DC2"]},
-   {"id": "EF2", "text": "A comparison of two economies by input can change with the model family behind the forecast.", "caused_by": ["DC2"]},
-   {"id": "EF3", "text": "A summary of the panel can misstate which inputs help one economy.", "caused_by": ["DC3"]}]},
+   {
+    "id": "EF1",
+    "text": "The reasons given for a forecast can change with the inputs taken as present.",
+    "caused_by": [
+     "DC1"
+    ]
+   },
+   {
+    "id": "EF2",
+    "text": "An analyst can act on a reason that another equally accurate forecaster would not give.",
+    "caused_by": [
+     "DC2"
+    ]
+   },
+   {
+    "id": "EF3",
+    "text": "Two economies with the same forecast can be read as alike when different inputs move them.",
+    "caused_by": [
+     "DC3"
+    ]
+   }
+  ]
+ },
  "pillars": [
-  {"id": "P1", "name": "Weight against need", "summary": "Compare the contributions of each group with training without it and with their calibration.", "answers": "DC1"},
-  {"id": "P2", "name": "Agreement between families", "summary": "Compare the weights of three model families on the same cases.", "answers": "DC2"},
-  {"id": "P3", "name": "Economies", "summary": "Follow profiles and savings by economy across distant years.", "answers": "DC3"}],
+  {
+   "id": "P1",
+   "name": "Forecast as a sum",
+   "summary": "Build the forecast from its own history and one part per input, and measure what the restriction costs and what the inputs add.",
+   "answers": "DC1"
+  },
+  {
+   "id": "P2",
+   "name": "Reasons at a date",
+   "summary": "Separate the reasons that three exact sums share and set them against outcomes and size.",
+   "answers": "DC2"
+  },
+  {
+   "id": "P3",
+   "name": "Reasons of an economy",
+   "summary": "Compare the profile of each economy across periods and forecasters with that of untrained responses, and contrast pairs.",
+   "answers": "DC3"
+  }
+ ],
  "hypotheses": [
-  {"id": "H1", "title": "Heavy but dispensable", "statement": "The groups other than total unemployment make more than half of the contributions, and training without them raises the mean absolute error over the four-quarter path by less than 0.02 points.", "pillars": ["P1"], "status": "Exploratory support", "experiments": ["X3", "X5"]},
-  {"id": "H2", "title": "Overshoot at four quarters", "statement": "Four quarters ahead, the joint slope of the outcome on the contributions of those groups is below one, and their shortfall is below zero.", "pillars": ["P1"], "status": "Exploratory support, sensitive to 2019-2020", "experiments": ["X1", "X4", "X5"]},
-  {"id": "H3", "title": "Weights depend on the model family", "statement": "The range of the weight of the same groups is wider between model families than between seeds or backgrounds of any one family.", "pillars": ["P2"], "status": "Consistent; seeds pending", "experiments": ["X2", "X5"]},
-  {"id": "H4", "title": "Profiles repeat in distant years", "statement": "What is particular to the weight profile of an economy repeats in distant years more than among relabelled economies.", "pillars": ["P3"], "status": "Weak support", "experiments": ["X5"]},
-  {"id": "H5", "title": "Saving concentrated in three economies", "statement": "The squared error saved by those groups in Greece, North Macedonia and Serbia exceeds that of the other 25 economies on origins not used so far.", "pillars": ["P3"], "status": "Suggested by the data; not tested", "experiments": ["X1", "X5"]}],
- "contribution_type_draft": {"judged_on": "second version of the unpublished r10 draft", "type": "Negative Results", "why": "H1 decides it: five labour groups carry about two thirds of the forecast, yet by equation (9) training without them changes the path error by less than 0.02 points. H2 and H3 add the analysis behind that null: overshoot at four quarters, and weights from 0.36 to 0.84 across families of similar error. The claim is a warning against reading weight as need, not a new method."}
+  {
+   "id": "H1",
+   "title": "No loss of accuracy",
+   "statement": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Exploratory support",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H2",
+   "title": "The inputs add",
+   "statement": "That error is lower than the error of the two members that see the total rate only.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Not firm: over economies only",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H3",
+   "title": "Shared reasons hold",
+   "statement": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
+   "pillars": [
+    "P2"
+   ],
+   "status": "Not established",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H4",
+   "title": "Profiles repeat because of what was learned",
+   "statement": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Rejected",
+   "experiments": [
+    "X1",
+    "X3"
+   ]
+  },
+  {
+   "id": "H5",
+   "title": "Something learned is shared",
+   "statement": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Exploratory support after the control",
+   "experiments": [
+    "X1",
+    "X3"
+   ]
+  }
+ ],
+ "contribution_type_draft": {
+  "judged_on": "fifth version of the unpublished r10 draft",
+  "type": "Negative Results",
+  "score": 64,
+  "second": "Use-Inspired (55)"
+ }
 }

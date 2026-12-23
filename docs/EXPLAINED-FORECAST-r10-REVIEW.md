@@ -1,5 +1,26 @@
 # Review of the r10 draft by the judge
 
+## The explained forecast (fourth to sixth versions)
+
+Smith's paper-reviewer in proposal mode, 2026-12-22. Advisory: only the author accepts a revision.
+
+| Version | Score | Main objection | Answer |
+|---|---|---|---|
+| Fourth: exact sum and shared reasons | 3 of 6, confidence 4 | The gain of the inputs was read against weak comparators, the base was hidden, agreement on the total was mechanical and the p values of sharing ignored common shocks | All six blockers confirmed with own code and corrected; the judge closed them |
+| Fifth: profiles of economies as the centre | **2 of 6, confidence 4** | Untrained random responses to the same series give profiles that repeat and agree as much | Confirmed with own code (`untrained.py`): 0.55 to 0.65 of 200 untrained responses repeat at least as much. H4 is rejected and stated so; H5 keeps only what exceeds the control |
+| Sixth: signs of trust set against controls | not read by the judge | | |
+
+Ratings of the fifth version: quality 2, clarity 3, significance 2, originality 2. Contribution type: Negative Results (64), then Use-Inspired (55).
+
+**What stands.** The exact sum with no loss of accuracy over the path, whose structure is known. **What does not.** A firm gain from the five inputs, shared reasons as a filter, and profiles as a finding on the economies.
+
+**What would raise the score, by the judge.** Untrained responses as the control, and, if little exceeds it, making that the paper: persistence and agreement are often read as signs of trust, and untrained functions show both. The sixth version follows that advice. New outcomes (from 2026Q4) and a reading task with people remain owed.
+
+---
+
+# Weight against need (first to third versions)
+
+
 Smith's paper-reviewer in proposal mode, 2026-12-22, on the first version of `EXPLAINED-FORECAST-r10-DRAFT.md`. Advisory: only the author accepts a revision.
 
 **First version: 2 of 6 (reject), confidence 4.** Quality 2, clarity 3, significance 2, originality 2. Numbers reproduced and algebra correct.
