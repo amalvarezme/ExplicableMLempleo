@@ -65,6 +65,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T39 Reports with the observed movement as the document (L82), record and figures again — inline
 - [x] T40 Draft r15 (R1 to R3 and minors of the review of r14, X2, X3), shown before publishing — inline
 - [x] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [x] T42 Recent rise for the whole forecast and the three rates in every reading; H5 by source; marks of the weak quotes — inline
+- [x] T43 Draft r16 (B1 to B3 and minors of the review of r15), shown before publishing — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -189,3 +191,6 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
   - B3: `ltu12` is the share of the unemployed who are long-term (median 35, yearly change 2.8 points), not a rate; two of its four documents speak of a rate.
   - Within economies: random walks with the dates of the panel give -0.50 [-0.65, -0.32] at four quarters, so the observed -0.32 inside economies proves nothing. The comparison has to go.
 - L89 Next, not authorized yet: r16 with B1 to B3, the note at H2, the works 10.1016/j.jmoneco.2022.06.003 and 2601.12654, and the minor points; all with stored results. The judge expects 4 of 6.
+- L90 2026-12-23 User, verbatim: "si", to the question whether to prepare r16 with these changes: H3 stated for the whole forecast and the division between rates apart; H5 by source and limited to reports that describe the past year; H2 on the three unemployment rates, the long-term share apart, with a note on when and why it changed; two works more; the comparison with outcomes within economies removed. No paid readings, no long computation. All of it is chosen after seeing the results, so r16 presents it as description.
+- L91 2026-12-23 T42: with level and last-year change of the total in one regression, both are clear at the four horizons in each forecaster (level -0.06 to -0.31, change +0.06 to +0.31). Three rates together: clear in both from three quarters on in the seven readings. H5 by source: ECLAC and national 0.200 [0.127, 0.272], Commission 0.009 [-0.025, 0.046]. Without the six weak quotes 0.047 [0.010, 0.089]; without employment quotes that name no rate 0.038 [0.002, 0.077]. 17 of 18 firm relations stay within economies.
+- L92 2026-12-23 T43: draft r16 and TREE complete. H2, H3 and H5 changed after seeing results and each says so where it is stated. Labels of the figure no longer overlap in (a). Waits for the author before publishing.
