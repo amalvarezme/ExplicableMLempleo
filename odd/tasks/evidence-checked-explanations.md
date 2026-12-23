@@ -62,7 +62,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T36 Draft r14 (N1 to N5 and minors of the review of r13), shown before publishing — inline; docs/EXPLAINED-FORECAST-r14-DRAFT.md and TREE; L74, L75
 - [x] T37 After the author accepts r14: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 - [ ] T38 X2 and X3: relations with other past origins, another replacement, and every quarter without season (L81) — inline; local
-- [ ] T39 Reports with the observed movement as the document (L82), record and figures again — inline
+- [x] T39 Reports with the observed movement as the document (L82), record and figures again — inline
 - [ ] T40 Draft r15 (R1 to R3 and minors of the review of r14, X2, X3), shown before publishing — inline
 
 ## Resume
@@ -177,3 +177,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
   - Beside the parts, the slope of the base and of the whole forecast (R2).
   - Check: the sample of r14 is computed again and has to give the stored parts.
 - L82 2026-12-23 Rule for the reports in r15, fixed after the review of r14 and therefore not a test: a document is a statement of an observed movement that covers at least two of the four quarters, outside tables. Estimates for the year and table rows are counted apart. H5 speaks of the reports; the gain without a forecaster and the difference stand beside it.
+- L83 2026-12-23 T39 done, `observed.py`: 293 reasons in 194 cases have an observed sentence (the count of the review), 182 only an estimate, 126 only a table row. Share 0.135 [0.090, 0.184], own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071], without the total 0.025 [0.003, 0.052], no forecaster 0.051 [0.016, 0.092], difference -0.003 [-0.020, 0.015]. Not established in 2017-2025, 0.034 [-0.015, 0.088], nor with reports issued by December, 0.033 [-0.007, 0.077]. Figure redone: marks by class and the part of each forecaster; 4 of 28 economies with a document in 2024. Draft r15 started; the marks T38 wait for `robust.py`, running.
