@@ -56,58 +56,46 @@
     ],
     "equation:4": [
       {
-        "id": "2402.05602",
-        "why": "Source of the rules for attention and normalisation layers.",
-        "quote": "extending the Layer-wise Relevance Propagation attribution method to handle attention layers"
+        "id": "1703.01365",
+        "why": "Source of the path attribution.",
+        "quote": "guide the design of a new attribution method called Integrated Gradients"
       },
       {
-        "id": "1908.08474",
-        "why": "Subtracting the mean over past origins fixes a reference, which is a choice.",
-        "quote": "These differ in how they reference the model, the training data, and the explanation context"
+        "id": "2506.05035",
+        "why": "Integrated gradients keep the sign of the effect of points of a series.",
+        "quote": "effectively capture critical points with both positive and negative impacts on predictions"
       }
     ],
     "equation:7": [
-      {
-        "id": "2106.12228",
-        "why": "Few groups allow the full computation.",
-        "quote": "Reducing hundreds or thousands of features to half a dozen or so, makes precise computations practically feasible"
-      },
-      {
-        "id": "2211.06507",
-        "why": "Precedent of splitting the past into windows and giving each a Shapley value.",
-        "quote": "partitioning a sequence into time windows"
-      }
-    ],
-    "equation:8": [
-      {
-        "id": "1903.10464",
-        "why": "Precedent of judging methods by their distance to true Shapley values.",
-        "quote": "gives more accurate approximations to the true Shapley values"
-      },
-      {
-        "id": "10.1038/s42256-023-00620-w",
-        "why": "Precedent of metrics that rank post hoc methods on series.",
-        "quote": "a framework with quantitative metrics to assess the performance of existing post-hoc interpretability methods"
-      }
-    ],
-    "equation:9": [
       {
         "id": "2408.16987",
         "why": "Precedent of judging the direction that explanations give.",
         "quote": "direction alignment and strength alignment"
       },
       {
+        "id": "2609.12639",
+        "why": "Reason for one slope at each horizon.",
+        "quote": "different forecast steps depend on different past values"
+      },
+      {
+        "id": "2610.33330",
+        "why": "Precedent of asking how the influence of a feature changes with the horizon.",
+        "quote": "how much its influence changes across the forecast horizon"
+      }
+    ],
+    "equation:8": [
+      {
         "id": "2110.13369",
         "why": "Precedent of keeping what all good models say.",
         "quote": "consistent across all models with good empirical performance"
       },
       {
-        "id": "2609.12639",
-        "why": "Reason for one slope at each horizon.",
-        "quote": "different forecast steps depend on different past values"
+        "id": "2202.01602",
+        "why": "Reason to ask for one sign in every reading.",
+        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output"
       }
     ],
-    "equation:10": [
+    "equation:9": [
       {
         "id": "10.1073/pnas.2305016120",
         "why": "Supports taking the stated direction from a language model.",
@@ -119,7 +107,7 @@
         "quote": "so the model cannot link them to its training data"
       }
     ],
-    "equation:11": [
+    "equation:10": [
       {
         "id": "2502.12525",
         "why": "Precedent of explaining a difference between two cases.",
@@ -129,6 +117,23 @@
         "id": "1705.07874",
         "why": "Additive values can be subtracted between two predictions.",
         "quote": "a new class of additive feature importance measures"
+      }
+    ],
+    "equation:11": [
+      {
+        "id": "10.1093/biomet/58.3.453",
+        "why": "Source of the biplot and of its approximation of a matrix of higher rank.",
+        "quote": "one may display it approximately by a biplot of a matrix of rank two"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Precedent of a local biplot for unemployment.",
+        "quote": "a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection"
+      },
+      {
+        "id": "10.1016/j.ecoinf.2024.102892",
+        "why": "Precedent of a biplot for predictions with a measure of what the plane keeps.",
+        "quote": "an analytically derived goodness-of-fit metric is provided"
       }
     ],
     "layer:Validation and uncertainty": [
@@ -156,13 +161,18 @@
     "equation:2": [
       {
         "id": "2106.12228",
-        "why": "Values for groups of series, which can be computed in full.",
-        "quote": "makes precise computations practically feasible"
+        "why": "Few groups allow the full computation.",
+        "quote": "Reducing hundreds or thousands of features to half a dozen or so, makes precise computations practically feasible"
       },
       {
-        "id": "1908.08474",
-        "why": "The reference that defines the base is a choice and changes the result.",
-        "quote": "These differ in how they reference the model, the training data, and the explanation context"
+        "id": "2610.29036",
+        "why": "Precedent of nested (Owen) values on regions of a series.",
+        "quote": "We attribute the predictions to the features via Owen values"
+      },
+      {
+        "id": "2211.06507",
+        "why": "Precedent of splitting the past into windows and giving each a Shapley value.",
+        "quote": "partitioning a sequence into time windows"
       },
       {
         "id": "2006.16234",
@@ -172,48 +182,31 @@
     ],
     "equation:5": [
       {
-        "id": "1705.07874",
-        "why": "Parts that add up to the prediction are the property the coupling restores.",
-        "quote": "a new class of additive feature importance measures"
+        "id": "2202.07304",
+        "why": "Source of holding attention heads and normalisation fixed.",
+        "quote": "We identify Attention Heads and LayerNorm as main reasons for such unreliable explanations"
       },
       {
-        "id": "2202.01602",
-        "why": "Methods disagree, so each one is used for one role.",
-        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output"
+        "id": "2402.05602",
+        "why": "A later refinement of the rules for attention layers.",
+        "quote": "extending the Layer-wise Relevance Propagation attribution method to handle attention layers"
       },
       {
-        "id": "2506.05035",
-        "why": "Path attributions are informative along time.",
-        "quote": "conventional Integrated Gradients (IG) effectively capture critical points"
+        "id": "1908.08474",
+        "why": "Subtracting the mean over past origins fixes a reference, which is a choice.",
+        "quote": "These differ in how they reference the model, the training data, and the explanation context"
       }
     ],
     "equation:6": [
       {
         "id": "1705.07874",
-        "why": "A prediction as a sum of values per input.",
-        "quote": "SHAP assigns each feature an importance value for a particular prediction"
+        "why": "Parts that add up to the prediction are the property the joined reading restores.",
+        "quote": "a new class of additive feature importance measures"
       },
       {
-        "id": "2106.12228",
-        "why": "The sum runs over groups of series.",
-        "quote": "The idea is to group the features, for example by type or dependence"
-      }
-    ],
-    "equation:12": [
-      {
-        "id": "10.1093/biomet/58.3.453",
-        "why": "Source of the biplot and of its approximation of a matrix of higher rank.",
-        "quote": "one may display it approximately by a biplot of a matrix of rank two"
-      },
-      {
-        "id": "10.3390/computation13050116",
-        "why": "Precedent of a local biplot for unemployment.",
-        "quote": "a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection"
-      },
-      {
-        "id": "10.1016/j.ecoinf.2024.102892",
-        "why": "Precedent of a biplot for predictions with a measure of what the plane keeps.",
-        "quote": "an analytically derived goodness-of-fit metric is provided"
+        "id": "2202.01602",
+        "why": "Methods disagree, so the joined reading is one more and not the explanation.",
+        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output"
       }
     ],
     "equation:13": [
@@ -355,25 +348,25 @@
       },
       {
         "id": "10.1016/j.techfore.2025.124094",
-        "why": "Partial support: text enters economic forecasts as an input, and SHAP explains them, without a contrast between both.",
+        "why": "Partial support: text enters economic forecasts as an input, and SHAP explains them, without a document beside each reason.",
         "quote": "news sentiment-based uncertainty indices were incorporated as candidate variables"
       }
     ],
     "pillar:P1": [
       {
-        "id": "10.1038/s41551-023-01034-0",
-        "why": "Precedent of combining explanations of several models; shown outside economics.",
-        "quote": "the quality of the explanations can be increased by leveraging ensembles of explainable machine-learning models"
-      },
-      {
-        "id": "10.1007/s12065-026-01145-y",
-        "why": "Precedent of combining explanation methods, by weights and not by role.",
-        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods"
-      },
-      {
         "id": "10.1080/24694452.2024.2350982",
         "why": "Precedent of checking Shapley values against a known process.",
         "quote": "GeoShapley values are validated against known data-generating processes"
+      },
+      {
+        "id": "10.1038/s42256-023-00620-w",
+        "why": "Reason to read a relation with more than one method.",
+        "quote": "they produce different results when applied to a given task"
+      },
+      {
+        "id": "10.1007/s12065-026-01145-y",
+        "why": "Precedent of reading several explanation methods together; it weights them, here they are read one by one.",
+        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods"
       }
     ],
     "pillar:P2": [
@@ -523,14 +516,14 @@
     ],
     "equation:3": [
       {
-        "id": "1703.01365",
-        "why": "Source of the path attribution.",
-        "quote": "guide the design of a new attribution method called Integrated Gradients"
+        "id": "1705.07874",
+        "why": "A prediction as a sum of values per input.",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction"
       },
       {
-        "id": "2506.05035",
-        "why": "Integrated gradients keep the sign of the effect of points of a series.",
-        "quote": "effectively capture critical points with both positive and negative impacts on predictions"
+        "id": "1908.08474",
+        "why": "The reference that defines the base is a choice and changes the result.",
+        "quote": "These differ in how they reference the model, the training data, and the explanation context"
       }
     ],
     "equation:18": [
@@ -1097,19 +1090,19 @@
     ],
     "hypothesis:H2": [
       {
-        "id": "10.1038/s41551-023-01034-0",
-        "why": "Partial support: explanations taken together were better. It joins models, not methods by role.",
-        "quote": "the quality of the explanations can be increased by leveraging ensembles"
+        "id": "10.1007/s10618-024-01045-8",
+        "why": "The claim is not trivial: methods often disagree on series.",
+        "quote": "the saliency maps can and often disagree, so it is unclear which one to use"
+      },
+      {
+        "id": "10.1007/s10994-023-06312-1",
+        "why": "Partial support: different models can share the inputs they use, for images.",
+        "quote": "some common features might be used by the majority of models"
       },
       {
         "id": "10.1007/s12065-026-01145-y",
-        "why": "Partial support: joining methods improves reliability.",
+        "why": "Partial support: reading methods together improves reliability.",
         "quote": "improves the reliability and interpretability of XAI outputs"
-      },
-      {
-        "id": "10.1038/s42256-023-00620-w",
-        "why": "Precedent of judging methods on data with a known answer.",
-        "quote": "design a synthetic dataset with known discriminative features"
       }
     ],
     "hypothesis:H3": [
@@ -1119,14 +1112,14 @@
         "quote": "increases in unemployment are followed by decreases of similar amplitude"
       },
       {
-        "id": "10.1007/s10994-023-06312-1",
-        "why": "Partial support: different models can share the inputs they use, for images.",
-        "quote": "some common features might be used by the majority of models"
-      },
-      {
         "id": "10.1086/718588",
         "why": "Partial support: in US recoveries the yearly fall depends on the level.",
         "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
+      },
+      {
+        "id": "10.1016/j.strueco.2022.11.009",
+        "why": "Partial support: variations of different length relate differently with unemployment.",
+        "quote": "short-run, medium-run, and long-run variations"
       }
     ],
     "hypothesis:H4": [
@@ -1142,27 +1135,32 @@
       },
       {
         "id": "10.1057/s41294-026-00286-4",
-        "why": "Partial support: countries move apart at one date, so differences between them can be contrasted.",
+        "why": "Partial support: countries move apart at one date, so their reports can differ.",
         "quote": "countries do not synchronize in their business cycle dynamics"
       }
     ],
     "hypothesis:H5": [
       {
-        "id": "10.1016/j.strueco.2022.11.009",
-        "why": "Partial support: variations of different length relate differently with unemployment.",
-        "quote": "short-run, medium-run, and long-run variations"
+        "id": "10.1002/jae.2907",
+        "why": "Partial support: economic text follows unemployment. It speaks of newspapers.",
+        "quote": "can materially improve forecasts of macroeconomic variables including GDP, inflation and unemployment"
       },
       {
-        "id": "10.1007/s10489-026-07278-y",
-        "why": "Partial support: patterns in time and between inputs have to be read together.",
-        "quote": "revealing critical inter-feature relationships and temporal patterns that drive predictions"
+        "id": "10.1057/s41294-026-00286-4",
+        "why": "Partial support: reports of another economy should fit worse, since countries do not move together.",
+        "quote": "countries do not synchronize in their business cycle dynamics"
       }
     ],
-    "layer:Coupled explanation": [
+    "layer:Exact parts read by three principles": [
       {
         "id": "2106.12228",
         "why": "Shapley values between a few groups of series.",
         "quote": "compute and present Shapley values for these groups instead of for all individual features"
+      },
+      {
+        "id": "2601.06114",
+        "why": "Precedent of players that join variables and segments of time.",
+        "quote": "constructs explanatory units as group-segment players"
       },
       {
         "id": "1703.01365",
@@ -1170,12 +1168,12 @@
         "quote": "guide the design of a new attribution method called Integrated Gradients"
       },
       {
-        "id": "2402.05602",
-        "why": "Source of relevance for attention layers.",
-        "quote": "extending the Layer-wise Relevance Propagation attribution method to handle attention layers"
+        "id": "2202.07304",
+        "why": "Source of the relevance used in the transformer.",
+        "quote": "a proper extension of the well-established LRP method to Transformers"
       }
     ],
-    "layer:Relations with the inputs": [
+    "layer:Level and movement": [
       {
         "id": "2408.16987",
         "why": "Limits the reading: explanations are not evidence of relations in the data.",
@@ -1192,7 +1190,7 @@
         "quote": "the importance of input samples and feature selection"
       }
     ],
-    "layer:Contrast with reports": [
+    "layer:Documented reasons": [
       {
         "id": "2608.08126",
         "why": "Shows the inverse direction, text written from attributions, and how it can contradict them.",
