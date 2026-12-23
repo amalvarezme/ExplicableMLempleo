@@ -1,5 +1,5 @@
 {
- "note": "Problem tree, pillars and hypotheses of the r14 draft: exact parts of an explained forecast, relations in two forecasters, and a document of the same period for each reason. Not published.",
+ "note": "Problem tree, pillars and hypotheses of the r15 draft: exact parts of an explained forecast, relations that stay under other choices of the explanation, and a report that saw the movement behind each reason.",
  "problem_tree": {
   "central": {
    "text": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
@@ -58,7 +58,7 @@
   {
    "id": "P3",
    "name": "Documented reasons",
-   "summary": "Gives each last-year part the quote, document, date and period of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
+   "summary": "Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots.",
    "answers": "DC3"
   }
  ],
@@ -76,11 +76,11 @@
   {
    "id": "H2",
    "title": "Two forecasters, one sign",
-   "statement": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
+   "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
    "pillars": [
     "P1"
    ],
-   "status": "Holds in five of six inputs from two quarters on, exploratory",
+   "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
    "experiments": [
     "X2",
     "X3"
@@ -93,7 +93,7 @@
    "pillars": [
     "P2"
    ],
-   "status": "Holds in the transformer from two quarters on; the trees share the level only; exploratory",
+   "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
    "experiments": [
     "X2",
     "X3"
@@ -111,12 +111,12 @@
   },
   {
    "id": "H5",
-   "title": "The last-year reasons can be documented",
-   "statement": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
+   "title": "Reports saw the recent movements of their own economy",
+   "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
    "pillars": [
     "P3"
    ],
-   "status": "Holds, rule fixed before reading",
+   "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
    "experiments": [
     "X1"
    ]

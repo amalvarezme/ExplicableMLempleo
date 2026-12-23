@@ -1,6 +1,6 @@
 # An explained forecast of unemployment for 28 economies
 
-Draft of revision r15, 2026-12-23. The centre is a forecast that arrives with its reasons: exact parts by labour input that separate where an economy stands from what moved in the last year, relations with the inputs that hold in two forecasters and under other choices of the explanation (T38), and beside each reason the sentence of a public report that saw the same movement, or the note that none did. Not published.
+Draft of revision r15, 2026-12-23. The centre is a forecast that arrives with its reasons: exact parts by labour input that separate where an economy stands from what moved in the last year, relations with the inputs that hold in two forecasters and under other choices of the explanation, and beside each reason the sentence of a public report that saw the same movement, or the note that none did. Not published.
 
 ## Question
 
@@ -8,7 +8,7 @@ Why does the forecast of unemployment of an economy rise or fall, which labour i
 
 The forecaster has to be acceptable, not a record. Total unemployment alone forecasts about as well as the six inputs together, so the six inputs are here to explain: they say which side of the labour market the forecast leans on. The work goes into its reasons. Each reason has three things to show: a size that adds up to the forecast, a sign that a second forecaster of another family confirms or not, and a report that saw the same movement in the same months.
 
-**Contribution claimed.** (i) An explained forecast for 28 economies, four horizons and six labour inputs. Its parts add up to the forecast and are exact Shapley values, nested by input and by moment: level, changes of the last year, older changes. (ii) A map of relations between the forecast and the inputs in two families of forecasters. Both lower the forecast where unemployment is high, at every horizon and also within economies. Over six inputs and four horizons they give the level the same sign in 21 of 24 relations and never clearly opposite ones. What a movement of the last year does depends more on the forecaster, so it is given for each one. (iii) A documentary record of the reasons: one report for each economy and year, read by three language models, and for each last-year part the sentence that saw the movement, the document, its date and the quarters that it describes, or a recorded silence. Estimates for the year and rows of tables are kept apart. Reports document the recent movement of the inputs behind each part. They do not validate the size or sign of the part. The display joins them in two linked local biplots and a contrast of two economies.
+**Contribution claimed.** (i) An explained forecast for 28 economies, four horizons and six labour inputs. Its parts add up to the forecast and are exact Shapley values, nested by input and by moment: level, changes of the last year, older changes. (ii) A map of relations between the forecast and the inputs in two families of forecasters. In both, high unemployment lowers the forecast at every horizon once the season is removed, by an amount near the one seen in the outcomes. Of the 24 relations that are clear in both forecasters, 18 stay clear with other past origins, with another way to replace an input and with the origins of every quarter. What a rise of total unemployment in the last year does depends on the forecaster, so it is given for each one. (iii) A documentary record of the reasons: one report for each economy and year, read by three language models, and for each last-year part the sentence that saw the movement, the document, its date and the quarters that it describes, or a recorded silence. Estimates for the year and rows of tables are kept apart. Reports document the recent movement of the inputs behind each part. They do not validate the size or sign of the part. The display joins them in two linked local biplots and a contrast of two economies.
 
 **What is known.** The closest work to (ii) forecasts unemployment in the United States one year ahead and tests its Shapley values [22, 23]; here the inputs are split into level and movement, for 28 economies, and read in two forecasters. The closest work to (iii) writes explanations of forecasts from factors and retrieved news [24]; here nothing is written, each exact part receives a verbatim quote or a recorded silence, and the quotes of other economies are the reference. A related check compares what narratives of stock forecasts claim with the attributions behind them [27]; it uses no outside document. Models that predict equally well can give different attributions, and the class of the model decides much of it [28]; keeping only what good models agree on is known too [29]. The rest is known: Shapley values of groups [4], one value for all the lags of a variable [25], and of segments of time and variables [14, 15, 16], also by horizon [10, 17], and exact ones inside a transformer [18]; Shapley values passed through a series of models [19]; the gap between two forecasts divided exactly between groups of inputs [26]; integrated gradients [5]; relevance for transformers with attention and normalisation held fixed [20] and its later refinement [6]; the merging of several explanations [1, 2] and where they agree [3]; language models that write explanations, which can contradict the attributions they receive [7]; local biplots for unemployment in one economy [8]. That high unemployment falls by a stable share of its level each year is known for the United States [21]. No work was found that gives each reason of an unemployment forecast its document, nor a panel of economies explained in this way. The search was short: the queries and works of three reviews.
 
@@ -16,7 +16,7 @@ The forecaster has to be acceptable, not a record. Total unemployment alone fore
 
 ## Problem tree
 
-**Central problem.** Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies. It is measured by the relations that both forecasters give clearly with one sign (8), 24 of 48, and by the share of the weight of the last-year reasons that a report saw (9), 0.13.
+**Central problem.** Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies. It is measured by the relations that both forecasters give clearly with one sign (8) under every choice of the explanation, 18 of 48, and by the share of the weight of the last-year reasons that a report saw (9), 0.13.
 
 | Id | Direct cause | Evidence so far |
 |---|---|---|
@@ -39,7 +39,7 @@ The forecaster has to be acceptable, not a record. Total unemployment alone fore
 | P3 Documented reasons | DC3 | Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots | H4, H5 |
 
 - **H1. Acceptable forecaster (precondition).** The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.
-- **H2. Two forecasters, one sign.** The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.
+- **H2. Two forecasters, one sign.** The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.
 - **H3. A high level lowers the forecast and a recent rise raises it.** In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.
 - **H4. Reports describe the economy of the forecast.** The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.
 - **H5. Reports saw the recent movements of their own economy.** Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.
@@ -112,6 +112,8 @@ $$
 
 A relation belongs to a part. The base $b$ also changes with the context, so the slope of the base and of the whole forecast on the level are given beside those of the parts. The path (4), and in the transformer the relevance (5), read the sign again inside one forecaster. The joined readings (6) contain the exact totals and are left out. The same slope within economies takes from each value the mean of its economy. The 48 relations are read without a correction for their number.
 
+**Other choices of the explanation.** The values (2) depend on the past origins and on the way of replacing an input, so the relations are computed again with (a) three other samples of 16 past origins; (b) a near replacement, where the pieces left out come from the 16 past origins nearest to the case in the pieces kept, so that the mixed windows are like observed ones; and (c) the origins of the four quarters, each with past origins of its own quarter. In (c) the season is removed: level, change, part, base and forecast lose the mean of their economy in that quarter and take back the mean of their economy. A relation is **firm** when (8) holds with the same sign in the sample of the text and in (a), (b) and (c). A fourth reading replaces with the past of the same economy and takes the level against that past; it asks another question and is reported apart.
+
 The relations belong to the forecaster. The same slopes are computed on the observed changes to see where the panel shows them too. They are not causes.
 
 ## 3. Documented reasons
@@ -161,27 +163,55 @@ Outcomes and reports had been used before, so everything here is exploratory exc
 | Hypothesis | Observed | Reading |
 |---|---|---|
 | H1 | Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, resampling economies. With years resampled too, each origin with the same weight, -0.076 [-0.186, 0.013] and -0.042 [-0.147, 0.041] | **Holds** over economies, not with years resampled. At four quarters alone the gain is not established, against SARIMA or against no change: -0.074 [-0.199, 0.042] and -0.026 [-0.123, 0.062] against the second |
-| H2 | Level: the exact parts of both forecasters have one sign in 21 of 24 relations and are clear in both in 19; none has clearly opposite signs. The three without agreement are employment at three and four quarters and long-term unemployment at one, near zero in the trees. Inside each forecaster every principle agrees, 24 of 24. Within economies, four quarters ahead, both are negative in the five inputs other than employment | **Holds in the five inputs other than employment from two quarters on**, and in four of them at every horizon |
-| H3 | Total, level: negative and clear in both at every horizon. Total, last-year change: transformer +0.06, +0.15, +0.29, +0.35, clear from two quarters on; trees -0.08, -0.09, -0.07, +0.01, clear and negative up to three | **Holds in the transformer** from two quarters on. The trees share the level only |
+| H2 | Firm for total and low-education unemployment at every horizon, and for youth and long-term unemployment from two quarters on: 14 of 16. Inside each forecaster the principles agree on the sign, 24 of 24 levels | **Holds from two quarters on in the four inputs**, and at one quarter in two of them. It was worded for six inputs in r14; the level of participation and of employment is not firm |
+| H3 | Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35, clear from two quarters on; trees -0.08, -0.09, -0.07, +0.01, clear and negative up to three | **Holds for the level in both forecasters, and for the recent rise only in the transformer**, so it is not supported as stated |
 | H4 | Declared test, 66 cases of 2022 to 2024, whole weights of the forecaster in use then: 0.101 [0.051, 0.154] and 0.088 [0.034, 0.146] more weight confirmed by own reports than by those of others, one value for each reader | **Holds**, declared before reading. Without the total the intervals include zero |
 | H5 | 480 cases, observed sentences. Documented share (9) 0.13 [0.09, 0.18]; own minus others 0.048 [0.009, 0.091]; against economies of the same region 0.036 [0.002, 0.071]; without the total 0.025 [0.003, 0.052]. The movements alone, with no forecaster, give 0.051 [0.016, 0.092]: the difference is -0.003 [-0.020, 0.015] | **Holds, as a property of the reports**, not of the forecaster. In 2008-2016 0.064 [0.019, 0.115]; in 2017-2025, 0.034 [-0.015, 0.088], and with reports issued by December, 0.033 [-0.007, 0.077], it is not established |
 
-**The relations.** Slopes (7) of the exact parts in each forecaster, in points for each standard deviation, four quarters ahead. In bold, clear in both with one sign (8).
+**The relations.** Slopes (7) of the exact parts in each forecaster, in points for each standard deviation, four quarters ahead. Third-quarter origins. In bold, firm.
 
 | Input | Level, trees | Level, transformer | Last-year change, trees | Last-year change, transformer |
 |---|---|---|---|---|
 | Total | **-0.09 [-0.16, -0.06]** | **-0.50 [-0.72, -0.39]** | +0.01 [-0.01, 0.04] | +0.35 [0.27, 0.44] |
 | Low education | **-0.16 [-0.23, -0.12]** | **-0.09 [-0.11, -0.06]** | +0.16 [0.09, 0.25] | +0.01 [-0.03, 0.05] |
-| Participation | **-0.05 [-0.08, -0.02]** | **-0.05 [-0.06, -0.03]** | +0.01 [-0.00, 0.02] | -0.03 [-0.06, -0.02] |
+| Participation | -0.05 [-0.08, -0.02] | -0.05 [-0.06, -0.03] | +0.01 [-0.00, 0.02] | -0.03 [-0.06, -0.02] |
 | Youth | **-0.04 [-0.07, -0.02]** | **-0.05 [-0.07, -0.03]** | +0.05 [0.03, 0.08] | -0.00 [-0.02, 0.01] |
 | Long-term | **-0.04 [-0.07, -0.02]** | **-0.04 [-0.06, -0.03]** | **-0.07 [-0.12, -0.05]** | **-0.04 [-0.08, -0.01]** |
 | Employment | +0.00 [-0.00, 0.01] | -0.05 [-0.07, -0.03] | **-0.06 [-0.12, -0.04]** | **-0.04 [-0.08, -0.02]** |
 
-In words: where unemployment is high, both forecasters expect it to fall over the year, in line with what is known of recoveries [21]. They do so at one quarter as well, -0.02 in the trees and -0.10 in the transformer, and when each economy is compared with its own mean, -0.09 [-0.17, -0.05] and -0.42 [-0.72, -0.22]. So the relation is not only a difference between economies of high and low unemployment.
+**High unemployment lowers the forecast.** Slopes on the level of total unemployment, origins of the four quarters with the season removed, 1,901 cases, in points for each standard deviation:
 
-A movement of the last year is read in two ways. The transformer expects part of a rise in unemployment to go on. The trees expect it to turn back within three quarters, and give the persistence to the rate of people with low education, +0.16. The two agree on employment from two quarters on, where a rise lowers the forecast, and on long-term unemployment at three and four quarters: a rise in it also lowers the forecast, against the reading of the total. Over the last-year relations, both forecasters have one sign in 18 of 24, clear in 5, and clearly opposite ones in 2, the total at two and three quarters. Here the principles do inform: they agree in 23 of 24 relations in the trees and in 16 of 24 in the transformer. The mean of the two forecasters is used because it is more accurate, and its last-year parts are shown with the part of each one beside them.
+| | One quarter | Two | Three | Four |
+|---|---|---|---|---|
+| Level part, trees | -0.01 [-0.03, -0.01] | -0.04 [-0.08, -0.03] | -0.08 [-0.15, -0.06] | -0.09 [-0.15, -0.06] |
+| Level part, transformer | -0.11 [-0.17, -0.07] | -0.24 [-0.36, -0.17] | -0.41 [-0.58, -0.31] | -0.54 [-0.76, -0.42] |
+| Base | +0.03 [0.01, 0.06] | +0.08 [0.04, 0.13] | +0.13 [0.09, 0.21] | +0.18 [0.12, 0.28] |
+| Whole forecast | -0.07 [-0.14, -0.02] | -0.14 [-0.24, -0.06] | -0.24 [-0.38, -0.14] | -0.30 [-0.46, -0.18] |
+| Observed change, 1,806 cases | -0.09 [-0.18, -0.00] | -0.18 [-0.36, -0.03] | -0.27 [-0.51, -0.07] | -0.36 [-0.65, -0.12] |
 
-In the observed changes, four quarters ahead, the level has the same sign in the total, -0.35 [-0.70, -0.08], low education, -0.33 [-0.54, -0.13], youth, -0.31 [-0.63, 0.01], and long-term unemployment, -0.24 [-0.48, 0.01], and the opposite one in participation, +0.15 [-0.07, 0.40], and employment, +0.25 [0.00, 0.50], each input taken alone. At one quarter the observed level has the opposite sign of the forecaster in the total, youth, low education and long-term unemployment, and the same in participation and employment, -0.24 and -0.23; third-quarter origins mix it with the season. No observed slope on a last-year change leaves zero out.
+The whole forecast falls with the level in each of the two forecasters and at every horizon, and the outcomes do the same by a similar amount, in line with what is known of recoveries in the United States [21]. The base goes the other way, because the usual size of the changes, region and economy enter it. The row of outcomes was added after the others had been read.
+
+With third-quarter origins alone and the season left in, the whole forecast does not fall with the level at one and two quarters, +0.06 [-0.05, 0.16] and +0.04 [-0.08, 0.27], and does at three and four, -0.21 [-0.36, -0.08] and -0.30 [-0.49, -0.17]. The level part is negative at the four horizons there too.
+
+Part of this is a difference between economies. When each one is compared with its own mean, the level part stays negative at every horizon in both forecasters, at four quarters -0.05 [-0.09, -0.03] and -0.27 [-0.44, -0.16], but the whole forecast is not clearly so, -0.08 [-0.24, 0.02], while the outcomes are, -0.32 [-0.69, -0.09]. Nor does it fall with the distance of the economy to its own past, in third quarters: +0.06 [-0.16, 0.23]. The map says where unemployment is high between economies better than when it is high inside one.
+
+**Which relations are firm.**
+
+| Reading | Levels with one sign in both, of 24 | Levels of the 19 kept | Last-year changes with one sign in both, of 24 | Last-year changes of the 5 kept | Last-year changes clearly opposite |
+|---|---|---|---|---|---|
+| Sample of the text | 21 | 19 | 18 | 5 | 2 |
+| (a) Three other samples | 21, 21, 21 | 19, 19, 19 | 18, 17, 17 | 5, 4, 5 | 3, 4, 3 |
+| (b) Near replacement | 22 | 15 | 19 | 4 | 0 |
+| (c) Every quarter, no season | 21 | 18 | 18 | 5 | 5 |
+| Past of the same economy | 21 | 19 | 17 | 4 | 4 |
+
+"Kept" means clear in both forecasters with the sign of the text. Fourteen levels and four last-year changes are firm. The levels are those of H2. The last-year changes are employment from two quarters on, where a rise lowers the forecast, and long-term unemployment at four quarters, where a rise also lowers it.
+
+Inside each forecaster the path and the relevance give the last-year changes the sign of the exact parts in 23 of 24 relations in the trees and in 16 of 24 in the transformer, so there the exact parts are the only ones shown. The choice of past origins changes almost nothing. The way of replacing does: with the near replacement the level of participation, negative in the text, turns positive in both forecasters at three quarters. Its relation belongs to the way of asking and is not used as a reason. The level of employment is near zero in the trees of the text and changes sign in the transformer.
+
+**A recent rise is read in two ways.** The transformer expects part of a rise in total unemployment to go on, in every reading from two quarters on. The trees expect it to turn back within three quarters, and give the persistence to the rate of people with low education, +0.16. The two disagree clearly at two and three quarters in every reading but the near one, where the trees leave zero out only at one quarter, -0.03, and at four, +0.07, there with the sign of the transformer. That accurate models of different classes give different attributions is known [28]. The mean of the two is used because it is more accurate, and the figure shows the value of each one beside its last-year part. In the outcomes without season a rise in the total goes with a later rise, +0.31 [-0.18, 0.72] at four quarters, but no slope on its last-year change leaves zero out, so the panel does not settle which forecaster is right.
+
+In the outcomes without season the level has the sign of the forecaster at every horizon in the total, low education and long-term unemployment, all clear, and in youth, clear at four quarters only. In participation and employment it has the opposite sign. These are again the inputs whose level is not firm.
 
 **The documents.** What the reports give for the 2,880 last-year reasons:
 
@@ -220,13 +250,11 @@ The last row is the check of the period: a statement about other months document
 | Id | Experiment | Tests | Cost |
 |---|---|---|---|
 | X1 | The same reading of reports on origins that nobody has seen, 2026 on, with the observed movement as the declared rule | H5 | Needs new data and three readings for each case |
-| X2 | The parts and relations with other past origins and another way to replace an input | H2, H3 | Local, hours |
-| X3 | The relations on the origins of every quarter, with the season removed | H2, H3 | Local, hours |
 | X4 | Reading task: analysts say why two economies differ and which reasons are documented, with the planes (11), the contrast (10) and the quotes, and with Shapley values alone | Use | Needs people |
 
 ## 6. Scope
 
-The parts explain the forecaster, not the economy. On a target with known parts, the exact values of trained trees miss them by 0.86 of their size and those of a transformer by 1.17: a forecaster trained on this panel recovers little of what made the target, and no explanation can repair that. Voting between methods was tried and is not used: parts on whose sign five readings agree are not right more often than others of the same size, -0.014 [-0.080, 0.052]. The six inputs lower the path error against the same two models on total unemployment alone by 0.004 and 0.009, not established. Earlier checks found that profiles of an economy repeat as much in untrained responses, as was found for text classifiers [13], so no claim rests on repetition. The documented origin of the change in activity (trade, finance, energy) does not go with the reasons, p 0.14. Data are the latest vintage. A reader model may remember an economy or a year. The analogies with prototypes (Equations 1 to 42 of revision r09) stand as published there and stay as a shortened section of the paper.
+The parts explain the forecaster, not the economy. On a target with known parts, the exact values of trained trees miss them by 0.86 of their size and those of a transformer by 1.17: a forecaster trained on this panel recovers little of what made the target, and no explanation can repair that. Voting between methods was tried and is not used: parts on whose sign five readings agree are not right more often than others of the same size, -0.014 [-0.080, 0.052]. The relations that are not firm are listed and not used. The season is removed with means of the whole period, which is a way of reading and not of forecasting. The six inputs lower the path error against the same two models on total unemployment alone by 0.004 and 0.009, not established. Earlier checks found that profiles of an economy repeat as much in untrained responses, as was found for text classifiers [13], so no claim rests on repetition. The documented origin of the change in activity (trade, finance, energy) does not go with the reasons, p 0.14. Data are the latest vintage. A reader model may remember an economy or a year. The analogies with prototypes (Equations 1 to 42 of revision r09) stand as published there and stay as a shortened section of the paper.
 
 ## References
 
