@@ -20,7 +20,7 @@ An accurate model explained afterwards has no contribution of its own for an inp
 
 | Id | Direct cause | Evidence so far |
 |---|---|---|
-| DC1 | Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present. | Joint share by horizon 0.33 to 0.46 in unrestricted trees and 0.33 to 0.41 in the transformer; the tabular model is being measured |
+| DC1 | Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present. | Joint share by horizon 0.56 to 0.79 in the mean of the unrestricted families: 0.33 to 0.46 in the trees, 0.33 to 0.41 in the transformer and 1.16 to 1.37 in the tabular model |
 | DC2 | Forecasters of similar accuracy give different reasons for the same date. | Correlation between the parts of three exact sums, third member alone: youth 0.48 to 0.81, education 0.44 to 0.88, employment 0.01 to 0.60 |
 | DC3 | Panel averages hide which labour inputs move the forecast of each economy. | Among the five inputs the leading one differs: youth in Finland and Sweden, education in Greece and North Macedonia |
 
@@ -71,7 +71,7 @@ $$
 
 The own-history term $o_h$ is what the forecaster says with the total rate of the case and the other inputs as in those past origins of the panel. It joins the base to the part of the total because the base alone is a poor forecast. Its size is exact and its inside is not explained. By design the five inputs enter one member of three, so the forecaster limits their weight; what it reads is their relative weight. The parts describe the forecaster and are not causes.
 
-**What the restriction gives up.** For an unrestricted forecaster $g$ with value $v(S)$ of a set $S$ of groups, the others replaced by those of the past origins, the joint share is the part of the movement that no sum of single inputs explains, zero for (1) by construction:
+**What the restriction gives up.** For an unrestricted forecaster $g$ with value $v(S)$ of a set $S$ of groups, the others replaced by those of the past origins, the joint share is the size of what no sum of single inputs explains over the size of the movement. It is zero for (1) by construction and passes one when the single effects miss the forecast by more than it moves:
 
 $$
 \Lambda=\overline{\Big|g-v(\varnothing)-\sum_j\big[v(\{j\})-v(\varnothing)\big]\Big|}\Big/\overline{\big|g-v(\varnothing)\big|}.
@@ -165,7 +165,6 @@ Path errors use the origins with four outcomes. Against no change the gain is es
 | Id | Experiment | Tests | Cost |
 |---|---|---|---|
 | X1 | The control (8) with non-linear untrained responses and with members trained on exchanged outcomes | H4, H5 | Local, minutes |
-| X2 | Joint share of the tabular model | DC1 | Local, running |
 | X3 | Freeze models, past origins, code and rules before 2027 and read once the outcomes of origins from 2026Q3 | H1 to H5 | First outcomes from 2026Q4, four quarters ahead in late 2027 |
 | X4 | Reading task: analysts say why two economies differ, with (9) and with Shapley values computed afterwards | Use | Needs people |
 
