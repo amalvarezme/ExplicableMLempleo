@@ -77,16 +77,16 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "4817d4046d2bcf9d92507e833362bf38c5d2dfec9424084d110fe97ac1234cf3",
+    ".papersmith/model_spec.json": "3566c9e93c66a4a737a7410aefdbf168e4c46d8a858cefabb3f614e96bc9f979",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.md": "e43811b32704428943f5f5e8d48139f61bdddc42f3bab5a241fe877e59f8da9c",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json": "ebd49cda887ed24a079020fc88112aa465341a43ccc3ac4b4b3995c3d07b52cd",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.md": "1eb1ecb1a6e9e95d740f5450f1af398121228bc5292a39d43f4a9e5c2cac39e7",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json": "33d7e668ee1dbbdf0da75e16ae0d1f7312c33ed33186392d14f2e30050af8925",
     "sota-pool/atlas.json": "48d60191f7d5fb5575073d94c06a8c8f8a21794bc522188edab6f3b76a002521",
-    "sota-pool/candidates.json": "fe29538bbe6a8244ad817e5645f831f880f296625c8e8e42c634595477e137bf"
+    "sota-pool/candidates.json": "81d58a95eaedf2d3ff303fae6d1a28dc5a6a719677ab63c01fa96b54024424e4"
   },
   "nodes": [
     {
@@ -110,7 +110,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -125,7 +125,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -140,7 +140,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -149,13 +149,13 @@
     },
     {
       "contribution": "contribution3",
-      "detail": "Gives each last-year part the quote, document, date and period of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
+      "detail": "Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots.",
       "id": "pillar:P3",
       "label": "Documented reasons",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -170,7 +170,7 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -179,14 +179,14 @@
       "type": "hypothesis"
     },
     {
-      "detail": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
+      "detail": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
       "id": "hypothesis:H2",
-      "label": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
+      "label": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -202,7 +202,7 @@
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -218,7 +218,7 @@
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
@@ -227,19 +227,19 @@
       "type": "hypothesis"
     },
     {
-      "detail": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
+      "detail": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
       "id": "hypothesis:H5",
-      "label": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
+      "label": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r14.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r15.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "The last-year reasons can be documented",
+      "title": "Reports saw the recent movements of their own economy",
       "type": "hypothesis"
     },
     {

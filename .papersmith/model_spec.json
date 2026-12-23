@@ -2,8 +2,8 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r14 published locally on 2026-12-23. Owed: protocol for X1 to X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Relations with the inputs are read in each of its two members: both lower the forecast where unemployment is high. Each last-year reason carries the quote, document, date and period of a public report that states the movement behind it, or the note that none does, in two linked local biplots.",
+  "trl": "Proposal r15 published locally on 2026-12-23. X2 and X3 done. Owed: protocol for X1 and X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Relations with the inputs are read in each of its two members and kept only if they stay under other past origins, another way to replace an input and the origins of every quarter: 18 do. High unemployment lowers the forecast at every horizon, as it does in the outcomes. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
   "novelty": {
     "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
@@ -64,7 +64,7 @@
       {
         "id": "P3",
         "name": "Documented reasons",
-        "summary": "Gives each last-year part the quote, document, date and period of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
+        "summary": "Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots.",
         "contribution": "contribution3"
       }
     ],
@@ -82,14 +82,14 @@
       },
       {
         "id": "H2",
-        "statement": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
+        "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
         "pillars": [
           "P1"
         ],
         "experiments": [],
         "title": "Two forecasters, one sign",
-        "status": "Holds in five of six inputs from two quarters on, exploratory",
-        "evidence": "Same sign in 21 of 24 relations, clear in both in 19, never clearly opposite. Within economies, four quarters ahead, both negative in the five inputs other than employment."
+        "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
+        "evidence": "Firm in both forecasters in 14 of 16 levels of the four unemployment inputs: total and low education at every horizon, youth and long-term from two quarters on. The levels of participation and employment are not firm."
       },
       {
         "id": "H3",
@@ -99,8 +99,8 @@
         ],
         "experiments": [],
         "title": "A high level lowers the forecast and a recent rise raises it",
-        "status": "Holds in the transformer from two quarters on; the trees share the level only; exploratory",
-        "evidence": "Level: negative and clear in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01."
+        "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
+        "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01."
       },
       {
         "id": "H4",
@@ -115,17 +115,17 @@
       },
       {
         "id": "H5",
-        "statement": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
+        "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "The last-year reasons can be documented",
-        "status": "Holds, rule fixed before reading",
-        "evidence": "480 cases, three readers: documented share 0.29 against 0.20 with reports of others, 0.093 [0.058, 0.131]; without the total 0.032 [0.009, 0.059]. Weights without a forecaster give 0.071."
+        "title": "Reports saw the recent movements of their own economy",
+        "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
+        "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088]."
       }
     ],
-    "source_revision": "r14",
+    "source_revision": "r15",
     "retired": {
       "causes": [
         {
@@ -287,27 +287,27 @@
         },
         {
           "id": "H2",
-          "statement": "Four quarters ahead, exact Shapley values, integrated gradients and relevance give the level of each input the same sign of relation with the forecast, in both forecasters.",
+          "statement": "The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.",
           "pillars": [
             "P1"
           ],
           "experiments": [],
-          "title": "Three principles, one sign",
-          "status": "Holds in five of six inputs, exploratory",
-          "evidence": "At four quarters the seven readings give one sign in five of six inputs; in employment the trees give +0.004. 21 of 24 pairs of input and horizon are firm.",
-          "last_revision": "r13"
+          "title": "Two forecasters, one sign",
+          "status": "Holds in five of six inputs from two quarters on, exploratory",
+          "evidence": "Same sign in 21 of 24 relations, clear in both in 19, never clearly opposite. Within economies, four quarters ahead, both negative in the five inputs other than employment.",
+          "last_revision": "r14"
         },
         {
           "id": "H5",
-          "statement": "Reports of the economy document a larger share of the weight of its last-year parts than reports of other economies do, also with documents dated before the forecast.",
+          "statement": "Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.",
           "pillars": [
             "P3"
           ],
           "experiments": [],
           "title": "The last-year reasons can be documented",
-          "status": "Holds, exploratory",
-          "evidence": "Documented share 0.30 against 0.21 with reports of others: 0.092 [0.048, 0.144]; dated up to September 0.042 [0.008, 0.080]. Weights without a forecaster give 0.085.",
-          "last_revision": "r13"
+          "status": "Holds, rule fixed before reading",
+          "evidence": "480 cases, three readers: documented share 0.29 against 0.20 with reports of others, 0.093 [0.058, 0.131]; without the total 0.032 [0.009, 0.059]. Weights without a forecaster give 0.071.",
+          "last_revision": "r14"
         },
         {
           "id": "H3",
@@ -334,13 +334,13 @@
       },
       {
         "name": "Level and movement",
-        "description": "Slope of each part on the level and the last-year change of its input, in each forecaster and by horizon, and when it is clear in both (Eqs. 7 and 8).",
+        "description": "Slope of each part on the level and the last-year change of its input, in each forecaster and by horizon, and when it is clear in both and stays so under other choices of the explanation (Eqs. 7 and 8).",
         "tag": "Block 2",
         "nodes": []
       },
       {
         "name": "Documented reasons",
-        "description": "Share of the last-year weight that a report of the same period documents, contrast of two economies and two linked local biplots (Eqs. 9 to 11).",
+        "description": "Share of the last-year weight whose movement a report saw, contrast of two economies and two linked local biplots (Eqs. 9 to 11).",
         "tag": "Block 3",
         "nodes": []
       }
