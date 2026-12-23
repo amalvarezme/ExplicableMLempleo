@@ -40,7 +40,7 @@ The forecaster has to be acceptable, not a record. Total unemployment alone fore
 
 - **H1. Acceptable forecaster (precondition).** The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.
 - **H2. Two forecasters, one sign.** The trees and the transformer give the level of each input the same sign of relation with the forecast, at each of the four horizons, and also within economies.
-- **H3. A high level lowers the forecast and a recent rise raises it.** In total unemployment both hold in each of the two forecasters.
+- **H3. A high level lowers the forecast and a recent rise raises it.** In total unemployment, a high level lowers the forecast and a rise during the last year raises it, in each of the two forecasters.
 - **H4. Reports describe the economy of the forecast.** The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.
 - **H5. The last-year reasons can be documented.** Reports of the economy that describe the same period document a larger share of the weight of its last-year parts than reports of other economies of the year do.
 
