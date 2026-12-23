@@ -1,0 +1,125 @@
+{
+ "note": "Problem tree, pillars and hypotheses of the r13 draft: exact parts of an explained forecast, relations read by three principles, and the document of each reason. Not published.",
+ "problem_tree": {
+  "central": {
+   "text": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+  },
+  "causes": [
+   {
+    "id": "DC1",
+    "text": "Forecasters that use the labour inputs join them, and each method divides the forecast in its own way."
+   },
+   {
+    "id": "DC2",
+    "text": "One number for each input mixes where the economy stands with what moved lately."
+   },
+   {
+    "id": "DC3",
+    "text": "The reasons of a forecast are given without the documents published about each economy."
+   }
+  ],
+  "effects": [
+   {
+    "id": "EF1",
+    "text": "The reasons given for a forecast change with the method chosen.",
+    "caused_by": [
+     "DC1"
+    ]
+   },
+   {
+    "id": "EF2",
+    "text": "Opposite movements inside one input cancel, and its relation with the forecast stays hidden.",
+    "caused_by": [
+     "DC2"
+    ]
+   },
+   {
+    "id": "EF3",
+    "text": "An analyst cannot tell a documented reason from one that only the forecaster gives.",
+    "caused_by": [
+     "DC3"
+    ]
+   }
+  ]
+ },
+ "pillars": [
+  {
+   "id": "P1",
+   "name": "Exact parts read by three principles",
+   "summary": "Explains an acceptable forecaster with exact Shapley values between and inside the six inputs, and reads the sign of each relation again with integrated gradients and relevance.",
+   "answers": "DC1"
+  },
+  {
+   "id": "P2",
+   "name": "Level and movement",
+   "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
+   "answers": "DC2"
+  },
+  {
+   "id": "P3",
+   "name": "Documented reasons",
+   "summary": "Gives each last-year part the quote, document and date of the report that states the movement behind it, or the note that none does, and shows it in linked local biplots.",
+   "answers": "DC3"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "title": "Acceptable forecaster (precondition)",
+   "statement": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Holds over economies, not with years resampled",
+   "experiments": []
+  },
+  {
+   "id": "H2",
+   "title": "Three principles, one sign",
+   "statement": "Four quarters ahead, exact Shapley values, integrated gradients and relevance give the level of each input the same sign of relation with the forecast, in both forecasters.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Holds in five of six inputs, exploratory",
+   "experiments": [
+    "X2",
+    "X3"
+   ]
+  },
+  {
+   "id": "H3",
+   "title": "Level and movement act in opposite directions",
+   "statement": "In total unemployment and in that of people with low education, a high level lowers the forecast and a rise during the last year raises it.",
+   "pillars": [
+    "P2"
+   ],
+   "status": "Holds in total unemployment, exploratory",
+   "experiments": [
+    "X2",
+    "X3"
+   ]
+  },
+  {
+   "id": "H4",
+   "title": "Reports describe the economy of the forecast",
+   "statement": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Holds, declared test",
+   "experiments": []
+  },
+  {
+   "id": "H5",
+   "title": "The last-year reasons can be documented",
+   "statement": "Reports of the economy document a larger share of the weight of its last-year parts than reports of other economies do, also with documents dated before the forecast.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Holds, exploratory",
+   "experiments": [
+    "X1"
+   ]
+  }
+ ]
+}
