@@ -1,0 +1,125 @@
+{
+ "note": "Problem tree, pillars and hypotheses of the r12 draft: the coupled explanation of an acceptable forecaster, its relations with the inputs and its contrast with reports. Not published.",
+ "problem_tree": {
+  "central": {
+   "text": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+  },
+  "causes": [
+   {
+    "id": "DC1",
+    "text": "Forecasters that use the labour inputs join them, and each method divides the forecast in its own way."
+   },
+   {
+    "id": "DC2",
+    "text": "One number for each input mixes where the economy stands with what moved lately."
+   },
+   {
+    "id": "DC3",
+    "text": "Explanations of forecasts are not set against what was published about each economy."
+   }
+  ],
+  "effects": [
+   {
+    "id": "EF1",
+    "text": "The reasons given for a forecast change with the method chosen.",
+    "caused_by": [
+     "DC1"
+    ]
+   },
+   {
+    "id": "EF2",
+    "text": "Opposite movements inside one input cancel, and its relation with unemployment stays hidden.",
+    "caused_by": [
+     "DC2"
+    ]
+   },
+   {
+    "id": "EF3",
+    "text": "An analyst cannot tell a documented reason from one that only the forecaster gives.",
+    "caused_by": [
+     "DC3"
+    ]
+   }
+  ]
+ },
+ "pillars": [
+  {
+   "id": "P1",
+   "name": "Coupled explanation",
+   "summary": "Explains an acceptable forecaster that uses the six inputs with Shapley values between them and integrated gradients and relevance inside them, and checks the result against an exact reference.",
+   "answers": "DC1"
+  },
+  {
+   "id": "P2",
+   "name": "Relations with the inputs",
+   "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
+   "answers": "DC2"
+  },
+  {
+   "id": "P3",
+   "name": "Contrast with reports",
+   "summary": "Sets the last-year part of each input against the direction stated in dated reports and shows both in linked local biplots.",
+   "answers": "DC3"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "title": "Acceptable forecaster",
+   "statement": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Holds over economies",
+   "experiments": []
+  },
+  {
+   "id": "H2",
+   "title": "The coupling explains better",
+   "statement": "The coupled parts are closer to the exact nested Shapley values than integrated gradients alone and than relevance alone.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Holds, exploratory",
+   "experiments": [
+    "X2"
+   ]
+  },
+  {
+   "id": "H3",
+   "title": "Relations that do not depend on the method",
+   "statement": "Four quarters ahead the level of each input keeps one sign of relation with the forecast in both forecasters and in every method.",
+   "pillars": [
+    "P2"
+   ],
+   "status": "Holds in five of six inputs, exploratory",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H4",
+   "title": "Reports go with the explanation",
+   "statement": "Between economies of one date, differences in the last-year parts go with the differences that their reports state, more than with reports exchanged between economies.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Holds, exploratory",
+   "experiments": [
+    "X1"
+   ]
+  },
+  {
+   "id": "H5",
+   "title": "Separating the last year helps the contrast",
+   "statement": "Without total unemployment, the last-year parts agree with the reports more than the whole parts do.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Holds over economies only, added after the results",
+   "experiments": [
+    "X1"
+   ]
+  }
+ ]
+}
