@@ -69,6 +69,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T43 Draft r16 (B1 to B3 and minors of the review of r15), shown before publishing — inline
 - [x] T44 After the author accepts r16: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 - [x] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
+- [ ] T46 Merge the branch into main in both repositories, remove the other branches and worktrees (L100) — inline
+- [ ] T47 Draft r17 (N1 to N3 and minors of the review of r16), shown before publishing — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -203,3 +205,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L97 2026-12-23 T45: board of smith ui refreshed. The push waits: the gh session of the author, which git uses for GitHub, is no longer valid.
 - L98 2026-12-23 Correction of L97: the token has not expired. The login keyring that holds it is locked since the restart of 2026-12-22 (Locked = true), and gh reports that as an invalid token. The push waits for the author to unlock it.
 - L99 2026-12-23 T45 done: feat/oe1-r05-pilot pushed in both repositories, not merged into main; Pages snapshot c071c73 built, without AI history, live PDF equal to paper/main.pdf and r16 listed; board of smith ui refreshed.
+- L100 2026-12-23 User, verbatim: "si, pase el acrchivo, luego mergea la rama, borra workspace o ramas distintas y sigue con r17". The GitHub token moved from the keyring to the file of gh. The branch of a collaborator with an unmerged file and gh-pages stay. The pool of the removed worktree is kept in sota-pool/rounds/episode-transfer-plausibility-2026-12-11.
