@@ -71,6 +71,8 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
 - [x] T46 Merge the branch into main in both repositories, remove the other branches and worktrees (L100) — inline
 - [x] T47 Draft r17 (N1 to N3 and minors of the review of r16), shown before publishing — inline
+- [ ] T48 Publish r17 locally, cite its ideas again, judge — inline and delegated
+- [ ] T49 X5, a linear forecaster as a third reader, and what the judge of r17 leaves pending — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -207,3 +209,5 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L99 2026-12-23 T45 done: feat/oe1-r05-pilot pushed in both repositories, not merged into main; Pages snapshot c071c73 built, without AI history, live PDF equal to paper/main.pdf and r16 listed; board of smith ui refreshed.
 - L100 2026-12-23 User, verbatim: "si, pase el acrchivo, luego mergea la rama, borra workspace o ramas distintas y sigue con r17". The GitHub token moved from the keyring to the file of gh. The branch of a collaborator with an unmerged file and gh-pages stay. The pool of the removed worktree is kept in sota-pool/rounds/episode-transfer-plausibility-2026-12-11.
 - L101 2026-12-23 T46: main holds the work in both repositories and is pushed; merged branches and the old worktree removed; work goes on in feat/oe1-r17, local. T47: draft r17 and TREE complete. H5 is now about statements: right in 0.69 of 425, own minus others 0.219 [0.132, 0.310], by December 0.247 [0.151, 0.353], clear in both kinds of source. The nulls of the documented share are back. Slopes within economies in the unit of the panel. H5 was reworded for the second time after seeing results and says so. X5, a linear forecaster as a third reader, added to the experiments owed. Waits for the author before publishing.
+- L102 2026-12-23 User, verbatim: "continua donde quedaste y lanza juez despues de r17 y ajustar lo pendiente". Read as: publish r17 locally (what it was waiting for), complete its citations, launch the judge, and then correct what stays pending. It does not authorize a push.
+- L103 2026-12-23 r17 published locally, audit PASS PASS, no formula lost; H5 changed and its r16 statement retired. Citations 34 of 34; no new record, so the constellation stays at 125 systems. Reference [32] is a CEUR paper without DOI or arXiv number and stays out of the pool. Judge launched.
