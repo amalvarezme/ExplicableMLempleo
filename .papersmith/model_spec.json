@@ -346,14 +346,14 @@
       }
     ]
   },
-  "contribution_type_revision": "r17",
+  "contribution_type_revision": "r18",
   "contribution_type": {
     "type": "Use-Inspired",
     "why": "The use decides it: an analyst who must say why a country's forecast moves and tell a documented reason from one only the forecaster gives. Contribution (iii), H5, the documented share (9) and the contrast (10) serve that reader on public data for 28 economies; the exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 48,
-        "why": "H3 holds in two forecasters and in almost every split tried, but the attribution method and the recovery fact are known, no linear reference is read and the evidence is one panel."
+        "score": 46,
+        "why": "H3 holds in two forecasters and, pooled, in a linear one, but the attribution method and the recovery fact are known, and the evidence is one panel."
       },
       "Theory": {
         "score": 5,
@@ -361,15 +361,15 @@
       },
       "Use-Inspired": {
         "score": 80,
-        "why": "Real public data, a named reader, SARIMA as a non-ML rival and dated reports beside each reason fit the type; a test with analysts (X4) is missing."
+        "why": "Real public data, a named reader, SARIMA and a ridge as rivals and dated reports beside each reason fit the type; a test with analysts (X4) is missing."
       },
       "Concept & Feasibility": {
-        "score": 57,
+        "score": 56,
         "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and nobody has used it."
       },
       "Negative Results": {
-        "score": 27,
-        "why": "Reports do not test the explanation and joining principles loses to sampling, but the central claims on level, recent rise and reports are positive."
+        "score": 30,
+        "why": "Reports do not test the explanation, joining principles loses to sampling and a linear model shares H3, but the central claims stay positive."
       }
     }
   }
