@@ -1,0 +1,24 @@
+{
+ "note": "Problem tree, pillars and hypotheses of the r10 draft. They reach .papersmith/model_spec.json through the overlay of the published revision, after the author accepts it.",
+ "problem_tree": {
+  "central": {"text": "Low correspondence between the weight of labour inputs in unemployment forecasts and the error those inputs save across 28 economies."},
+  "causes": [
+   {"id": "DC1", "text": "The forecaster gives weight to labour inputs whose information it can replace or whose movements it follows too far."},
+   {"id": "DC2", "text": "Model families of similar accuracy assign different weights to the same labour inputs."},
+   {"id": "DC3", "text": "Panel averages hide a saving of error concentrated in a few economies."}],
+  "effects": [
+   {"id": "EF1", "text": "An analyst can keep or drop a labour series for its weight and not for its need.", "caused_by": ["DC1", "DC2"]},
+   {"id": "EF2", "text": "A comparison of two economies by input can change with the model family behind the forecast.", "caused_by": ["DC2"]},
+   {"id": "EF3", "text": "A summary of the panel can misstate which inputs help one economy.", "caused_by": ["DC3"]}]},
+ "pillars": [
+  {"id": "P1", "name": "Weight against need", "summary": "Compare the contributions of each group with training without it and with their calibration.", "answers": "DC1"},
+  {"id": "P2", "name": "Agreement between families", "summary": "Compare the weights of three model families on the same cases.", "answers": "DC2"},
+  {"id": "P3", "name": "Economies", "summary": "Follow profiles and savings by economy across distant years.", "answers": "DC3"}],
+ "hypotheses": [
+  {"id": "H1", "title": "Heavy but dispensable", "statement": "The groups other than total unemployment make more than half of the contributions, and training without them raises the mean absolute error over the four-quarter path by less than 0.02 points.", "pillars": ["P1"], "status": "Exploratory support", "experiments": ["X3", "X5"]},
+  {"id": "H2", "title": "Overshoot at four quarters", "statement": "Four quarters ahead, the joint slope of the outcome on the contributions of those groups is below one, and their shortfall is below zero.", "pillars": ["P1"], "status": "Exploratory support, sensitive to 2019-2020", "experiments": ["X1", "X4", "X5"]},
+  {"id": "H3", "title": "Weights depend on the model family", "statement": "The range of the weight of the same groups is wider between model families than between seeds or backgrounds of any one family.", "pillars": ["P2"], "status": "Consistent; seeds pending", "experiments": ["X2", "X5"]},
+  {"id": "H4", "title": "Profiles repeat in distant years", "statement": "What is particular to the weight profile of an economy repeats in distant years more than among relabelled economies.", "pillars": ["P3"], "status": "Weak support", "experiments": ["X5"]},
+  {"id": "H5", "title": "Saving concentrated in three economies", "statement": "The squared error saved by those groups in Greece, North Macedonia and Serbia exceeds that of the other 25 economies on origins not used so far.", "pillars": ["P3"], "status": "Suggested by the data; not tested", "experiments": ["X1", "X5"]}],
+ "contribution_type_draft": {"judged_on": "second version of the unpublished r10 draft", "type": "Negative Results", "why": "H1 decides it: five labour groups carry about two thirds of the forecast, yet by equation (9) training without them changes the path error by less than 0.02 points. H2 and H3 add the analysis behind that null: overshoot at four quarters, and weights from 0.36 to 0.84 across families of similar error. The claim is a warning against reading weight as need, not a new method."}
+}
