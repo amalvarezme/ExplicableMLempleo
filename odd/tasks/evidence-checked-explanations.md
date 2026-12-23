@@ -64,7 +64,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T38 X2 and X3: relations with other past origins, another replacement, and every quarter without season (L81) — inline; local
 - [x] T39 Reports with the observed movement as the document (L82), record and figures again — inline
 - [x] T40 Draft r15 (R1 to R3 and minors of the review of r14, X2, X3), shown before publishing — inline
-- [ ] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
+- [x] T41 After the author accepts r15: publish it locally, cite its ideas again, constellation, judge — inline and delegated
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -183,3 +183,9 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L85 2026-12-23 T40: draft r15 and TREE complete. H2 reworded from six inputs to the four of unemployment after these results, and said so in the text; H3 kept, not supported as stated. Waits for the author before publishing. Full suite in five parts: 302 passed, 1 skipped.
 - L86 2026-12-23 User, verbatim: "si, publica r15 en local, completa las citas y lanza el juez".
 - L87 2026-12-23 r15 published locally (audit PASS, no formula lost). Two records added to the pool, 2609.38869 and 2603.15821, cited in layers and equation (8). Check 34 of 34. The literature supports H2, H3, H5 and DC3 only in part, and each reason says so. Judge and constellation launched.
+- L88 2026-12-23 Judge on r15: 3 of 6, confidence 4 (docs/EXPLAINED-FORECAST-r15-REVIEW.md); R1 and R3 of r14 closed, R2 closed for the level. Constellation: 124 systems, checker and build green. The three new blockers were recomputed apart and hold:
+  - B1: on the last-year change of the total, every quarter without season, the whole forecast rises in both forecasters: trees +0.06, +0.16, +0.21, +0.30, transformer +0.12, +0.20, +0.26, +0.30, all clear. The parts of total, youth and low education together are positive and clear in both from two quarters on, and from three on in the seven readings. They disagree on which rate carries the rise (correlation of the changes 0.70 to 0.83 with the total), not on the rise.
+  - B2: observed sentences, own minus others: Commission reports, 381 cases, 0.009 [-0.024, 0.046], against Commission reports only 0.027 [-0.006, 0.062]; ECLAC and national, 99 cases, 0.200 [0.128, 0.272] and 0.092 [0.022, 0.163]. Against reports of the same kind, all cases, 0.040 [0.009, 0.073]. Wider rule, Commission: 0.087 [0.048, 0.131].
+  - B3: `ltu12` is the share of the unemployed who are long-term (median 35, yearly change 2.8 points), not a rate; two of its four documents speak of a rate.
+  - Within economies: random walks with the dates of the panel give -0.50 [-0.65, -0.32] at four quarters, so the observed -0.32 inside economies proves nothing. The comparison has to go.
+- L89 Next, not authorized yet: r16 with B1 to B3, the note at H2, the works 10.1016/j.jmoneco.2022.06.003 and 2601.12654, and the minor points; all with stored results. The judge expects 4 of 6.

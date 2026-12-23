@@ -346,30 +346,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r14",
+  "contribution_type_revision": "r15",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report describes. The documentary record of contribution (iii), the share (9) and the contrast (10) serve that reader on real data for 28 economies. The exact parts (2) are a known method applied well.",
+    "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report saw. The record of contribution (iii), the share (9) and the contrast (10) serve that reader on public data for 28 economies. The exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 42,
-        "why": "It joins exact parts, relations in two forecasters and documents with intervals, but the attribution method is known and the evidence is one panel."
+        "score": 45,
+        "why": "Relations checked under other origins, another replacement and every quarter are solid work, but the attribution method is known and the evidence is one panel."
       },
       "Theory": {
         "score": 5,
         "why": "Equations (2), (3) and (10) are correct standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
-        "score": 77,
-        "why": "Real public data, a named reader, SARIMA as a non-ML rival and one report for each case fit the type; a cleaner definition of document and a test with analysts (X4) are missing."
+        "score": 79,
+        "why": "Real public data, a named reader, SARIMA as a non-ML rival and a clear definition of document fit the type; a test with analysts (X4) is missing."
       },
       "Concept & Feasibility": {
-        "score": 56,
-        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but half of the documents are projections or table rows and its use is untested."
+        "score": 55,
+        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and its gain rests on Latin American reports."
       },
       "Negative Results": {
-        "score": 32,
-        "why": "Reports do not test the explanation, the two forecasters disagree on recent changes and the joined reading loses to sampling, but the central hypotheses are positive."
+        "score": 33,
+        "why": "Reports do not test the explanation, joining principles loses to sampling and H3 fails as stated, but the central claims on level and documents are positive."
       }
     }
   }
