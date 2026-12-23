@@ -16,13 +16,13 @@ The forecaster has to be acceptable, not a record. Total unemployment alone fore
 
 ## Problem tree
 
-**Central problem.** Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies. It is measured by the relations that both forecasters give clearly with one sign (8), 24 of 48, and by the share of the reasons that a report of the same period documents (9), T35.
+**Central problem.** Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies. It is measured by the relations that both forecasters give clearly with one sign (8), 24 of 48, and by the share of the reasons that a report of the same period documents (9), 0.29.
 
 | Id | Direct cause | Evidence so far |
 |---|---|---|
 | DC1 | Forecasters that use the labour inputs join them, and each method divides the forecast in its own way. | What single inputs leave unexplained is 0.33 to 0.46 of the movement in the trees and 0.33 to 0.41 in the transformer. Among the five inputs other than the total, two methods name the same first input in 0.58 to 0.90 of the cases |
 | DC2 | One number for each input mixes where the economy stands with what moved lately. | Level and last-year part have opposite signs in 0.42 to 0.55 of the cases, by input, and 0.26 to 0.35 of the size of the parts cancels inside the input |
-| DC3 | The reasons of a forecast are given without the documents published about each economy. | None found in the search. T35 |
+| DC3 | The reasons of a forecast are given without the documents published about each economy. | None found in the search. Of 2,880 last-year reasons examined here, 601 have a report of the same period that states the movement |
 
 | Id | Effect | From |
 |---|---|---|
@@ -125,7 +125,7 @@ D_i=\sum_{j}w_{ij}\,\mathbb{1}[s_{ij}=g_{ij},\,n_{ij}\ge 2],\qquad w_{ij}=\frac{
 \tag{9}
 $$
 
-It is compared with the mean of the same share when the statements $s$ come from the other economies of the year. A document supports that the input moved in those quarters as the data say. That the movement raises or lowers the forecast is the word of the forecaster alone. "Stated otherwise" is shown with its quote and is not an error of either side: T35 split between opposite directions and what counts as stable. Reports may speak of the number of people employed or in the labour force, while the data are rates.
+It is compared with the mean of the same share when the statements $s$ come from the other economies of the year. A document supports that the input moved in those quarters as the data say. That the movement raises or lowers the forecast is the word of the forecaster alone. "Stated otherwise" is shown with its quote and is not an error of either side: of 309 such reasons, 73 are opposite directions and 236 turn on what counts as stable. Reports may speak of the number of people employed or in the labour force, while the data are rates.
 
 **Two economies.** At one origin the difference of two forecasts is
 
@@ -164,7 +164,7 @@ Outcomes and reports had been used before, so everything here is exploratory exc
 | H2 | Level: the exact parts of both forecasters have one sign in 21 of 24 relations and are clear in both in 19; none has clearly opposite signs. The three without agreement are employment at three and four quarters and long-term unemployment at one, near zero in the trees. Inside each forecaster every principle agrees, 24 of 24. Within economies, four quarters ahead, both are negative in the five inputs other than employment | **Holds in the five inputs other than employment from two quarters on**, and in four of them at every horizon |
 | H3 | Total, level: negative and clear in both at every horizon. Total, last-year change: transformer +0.06, +0.15, +0.29, +0.35, clear from two quarters on; trees -0.08, -0.09, -0.07, +0.01, clear and negative up to three | **Holds in the transformer** from two quarters on. The trees share the level only |
 | H4 | Declared test, 66 cases of 2022 to 2024, whole weights of the forecaster in use then: 0.101 [0.051, 0.154] and 0.088 [0.034, 0.146] more weight confirmed by own reports than by those of others, one value for each reader | **Holds**, declared before reading. Without the total the intervals include zero |
-| H5 | T35 | T35 |
+| H5 | Rule fixed before reading, 480 cases. Documented share (9) 0.29 [0.24, 0.34], against 0.20 with reports of others: difference 0.093 [0.058, 0.131]; without the total 0.032 [0.009, 0.059]. With each reader alone 0.097, 0.095 and 0.082, all with intervals above zero | **Holds**, also in 2008-2016, 0.117 [0.071, 0.163], and in 2017-2025, 0.071 [0.022, 0.128] |
 
 **The relations.** Slopes (7) of the exact parts in each forecaster, in points for each standard deviation, four quarters ahead. In bold, clear in both with one sign (8).
 
@@ -183,7 +183,25 @@ A movement of the last year is read in two ways. The transformer expects part of
 
 In the observed changes, four quarters ahead, the level has the same sign in the total, -0.35 [-0.70, -0.08], low education, -0.33 [-0.54, -0.13], youth, -0.31 [-0.63, 0.01], and long-term unemployment, -0.24 [-0.48, 0.01], and the opposite one in participation, +0.15 [-0.07, 0.40], and employment, +0.25 [0.00, 0.50], each input taken alone. At one quarter the observed level has the opposite sign of the forecaster in the total, youth, low education and long-term unemployment, and the same in participation and employment, -0.24 and -0.23; third-quarter origins mix it with the season. No observed slope on a last-year change leaves zero out.
 
-**The documents.** T35
+**The documents.** Of the 2,880 last-year reasons, 601 are documented, 309 are stated otherwise, 140 have a statement about another period, 1,768 are not stated and 62 have no data. In 371 of the 480 cases at least one reason is documented. When a report states a movement of the period, it is that of the data in 0.66. Reports state total unemployment in 0.85 of the cases and employment in 0.83, participation in 0.20, and youth, long-term and low education almost never: 8, 4 and 0 cases. These three carry 0.47 of the last-year weight, so close to half of it can only be shown with data.
+
+The three readers agree on the direction (kappa 0.92 to 0.95), and none states anything in 20 decoys that hold the report of another economy. The advantage of own reports stays when the rule is stricter:
+
+| Statements that count | Own minus others |
+|---|---|
+| Rule of (9) | 0.093 [0.058, 0.131] |
+| Three or four of the four quarters | 0.086 [0.051, 0.124] |
+| Report issued by December of the origin year, 421 cases | 0.093 [0.053, 0.136] |
+| Without quotes from tables, separated after scoring | 0.067 [0.025, 0.110] |
+| Movements already observed, no estimates for the year | 0.048 [0.009, 0.091] |
+| Statements about another period only | 0.015 [-0.002, 0.036] |
+
+The last row is the check of the period: a statement about other months documents almost nothing. The forecast needs the data of the third quarter, which Eurostat published on 13 December in 2024, so the reports of autumn are at hand when it can be made. The 59 reports issued after December are not.
+
+
+**What the documents do not show.** Weights made from the size of the last-year change alone, with no forecaster, give an advantage of own reports as well: 0.071 [0.041, 0.104] against 0.093 in H5, and 0.087 and 0.080 against 0.101 and 0.088 in H4. The agreement belongs to the inputs, not to the way the forecaster uses them. That is why reports are a document of each reason and not a test of the explanation.
+
+**An example with its documents.** Origin 2024Q3, Germany minus Cyprus, the widest gap between economies whose reason of total unemployment is documented by a movement that had already happened: 0.33 points. The last-year change of total unemployment gives 0.47. For Germany, "the unemployment rate increased by 0.5 pps y-o-y to 3.5% by September 2024"; for Cyprus, "the unemployment rate fell by one pp., reaching 4.9% by the end of the second quarter" (both European Commission, November 2024). The data say +0.5 and -1.1. Against it act the last-year change of long-term unemployment, -0.14, the level of the total, -0.12, and the base, -0.11; no report states the first. The part of the total for Cyprus is -0.63 in the transformer and -0.18 in the trees, and for Germany +0.11 and +0.02: here both forecasters give the same sign. Employment is documented for Germany and stated otherwise for Cyprus, where the report counts people employed, up 2.7%, and the rate moved 0.1. At this origin 11 of 28 economies have a documented reason. The planes of (11) keep 85% of the last-year parts and 86% of the levels.
 
 **How to approximate the parts when they cannot be enumerated.** With eight moments for each input the exact values need 786,432 evaluations for each case. On 54 cases, with the error over the mean size of the exact values, sampling the nested Shapley values is better than joining principles by (6) at the same number of evaluations in the trees, 0.15 against 0.44. In the transformer the difference, 0.44 against 0.50, is not established. With three pieces and the same totals, (6) is nearer to (2) than an equal correction, by 0.064 [0.050, 0.082] in the trees and 0.024 [0.013, 0.037] in the transformer. There the path alone gives 0.30 and its mean with relevance 0.35, so relevance does not improve the size of the parts. For these reasons (6) is a reading and not the explanation.
 
