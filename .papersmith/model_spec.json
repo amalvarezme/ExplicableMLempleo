@@ -1,50 +1,48 @@
 {
-  "title": "Faithfulness-gated temporal prototype learning",
+  "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Applied-AI FG-TPL r09 and v09 published (Eqs. 1-42; Option A continuous margin-drop gate B7_margin+B5_M and null-quantile ablation; 0 PSANH/OE2 hits).",
-  "executive_summary": "Applied-AI framework (FG-TPL): gates whether to report a cross-country unemployment analogy on an independent perturbation-selectivity audit (decisive segment vs. matched boundary-compatible controls and a budget-matched placebo), comparing binary-flip B7/B7+B5 (Eq. 10) with the continuous margin-drop extension B7_margin+B5_M and optional null-quantile calibration ablation (Eqs. 40-42) across identity and MaskedTransformer references (with MaskedConvAE and ESN controls). All forecasting comparators (internal F0 ridge, Elastic Net, GP, MLP, N-HiTS, TFT, iTransformer), coupled ridge (Eq. 38), and directed country links (Eq. 39) are rebuilt independently from public sources.",
+  "trl": "Proposal r10 published locally on 2026-12-23. Owed: citations of the new ideas, contribution type of r10, protocol for X1, X3 and X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead as its own history plus one reason per labour input, an exact sum whose error matches the best unrestricted combination over economies. Each sign of trust in those reasons (saved error, agreement between models, repetition over time) is set against a control. Repeated profiles do not exceed those of untrained responses; part of the agreement does.",
   "novelty": {
-    "problem_statement": "Unreliable assignment of unemployment episodes to comparable trajectories across economies with different labor markets.",
+    "problem_statement": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
       "central": {
-        "text": "Unreliable assignment of unemployment episodes to comparable trajectories across economies with different labor markets."
+        "text": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
       },
       "causes": [
         {
           "id": "DC1",
-          "text": "Seasonal variation, survey breaks and simultaneous shocks can mimic a shared trajectory."
+          "text": "Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present."
         },
         {
           "id": "DC2",
-          "text": "Stable assignments can depend on quarters that an explanation fails to identify."
+          "text": "Forecasters of similar accuracy give different reasons for the same date."
         },
         {
           "id": "DC3",
-          "text": "Headline unemployment paths can conceal differences in who absorbs a shock."
+          "text": "Panel averages hide which labour inputs move the forecast of each economy."
         }
       ],
       "effects": [
         {
           "id": "EF1",
-          "text": "Economic analogies can fail in a different country or period.",
+          "text": "The reasons given for a forecast can change with the inputs taken as present.",
           "caused_by": [
-            "DC1",
-            "DC2"
+            "DC1"
           ]
         },
         {
           "id": "EF2",
-          "text": "A headline match can misrepresent differences in labor-market adjustment.",
+          "text": "An analyst can act on a reason that another equally accurate forecaster would not give.",
           "caused_by": [
-            "DC3"
+            "DC2"
           ]
         },
         {
           "id": "EF3",
-          "text": "A plausible match can worsen a forecast or disrupt consistency among labor rates when used for correction.",
+          "text": "Two economies with the same forecast can be read as alike when different inputs move them.",
           "caused_by": [
-            "DC2",
             "DC3"
           ]
         }
@@ -53,141 +51,81 @@
     "pillars": [
       {
         "id": "P1",
-        "name": "Temporal representation",
-        "summary": "Compare held-out shape gains, separation and stability with three simulated nulls.",
+        "name": "Forecast as a sum",
+        "summary": "Build the forecast from its own history and one part per input, and measure what the restriction costs and what the inputs add.",
         "contribution": "contribution1"
       },
       {
         "id": "P2",
-        "name": "Explanation faithfulness",
-        "summary": "Audit matched perturbations and contrast temporal ordering against admissible reordered values on common support.",
+        "name": "Reasons at a date",
+        "summary": "Separate the reasons that three exact sums share and set them against outcomes and size.",
         "contribution": "contribution2"
       },
       {
         "id": "P3",
-        "name": "Selective abstention",
-        "summary": "Test the incremental value of GCTF against B7, a geometry-only control, a competitive segment selector and counterfactual distance.",
+        "name": "Reasons of an economy",
+        "summary": "Compare the profile of each economy across periods and forecasters with that of untrained responses, and contrast pairs.",
         "contribution": "contribution3"
-      },
-      {
-        "id": "P4",
-        "name": "Structural comparison",
-        "summary": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
-        "contribution": "contribution4"
-      },
-      {
-        "id": "P5",
-        "name": "Out-of-sample forecast utility",
-        "summary": "Keep the lead-one test against internal F0 ridge, compare F6 with F7 at matched use, and report coupled ridge (Eq. 38) and directed country links (Eq. 39).",
-        "contribution": "contribution5"
       }
     ],
     "hypotheses": [
       {
-        "id": "H1a",
-        "title": "Transfer against continuous and nuisance nulls",
-        "statement": "Episode shapes transfer across economies, groups and periods with greater held-out representation gain, separation and stability than under autocorrelated noise, continuous recovery or shared nuisance variation.",
+        "id": "H1",
+        "statement": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
         "pillars": [
           "P1"
         ],
-        "status": "Proposed",
-        "evidence": "No held-out panel result for representation transfer in r05.",
-        "experiments": [
-          "E1",
-          "E2",
-          "E6"
-        ]
+        "experiments": [],
+        "title": "No loss of accuracy",
+        "status": "Exploratory support",
+        "evidence": "Path error 0.697 against 0.700 in 2012-2021 and 0.411 against 0.415 in 2022-2025; with economies and years resampled the later period passes the margin by 0.002."
       },
       {
-        "id": "H1b",
-        "title": "Pre-gate selectivity against placebo",
-        "statement": "Before selection, decisive segments change assignments more often than matched controls and outperform a budget-matched placebo on the same auditable episodes.",
+        "id": "H2",
+        "statement": "That error is lower than the error of the two members that see the total rate only.",
+        "pillars": [
+          "P1"
+        ],
+        "experiments": [],
+        "title": "The inputs add",
+        "status": "Not firm: over economies only",
+        "evidence": "-0.009 [-0.016, -0.001] over economies; [-0.021, 0.002] with years resampled as well."
+      },
+      {
+        "id": "H3",
+        "statement": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
         "pillars": [
           "P2"
         ],
-        "status": "Proposed",
-        "evidence": "The primary independent block-versus-placebo test remains open.",
-        "experiments": [
-          "E1",
-          "E3",
-          "E6"
-        ]
+        "experiments": [],
+        "title": "Shared reasons hold",
+        "status": "Not established",
+        "evidence": "0.007 [0.000, 0.015] over economies; [-0.005, 0.019] with years resampled as well."
       },
       {
-        "id": "H1c",
-        "title": "Incremental gain at matched coverage",
-        "statement": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+        "id": "H4",
+        "statement": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
         "pillars": [
           "P3"
         ],
-        "status": "Proposed",
-        "evidence": "The r04 order pilot is not a full comparison of the original gate against all H1c controls.",
-        "experiments": [
-          "E1",
-          "E3",
-          "E6"
-        ]
+        "experiments": [],
+        "title": "Profiles repeat because of what was learned",
+        "status": "Rejected",
+        "evidence": "Between 0.55 and 0.65 of 200 untrained responses repeat at least as much as the trained profiles."
       },
       {
-        "id": "H1d",
-        "title": "Within-group and cross-group triplets",
-        "statement": "At comparable headline similarity, cross-group analogues diverge more than within-group analogues in age, education and participation or employment. Duration is a complementary sensitivity analysis.",
-        "pillars": [
-          "P4"
-        ],
-        "status": "Proposed",
-        "evidence": "No held-out matched-triplet estimate in r05.",
-        "experiments": [
-          "E4",
-          "E6"
-        ]
-      },
-      {
-        "id": "H1e",
-        "title": "One-quarter safety against internal F0 ridge and four-quarter paths",
-        "statement": "At lead one, the common-donor correction is non-inferior to an independently estimated pooled direct ridge forecast (F0). Test superiority separately. Compare complete paths, their increments and late-lead harm across four quarters.",
-        "pillars": [
-          "P5"
-        ],
-        "status": "Proposed",
-        "evidence": "No verified real-panel comparison of F5 with internal F0 direct ridge yet; decoupled from unpublished PSANH in r06.",
-        "experiments": [
-          "E0",
-          "E5"
-        ]
-      },
-      {
-        "id": "H1f",
-        "statement": "On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.",
+        "id": "H5",
+        "statement": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
         "pillars": [
           "P3"
         ],
-        "experiments": [
-          "E1",
-          "E3",
-          "E6"
-        ],
-        "title": "Incremental value of temporal ordering",
-        "status": "Pilot only",
-        "evidence": "r04 synthetic identity pilot: inconclusive order selectivity and no consistent held-out risk advantage for B11. Not a test of H1g or a panel estimate."
-      },
-      {
-        "id": "H1g",
-        "statement": "At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.",
-        "pillars": [
-          "P5"
-        ],
-        "experiments": [
-          "E0",
-          "E5g",
-          "E6"
-        ],
-        "title": "Does lead-specific alignment improve correction decisions?",
-        "status": "Proposed",
-        "evidence": "Secondary decision-value comparison on internal F0 forecasts (r06); no fitted result yet."
+        "experiments": [],
+        "title": "Something learned is shared",
+        "status": "Exploratory support after the control",
+        "evidence": "After removing the untrained profile the three sums correlate by 0.24 to 0.76, p 0.02 or less within regions."
       }
     ],
-    "source_revision": "r09",
+    "source_revision": "r10",
     "retired": {
       "causes": [
         {
@@ -195,39 +133,155 @@
           "text": "A credible historical match may suggest a correction in the wrong direction or at the wrong lead.",
           "last_revision": "r05"
         }
+      ],
+      "pillars": [
+        {
+          "id": "P4",
+          "name": "Structural comparison",
+          "summary": "Compare within-group and cross-group donors on complete triplets per layer. Treat duration separately.",
+          "contribution": "contribution4",
+          "last_revision": "r09"
+        },
+        {
+          "id": "P5",
+          "name": "Out-of-sample forecast utility",
+          "summary": "Keep the lead-one test against internal F0 ridge, compare F6 with F7 at matched use, and report coupled ridge (Eq. 38) and directed country links (Eq. 39).",
+          "contribution": "contribution5",
+          "last_revision": "r09"
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1a",
+          "title": "Transfer against continuous and nuisance nulls",
+          "statement": "Episode shapes transfer across economies, groups and periods with greater held-out representation gain, separation and stability than under autocorrelated noise, continuous recovery or shared nuisance variation.",
+          "pillars": [
+            "P1"
+          ],
+          "status": "Proposed",
+          "evidence": "No held-out panel result for representation transfer in r05.",
+          "experiments": [
+            "E1",
+            "E2",
+            "E6"
+          ],
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1b",
+          "title": "Pre-gate selectivity against placebo",
+          "statement": "Before selection, decisive segments change assignments more often than matched controls and outperform a budget-matched placebo on the same auditable episodes.",
+          "pillars": [
+            "P2"
+          ],
+          "status": "Proposed",
+          "evidence": "The primary independent block-versus-placebo test remains open.",
+          "experiments": [
+            "E1",
+            "E3",
+            "E6"
+          ],
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1c",
+          "title": "Incremental gain at matched coverage",
+          "statement": "Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.",
+          "pillars": [
+            "P3"
+          ],
+          "status": "Proposed",
+          "evidence": "The r04 order pilot is not a full comparison of the original gate against all H1c controls.",
+          "experiments": [
+            "E1",
+            "E3",
+            "E6"
+          ],
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1d",
+          "title": "Within-group and cross-group triplets",
+          "statement": "At comparable headline similarity, cross-group analogues diverge more than within-group analogues in age, education and participation or employment. Duration is a complementary sensitivity analysis.",
+          "pillars": [
+            "P4"
+          ],
+          "status": "Proposed",
+          "evidence": "No held-out matched-triplet estimate in r05.",
+          "experiments": [
+            "E4",
+            "E6"
+          ],
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1e",
+          "title": "One-quarter safety against internal F0 ridge and four-quarter paths",
+          "statement": "At lead one, the common-donor correction is non-inferior to an independently estimated pooled direct ridge forecast (F0). Test superiority separately. Compare complete paths, their increments and late-lead harm across four quarters.",
+          "pillars": [
+            "P5"
+          ],
+          "status": "Proposed",
+          "evidence": "No verified real-panel comparison of F5 with internal F0 direct ridge yet; decoupled from unpublished PSANH in r06.",
+          "experiments": [
+            "E0",
+            "E5"
+          ],
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1f",
+          "statement": "On common auditable support, temporal selectivity exceeds the randomized-order reference. At matched coverage under unseen synthetic shifts, adding this contrast reduces incorrect analogies beyond the existing gate, geometry, a competitive explainer and counterfactual distance.",
+          "pillars": [
+            "P3"
+          ],
+          "experiments": [
+            "E1",
+            "E3",
+            "E6"
+          ],
+          "title": "Incremental value of temporal ordering",
+          "status": "Pilot only",
+          "evidence": "r04 synthetic identity pilot: inconclusive order selectivity and no consistent held-out risk advantage for B11. Not a test of H1g or a panel estimate.",
+          "last_revision": "r09"
+        },
+        {
+          "id": "H1g",
+          "statement": "At equal correction coverage in held-out economies or periods, adding episode-specific alignment between assignment sensitivity and lead-specific forecast sensitivity to a calibrated utility rule reduces four-quarter path MAE. Both rules must receive the same candidate correction at each issue.",
+          "pillars": [
+            "P5"
+          ],
+          "experiments": [
+            "E0",
+            "E5g",
+            "E6"
+          ],
+          "title": "Does lead-specific alignment improve correction decisions?",
+          "status": "Proposed",
+          "evidence": "Secondary decision-value comparison on internal F0 forecasts (r06); no fitted result yet.",
+          "last_revision": "r09"
+        }
       ]
     }
   },
   "conceptual_map": {
     "layers": [
       {
-        "name": "Episode representation",
-        "description": "Separate shape, level and intensity. Mask before scaling. Compare classical and learned histories with a supervised four-output probe for diagnosis only.",
+        "name": "Forecast as a sum",
+        "description": "Mean of a tabular foundation model and a transformer on the total rate and boosted trees that never join two groups of inputs (Eqs. 1 to 4).",
         "tag": "Block 1",
         "nodes": []
       },
       {
-        "name": "Prototypes and geometry",
-        "description": "Fit training medoids separately for each model and window. Retain non-cluster alternatives.",
+        "name": "Reasons at a date",
+        "description": "Reasons with the same sign in three exact sums, against saved error and size (Eqs. 5 and 6).",
         "tag": "Block 2",
         "nodes": []
       },
       {
-        "name": "Counterfactual evidence",
-        "description": "Pair ordered interventions with admissible reordered controls on shared support. Use separate discovery, gate and audit draws. Distinguish the exact geometric reference from empirical nonlinear sensitivity.",
+        "name": "Reasons of an economy",
+        "description": "Profile of the five inputs by economy, set against untrained responses, and contrast of two economies (Eqs. 7 to 9).",
         "tag": "Block 3",
-        "nodes": []
-      },
-      {
-        "name": "Selective assignment",
-        "description": "Preserve B7. Test the additional GCTF requirement in B11 against matched B7, restricted geometry, a GALACTIC-inspired selector and counterfactual distance.",
-        "tag": "Block 4",
-        "nodes": []
-      },
-      {
-        "name": "Validation and uncertainty",
-        "description": "Preserve one-quarter non-inferiority and assess whole-path MAE and changes. Hold corrections fixed for the F6 versus F7 comparison. Score joint alternatives after common reconciliation in territorial transfer.",
-        "tag": "Block 5",
         "nodes": []
       }
     ]
