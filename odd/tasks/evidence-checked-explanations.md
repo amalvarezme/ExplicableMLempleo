@@ -68,7 +68,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T42 Recent rise for the whole forecast and the three rates in every reading; H5 by source; marks of the weak quotes — inline
 - [x] T43 Draft r16 (B1 to B3 and minors of the review of r15), shown before publishing — inline
 - [x] T44 After the author accepts r16: publish it locally, cite its ideas again, constellation, judge — inline and delegated
-- [ ] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
+- [x] T45 Synchronise with GitHub, update GitHub Pages and smith ui (L93) — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -202,3 +202,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L96 2026-12-23 The three new blockers recomputed by the parent and confirmed; all need text and stored results only. N1: r16 dropped two nulls (2017-2025 0.034 [-0.015, 0.088]; by December 0.033 [-0.007, 0.077]); all 59 late reports are among the 99 of ECLAC and national offices; the 40 in time give 0.260 [0.130, 0.395] and 0.152 [0.024, 0.278] against the same source. N2: the split is by source, and mixes how often a report speaks with how often it is right; when it speaks, own minus others is clear in both sources (own estimate: Commission 0.228 [0.135, 0.320], ECLAC and national 0.234 [0.102, 0.368]). N3: slopes within economies were in another unit (deviation 0.545 of that of the panel); with level and change together the forecast falls with the level within economies too, except the trees at one quarter. Not authorized yet: r17.
 - L97 2026-12-23 T45: board of smith ui refreshed. The push waits: the gh session of the author, which git uses for GitHub, is no longer valid.
 - L98 2026-12-23 Correction of L97: the token has not expired. The login keyring that holds it is locked since the restart of 2026-12-22 (Locked = true), and gh reports that as an invalid token. The push waits for the author to unlock it.
+- L99 2026-12-23 T45 done: feat/oe1-r05-pilot pushed in both repositories, not merged into main; Pages snapshot c071c73 built, without AI history, live PDF equal to paper/main.pdf and r16 listed; board of smith ui refreshed.
