@@ -1,14 +1,8 @@
 {
- "idea": "We investigate whether comparable 4- and 8-quarter unemployment episodes across 28 European, Balkan, and Latin American economies exhibit recurrent, transferable shape patterns once level, seasonality, survey breaks, and shared shock dates are separated from the trajectory. Because clustering assignments and explanations can appear stable while depending on irrelevant quarters or nuisance variation, we propose faithfulness-gated temporal prototype learning (FG-TPL): an observed historical analogy is reported only when perturbing its purportedly decisive segment flips the frozen assignment more often than boundary-compatible matched controls and a budget-matched placebo across disjoint discovery, decision, and audit draws, and the system explicitly abstains with typed refusal reasons otherwise. Secondary extensions audit structural differences across age, education, participation/employment, and duration after matching, evaluate analogy-assisted four-quarter corrections against an independently estimated public-source forecast ladder (pooled direct ridge F0, Elastic Net, GP, MLP, N-HiTS, TFT, and iTransformer), and compare episode-level explanation alignment (F6 vs. F7) and directed source-country contributions without borrowing weights, forecasts, or eligibility lists from any unpublished companion study.",
- "idea_sha256": "24fdc4fb71f3b8208fccaf50d94974e3f3dd30445850a15bcebfbaf2c911ce95",
+ "idea": "An interpretable forecaster of unemployment for the economies of the ILOSTAT panel, read at the level of its input variables. A pooled model forecasts the change in unemployment, and exact Shapley values split each forecast among total, youth, education, participation, employment and long-term unemployment, by economy and by group of economies. One local biplot shows three sources in the same units: the Shapley values of the data, the forecast as an exact axis, and the directions that dated official reports state for the same inputs, read by a language model that sees neither data nor forecast. The segment between two economies splits the difference of their forecasts by input, for data and for reports. The reports are documented context for the inputs of the forecast; they do not validate the Shapley values. The biplot is the main figure of the paper and not its central contribution.",
+ "idea_sha256": "259dde3b4c1712fa4ec50c3dfca96abd68e35c98ff3e23f390918700ebb0494c",
  "accepted_by": "operator",
- "accepted_at": "2026-12-21T01:16:37Z",
+ "accepted_at": "2026-12-22T20:06:56Z",
  "pool_sha256": "3bcb6633a7a0ca155135b6f7ccc4426ae813ce2e8f3815b9fc4bd0ff5bf942e2",
- "top5": [
-  "2603.05318",
-  "10.3390/sym18091485",
-  "2608.23221",
-  "2609.12639",
-  "2610.16433"
- ]
+ "top5": []
 }

@@ -1,0 +1,161 @@
+{
+ "note": "Problem tree, pillars and hypotheses of the r11 draft. The tree and the pillars are those of r10, with the own history opened in P1; H6 and H7 are new.",
+ "problem_tree": {
+  "central": {
+   "text": "Low traceability of accurate multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+  },
+  "causes": [
+   {
+    "id": "DC1",
+    "text": "Accurate forecasters join their labour inputs, so the contribution of one depends on which others are present."
+   },
+   {
+    "id": "DC2",
+    "text": "Forecasters of similar accuracy give different reasons for the same date."
+   },
+   {
+    "id": "DC3",
+    "text": "Panel averages hide which labour inputs move the forecast of each economy."
+   }
+  ],
+  "effects": [
+   {
+    "id": "EF1",
+    "text": "The reasons given for a forecast can change with the inputs taken as present.",
+    "caused_by": [
+     "DC1"
+    ]
+   },
+   {
+    "id": "EF2",
+    "text": "An analyst can act on a reason that another equally accurate forecaster would not give.",
+    "caused_by": [
+     "DC2"
+    ]
+   },
+   {
+    "id": "EF3",
+    "text": "Two economies with the same forecast can be read as alike when different inputs move them.",
+    "caused_by": [
+     "DC3"
+    ]
+   }
+  ]
+ },
+ "pillars": [
+  {
+   "id": "P1",
+   "name": "Forecast as a sum",
+   "summary": "Build the forecast from its own history, opened in three parts, and one part per input, and measure what the restriction costs and what the parts add.",
+   "answers": "DC1"
+  },
+  {
+   "id": "P2",
+   "name": "Reasons at a date",
+   "summary": "Separate the reasons that three exact sums share and set them against outcomes and size.",
+   "answers": "DC2"
+  },
+  {
+   "id": "P3",
+   "name": "Reasons of an economy",
+   "summary": "Compare the profile of each economy across periods and forecasters with that of untrained responses, and contrast pairs.",
+   "answers": "DC3"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "title": "No loss of accuracy",
+   "statement": "The mean absolute error of the exact forecaster over the four-quarter path is less than 0.02 points above that of the mean of the same families without the restriction.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Exploratory support",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H2",
+   "title": "The inputs add",
+   "statement": "That error is lower than the error of the two members that see the total rate only.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Not firm: over economies only",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H3",
+   "title": "Shared reasons hold",
+   "statement": "On average over the four horizons, the parts to which three exact sums give the same sign save more squared error than other parts of the same input and size.",
+   "pillars": [
+    "P2"
+   ],
+   "status": "Not established",
+   "experiments": [
+    "X3"
+   ]
+  },
+  {
+   "id": "H4",
+   "title": "Profiles repeat because of what was learned",
+   "statement": "What is particular to the profile of an economy among the five inputs repeats in distant years more than in 95% of untrained responses to the same series.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Rejected",
+   "experiments": [
+    "X1",
+    "X3"
+   ]
+  },
+  {
+   "id": "H5",
+   "title": "Something learned is shared",
+   "statement": "After removing the profile that untrained responses give, three exact sums still give an economy the same profile more than economies relabelled within their region.",
+   "pillars": [
+    "P3"
+   ],
+   "status": "Exploratory support after the control",
+   "experiments": [
+    "X1",
+    "X3"
+   ]
+  },
+  {
+   "id": "H6",
+   "title": "The own history saves error",
+   "statement": "Level, last-year changes and older changes each save squared error, with economies and years resampled, and more than 95% of untrained non-linear responses of the same size.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Not established",
+   "experiments": [
+    "X2",
+    "X3"
+   ]
+  },
+  {
+   "id": "H7",
+   "title": "The level takes over",
+   "statement": "The weight of the level against the last-year changes grows between one and four quarters ahead in each of the three members.",
+   "pillars": [
+    "P1"
+   ],
+   "status": "Exploratory support",
+   "experiments": [
+    "X2",
+    "X3"
+   ]
+  }
+ ],
+ "contribution_type_draft": {
+  "judged_on": "fifth version of the unpublished r10 draft",
+  "type": "Negative Results",
+  "score": 64,
+  "second": "Use-Inspired (55)"
+ }
+}
