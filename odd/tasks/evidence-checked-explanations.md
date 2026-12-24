@@ -79,7 +79,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T53 Writing: the manuscript on the explained forecast (r18) — inline
 - [ ] T54 Draft r19 with the corrections of L113, after the manuscript; X1 with one rule, named economies and a claim limited to transfer — inline
 - [ ] T55 Manuscript: revision plan from a coauthor review of the sister paper, `paper-explained/PLAN-REVISION.md`; waits for the approval of the author — inline
-- [ ] T56 Pilot: real GDP growth as a seventh input of the forecaster, before the revision of the manuscript — inline
+- [x] T56 Pilot: real GDP growth as a seventh input of the forecaster, before the revision of the manuscript — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -237,3 +237,4 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
   Accuracy: GDP enters the forecaster if B minus A and C minus A of the mean, over the path in 2012-2021, both have the 95% interval over economies below zero, B beats both placebos, and neither period worsens by more than 0.01.
   Explanation: if accuracy does not decide, GDP is worth a sensitivity analysis, not a new model, when B is no worse than A by more than 0.005 in both periods and the Shapley value of GDP falls with its growth, clearly and in both members, at two or more horizons. Otherwise it stays out and the pilot is reported in one sentence.
   Limits known beforehand: revised data make any gain an upper bound; the origins of 2022-2025 have been seen, so nothing here is confirmatory. Adopting it would mean repeating the parts, the 48 relations, the ridge and the readings of GDP in 480 reports.
+- L118 2026-12-23 GDP pilot, by the rule of L117: GDP stays out of the model. Path error of the mean, B minus A: 2012-2021 -0.024 [-0.040, -0.010], better than both placebos (-0.006, -0.009); 2022-2025 +0.006 [-0.011, 0.025]. C minus A, GDP one quarter late: 0.000 [-0.014, 0.013], so the accuracy condition fails. The gain is of 2020-2021, -0.091 [-0.150, -0.041]; in 2012-2019 it is -0.010 [-0.023, 0.002]. The second condition fails by little: +0.006 in 2022-2025 against 0.005 allowed, with the GDP part falling with growth in both members at the four horizons. The rule is not relaxed after seeing this. Arm A reproduces the stored forecasts with distance 0.0. A search of words finds a GDP movement with its quarter in about two thirds of the reports, not a reading. Plan item A5 now reports the pilot.
