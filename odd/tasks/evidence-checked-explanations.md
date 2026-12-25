@@ -95,7 +95,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T69 L142 the method of this paper applied to PSANH: same replacement, pieces, second method and marks — inline
 - [x] T70 L142 the forecaster of the text reads all 18 series; results, figures and manuscript follow — inline
 - [x] T71 L145 the 480 reports read by the three models for the five new inputs; rule L146 — inline
-- [ ] T73 L156 the text presents forecaster and data as the proposal; reading by three models stated as it was; judge on the manuscript — inline
+- [x] T73 L156 the text presents forecaster and data as the proposal; reading by three models stated as it was; judge on the manuscript — inline
 - [x] T72 L145 ridge, SARIMA and LSTNet explained with the same method beside PSANH and this forecaster; rule L147 — inline
 
 ## Resume
@@ -336,3 +336,6 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L156 2026-12-25 User, verbatim: "quita la oracion de que se conservan las entradas por autores, evita ese tipo de afirmaciones, presenta el modelo y sus datos como propuesta sin hacer referencia a procesos, flujos o decisiones fon smith. define que las citas de informes se revisarok por tres modelos de ia frontera, revisa que si sea asi. luego lanza juez". Read as: rewrite the text, check the claim, then the judge on the manuscript, authorized here.
   - Checked: each of the three models read every report apart and gave its own quote; a program matched the quote with the text; a documented reason needs two readers. In 271 of the 295 the three support it, in 24 two (`readers.json`). There was no later round in which models reviewed quotes, so the text says "read independently" and not "reviewed".
   - Out of the text: decision of the authors, rule that would have left the series out, asterisks of added inputs, first and second reading, when each rule was set. Kept, in one neutral sentence of the limitations: the study is exploratory and some definitions were set with results at hand; also that there is no human annotation. The declaration of AI use keeps papersmith, as in the sister paper.
+- L157 2026-12-25 Judge on the manuscript: 2 of 6, confidence 4 (quality 2, clarity 3, significance 2, originality 2), Use-Inspired 80; summary with our checks in `paper-explained/REVISION-JUEZ-1.md`. The 22 numbers checked match. Seven blockers; recomputed here and confirmed: 1 to 5 and the contradictions of 7 (nine and seven groups, Eurostat flows not named). Of 6, what reference [20] says about signs still has to be read in the paper.
+  - An error of ours in L156: "No gain or loss of accuracy is detected". With the rule that the text declares (economies resampled) the ten series raise the error of 2012-2021 by 0.022 [0.005, 0.039]; the interval printed resamples economies and years.
+  - The total rate is never hidden while the transformer trains (`nets.py` 120-121), so the difference between members is not evidence on classes of model. Corrections wait for the author.
