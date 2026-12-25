@@ -77,16 +77,16 @@
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "a52ba56df200602b2b950970609059cc684c422ae6b5e170845096ebd45914b3",
+    ".papersmith/model_spec.json": "cc6004f7e83fe7ab3865861d9f77e0e9c3717526e0a3e02970806809e2757d15",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
     "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
     "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
     "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.md": "3042b34c4b337c0b1e06fce73b8c969ee63aa74dcddd8fe91ac1f263aac66164",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json": "791758c9ad5f406a0364f2a991176099b1c6fcb4f3b61275e7feb521ceae0991",
-    "sota-pool/atlas.json": "12c415ce4d9bf71a86b09abb25fca723bce385f793c6f87043ef1632371d853f",
-    "sota-pool/candidates.json": "889e1ddb42e98c6b7be241d795d6af800ff1c2b0d882a31fe0f82a3a78748709"
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.md": "7a07677face7fa01079b753c3ea4d6fbccbbc5367ac5102d2737260bccb80756",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json": "6d791cc3fefee0a8005ed9d7cc04a504cbf47fe770e37076837e5db4174bb953",
+    "sota-pool/atlas.json": "d5dce6fe39923374cbb081ff8925e3d17cac237251846f408bc197b58777aab3",
+    "sota-pool/candidates.json": "7c112970922f430c0962ef326366ae9837a769879b7006c2023bcb3669fce1b1"
   },
   "nodes": [
     {
@@ -110,7 +110,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -125,7 +125,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -140,7 +140,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -155,7 +155,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -170,7 +170,7 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -186,7 +186,7 @@
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -202,7 +202,7 @@
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -218,7 +218,7 @@
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
@@ -234,12 +234,12 @@
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r17.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "When a report states a recent movement, it is that of its own economy",
+      "title": "Reports match their own economy more often than others",
       "type": "hypothesis"
     },
     {

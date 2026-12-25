@@ -233,7 +233,7 @@
     {
       "id": "H5",
       "group": "novelty",
-      "label": "When a report states a recent movement, it is that of its own economy",
+      "label": "Reports match their own economy more often than others",
       "category": "Hypothesis",
       "badge": "H5",
       "desc": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",

@@ -53,6 +53,32 @@ In report order (`EDITORIAL_CHECKS`):
 - `pointer-holds-the-number`: a sentence gives at least two decimals, or one of
   three digits, and cites tables or figures that print none of them while
   another one prints all; or a ranking (`10 of 15`) does not say of what.
+- `title-comma`: the title carries a comma.
+- `list-outside-contributions`: a list environment besides the contribution list
+  of the introduction and one roster in the methods.
+- `word-echo`: one content word `ECHO_TIMES` times or more within
+  `ECHO_SENTENCES` consecutive sentences of a paragraph. The methods and the
+  set-up are not read.
+- `citation-only-cell`: a cell of a related-work table that holds a citation
+  and no name.
+- `diagram-is-a-table`: a printed diagram that is a matrix of text joined by
+  fewer than `MIN_FLOW_ARROWS` arrows.
+- `repeated-citation`: a source cited more than once in one section, or in more
+  than `MAX_CITING_SECTIONS` sections. Citations inside tables and figures do
+  not count, and the abstract and the back matter are not read.
+- `uncited-paragraph`: a paragraph of the introduction or the related work with
+  no citation. The proposal with its contribution list, the roadmap, the opening
+  and closing paragraphs of the related work and the lead-in of a table pass.
+- `long-float-note`: the note of a table or figure of more than
+  `MAX_NOTE_WORDS` words, about three typeset lines.
+- `short-subsection`: a subsection of the results with fewer than
+  `MIN_SUBSECTION_PARAGRAPHS` paragraphs, floats and equations apart.
+- `unexplained-dash`: a table with a cell that holds only a dash, and neither
+  its caption nor its note says what the dash means.
+- `undefined-unit`: an abbreviated unit (`pp`, `bps`) printed before the text
+  spells it out, or in a table or figure that does not spell it out.
+- `conclusion-paragraphs`: conclusions of more than `MAX_CONCLUSION_PARAGRAPHS`
+  paragraphs.
 
 `run` is pure over its inputs; `gather` is the only disk read.
 """
@@ -76,17 +102,34 @@ EDITORIAL_CHECKS: tuple[str, ...] = (
     "definition-near-use", "results-follow-contributions", "author-names", "pipeline-voice",
     "citation-command-fits-style", "contribution-caveat", "abstract-names", "constant-rationale", "inputs-listed",
     "simpler-variant-discussed", "number-dense-paragraph", "conclusion-repeats-results", "pointer-holds-the-number",
+    "title-comma", "list-outside-contributions", "word-echo", "citation-only-cell", "diagram-is-a-table",
+    "repeated-citation", "uncited-paragraph", "long-float-note", "short-subsection",
+    "unexplained-dash", "undefined-unit", "conclusion-paragraphs",
 )
 UNMEASURED_REASONS: tuple[str, ...] = (
     "NO_DECLARED_METHODS", "RESULTS_SECTION_ABSENT", "LIMITATIONS_SECTION_ABSENT", "NO_PRINTED_DIAGRAM",
     "METHODS_SECTION_ABSENT", "NO_DECLARED_CONTRIBUTIONS", "TITLE_BLOCK_UNREAD", "NO_CONTRIBUTION_ITEMS",
     "NO_DECLARED_ENTITIES", "ABSTRACT_ABSENT", "NO_MEASURED_VIEWS", "NO_DECLARED_PROPOSAL",
-    "CONCLUSIONS_SECTION_ABSENT", "CHECK_FAILED",
+    "CONCLUSIONS_SECTION_ABSENT", "TITLE_UNREAD", "CHECK_FAILED",
 )
 #: An overview diagram a reader can take in at once.
 MAX_ARROWS = MAX_BOXES = 15
 #: A results paragraph a reader can follow without a table.
 MAX_NUMBERS = 8
+#: The same content word this many times in this many consecutive sentences reads as an echo.
+ECHO_TIMES, ECHO_SENTENCES = 5, 3
+#: A text matrix joined by fewer arrows than this is a table, not a diagram.
+MIN_FLOW_ARROWS = 4
+#: A source cited in more sections than this carries the paper: point back to where it was introduced.
+MAX_CITING_SECTIONS = 3
+#: A shorter run of words is a heading or a fragment, not a paragraph.
+MIN_PARAGRAPH_WORDS = 20
+#: Three typeset lines of a note, set below the body size.
+MAX_NOTE_WORDS = 60
+#: One or two paragraphs do not hold an analysis of their own.
+MIN_SUBSECTION_PARAGRAPHS = 3
+#: The proposal, the findings in one or two, the consequence and the future work.
+MAX_CONCLUSION_PARAGRAPHS = 5
 
 _RESULTS = paper_coherence.RESULTS_SECTIONS
 _AFTER_RESULTS = _RESULTS + ("limitations", "conclusions", "back-matter", "other")
@@ -881,6 +924,321 @@ def check_pointer_holds(segs, inputs: dict) -> dict:
     return _entry("pointer-holds-the-number", findings, rule, evidence={"artifacts": len(held)})
 
 
+# ----------------------------------------------------------------- title comma
+
+_TITLE_NOTE_RE = re.compile(
+    r"\\(?:thanks|footnote|footnotetext|tnotetext|tnoteref|thanksref|thanksmark|fnref)\s*(?:\[[^\]]*\]\s*)?\{")
+
+
+def check_title_comma(segs, inputs: dict) -> dict:
+    rule = "the title carries a comma: write one noun phrase, and move what does not fit to the keywords"
+    tex = paper_venue.strip_comments(inputs.get("tex") or "")
+    title = ""
+    # A frame leaves an empty `\title{}` in the preamble; the last filled one is the paper's.
+    for match in re.finditer(r"\\[tT]itle\s*(?=[\[{])", tex):
+        start = match.end()
+        if tex[start] == "[":
+            start = _group(tex, start, "[]")
+            start += len(tex[start:]) - len(tex[start:].lstrip())
+        if tex[start:start + 1] != "{":
+            continue
+        end = _group(tex, start)
+        body = tex[start + 1:end - 1]
+        # An unclosed brace would read the rest of the file as the title.
+        if tex[start:end].count("{") == tex[start:end].count("}") and body.strip():
+            title = body
+    while note := _TITLE_NOTE_RE.search(title):
+        title = title[:note.start()] + title[_group(title, note.end() - 1):]
+    # A comma of a formula, a thin space or a number is not one of the sentence.
+    title = re.sub(r"\$[^$]*\$|\\\(.*?\\\)", "x", title, flags=re.S).replace("\\,", " ").replace("{,}", "")
+    title = re.sub(r"\s+", " ", paper_consistency._readable(title)).strip()
+    if not title:
+        return _entry("title-comma", [], rule, reason="TITLE_UNREAD")
+    commas = title.count(",")
+    return _entry("title-comma", [{"commas": commas, "text": title}] if commas else [], rule)
+
+
+# -------------------------------------------------- list outside contributions
+
+#: Text LaTeX never prints.
+_HIDDEN_RE = re.compile(r"\\begin\{comment\}.*?\\end\{comment\}|\\iffalse\b.*?\\fi\b", re.S)
+#: Lists a section may hold: the introduction its contributions, the methods
+#: their roster. A section not named here (back matter, supplement, the
+#: criteria lists of other paper lines) is not read.
+_LISTS_ALLOWED = {"introduction": 1, "materials-and-methods": 1, "abstract": 0, "related-work": 0,
+                  "experimental-setup": 0, "results-and-discussion": 0, "limitations": 0, "conclusions": 0}
+
+
+def check_list_outside_contributions(segs, inputs: dict) -> dict:
+    rule = ("an itemize, enumerate or description list besides the contribution list of the introduction and the one roster "
+            "of the methods: write a cohesive paragraph")
+    found: dict[str, list[str]] = {}
+    for section, text in segs:
+        if section in _LISTS_ALLOWED:
+            text = _HIDDEN_RE.sub(" ", text)
+            found.setdefault(section, []).extend(
+                text[m.start():m.start() + 400]
+                for m in re.finditer(r"\\begin\{(?:itemize|enumerate|description)\}", text))
+    findings = [{"section": section, "text": paper_coherence._excerpt(
+                    re.sub(r"\s+", " ", paper_consistency._readable(listed)).strip())}
+                for section, lists in found.items() for listed in lists[_LISTS_ALLOWED[section]:]]
+    return _entry("list-outside-contributions", findings, rule)
+
+
+# ------------------------------------------------------------------- word echo
+
+#: The methods and the set-up repeat a defined term on purpose, so they are not read.
+_ECHO_SECTIONS = ("abstract", "introduction", "related-work", "results-and-discussion", "limitations", "conclusions")
+_ECHO_IGNORED = frozenset(
+    "section sections figure figures table tables equation equations appendix across because before between during "
+    "through whereas whether within without against another further rather second should towards".split())
+_LISTING_RE = re.compile(r"\\begin\{(algorithm|algorithmic|lstlisting|verbatim)(\*?)\}.*?\\end\{\1\2\}", re.S)
+_ECHO_SUFFIXES = ("alities", "ality", "ities", "ally", "ings", "ing", "ies", "ity", "als", "ed", "es", "ly", "al", "s")
+
+
+def _stem(word: str) -> str:
+    for suffix in _ECHO_SUFFIXES:
+        if word.endswith(suffix) and len(word) - len(suffix) >= 5:
+            return word[:-len(suffix)]
+    return word
+
+
+def check_word_echo(segs, inputs: dict) -> dict:
+    rule = (f"one content word {ECHO_TIMES} times or more within {ECHO_SENTENCES} consecutive sentences: say it once and "
+            "let a pronoun, the short name or the sentence's own order carry the rest")
+    findings = []
+    for section, text in segs:
+        if section not in _ECHO_SECTIONS:
+            continue
+        text = _LISTING_RE.sub(" ", _HIDDEN_RE.sub(" ", text))
+        for paragraph in re.split(r"\n\s*\n", paper_coherence._prose(text)):
+            sentences = paper_coherence.sentences(re.sub(r"\s+", " ", paragraph))
+            words = [[w for w in re.findall(r"[a-z]{6,}", paper_consistency._readable(s).lower()) if w not in _ECHO_IGNORED]
+                     for s in sentences]
+            worst: dict[str, dict] = {}
+            for i in range(max(1, len(sentences) - ECHO_SENTENCES + 1)):
+                window = [w for listed in words[i:i + ECHO_SENTENCES] for w in listed]
+                stems: dict[str, list[str]] = {}
+                for word in window:
+                    stems.setdefault(_stem(word), []).append(word)
+                for stem, forms in stems.items():
+                    if len(forms) >= ECHO_TIMES and len(forms) > worst.get(stem, {}).get("times", 0):
+                        worst[stem] = {"section": section, "forms": sorted(set(forms)), "times": len(forms),
+                                       "text": paper_coherence._excerpt(sentences[i])}
+            findings.extend(worst.values())
+    return _entry("word-echo", findings, rule)
+
+
+# ---------------------------------------------------------- citation-only cell
+
+_CITE_RE = re.compile(r"\\(?:text|paren|auto|foot)?cite[a-zA-Z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}")
+_GRID_RE = re.compile(r"\\begin\{(tabular[xy]?|tabulary|longtable)(\*?)\}(.*?)\\end\{\1\2\}", re.S)
+_ROW_END_RE = re.compile(r"\\\\\*?(?:\s*\[[^\]]*\])?|\\tabularnewline\b")
+#: Rules, spacing and colours of a row, and the arguments of a cell command before its text.
+_ROW_LAYOUT_RE = re.compile(
+    r"\\(?:cmidrule\s*(?:\[[^\]]*\])?\s*(?:\([^)]*\))?\s*\{[^}]*\}|cline\s*\{[^}]*\}|addlinespace\s*(?:\[[^\]]*\])?"
+    r"|(?:row|cell)color\s*(?:\[[^\]]*\])?\s*\{[^}]*\}|multicolumn\s*\{[^}]*\}\s*\{[^}]*\}"
+    r"|multirow\s*(?:\[[^\]]*\])?\s*\{[^}]*\}\s*(?:\[[^\]]*\])?\s*\{[^}]*\}|makecell\s*(?:\[[^\]]*\])?)")
+
+
+def check_citation_only_cell(segs, inputs: dict) -> dict:
+    rule = ("a cell of a related-work table holds a citation and nothing else: open it with the name or key concept of the "
+            "work, then the citation")
+    findings = []
+    for section, text in segs:
+        if section != "related-work":
+            continue
+        for table in _GRID_RE.finditer(_HIDDEN_RE.sub(" ", text)):
+            for row in _ROW_END_RE.split(table.group(3)):
+                row = _ROW_LAYOUT_RE.sub(" ", row)
+                for cell in re.split(r"(?<!\\)&", row):
+                    cites = _CITE_RE.findall(cell)
+                    if cites and not re.search(r"\w", paper_consistency._readable(_CITE_RE.sub(" ", cell))):
+                        findings.append({"section": section, "cites": ",".join(cites)})
+    return _entry("citation-only-cell", findings, rule)
+
+
+# ---------------------------------------------------------- diagram is a table
+
+_EVERY_PATH_RE = re.compile(r"every (?:path|edge)/\.(?:append )?style\s*=\s*\{")
+
+
+def check_diagram_is_a_table(segs, inputs: dict) -> dict:
+    rule = (f"a printed diagram is a matrix of text joined by fewer than {MIN_FLOW_ARROWS} arrows: it reads as a table; draw "
+            "the flow with short labels and sketches, or print a table")
+    diagrams = inputs.get("diagrams") or {}
+    if not diagrams:
+        return _entry("diagram-is-a-table", [], rule, reason="NO_PRINTED_DIAGRAM")
+    findings = []
+    for name, tex in sorted(diagrams.items()):
+        source = re.sub(r"(?<!\\)%.*", "", tex)
+        if re.search(r"matrix of nodes|\\begin\{tabular", source):
+            arrows = diagram_load(tex)["arrows"]
+            if any(re.search(r"->|-\{|-Latex|-Stealth|-stealth|-latex", source[m.end() - 1:_group(source, m.end() - 1)])
+                   for m in _EVERY_PATH_RE.finditer(source)):
+                arrows = max(arrows, len(re.findall(r"\\(?:draw|path)(?![A-Za-z])", source)))
+            if arrows < MIN_FLOW_ARROWS:
+                findings.append({"figure": name, "arrows": arrows})
+    return _entry("diagram-is-a-table", findings, rule)
+
+
+# ----------------------------------------------------------- citation cadence
+
+#: The sections whose prose is read. A line that reports its included studies in
+#: `results` cites each of them as often as it needs.
+_CITING_SECTIONS = ("introduction", "related-work", "materials-and-methods", "experimental-setup",
+                    "results-and-discussion", "limitations", "conclusions")
+_LIST_RE = re.compile(r"\\begin\{(itemize|enumerate|description)\}.*?\\end\{\1\}", re.S)
+_HEADING_RE = re.compile(r"\\(?:sub)*(?:section|paragraph)\*?\s*(?:\[[^\]]*\])?\{[^{}]*\}")
+_ROADMAP_RE = re.compile(r"\b(?:remainder|rest) of (?:this|the) (?:paper|article|work|manuscript)\b"
+                         r"|\b(?:paper|article|manuscript) is (?:organi[sz]ed|structured)\b", re.I)
+_FLOAT_LEAD_RE = re.compile(r"(?:Table|Tab\.|Figure|Fig\.)[\s~]*\\(?:c|C|auto)?ref\{|\\(?:c|C|auto)ref\{(?:tab|fig):")
+_LIST_MARK = "\x00"
+
+
+def _citing_prose(segs, wanted: tuple) -> dict[str, str]:
+    """`{section: text}` in document order, floats and hidden text removed."""
+    out: dict[str, str] = {}
+    for section, text in segs:
+        if section in wanted:
+            out[section] = out.get(section, "") + "\n\n" + text
+    return {section: _FLOAT_RE.sub(" ", _HIDDEN_RE.sub(" ", text)) for section, text in out.items()}
+
+
+def _cited_keys(text: str) -> list[str]:
+    return [key.strip() for group in _CITE_RE.findall(text) for key in group.split(",") if key.strip()]
+
+
+def check_repeated_citation(segs, inputs: dict) -> dict:
+    rule = (f"a source is cited more than once in one section, or in more than {MAX_CITING_SECTIONS} sections: cite it where "
+            "the section first uses it, then refer back in words or point to the section that introduced it")
+    findings, where = [], {}
+    for section, text in _citing_prose(segs, _CITING_SECTIONS).items():
+        counts: dict[str, int] = {}
+        for key in _cited_keys(text):
+            counts[key] = counts.get(key, 0) + 1
+        for key, times in counts.items():
+            where.setdefault(key, []).append(section)
+            if times > 1:
+                findings.append({"section": section, "key": key, "times": times})
+    findings.extend({"key": key, "sections": sections} for key, sections in where.items() if len(sections) > MAX_CITING_SECTIONS)
+    return _entry("repeated-citation", findings, rule)
+
+
+def check_uncited_paragraph(segs, inputs: dict) -> dict:
+    rule = ("a paragraph of the introduction or the related work cites nothing: support what it says about the field, or the "
+            "methods and data it names, with a reference")
+    findings = []
+    for section, text in _citing_prose(segs, ("introduction", "related-work")).items():
+        text = _HEADING_RE.sub("\n\n", _LIST_RE.sub(_LIST_MARK, text))
+        text = re.sub(r"\s*" + _LIST_MARK, _LIST_MARK, text)
+        paragraphs = [p for p in re.split(r"\n\s*\n", text)
+                      if len(re.findall(r"[A-Za-z]{2,}", paper_consistency._readable(p))) >= MIN_PARAGRAPH_WORDS
+                      and not _FLOAT_LEAD_RE.match(p.strip())]
+        if section == "related-work":
+            paragraphs = paragraphs[1:-1]
+        findings.extend({"section": section, "text": paper_coherence._excerpt(re.sub(r"\s+", " ", p).strip())}
+                        for p in paragraphs
+                        if not _cited_keys(p) and _LIST_MARK not in p and not _ROADMAP_RE.search(p))
+    return _entry("uncited-paragraph", findings, rule)
+
+
+# ------------------------------------------------------- notes and subsections
+
+_NOTE_RE = re.compile(r"\\(?:textit|emph|textbf)\{\s*Notes?\s*[:.]?\s*\}\s*[:.]?|\\(?:item|small|footnotesize)\s+Notes?[:.]")
+_SUBSECTION_RE = re.compile(r"\\subsection\*?\s*(?:\[[^\]]*\])?\{([^{}]*)\}")
+
+
+def check_long_float_note(segs, inputs: dict) -> dict:
+    rule = (f"the note of a table or figure runs over {MAX_NOTE_WORDS} words, about three lines: keep in it what decodes the "
+            "float and discuss the rest in the text")
+    findings = []
+    for section, text in segs:
+        for match in _FLOAT_RE.finditer(_HIDDEN_RE.sub(" ", text)):
+            note = _NOTE_RE.search(match.group(0))
+            if note is None:
+                continue
+            body = match.group(0)[note.end():match.group(0).rindex("\\end{")]
+            words = len(paper_consistency._readable(body).split())
+            if words > MAX_NOTE_WORDS:
+                label = re.search(r"\\label\{([^{}]*)\}", match.group(0))
+                findings.append({"section": section, "float": label.group(1) if label else "", "words": words})
+    return _entry("long-float-note", findings, rule)
+
+
+def check_short_subsection(segs, inputs: dict) -> dict:
+    rule = (f"a subsection of the results has fewer than {MIN_SUBSECTION_PARAGRAPHS} paragraphs: join it to the one it "
+            "belongs with and open that one by saying what the two share")
+    findings = []
+    for section, text in _citing_prose(segs, _RESULTS).items():
+        parts = _SUBSECTION_RE.split(text)
+        for title, body in zip(parts[1::2], parts[2::2]):
+            body = _HEADING_RE.sub("\n\n", body)
+            count = sum(len(re.findall(r"[A-Za-z]{2,}", paper_consistency._readable(p))) >= MIN_PARAGRAPH_WORDS
+                        for p in re.split(r"\n\s*\n", body))
+            if 0 < count < MIN_SUBSECTION_PARAGRAPHS:
+                findings.append({"section": section, "subsection": title, "paragraphs": count})
+    return _entry("short-subsection", findings, rule)
+
+
+# ------------------------------------------------ dashes, units, conclusions
+
+_TABULAR_RE = re.compile(r"\\begin\{(tabular[xy]?\*?|longtable|tabulary)\}.*?\\end\{\1\}", re.S)
+_DASH_CELL_RE = re.compile(r"(?:&|\\\\(?:\[[^\]]*\])?)\s*(?:-{1,3}|[\u2013\u2014]|\\text(?:en|em)dash(?:\{\})?|\$-\$)\s*(?=&|\\\\|\\end\{)")
+_DASH_TOLD_RE = re.compile(r"\bdash(?:es)?\b|\bgui(?:o|\u00f3)n(?:es)?\b|\brayas?\b|(?<![\w-])-{2,3}(?![\w-])|[\u2013\u2014]\s*[:=,]", re.I)
+#: Abbreviated units a reader outside the field does not decode, and the words that spell them.
+_UNITS = {"pp": r"percentage[\s~-]+points?", "bps": r"basis[\s~-]+points?"}
+
+
+def check_unexplained_dash(segs, inputs: dict) -> dict:
+    rule = "a table prints a dash in place of a value and neither its caption nor its note says what the dash means"
+    findings = []
+    for section, text in segs:
+        for match in _FLOAT_RE.finditer(_HIDDEN_RE.sub(" ", text)):
+            body = match.group(0)
+            cells = sum(len(_DASH_CELL_RE.findall(table.group(0))) for table in _TABULAR_RE.finditer(body))
+            if cells and not _DASH_TOLD_RE.search(_TABULAR_RE.sub(" ", body)):
+                label = re.search(r"\\label\{([^{}]*)\}", body)
+                findings.append({"section": section, "float": label.group(1) if label else "", "cells": cells})
+    return _entry("unexplained-dash", findings, rule)
+
+
+def check_undefined_unit(segs, inputs: dict) -> dict:
+    rule = ("an abbreviated unit is printed before it is spelled out, or in a table or figure that does not spell it out: "
+            "write it in full once in the text and once in every float that prints it")
+    findings = []
+    for unit, words in _UNITS.items():
+        printed, spelled = re.compile(rf"(?<![\w\\{{]){unit}\b(?!\.?[\s~]*\d)"), re.compile(words, re.I)
+        told = False
+        for section, text in segs:
+            text = _HIDDEN_RE.sub(" ", text)
+            for match in _FLOAT_RE.finditer(text):
+                if printed.search(match.group(0)) and not spelled.search(match.group(0)):
+                    label = re.search(r"\\label\{([^{}]*)\}", match.group(0))
+                    findings.append({"section": section, "unit": unit, "float": label.group(1) if label else ""})
+            if told:
+                continue
+            prose = _FLOAT_RE.sub(" ", text)
+            used, full = printed.search(prose), spelled.search(prose)
+            if used is None and full is None:
+                continue
+            if used is not None and (full is None or full.start() > used.start()):
+                findings.append({"section": section, "unit": unit,
+                                 "text": paper_coherence._excerpt(re.sub(r"\s+", " ", prose[max(0, used.start() - 60):used.end() + 40]).strip())})
+            told = True
+    return _entry("undefined-unit", findings, rule)
+
+
+def check_conclusion_paragraphs(segs, inputs: dict) -> dict:
+    rule = (f"the conclusions run over {MAX_CONCLUSION_PARAGRAPHS} paragraphs: the proposal, the findings, the consequence and "
+            "the future work take one each, and findings of several contributions share theirs")
+    text = _HEADING_RE.sub("\n\n", _citing_prose(segs, ("conclusions",)).get("conclusions", ""))
+    count = sum(len(re.findall(r"[A-Za-z]{2,}", paper_consistency._readable(p))) >= MIN_PARAGRAPH_WORDS
+                for p in re.split(r"\n\s*\n", text))
+    findings = [{"section": "conclusions", "paragraphs": count}] if count > MAX_CONCLUSION_PARAGRAPHS else []
+    return _entry("conclusion-paragraphs", findings, rule)
+
+
 _FUNCTIONS = {
     "compared-not-reviewed": check_compared_not_reviewed, "code-style-name": check_code_style_name,
     "spelling-variant": check_spelling_variant, "missing-limitation": check_missing_limitation,
@@ -891,6 +1249,12 @@ _FUNCTIONS = {
     "constant-rationale": check_constant_rationale, "inputs-listed": check_inputs_listed,
     "simpler-variant-discussed": check_simpler_variant, "number-dense-paragraph": check_number_dense,
     "conclusion-repeats-results": check_conclusion_repeats, "pointer-holds-the-number": check_pointer_holds,
+    "title-comma": check_title_comma, "list-outside-contributions": check_list_outside_contributions,
+    "word-echo": check_word_echo, "citation-only-cell": check_citation_only_cell,
+    "diagram-is-a-table": check_diagram_is_a_table, "repeated-citation": check_repeated_citation,
+    "uncited-paragraph": check_uncited_paragraph, "long-float-note": check_long_float_note,
+    "short-subsection": check_short_subsection, "unexplained-dash": check_unexplained_dash,
+    "undefined-unit": check_undefined_unit, "conclusion-paragraphs": check_conclusion_paragraphs,
 }
 
 

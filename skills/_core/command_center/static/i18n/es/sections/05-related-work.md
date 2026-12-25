@@ -321,11 +321,17 @@ de su informe:**
   columna de familia — cuando varios trabajos comparten familia y la agrupación es en sí
   misma el argumento.
 
-**Las celdas son concisas y exactas:** un símbolo (`\checkmark`, `--`, una marca parcial) o
+**Las celdas son concisas y exactas:** fuera de la celda del propio trabajo, un símbolo (`\checkmark`, `--`, una marca parcial) o
 como máximo tres palabras. Ninguna oración, ninguna cláusula, ninguna celda que sea solo
 una cita. La leyenda nombra lo que la tabla compara; una nota debajo de la tabla es la
 clave: decodifica cada símbolo y abreviatura que usan las celdas, de modo que la tabla se
-lee sin el cuerpo. La cita va en la celda del propio trabajo, una sola vez.
+lee sin el cuerpo.
+
+**La celda del propio trabajo abre con el nombre o concepto clave del trabajo y luego su cita,
+una sola vez:** el nombre del método cuando sus autores le dieron uno; si no, de dos a cinco
+palabras para lo que propone (`Honest regression forest~\cite{...}`). El nombre dice lo que ese
+trabajo propone, nunca un método que solo aplica. Un número entre corchetes sin más obliga al
+lector a ir a la lista de referencias para saber qué es la fila.
 
 - La leyenda de una figura o una tabla tiene como máximo cuatro renglones: un título que dice qué muestra el flotante, más la única definición que el lector necesita para leerlo. La notación y las demás definiciones van en una nota debajo de la tabla o en el texto.
 
@@ -364,10 +370,19 @@ por sintetizar.
 - **Nunca como sintagma nominal.**
 - **De dos a seis por párrafo.** Ese es el número accionable; el total de referencias
   distintas es la consecuencia, no el objetivo.
-- **Toda limitación atribuida a trabajos previos lleva una cita**, preferiblemente una
+- **Ningún párrafo sin cita**, salvo el preámbulo, el cierre y la entrada de la tabla de
+  síntesis (`verify`: `uncited-paragraph`).
+- **Toda limitación atribuida a trabajos previos se acredita**: con su propia cita o
+  nombrando un trabajo que la sección ya citó. Una cita nueva es preferiblemente una
   de esa literatura y no de los propios autores.
 - Esta sección no está necesariamente más citada que la introducción. Lo que cambia es
   la profundidad por familia.
+
+**Cada fuente una vez por sección, y en tres secciones como máximo.** La cita va donde
+la sección usa la fuente por primera vez. Una oración posterior sobre el mismo trabajo
+lo retoma con palabras (*that study*, *the same network*) o remite a la sección que lo
+presentó, sin la marca, y no es una afirmación sin cita. Las citas dentro de tablas y
+figuras no cuentan. `verify` informa el resto (`repeated-citation`).
 
 ## Estilo de la casa LIA
 
@@ -434,7 +449,8 @@ mismo a distintas profundidades.
 - Un párrafo que no cierra con una limitación.
 - [block: rw-problem-blocks] Un bloque que no cierra con lo que ninguna de sus familias resolvió.
 - Un bloque que no parte del cierre del anterior.
-- Una limitación atribuida sin cita.
+- Una limitación que no se atribuye a ningún trabajo: ni una cita ni el nombre de un
+  trabajo que la sección ya citó.
 - Un párrafo de más de 300 palabras.
 - Bloques de peso groseramente desigual.
 - La ausencia del párrafo de cierre.
@@ -446,8 +462,12 @@ mismo a distintas profundidades.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una familia de esta sección sin fila en la tabla de síntesis.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una columna de la tabla de síntesis no vinculada a un pilar, contribución o propiedad que declara la propuesta, o una que comparten todas las filas.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una oración o una cláusula como prosa en una celda de la tabla de síntesis, o un símbolo que ni la leyenda ni la nota de la tabla decodifican.
+- [block: rw-problem-blocks, rw-synthesis-artefact] Un trabajo de la tabla de síntesis mostrado solo por su cita, o con el nombre de un método que solo aplica.
 - Un artefacto que aparece antes de cualquier referencia a él, o que nada referencia en
   absoluto.
+- Una fuente citada más de una vez en el bloque, salvo en tablas y figuras. Una
+  mención posterior que nombra un trabajo ya citado no es una afirmación sin cita.
+- [block: rw-panorama, rw-problem-blocks] Un párrafo sin ninguna cita.
 - Una cita usada como sintagma nominal.
 - Una cita en cualquier lugar que no sea el final de la oración que respalda.
 - Una ecuación.
