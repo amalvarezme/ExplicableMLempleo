@@ -97,6 +97,9 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T71 L145 the 480 reports read by the three models for the five new inputs; rule L146 — inline
 - [x] T73 L156 the text presents forecaster and data as the proposal; reading by three models stated as it was; judge on the manuscript — inline
 - [x] T72 L145 ridge, SARIMA and LSTNet explained with the same method beside PSANH and this forecaster; rule L147 — inline
+- [x] T74 L158 the transformer trained hiding every series alike, explanations over four draws of past origins; rule L159 — inline; fg-tpl d3c8f21, 9ec1cb3
+- [x] T75 L158 corrections of the judge in the manuscript — inline
+- [x] T76 L158 disk: temporary folders, branches and worktrees reviewed — inline
 
 ## Resume
 1. Read this file and fgtpl-gate-v2.md L27 and L28; `git status` in both repositories (nothing is pushed).
@@ -339,3 +342,17 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - L157 2026-12-25 Judge on the manuscript: 2 of 6, confidence 4 (quality 2, clarity 3, significance 2, originality 2), Use-Inspired 80; summary with our checks in `paper-explained/REVISION-JUEZ-1.md`. The 22 numbers checked match. Seven blockers; recomputed here and confirmed: 1 to 5 and the contradictions of 7 (nine and seven groups, Eurostat flows not named). Of 6, what reference [20] says about signs still has to be read in the paper.
   - An error of ours in L156: "No gain or loss of accuracy is detected". With the rule that the text declares (economies resampled) the ten series raise the error of 2012-2021 by 0.022 [0.005, 0.039]; the interval printed resamples economies and years.
   - The total rate is never hidden while the transformer trains (`nets.py` 120-121), so the difference between members is not evidence on classes of model. Corrections wait for the author.
+- L158 2026-12-25 The author, verbatim: "si y revisa si puedes liberar en disco, ramas worktrees, claude tmp, necesitamos optimizar espacio en disco". The "si" answers "¿Hago las dos cosas, el reentrenamiento y las correcciones?".
+- L159 2026-12-25 Rule of T74, fixed before training or reading anything.
+  - Training: each of the 18 series, the total rate included, is hidden whole with probability 0.15, independently; nothing else changes (seeds, epochs, folds, scales). It is the method of the text whatever its error; the error is reported.
+  - Past origins: the parts of a case are the mean over four draws of 16 past origins, those already named stored, draw1, draw2 and draw3, for both exact values and path, and for the other forecasters too. A sign is stable when each of the four draws, the nearest origins and the own past give it. The other quarters of the year keep one draw of 16 for every forecaster: they only check the relations.
+  - Reported with it: share of the last-year reasons and of their weight whose sign differs between two draws of 16 and between two halves of 32.
+  - Class of the model: the text may say that trees and transformer read the last year of the total rate with opposite signs only if, at one or more horizons, both intervals (economies and years) leave zero out on opposite sides with equal hiding, and the transformer keeps that sign when trained with no hiding at all. Otherwise the statement goes, and the text says that it depended on how the transformer is trained.
+  - Another economy's inputs are compared on the first draw on both sides. The readings with six inputs came from the earlier training, so the text no longer compares relations with them; the comparison of errors by set of inputs is trained again.
+- L160 2026-12-25 Result of T74 (rule L159; `full.json`, `full_psanh.json`, `limits.json`). Queue 12:17 to 16:39, 288 files of parts, no error; the new code with the old training repeats the stored parts exactly.
+  - Error 0.309 and 0.413, PSANH 0.300 and 0.399, differences 0.009 [-0.009, 0.028] and 0.014 [-0.021, 0.048] over economies; over quarters the path difference is 0.014 [0.001, 0.027]. The ten series raise the error of 2012-2021 by 0.029 [0.013, 0.046].
+  - Confirmed: 0.53 of the last-year reasons (0.42 with another economy) and 0.67 of the levels (0.45); more stable at equal size by 0.095 [0.034, 0.160] and 0.095 [0.018, 0.172]; the largest in equal number are more stable still, by 0.074 [0.033, 0.119] in the last year.
+  - Class of the model: holds at one, two and three quarters. The statement stays for those horizons.
+  - Firm 29 of 88 (16 levels, 13 last year), 13 in every forecaster that reads the input; none with intervals for all at once.
+- L161 2026-12-25 T75: seven blockers closed in the manuscript, table in `paper-explained/REVISION-JUEZ-1.md`. Relevance propagation and two checks with six inputs come from the earlier training, and the text says so. Open: human check of the quotes, a second pair of countries.
+- L162 2026-12-25 T76: removed from /tmp an identical copy of an environment of hamiltonianEconomia (9.4 GB, memory and not disk); git gc in both repositories (about 40 MB). No spare branch or worktree here. The author then authorized `uv cache prune`: it did not run, two open sessions hold the cache. Orphan worktree folders of RedaccionPropuestas (57 MB) and prunable entries of Atenea left alone.
