@@ -95,6 +95,7 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
 - [x] T69 L142 the method of this paper applied to PSANH: same replacement, pieces, second method and marks — inline
 - [x] T70 L142 the forecaster of the text reads all 18 series; results, figures and manuscript follow — inline
 - [x] T71 L145 the 480 reports read by the three models for the five new inputs; rule L146 — inline
+- [ ] T73 L156 the text presents forecaster and data as the proposal; reading by three models stated as it was; judge on the manuscript — inline
 - [x] T72 L145 ridge, SARIMA and LSTNet explained with the same method beside PSANH and this forecaster; rule L147 — inline
 
 ## Resume
@@ -332,3 +333,6 @@ Runner: implementations/fg-tpl/.venv/bin/python -B -m pytest -q -p no:cacheprovi
   - Agreement and reports: all agree, 0.051 documented, else 0.113; difference -0.062 [-0.110, -0.021]; inside inputs -0.018 [-0.057, 0.020].
 - L154 2026-12-25 Manuscript rewritten with these results: 26 pages, new subsection "The Same Explanation in Other Forecasters" with its table, table of the 11 inputs, figures and abstract; blocks and scripts of `paper-explained` (outside git). Known limits written in the text: the inputs were kept by the authors against the rule, the finding on tied inputs came after the results, the origins of the other forecasters are fewer, no person has checked the quotes.
 - L155 2026-12-25 Commits in fg-tpl: T71 `07f91a2`, T70 and T72 `110b595`, figure and page `f7ca23d` (T69 is `7250e01`; T59 is covered by T69). Tests: every file run alone, all pass; the check of the stored reading had old key names and now covers the four other forecasters. Native review is off by the user's setting. Nothing pushed.
+- L156 2026-12-25 User, verbatim: "quita la oracion de que se conservan las entradas por autores, evita ese tipo de afirmaciones, presenta el modelo y sus datos como propuesta sin hacer referencia a procesos, flujos o decisiones fon smith. define que las citas de informes se revisarok por tres modelos de ia frontera, revisa que si sea asi. luego lanza juez". Read as: rewrite the text, check the claim, then the judge on the manuscript, authorized here.
+  - Checked: each of the three models read every report apart and gave its own quote; a program matched the quote with the text; a documented reason needs two readers. In 271 of the 295 the three support it, in 24 two (`readers.json`). There was no later round in which models reviewed quotes, so the text says "read independently" and not "reviewed".
+  - Out of the text: decision of the authors, rule that would have left the series out, asterisks of added inputs, first and second reading, when each rule was set. Kept, in one neutral sentence of the limitations: the study is exploratory and some definitions were set with results at hand; also that there is no human annotation. The declaration of AI use keeps papersmith, as in the sister paper.
