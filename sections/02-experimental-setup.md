@@ -154,6 +154,10 @@ execution. They are the same thing before and after running.
 The section has two subsections. When the datasets do not belong to the methods
 section, they are the first block of Assessment rather than a third subsection.
 
+**A subsection holds at least three paragraphs.** Two pieces that would leave one or two
+paragraphs each share a subsection, which opens on what joins them and is titled with
+both. `verify` reports the rest (`short-subsection`).
+
 ## Preamble
 
 Optional: four of the group's ten measured setups have none. When written, one
@@ -185,8 +189,8 @@ Each half then makes its own pass through the blocks that follow.
 comparison is swept, each with its structure table — layers, shapes, parameter counts
 — and its citation. The axis is as much part of the protocol as the metric.
 
-**4. The competing methods.** One list item each, one citation each, and where
-possible **its own defining equation**. Do not merely name a baseline: formalize it.
+**4. The competing methods.** Cohesive paragraphs that group them by family, one citation
+each, and where possible **its own defining equation**. Do not merely name a baseline: formalize it.
 A competitor written as an objective leaves no doubt about which version was run.
 
 **5. The quantitative metrics.** Each defined by a numbered equation, with its symbol
@@ -253,6 +257,12 @@ its absence in the results is a decision, not an omission.
 **One citation per compared object.** One per competing method, one per axis or
 architecture swept, one per qualitative instrument, one per illustrative band or
 embedding method, and one per **non-standard** metric.
+
+**Each source once per section, and in at most three sections.** The citation goes
+where the section first uses the source. A later sentence on the same work refers
+back in words (*that study*, *the same network*) or points to the section that
+introduced it, without the marker, and is not an uncited claim. Citations inside
+tables and figures do not count. `verify` reports the rest (`repeated-citation`).
 
 **Standard metrics carry an equation, not a citation.** The same asymmetry as the
 methods section: what is borrowed is cited, what is conventional is defined.
@@ -332,8 +342,8 @@ it is scored and tested.
 
 Let the sentence's own content carry the relation, as the house style asks: a stock
 connector at the head of every paragraph (*Moreover*, *Furthermore*, *In addition*)
-is the same outline in other words. The competing methods may still form a list; its
-items open on each method's name in plain text. `write` refuses a draft of this
+is the same outline in other words. The competing methods are paragraphs too, grouped by
+family, each method named in plain text where it is introduced. `write` refuses a draft of this
 section that opens a paragraph or an item on emphasis (`DRAFT_BOLD_LEAD_IN`).
 
 ## Every artefact is referenced before it appears
@@ -369,6 +379,10 @@ The proposal is one row of the crossing, not the centre of the figure.
 That repetition unit is the only element of execution admitted into the diagram.
 Without it a cell of the diagram cannot be read as a cell of a table. Everything else
 about execution stays in Training Details, which is where it gets consulted.
+
+**Drawn as a flow, never as a table.** Boxes carry a name of a few words or a small
+sketch (a series, a bar, a map), and arrows say what feeds what. A grid of sentences
+with a header row reads as a table: the sentences belong to the text.
 
 **Its obligation to the results section:** every table and every figure there must be
 locatable in this diagram. A reported cell the diagram does not contain is a cell the
@@ -496,6 +510,8 @@ ablation here — the rest surface them in the results, which this contract forb
   stated without a citation that uses or justifies it.
 - A metric named but not defined.
 - A metric glossary placed before its equation instead of after.
+- A source cited more than once in the block, tables and figures apart. A later
+  mention that names a work already cited is not an uncited claim.
 - A citation on a standard metric, or a missing citation on a non-standard one.
 - A competing method named without a citation, or named without being formalized
   where a formalization exists.
@@ -526,6 +542,8 @@ ablation here — the rest surface them in the results, which this contract forb
 - A scenario that does not say which property of the problem it stresses.
 - A paragraph or list item that opens on a bold label or a run-in heading.
 - The closing diagram missing.
+- A closing diagram that reads as a table: a grid of sentences joined by few or no arrows.
+- An `itemize` or `enumerate` list where a paragraph carries the same content.
 - A results table or figure that cannot be located in the closing diagram.
 - A box shared between the closing diagram and the methods diagram.
 - Any element of execution in the closing diagram other than the repetition unit.

@@ -154,6 +154,10 @@ ejecución. Son lo mismo antes y después de ejecutar.
 La sección tiene dos subsecciones. Cuando los conjuntos de datos no pertenecen a la sección de
 métodos, son el primer bloque de Evaluación y no una tercera subsección.
 
+**Una subsección tiene al menos tres párrafos.** Dos piezas que dejarían uno o dos párrafos
+cada una comparten una subsección, que abre con lo que las une y lleva en el título las dos.
+`verify` reporta el resto (`short-subsection`).
+
 ## Preámbulo
 
 Opcional: cuatro de las diez configuraciones medidas del grupo no tienen preámbulo. Cuando se escribe, un
@@ -185,8 +189,8 @@ Cada mitad hace entonces su propio recorrido por los bloques que siguen.
 barre la comparación, cada uno con su tabla de estructura — capas, dimensiones, número de parámetros
 — y su cita. El eje es tan parte del protocolo como la métrica.
 
-**4. Los métodos competidores.** Un elemento de lista cada uno, una cita cada uno y, cuando sea
-posible, **su propia ecuación definitoria**. No se limite a nombrar una línea base: formalícela.
+**4. Los métodos competidores.** Párrafos cohesionados que los agrupan por familia, una cita
+cada uno y, cuando sea posible, **su propia ecuación definitoria**. No se limite a nombrar una línea base: formalícela.
 Un competidor escrito como un objetivo no deja duda sobre qué versión se ejecutó.
 
 **5. Las métricas cuantitativas.** Cada una definida por una ecuación numerada, con su glosario
@@ -254,6 +258,12 @@ su ausencia en los resultados sea una decisión, no una omisión.
 **Una cita por objeto comparado.** Una por método competidor, una por eje o
 arquitectura barrida, una por instrumento cualitativo, una por método ilustrativo de banda
 o de incrustación y una por métrica **no estándar**.
+
+**Cada fuente una vez por sección, y en tres secciones como máximo.** La cita va donde
+la sección usa la fuente por primera vez. Una oración posterior sobre el mismo trabajo
+lo retoma con palabras (*that study*, *the same network*) o remite a la sección que lo
+presentó, sin la marca, y no es una afirmación sin cita. Las citas dentro de tablas y
+figuras no cuentan. `verify` informa el resto (`repeated-citation`).
 
 **Las métricas estándar llevan una ecuación, no una cita.** La misma asimetría que en la
 sección de métodos: lo que se toma prestado se cita, lo que es convencional se define.
@@ -333,9 +343,9 @@ comparación a cómo se puntúa y se prueba.
 
 Deje que el propio contenido de la oración lleve la relación, como pide el estilo de la
 casa: un conector de repertorio al inicio de cada párrafo (*Moreover*, *Furthermore*,
-*In addition*) es el mismo esquema con otras palabras. Los métodos en competencia pueden
-seguir formando una lista; sus elementos abren con el nombre de cada método en texto
-plano. `write` rechaza un borrador de esta sección que abra un párrafo o un elemento con
+*In addition*) es el mismo esquema con otras palabras. Los métodos en competencia
+también van en párrafos, agrupados por familia, y cada método se nombra en texto plano donde se
+introduce. `write` rechaza un borrador de esta sección que abra un párrafo o un elemento con
 énfasis (`DRAFT_BOLD_LEAD_IN`).
 
 ## Cada artefacto se referencia antes de aparecer
@@ -371,6 +381,11 @@ La propuesta es una fila del cruce, no el centro de la figura.
 Esa unidad de repetición es el único elemento de ejecución admitido en el diagrama.
 Sin ella, una celda del diagrama no puede leerse como una celda de una tabla. Todo lo demás
 sobre la ejecución permanece en Detalles de Entrenamiento, que es donde se consulta.
+
+**Se dibuja como un flujo, nunca como una tabla.** Las cajas llevan un nombre de pocas
+palabras o un pequeño esquema (una serie, una barra, un mapa), y las flechas dicen qué
+alimenta a qué. Una cuadrícula de oraciones con fila de encabezado se lee como una tabla:
+las oraciones pertenecen al texto.
 
 **Su obligación con la sección de resultados:** cada tabla y cada figura de allí debe poder
 ubicarse en este diagrama. Una celda reportada que el diagrama no contiene es una celda que el
@@ -501,6 +516,8 @@ ablación — el resto los presenta en los resultados, lo que este contrato proh
   comparación enunciado sin una cita que lo use o lo justifique.
 - Una métrica nombrada pero no definida.
 - Un glosario de métrica ubicado antes de su ecuación en lugar de después.
+- Una fuente citada más de una vez en el bloque, salvo en tablas y figuras. Una
+  mención posterior que nombra un trabajo ya citado no es una afirmación sin cita.
 - Una cita en una métrica estándar, o una cita faltante en una no estándar.
 - Un método competidor nombrado sin cita, o nombrado sin ser formalizado
   cuando existe una formalización.
@@ -531,6 +548,8 @@ ablación — el resto los presenta en los resultados, lo que este contrato proh
 - Un escenario que no dice qué propiedad del problema exige.
 - Un párrafo o elemento de lista que abre con un rótulo en negrita o un encabezado en línea.
 - La ausencia del diagrama de cierre.
+- Un diagrama de cierre que se lee como una tabla: una cuadrícula de oraciones unidas por pocas flechas o ninguna.
+- Una lista `itemize` o `enumerate` donde un párrafo lleva el mismo contenido.
 - Una tabla o figura de resultados que no puede ubicarse en el diagrama de cierre.
 - Una caja compartida entre el diagrama de cierre y el diagrama de métodos.
 - Cualquier elemento de ejecución en el diagrama de cierre distinto de la unidad de repetición.

@@ -69,3 +69,10 @@ backup/proposals/
 backup/experiments/
 backup/protocol/
 # <<< papersmith managed block ends: lines below this marker are this workspace's own, and upgrade keeps them
+
+# Passages of third-party reports and the answers of a person
+validacion-citas/
+
+# Manuscript of the explained forecast: only the compiled PDF is shared
+paper-explained/*
+!paper-explained/main.pdf

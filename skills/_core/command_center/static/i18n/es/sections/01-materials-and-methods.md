@@ -139,7 +139,7 @@ ese vínculo es lo que impide que la sección vuelva a argumentar el artículo.
 | 1 — El conjunto de datos, cuando esta sección es su dueña | 1 o 2 | 3–12 | 300–1000 | la aplicación nombrada en la motivación; los conjuntos de datos que nombró |
 | Planteamiento del problema (abre la parte formal) | 0 o 1 | 1–4 | 80–350 | el problema, formalizado |
 | 2 — La maquinaria prestada | 1 a 3, una por pilar | 3–12 cada una | 180–1480 | los pilares, uno a uno, en el orden de la introducción |
-| 3 — **La propuesta** | 1 a 3, una por contribución o una con el listado | 3–12 cada una | 380–1420 | la novedad: cada contribución, bajo la propiedad que aporta |
+| 3 — **La propuesta** | una por contribución, hasta cuatro; o una con el listado | 3–12 cada una | 380–1420 | la novedad: cada contribución, bajo la propiedad que aporta |
 
 **Lo que nunca aparece aquí:** la motivación (cero oraciones), la evaluación de la
 propuesta y cualquier cosa medida. El entrenamiento, la búsqueda de hiperparámetros, las métricas, las líneas base,
@@ -237,8 +237,15 @@ que se filtra.
 
 ## Posición 3 — La propuesta
 
-Siempre al final. La parte menos citada del artículo. De una a tres subsecciones: una por
-contribución, o una que las contiene todas y cierra con el listado.
+Siempre al final. La parte menos citada del artículo. Una subsección por contribución, hasta
+cuatro, titulada con el nombre de la contribución: es el caso por defecto, y cierra con el
+puntero y el diagrama, sin lista numerada después de la última ecuación. Una sola subsección
+que las contiene todas y cierra con el listado es la excepción, para contribuciones
+demasiado cortas para sostenerse solas.
+
+**Una subsección tiene al menos tres párrafos.** Dos contribuciones, o dos piezas prestadas,
+que dejarían uno o dos párrafos cada una comparten una subsección, titulada con los dos
+nombres en su orden, que abre con lo que las une. `verify` reporta el resto (`short-subsection`).
 
 **La interpretabilidad es una contribución de esta sección cuando el artículo la reivindica.** Su
 mecanismo (el mapa de atribución, la puntuación de relevancia, el parámetro legible) se
@@ -283,7 +290,7 @@ resumen: es la combinación misma.
 **La lista de contribuciones debe poder leerse como una lista, en el propio orden del diagrama.** Dos
 estructuras lo cumplen, y solo una de ellas se necesita en cada caso:
 
-- **Cada contribución es su propia subsección.** El seccionamiento ya es la lista
+- **Cada contribución es su propia subsección**, o comparte una cuyo título nombra las dos. El seccionamiento ya es la lista
   ordenada: sus encabezados nombran las contribuciones, en orden, y el lector las encuentra como
   estructura en lugar de como prosa. No se requiere nada más, y una lista de `\item`
   que repita esos mismos encabezados unas líneas después es redundancia, no un mandato.
@@ -443,6 +450,12 @@ Se citan cinco cosas:
 4. la justificación de que una variable importa, en la subsección del conjunto de datos;
 5. una propiedad afirmada sobre el método que otros ya establecieron.
 
+**Cada fuente una vez por sección, y en tres secciones como máximo.** La cita va donde
+la sección usa la fuente por primera vez. Una oración posterior sobre el mismo trabajo
+lo retoma con palabras (*that study*, *the same network*) o remite a la sección que lo
+presentó, sin la marca, y no es una afirmación sin cita. Las citas dentro de tablas y
+figuras no cuentan. `verify` informa el resto (`repeated-citation`).
+
 **Lo prestado se cita, lo propio no.** Ninguna ecuación de la propuesta lleva una cita.
 
 ## Evitar volver a motivar
@@ -574,6 +587,7 @@ Nada aquí espera a un experimento. Pero sí espera a que exista el código.
   no definida aquí.
 - Contribuciones en un orden distinto del que les dio la introducción.
 - La ausencia del diagrama de síntesis.
+- Una subsección de uno o dos párrafos que otra subsección de la sección podría contener.
 - La lista de contribuciones no legible en ninguna de las dos formas (ni una subsección por
   contribución ni una lista ordenada inmediatamente antes del puntero de cierre), o una
   lista escrita cuando las contribuciones ya son subsecciones.
@@ -596,6 +610,8 @@ Nada aquí espera a un experimento. Pero sí espera a que exista el código.
 - Una ecuación ambigua que queda con ambas lecturas abiertas.
 - Un tamaño de lote, una tasa de aprendizaje, un calendario o un detalle de hardware enunciado aquí.
 - Un argumento de convergencia trasladado a la configuración experimental.
+- Una fuente citada más de una vez en el bloque, salvo en tablas y figuras. Una
+  mención posterior que nombra un trabajo ya citado no es una afirmación sin cita.
 - Una cita en una ecuación de la propuesta.
 - Una definición prestada cuya oración de anuncio no lleva cita.
 - Un conjunto de datos descrito aquí y dejado sin referencia.

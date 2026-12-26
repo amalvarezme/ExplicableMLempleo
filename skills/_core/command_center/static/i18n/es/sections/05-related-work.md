@@ -184,15 +184,22 @@ Cinco bloques. El tercero se repite — una vez por cada problema enunciado.
 4. cierre: frentes abiertos y la brecha
 5. artefacto de síntesis
 
-### Directivas: correspondencia con las familias de la introducción y tríada de cada subsección
+### Directivas: un solo cuerpo de texto conectado
+
+**La sección no tiene subsecciones.** Es un solo cuerpo de texto conectado: sin `\subsection`, sin
+títulos de nivel inferior y sin una etiqueta en negrita o cursiva que abra un párrafo (`verify`:
+`related-work-headings`). "Bloque" nombra en este contrato un tramo de párrafos, nunca un título del
+artículo. Son los propios párrafos los que distinguen las familias.
+
 Se organiza en correspondencia directa con las 3 a 7 familias metodológicas o alternativas establecidas en los párrafos 3 y 4 de la introducción:
 - **Párrafo de contexto inicial:** un primer párrafo que da contexto a los problemas y métodos estudiados, enmarcando directamente las familias que siguen.
-- **Una subsección por familia:** cada familia presentada en el estado del arte de la introducción recibe su propia subsección (`\subsection{...}`).
-- **Tríada interna de cada subsección (2 a 3 párrafos cada una):**
+- **Párrafos por familia:** cada familia presentada en el estado del arte de la introducción recibe de uno a tres párrafos seguidos, en el orden de la introducción.
+- **La primera oración hace el trabajo de un título:** nombra la familia y dice qué la une a la anterior: una limitación a la que responde, un contraste o una pregunta que la anterior dejó abierta. El conector sale de esa relación (*sin embargo*, *ese costo*, *una segunda respuesta*), nunca de una lista.
+- **Lo que cubren los párrafos de una familia, en este orden y sin etiquetas:**
   1. *Fundamentos*: raíces teóricas, formulación matemática y supuestos operativos.
   2. *Métodos principales*: arquitecturas primarias, algoritmos representativos clave y trabajos de referencia.
   3. *Principales desafíos*: cuellos de botella críticos, modos de falla abiertos y cuestiones sin resolver.
-- **Volumen de citas:** cada subsección de familia debe citar entre 5 y 10 trabajos alternativos distintos.
+- **Volumen de citas:** cada familia debe citar entre 5 y 10 trabajos alternativos distintos.
 - **Horizonte de referencias:** entre la introducción y el trabajo relacionado, el manuscrito debe citar en conjunto entre 30 y 40 referencias.
 
 **El principio organizador es una unidad por cada problema enunciado**, el mismo principio que
@@ -321,11 +328,17 @@ de su informe:**
   columna de familia — cuando varios trabajos comparten familia y la agrupación es en sí
   misma el argumento.
 
-**Las celdas son concisas y exactas:** un símbolo (`\checkmark`, `--`, una marca parcial) o
+**Las celdas son concisas y exactas:** fuera de la celda del propio trabajo, un símbolo (`\checkmark`, `--`, una marca parcial) o
 como máximo tres palabras. Ninguna oración, ninguna cláusula, ninguna celda que sea solo
 una cita. La leyenda nombra lo que la tabla compara; una nota debajo de la tabla es la
 clave: decodifica cada símbolo y abreviatura que usan las celdas, de modo que la tabla se
-lee sin el cuerpo. La cita va en la celda del propio trabajo, una sola vez.
+lee sin el cuerpo.
+
+**La celda del propio trabajo abre con el nombre o concepto clave del trabajo y luego su cita,
+una sola vez:** el nombre del método cuando sus autores le dieron uno; si no, de dos a cinco
+palabras para lo que propone (`Honest regression forest~\cite{...}`). El nombre dice lo que ese
+trabajo propone, nunca un método que solo aplica. Un número entre corchetes sin más obliga al
+lector a ir a la lista de referencias para saber qué es la fila.
 
 - La leyenda de una figura o una tabla tiene como máximo cuatro renglones: un título que dice qué muestra el flotante, más la única definición que el lector necesita para leerlo. La notación y las demás definiciones van en una nota debajo de la tabla o en el texto.
 
@@ -364,18 +377,28 @@ por sintetizar.
 - **Nunca como sintagma nominal.**
 - **De dos a seis por párrafo.** Ese es el número accionable; el total de referencias
   distintas es la consecuencia, no el objetivo.
-- **Toda limitación atribuida a trabajos previos lleva una cita**, preferiblemente una
+- **Ningún párrafo sin cita**, salvo el preámbulo, el cierre y la entrada de la tabla de
+  síntesis (`verify`: `uncited-paragraph`).
+- **Toda limitación atribuida a trabajos previos se acredita**: con su propia cita o
+  nombrando un trabajo que la sección ya citó. Una cita nueva es preferiblemente una
   de esa literatura y no de los propios autores.
 - Esta sección no está necesariamente más citada que la introducción. Lo que cambia es
   la profundidad por familia.
+
+**Cada fuente una vez por sección, y en tres secciones como máximo.** La cita va donde
+la sección usa la fuente por primera vez. Una oración posterior sobre el mismo trabajo
+lo retoma con palabras (*that study*, *the same network*) o remite a la sección que lo
+presentó, sin la marca, y no es una afirmación sin cita. Las citas dentro de tablas y
+figuras no cuentan. `verify` informa el resto (`repeated-citation`).
 
 ## Estilo de la casa LIA
 
 Medido sobre los diez artículos de método Q1 del grupo de 2025–2026 (SJR 2025): los ítems A003, A006, A007, A009, A012, A013, A021, A022, A023 y A026 del banco de artículos del laboratorio. Los rangos son mínimo–mediana–máximo entre los artículos que tienen la sección; una línea compuesta tiene unas 12 palabras en un formato de una sola columna. Los rangos describen cómo escribe el grupo; la extensión indicada al inicio de este contrato sigue siendo el objetivo.
 
 **Tamaño medido, en los tres artículos que conservan esta sección.** 6–13–22 párrafos;
-604–1723–2264 palabras, unas 53–149–201 líneas; 101–103–133 palabras por párrafo; 2–3–5
-subsecciones; 19–31–35 citas, 2.7–3.2 por párrafo. Los otros siete llevan el
+604–1723–2264 palabras, unas 53–149–201 líneas; 101–103–133 palabras por párrafo;
+19–31–35 citas, 2.7–3.2 por párrafo. Esos tres la dividen en 2 a 5 subsecciones; este
+contrato no. Los otros siete llevan el
 estado del arte dentro de la introducción.
 
 **Citas.** Numéricas, entre corchetes. La mayoría de las marcas citan un trabajo; un grupo cita
@@ -434,7 +457,8 @@ mismo a distintas profundidades.
 - Un párrafo que no cierra con una limitación.
 - [block: rw-problem-blocks] Un bloque que no cierra con lo que ninguna de sus familias resolvió.
 - Un bloque que no parte del cierre del anterior.
-- Una limitación atribuida sin cita.
+- Una limitación que no se atribuye a ningún trabajo: ni una cita ni el nombre de un
+  trabajo que la sección ya citó.
 - Un párrafo de más de 300 palabras.
 - Bloques de peso groseramente desigual.
 - La ausencia del párrafo de cierre.
@@ -446,8 +470,12 @@ mismo a distintas profundidades.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una familia de esta sección sin fila en la tabla de síntesis.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una columna de la tabla de síntesis no vinculada a un pilar, contribución o propiedad que declara la propuesta, o una que comparten todas las filas.
 - [block: rw-problem-blocks, rw-synthesis-artefact] Una oración o una cláusula como prosa en una celda de la tabla de síntesis, o un símbolo que ni la leyenda ni la nota de la tabla decodifican.
+- [block: rw-problem-blocks, rw-synthesis-artefact] Un trabajo de la tabla de síntesis mostrado solo por su cita, o con el nombre de un método que solo aplica.
 - Un artefacto que aparece antes de cualquier referencia a él, o que nada referencia en
   absoluto.
+- Una fuente citada más de una vez en el bloque, salvo en tablas y figuras. Una
+  mención posterior que nombra un trabajo ya citado no es una afirmación sin cita.
+- [block: rw-panorama, rw-problem-blocks] Un párrafo sin ninguna cita.
 - Una cita usada como sintagma nominal.
 - Una cita en cualquier lugar que no sea el final de la oración que respalda.
 - Una ecuación.
@@ -456,8 +484,10 @@ mismo a distintas profundidades.
 - Una variante nombrada en la introducción: las variantes pertenecen aquí.
 - La brecha de esta sección y la brecha de la introducción en desacuerdo.
 - Un trabajo relacionado sin el párrafo de contexto inicial que enmarca los problemas y métodos estudiados.
-- Cualquier familia metodológica presentada en el estado del arte de la introducción sin su subsección propia.
-- Una subsección de familia con menos de 2 o más de 3 párrafos, o que omita los fundamentos, los métodos principales o los principales desafíos.
+- Cualquier familia metodológica presentada en el estado del arte de la introducción sin un párrafo propio.
+- Una subsección, un título de nivel inferior o un párrafo que abre con una etiqueta en negrita o cursiva.
+- [block: rw-problem-blocks] Un párrafo que abre una familia sin nombrarla o sin decir qué la une a la anterior.
+- Una familia con más de 3 párrafos, o que omita los fundamentos, los métodos principales o los principales desafíos.
 - Menos de 5 o más de 10 alternativas citadas por familia.
 - Un total combinado de referencias entre la introducción y el trabajo relacionado fuera del rango de 30 a 40.
 - [block: rw-problem-blocks] Un párrafo sobre un tema que no pertenece a ningún

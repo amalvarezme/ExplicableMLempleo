@@ -2,8 +2,8 @@
   "title": "An explained forecast of unemployment for 28 economies",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r16 published locally on 2026-12-23. Owed: protocol for X1 and X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Its two members, of different families, agree on what they expect: high unemployment lowers the forecast and a recent rise raises it, at every horizon. They differ only on which unemployment rate carries the rise. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
+  "trl": "Proposal r18 published locally on 2026-12-23. Owed: X6 (a person checks quotes), and the protocol for X1 and X4.",
+  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Its two members, of different families, agree on what they expect: high unemployment lowers the forecast and a recent rise raises it, at every horizon. A linear forecaster expects the same. They differ on which unemployment rate carries the rise. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
   "novelty": {
     "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
     "problem_tree": {
@@ -88,7 +88,7 @@
         ],
         "experiments": [],
         "title": "Two forecasters, one sign",
-        "status": "Holds in 11 of 12 under the choices tried; reworded after seeing results; exploratory",
+        "status": "Holds in 11 of 12 under the choices tried, 9 of them also in a linear forecaster; reworded after seeing results; exploratory",
         "evidence": "Firm in both forecasters in 11 of 12 levels of the three unemployment rates; youth at one quarter is the exception. With the six inputs of r14, 14 of 24."
       },
       {
@@ -99,8 +99,8 @@
         ],
         "experiments": [],
         "title": "A high level lowers the forecast and a recent rise raises it",
-        "status": "Holds for the whole forecast at every horizon in both forecasters, without season; read this way after a review; exploratory",
-        "evidence": "Whole forecast, level and last-year change together. Level: trees -0.06 to -0.30, transformer -0.07 to -0.31. Change: trees +0.06 to +0.31, transformer +0.12 to +0.30. All clear."
+        "status": "Holds for the whole forecast at every horizon in both forecasters and in a linear one, without season, and within economies except the level at one quarter in the trees; read this way after a review; exploratory",
+        "evidence": "Whole forecast, level and last-year change together. Level: trees -0.06 to -0.30, transformer -0.07 to -0.31. Change: trees +0.06 to +0.31, transformer +0.12 to +0.30. All clear, and within economies too except the level at one quarter in the trees."
       },
       {
         "id": "H4",
@@ -115,17 +115,17 @@
       },
       {
         "id": "H5",
-        "statement": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
+        "statement": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
         "pillars": [
           "P3"
         ],
         "experiments": [],
-        "title": "Reports that look back saw the recent movements of their own economy",
-        "status": "Holds for ECLAC and national reports; not established for the European Commission; limited after seeing the split; exploratory",
-        "evidence": "Own minus others: ECLAC and national reports, 99 cases, 0.200 [0.127, 0.272]; European Commission, 381 cases, 0.009 [-0.025, 0.046]. All 0.048 [0.009, 0.091]; no forecaster 0.051."
+        "title": "Reports match their own economy more often than others",
+        "status": "Holds with the rule fixed before reading and with observed sentences, over all years and in 2017-2025; not established in 2022-2025; measure, rule or scope changed three times after seeing results; exploratory",
+        "evidence": "Own minus others, observed sentences: 0.220 [0.133, 0.312] over 409; rule fixed before reading: 0.187 [0.128, 0.250] over 898. 2017-2025: 0.135 [0.021, 0.262] and 0.119 [0.045, 0.203]. 2022-2025: 0.092 [-0.069, 0.240] and 0.111 [-0.020, 0.239]."
       }
     ],
-    "source_revision": "r16",
+    "source_revision": "r18",
     "retired": {
       "causes": [
         {
@@ -299,15 +299,15 @@
         },
         {
           "id": "H5",
-          "statement": "Reports of the economy document a larger share of the recent movements behind its last-year parts than reports of other economies of the year do.",
+          "statement": "Reports that describe the year that has passed document a larger share of the recent movements behind the last-year parts of their economy than reports of other economies of the year do.",
           "pillars": [
             "P3"
           ],
           "experiments": [],
-          "title": "Reports saw the recent movements of their own economy",
-          "status": "Holds as a property of the reports; not established in 2017-2025; rule set after a review",
-          "evidence": "480 cases, observed sentences: own minus others 0.048 [0.009, 0.091], same region 0.036 [0.002, 0.071]. No forecaster gives 0.051. Not established in 2017-2025, 0.034 [-0.015, 0.088].",
-          "last_revision": "r15"
+          "title": "Reports that look back saw the recent movements of their own economy",
+          "status": "Holds for ECLAC and national reports; not established for the European Commission; limited after seeing the split; exploratory",
+          "evidence": "Own minus others: ECLAC and national reports, 99 cases, 0.200 [0.127, 0.272]; European Commission, 381 cases, 0.009 [-0.025, 0.046]. All 0.048 [0.009, 0.091]; no forecaster 0.051.",
+          "last_revision": "r16"
         },
         {
           "id": "H3",
@@ -346,30 +346,30 @@
       }
     ]
   },
-  "contribution_type_revision": "r16",
+  "contribution_type_revision": "r18",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's forecast moves and which reasons a report saw. The record of contribution (iii), the share (9) and the contrast (10) serve that reader on public data for 28 economies. The exact parts (2) are a known method applied well.",
+    "why": "The use decides it: an analyst who must say why a country's forecast moves and tell a documented reason from one only the forecaster gives. Contribution (iii), H5, the documented share (9) and the contrast (10) serve that reader on public data for 28 economies; the exact parts (2) are a known method applied well.",
     "affinity": {
       "General": {
-        "score": 48,
-        "why": "H3 holds in two forecasters and under every check tried, but the attribution method and the recovery fact are known and the evidence is one panel."
+        "score": 46,
+        "why": "H3 holds in two forecasters and, pooled, in a linear one, but the attribution method and the recovery fact are known, and the evidence is one panel."
       },
       "Theory": {
         "score": 5,
-        "why": "Equations (2), (3) and (10) are standard identities, and there is no theorem or new proof."
+        "why": "Equations (2), (3), (6) and (10) are standard identities, and there is no theorem or new proof."
       },
       "Use-Inspired": {
         "score": 80,
-        "why": "Real public data, a named reader, SARIMA as a non-ML rival and a clear definition of document fit the type; a test with analysts (X4) is missing."
+        "why": "Real public data, a named reader, SARIMA and a ridge as rivals and dated reports beside each reason fit the type; a test with analysts (X4) is missing."
       },
       "Concept & Feasibility": {
         "score": 56,
-        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and no one has used it."
+        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and nobody has used it."
       },
       "Negative Results": {
-        "score": 27,
-        "why": "Reports do not test the explanation and joining principles loses to sampling, but the central claims on level, recent rise and documents are positive."
+        "score": 30,
+        "why": "Reports do not test the explanation, joining principles loses to sampling and a linear model shares H3, but the central claims stay positive."
       }
     }
   }

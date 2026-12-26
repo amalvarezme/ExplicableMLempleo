@@ -188,8 +188,8 @@ Fill the fields in this order, with these exact labels.
     missing checklist). Verify that the manuscript is presented in single-column
     review mode (`onecolumn`) and that initial author metadata is blinded
     ("Author names withheld" and "Affiliations and contact e-mails to be provided", in English, until complete manuscript
-    user verification). Check also the 7-paragraph Introduction and subsection-structured
-    Related Work with 30–40 citations. Report them here only; they never lower a rating.
+    user verification). Check also the 7-paragraph Introduction and a Related Work
+    written as one body, without subsections (`related-work-headings`), with 30–40 citations. Report them here only; they never lower a rating.
 
 ## Reading the criteria through the contribution type
 
@@ -296,6 +296,14 @@ Run the review as if the draft were trying to fool you:
   evidence (`sota-pool/candidates.json`, the ingested references under
   `guidance/`), or whose content you cannot match to the claim it supports,
   is a hallucination finding, not a style note.
+- Read how citations are spread, with `verify`'s `repeated-citation` and
+  `uncited-paragraph`: a source cited twice in one section or in more than three
+  sections, and a paragraph of the introduction or the related work that cites
+  nothing, are findings. So are a table or figure note of more than three
+  lines (`long-float-note`), a subsection of the methods, the set-up or the
+  results with one or two paragraphs (`short-subsection`), and a float with a
+  statistical test that prints *p* for *p-value*, hides which method the paired
+  test runs against or gives no significance level (`unexplained-p-value`).
 - For every factual or experimental claim, ask what recorded evidence
   supports it. A number or result no result file holds, and a claim no
   source supports, are the same class of finding.

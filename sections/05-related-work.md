@@ -184,15 +184,22 @@ Five blocks. The third repeats — once per stated problem.
 4. closing: open fronts and the gap
 5. synthesis artefact
 
-### Directives: Correspondence with Introduction's Families & Subsection Triad
+### Directives: one body of connected prose
+
+**The section has no subsections.** It is one body of connected prose: no `\subsection`, no lower
+heading, and no label in bold or italics that opens a paragraph (`verify`:
+`related-work-headings`). "Block" names a stretch of paragraphs in this contract, never a title in
+the paper. The families are told apart by the paragraphs themselves.
+
 Organized in direct correspondence with the 3 to 7 methodological families or alternatives established in Paragraphs 3 and 4 of the Introduction:
 - **Opening Context Paragraph:** A first paragraph giving context to the problems and methods studied, directly framing the families that follow.
-- **Subsections per Family:** Each family introduced in the Introduction's state of the art receives its own dedicated subsection (`\subsection{...}`).
-- **Internal Subsection Triad (2 to 3 paragraphs each):**
+- **Paragraphs per family:** each family introduced in the Introduction's state of the art receives one to three consecutive paragraphs, in the Introduction's order.
+- **The first sentence does the work of a title:** it names the family and says what links it to the one before, a limitation it answers, a contrast, or a question the previous one left open. The connector comes from that relation (*yet*, *that cost*, *a second answer*), never from a list.
+- **What the paragraphs of a family cover, in this order and with no label:**
   1. *Foundations (Fundamentos)*: theoretical roots, mathematical formulation, and operational assumptions.
   2. *Main Methods (Métodos principales)*: primary architectures, key representative algorithms, and benchmark works.
   3. *Main Challenges (Principales desafíos)*: critical bottlenecks, open failure modes, and unresolved issues.
-- **Citation Volume:** Each family subsection must cite between 5 and 10 distinct alternative works.
+- **Citation Volume:** Each family must cite between 5 and 10 distinct alternative works.
 - **Reference Horizon:** Between the Introduction and Related Work, the manuscript must collectively cite between 30 and 40 references.
 
 **The organizing principle is one unit per stated problem**, the same principle that
@@ -320,11 +327,16 @@ its account:**
 - **rows grouped by family** — a `\multicolumn` label row per family, or a family
   column — when several works share a family and the grouping is itself the argument.
 
-**Cells are concise and exact:** a symbol (`\checkmark`, `--`, a partial mark) or at
-most three words. No sentence, no clause, no citation-only cell. The caption names
+**Cells are concise and exact:** outside the work's own cell, a symbol (`\checkmark`,
+`--`, a partial mark) or at most three words. No sentence, no clause, no citation-only cell. The caption names
 what the table compares; a table note below the table is the legend: it decodes every
-symbol and abbreviation the cells use, so the table reads without the body. The
-citation goes in the work's own cell, once.
+symbol and abbreviation the cells use, so the table reads without the body.
+
+**The work's own cell opens with the name or key concept of the work, then its
+citation, once:** the method's name when its authors gave one, else two to five words for
+what it proposes (`Honest regression forest~\cite{...}`). A name says what that work
+proposes, never a method it only applies. A bracketed number alone sends the reader to the
+reference list to learn what the row is.
 
 - A figure or table caption is at most four lines: a title that says what the float shows, plus the one definition a reader needs to read it. Notation and further definitions go in a table note below the table or in the text.
 
@@ -363,18 +375,28 @@ is left to synthesize.
 - **Never as a noun phrase.**
 - **Two to six per paragraph.** That is the actionable number; the total of distinct
   references is the consequence, not the target.
-- **Every limitation attributed to prior work carries a citation**, preferably one
+- **No paragraph without a citation**, except the preamble, the closing and the lead-in
+  of the synthesis table (`verify`: `uncited-paragraph`).
+- **Every limitation attributed to prior work is credited**: by its own citation, or by
+  naming a work the section already cited. A new citation is preferably one
   from that literature rather than from the authors themselves.
 - This section is not necessarily more cited than the introduction. What changes is
   the depth per family.
+
+**Each source once per section, and in at most three sections.** The citation goes
+where the section first uses the source. A later sentence on the same work refers
+back in words (*that study*, *the same network*) or points to the section that
+introduced it, without the marker, and is not an uncited claim. Citations inside
+tables and figures do not count. `verify` reports the rest (`repeated-citation`).
 
 ## LIA house style
 
 Measured on the group's ten Q1 method papers of 2025–2026 (SJR 2025): items A003, A006, A007, A009, A012, A013, A021, A022, A023 and A026 of the lab's bank of articles. Ranges are minimum–median–maximum across the papers that have the section; a typeset line is about 12 words in a single-column layout. The ranges describe how the group writes; the extent at the top of this contract stays the target.
 
 **Measured size, in the three papers that keep this section.** 6–13–22 paragraphs;
-604–1723–2264 words, about 53–149–201 lines; 101–103–133 words per paragraph; 2–3–5
-subsections; 19–31–35 citations, 2.7–3.2 per paragraph. The other seven carry the
+604–1723–2264 words, about 53–149–201 lines; 101–103–133 words per paragraph;
+19–31–35 citations, 2.7–3.2 per paragraph. Those three divide it into 2 to 5 subsections; this
+contract does not. The other seven carry the
 state of the art inside the introduction.
 
 **Citations.** Numeric, in square brackets. Most markers cite one work; a group cites
@@ -433,7 +455,8 @@ same thing at different depths.
 - A paragraph that does not close on a limitation.
 - [block: rw-problem-blocks] A block that does not close on what none of its families resolved.
 - A block that does not start from the close of the previous one.
-- A limitation attributed without a citation.
+- A limitation attributed to no work: neither a citation nor the name of a work the
+  section already cited.
 - A paragraph over 300 words.
 - Blocks of grossly unequal weight.
 - The closing paragraph missing.
@@ -445,8 +468,12 @@ same thing at different depths.
 - [block: rw-problem-blocks, rw-synthesis-artefact] A family of this section with no row in the synthesis table.
 - [block: rw-problem-blocks, rw-synthesis-artefact] A synthesis-table column not tied to a pillar, contribution or property the proposal declares, or one every row shares.
 - [block: rw-problem-blocks, rw-synthesis-artefact] A sentence or clause as prose in a synthesis-table cell, or a symbol neither the caption nor the table note decodes.
+- [block: rw-problem-blocks, rw-synthesis-artefact] A work of the synthesis table shown by its citation alone, or under the name of a method it only applies.
 - An artefact that appears before any reference to it, or that nothing references at
   all.
+- A source cited more than once in the block, tables and figures apart. A later
+  mention that names a work already cited is not an uncited claim.
+- [block: rw-panorama, rw-problem-blocks] A paragraph with no citation.
 - A citation used as a noun phrase.
 - A citation anywhere but at the end of the sentence it supports.
 - An equation.
@@ -455,8 +482,10 @@ same thing at different depths.
 - A variant named in the introduction: variants belong here.
 - The gap of this section and the gap of the introduction disagreeing.
 - Related Work lacking the opening context paragraph framing the problems and methods studied.
-- Any methodological family introduced in the Introduction's state of the art lacking its dedicated subsection.
-- A family subsection with fewer than 2 or more than 3 paragraphs, or omitting foundations, main methods, or main challenges.
+- Any methodological family introduced in the Introduction's state of the art with no paragraph of its own.
+- A subsection, a lower heading, or a paragraph that opens with a label in bold or italics.
+- [block: rw-problem-blocks] A paragraph that opens a family without naming it or without saying what links it to the one before.
+- A family with more than 3 paragraphs, or omitting foundations, main methods, or main challenges.
 - Fewer than 5 or more than 10 alternatives cited per family.
 - Total combined references between Introduction and Related Work outside the range of 30 to 40.
 - [block: rw-problem-blocks] A paragraph about a topic that belongs to no stated
