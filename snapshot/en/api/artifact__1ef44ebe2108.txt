@@ -1,0 +1,938 @@
+\documentclass[11pt,onecolumn,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,english]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\onehalfspacing
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\setlength{\emergencystretch}{3em}
+\setlength{\belowcaptionskip}{6pt}
+\providecommand{\keywords}[1]{\small\noindent\textbf{Keywords:} #1\par\medskip}
+\date{}
+\begin{document}
+%% paper-writing block title-and-keywords.title begin sha256=d364d3eb69ef311723088a683a556a6ed41bf4f7c96aafde63987d635ed3f727
+\title{Margin-Drop Faithfulness for Temporal Prototype Analogies of Unemployment Across Countries}
+\author{%
+\begin{minipage}[t]{\dimexpr\textwidth-2\tabcolsep\relax}
+\centering
+[author-1]$^{1,*}$, [author-2] Mu\~{n}et\'{o}n-[author-2]$^{2}$, and [author-3]$^{1}$\\[1ex]
+\small
+$^{1}$Laboratorio de Inteligencia Artificial (LIA-UNAL) and Signal Processing and Recognition Group, Universidad Nacional de Colombia, Sede Manizales, Manizales, Colombia\\
+$^{2}$Instituto de Estudios Regionales (INER), Universidad de Antioquia, Medell\'{i}n, Colombia\\[1ex]
+E-mails: \texttt{[email]}, \texttt{[email]}, \texttt{[email]}\\
+$^{*}$Corresponding author: \texttt{[email]}
+\end{minipage}}
+%% paper-writing block title-and-keywords.title end
+\maketitle
+\begin{abstract}
+%% paper-writing block abstract.slot-1 begin sha256=44b8954bdb780d25ca5fecfb1a8d15dd36a15d4004050342d447b83150e821dd
+Cross-country unemployment monitoring needs forecasts and historical analogies to interpret them.
+%% paper-writing block abstract.slot-1 end
+%% paper-writing block abstract.slot-2 begin sha256=5c49800ac4ba478126bbbe590e3ffdc64d72249436c83fc89a64518de362af6b
+Machine learning supplies both, but an analogy may reflect a shared shock or survey break, and label-flip explanation tests face a zero-flip certainty paradox.
+%% paper-writing block abstract.slot-2 end
+%% paper-writing block abstract.slot-3 begin sha256=0258849c6d84dd41a706a5bbeef7bb6312caf0141eda71d087beb21237a32935
+We propose Faithfulness-Gated Temporal Prototype Learning (FG-TPL), which scores an explanation by the drop in the decision margin and abstains when evidence is weak.
+%% paper-writing block abstract.slot-3 end
+%% paper-writing block abstract.slot-4 begin sha256=bcedef7b853636bed4f5c652dec87195640b83c2676ed59dc91635bf4f64fed0
+It has four components: (i) prototypes from episode shapes or a masked Transformer; (ii) a margin-drop score contrasting decisive quarters with a matched control block; (iii) a conjunctive or learned reporting gate; and (iv) a structural audit of matched episodes.
+%% paper-writing block abstract.slot-4 end
+%% paper-writing block abstract.slot-5 begin sha256=2d7403cdcb5cd10843c440da5728b6ac904e2897823f9b634e0c6a2efc015b02
+It is compared with simpler abstention rules, Shapley values, and integrated gradients on 500 shifted synthetic panels, and applied to ILOSTAT unemployment for 28 economies and nine forecasters.
+%% paper-writing block abstract.slot-5 end
+%% paper-writing block abstract.slot-6 begin sha256=74d194ec70540dc9577226e876be4caf2650204cceca1fcbad4ce295993f5d6d
+At equal coverage, the conjunctive gate lowered mismatch risk by 0.062 to 0.091 relative to label flips but raised it by 0.046 to 0.071 relative to margin + stability. A learned score lowered it by 0.050 to 0.090 relative to the conjunctive gate (post hoc), mostly by dropping added conditions, with no detectable gain from margin drop. In single-quarter edits, margin drop, Shapley values, and integrated gradients fell below chance against the declared planted-event mask. Against class-discriminative quarters (post hoc) all three exceeded it, and a pre-declared test on a second generator with real backgrounds confirmed this for margin drop (0.164 and 0.086 above chance), below both alternatives. Pooled ridge reached a path error of 0.408 percentage points against 0.617 per economy, and no network improved.
+%% paper-writing block abstract.slot-6 end
+%% paper-writing block abstract.slot-7 begin sha256=8acdf39f65d203711b09902374f1a01c264fe8972778be6d2ad5e84da2341093
+Explanation scores locate the quarters that support an assignment; margin + stability decides whether to report it. On real data it reported 68 of 155 origins, but lower errors there did not survive controls for economy and quarter. Real-panel selectivity did not exceed a fitted null.
+%% paper-writing block abstract.slot-7 end
+\end{abstract}
+%% paper-writing block title-and-keywords.keywords begin sha256=ca756d49c8014e6569796dc179aa4fda81fc4087007fdff731d27d9dc268db1a
+\keywords{temporal prototype learning; explanation faithfulness; multi-horizon forecasting; deep learning; unemployment}
+%% paper-writing block title-and-keywords.keywords end
+
+\section{Introduction}\label{sec:introduction}
+%% paper-writing block introduction.block-1 begin sha256=7a069b11c68183ae66a6bab627a3971e5d5b56f19359d7ae6c355f7a2344561f
+Unemployment statistics guide monetary policy, fiscal stabilization, and active labor-market programs in economies with very different institutions~\cite{ball2013okun,boda2026synchronicity,hegelund2022determines}. When a new quarter is published, analysts ask two questions: where the rate is heading, and which past episodes resemble the current one. The first is a forecasting problem over several quarters, and the second is a problem of historical analogy. An analogy helps to describe and contextualize an episode, such as how long a past recovery took or which groups were left behind, but only if the two episodes are truly comparable, and even then it is not a forecast of what follows. The headline rate makes this comparison difficult, because it summarizes different adjustments across ages, education levels, participation, and unemployment duration~\cite{fukui2022women,verajaramillo2025reconstructing}. Two economies can show the same decline in unemployment while one creates jobs and the other loses labor-force participants. Calendar effects add another difficulty, since a global shock can give a similar path to economies with little else in common. Quarterly surveys also provide only four observations per year, their coverage differs across economies, and changes in the questionnaire interrupt the series. Any tool that supports this work must therefore learn from short and uneven records and indicate when its answer should not be used.
+%% paper-writing block introduction.block-1 end
+%% paper-writing block introduction.block-2 begin sha256=f228b8909f9d55378b17c79fa0e8535a7ed1c734cff8b0a9abf7e872f7953582
+
+Machine learning and deep learning offer methods for both questions. Neural networks forecast several horizons at once~\cite{challu2022n,lim2019temporal,liu2023itransformer}, and learned representations group large collections of series around a few typical patterns~\cite{paparrizos2025time,yue2021ts2vec}. Their use with quarterly unemployment faces three specific problems. The first is sample size: one economy contributes a few dozen training windows, whereas a small network has hundreds or thousands of parameters, so it is unclear whether to train one model per economy or one for all. The second is that a grouping algorithm always returns groups, even when the similarity comes from a shared shock~\cite{luxburg2010clustering}. The third is that the explanation of an analogy is hard to verify with the usual label-flip test, described below. A useful system must forecast with little data, measure how much an analogy depends on specific quarters, and decline to report an analogy the data do not support.
+%% paper-writing block introduction.block-2 end
+%% paper-writing block introduction.block-3 begin sha256=bf8fe2bf93798ce9d5ec122189962d39c55a1c3c11daf8ba7b3c9f93fa6fe2fa
+
+Three families of methods address the first two problems. Studies of unemployment dynamics describe how the response to output differs across institutions and how recoveries unfold, giving an economic basis for comparing episodes~\cite{ball2013okun,hall2020inexorable,altunoz2024context}. They usually treat the similarity between episodes informally. Forecasting models learn from data what those studies describe. Models shared by many series gain sample size without requiring the series to be alike~\cite{monteromanso2020principles}. Deep architectures represent long and multivariate histories~\cite{challu2022n,lim2019temporal}. Their advantage is uncertain in short panels, because simple baselines and careful evaluation have removed some reported gains~\cite{zeng2022transformers,hewamalage2022forecast}, and a forecast does not say which past episode is comparable. Temporal clustering answers that question by grouping episodes by shape or by a learned representation~\cite{paparrizos2015k,yue2021ts2vec}. The groups are compact and easy to inspect, but they do not explain why an episode was assigned to one of them.
+
+Because a group without an explanation is difficult to trust, a fourth family tests explanations. These methods identify salient segments or minimal edits that change a cluster~\cite{fragkathoulas2026galactic,schlegel2025explainable,schlegel2026if}, and audits show when an explanation is plausible but does not reflect the model~\cite{simic2025comprehensive}. For cluster assignments, the test is commonly a label flip: some quarters are edited, and the explanation is considered faithful if the assigned group changes. The test saturates at zero when an episode lies far from a boundary, a situation called here the \emph{zero-flip certainty paradox}. An assignment that ignores the edited quarters and one that depends on them without crossing the boundary receive the same score. Selective prediction, the fifth family, adds the option of not answering and controls the error among the answers given~\cite{geifman2017selective,geifman2019selectivenet}. Its confidence scores do not indicate, however, whether the explanation behind an answer is faithful. These families solve the problems separately. In the works reviewed here, no method simultaneously forecasts with short records, tests the explanation of an analogy with a score that does not saturate, and refuses an analogy whose support is weak.
+%% paper-writing block introduction.block-3 end
+%% paper-writing block introduction.block-4a begin sha256=b9174fe5b736818fcf08872645bccf3311bbd3c846af4d842194dc3a3c7b62b6
+
+We propose Faithfulness-Gated Temporal Prototype Learning (FG-TPL), a framework that groups unemployment episodes, measures how much each analogy depends on specific quarters, and abstains when the evidence is weak. Its core idea is to replace the binary question of whether an edit changes the group with the amount by which the edit reduces the decision margin, adapting perturbation-based faithfulness to temporal prototypes~\cite{yeh2019fidelity}. FG-TPL has four components:
+%% paper-writing block introduction.block-4a end
+%% paper-writing block introduction.block-4b begin sha256=9ea9e62ecdebb7970b389e9bee437bbca347bd45b1ddc097644d7a4efa52b908
+\begin{enumerate}
+\item Prototypes learned from episode shapes or from a masked Transformer, with a bounded margin anchored to the assigned prototype.
+\item A continuous margin-drop score that contrasts decisive quarters with a matched control block on independent draws, and that localizes class-discriminative quarters in single-quarter edits of synthetic panels.
+\item A selective reporting gate, either a conjunctive rule on margin, stability, faithfulness, and edit resistance with codes that explain each refusal, or a learned score.
+\item A structural audit that compares age, education, participation, and long-term unemployment after matching.
+\end{enumerate}
+%% paper-writing block introduction.block-4b end
+%% paper-writing block introduction.block-5 begin sha256=ab87061a96fffcec3d13145771b8f143eb7cc6cd1171104acc4f94d8af74c4a7
+
+FG-TPL is compared with simpler abstention rules, a learned score, Shapley values, and integrated gradients on synthetic panels, using the location of class-relevant quarters and mismatch risk (the share of reported analogies assigned to the wrong class) at the same coverage. Its analogies are audited on quarterly labor-force data from the International Labour Organization's ILOSTAT database for 28 economies. Two label-free rules, the conjunctive gate and margin + stability, are also connected to nine forecasters, from a seasonal autoregressive model (SARIMA) to Transformers, compared by economy, country group, horizon, and training scope.
+
+Margin drop explains which quarters support an assignment; a score of margin and stability decides whether to report it. In single-quarter edits, margin drop located the quarters that separate the true class from its rival above chance with both encoders. The result was first obtained post hoc, after a declared test against the planted event had placed all three methods far below chance, and then confirmed in a pre-declared test on a second generator that adds new templates to real unemployment windows. In that test, Shapley values and integrated gradients located those quarters better than margin drop with both encoders (Section~\ref{sec:faithfulness}). The conjunctive gate raised risk relative to margin + stability. A learned score fitted on unshifted synthetic panels lowered it, but most of the reduction comes from margin + stability alone, and an ablation traces the loss of the conjunctive gate mainly to its margin-drop condition. Margin drop still gates better than label flips.
+
+On the real panel, margin + stability reported 68 of 155 forecast origins, against 18 for the conjunctive gate. Average forecast errors were lower at reported origins, but the difference held for one of nine models after correction for multiple comparisons and for none after controlling for economy and quarter. The selectivity of margin drop on this panel did not exceed that of a fitted null without episode classes, so it is not evidence of episode types. Using the analogies to correct forecasts did not improve them. One linear model shared by all economies forecasts about as well as SARIMA, the multilayer perceptron (MLP), the Neural Hierarchical Interpolation for Time Series model (N-HiTS), and the inverted Transformer (iTransformer), and better than the same model fitted per economy and than the Temporal Fusion Transformer (TFT). These results show which simple baselines should be surpassed before a deep forecaster or an explanation test is adopted in labor-market monitoring.
+%% paper-writing block introduction.block-5 end
+%% paper-writing block introduction.block-6 begin sha256=5a603c41f86b4949e63022ba1b64c13591649d8825bfc5d378cb2e3ba51aba2a
+
+The paper is organized as follows: Section~\ref{sec:related-work} reviews related work; Section~\ref{sec:materials-and-methods} presents the methods; Section~\ref{sec:experimental-setup} describes the experiments; Section~\ref{sec:results-and-discussion} discusses the results; Section~\ref{sec:limitations} states the limitations; and Section~\ref{sec:conclusions} concludes.
+%% paper-writing block introduction.block-6 end
+
+\section{Related Work}\label{sec:related-work}
+%% paper-writing block related-work.rw-preamble begin sha256=340de4b5af3142803e2c29b398a3979c34125265ef0a8d60cc6590f5935c462a
+This section reviews five families of work: unemployment dynamics, machine and deep learning forecasters, temporal clustering, explanation faithfulness, and selective prediction. They supply the elements that a reliable historical analogy needs.
+%% paper-writing block related-work.rw-preamble end
+%% paper-writing block related-work.rw-panorama begin sha256=515c50ab03caba9c4b22aaf9dc88bb60f48de6f6fb82a7110f9f177eb9903e08
+The order follows the analysis itself, from the economic process to its forecasts, the grouping of episodes, the explanation of each group, and the decision to report it.
+%% paper-writing block related-work.rw-panorama end
+%% paper-writing block related-work.rw-problem-blocks begin sha256=7bcd860963c883c4f8a86049630b60e7b379fde7960e7a7ea1e9e491cdd32d93
+
+Empirical macroeconomics shows that the response of unemployment to output varies across institutions, demographic groups, and periods~\cite{ball2013okun,boda2026synchronicity,altunoz2024context}. Long-run patterns also reflect structural and compositional change~\cite{hegelund2022determines,fukui2022women}. In the United States, recoveries have followed a continuous proportional decay instead of distinct regimes~\cite{hall2020inexorable}, which already cautions against reading every group of similar curves as a type of episode. Applied studies have started to add transparent models to this picture, through the reconstruction of subnational indicators~\cite{verajaramillo2025reconstructing} and through local biplots combined with Gaussian processes for national unemployment~\cite{perezrosero2025explainable}. Most of this work treats historical similarity informally or studies one country at a time, so it offers little evidence on whether a model learned in some economies is useful in others.
+
+That question is central in the forecasting literature, where a model can be fitted to each series or shared by all of them. Shared, or global, models can match local ones without assuming that the series are alike, and they gain from the larger sample~\cite{monteromanso2020principles}. The choice matters for quarterly unemployment because a single economy provides few observations for a network with thousands of parameters. Deep architectures now cover several designs: hierarchical interpolation in N-HiTS~\cite{challu2022n}, recurrent and attention layers with variable selection in the Temporal Fusion Transformer~\cite{lim2019temporal}, patches of past values~\cite{nie2022time}, and attention across variables in the inverted Transformer~\cite{liu2023itransformer}. Their advantage is not guaranteed, since linear models have matched Transformers on common benchmarks~\cite{zeng2022transformers}, and reviews warn that leakage and weak baselines can produce apparent gains~\cite{hewamalage2022forecast}. Linear and neural models therefore need the same origins, inputs, and training scope before a gain can be attributed to the architecture. Forecasting accuracy, however, says nothing about which past episode resembles the present one.
+
+Grouping episodes is the task of temporal clustering. Shape-based methods compare sequences up to shift and scale~\cite{paparrizos2015k}. Broad benchmarks document how much the result depends on the distance and the representation~\cite{javed2020benchmark,paparrizos2025time,durso2026clustering}. Manifold projections such as Uniform Manifold Approximation and Projection (UMAP) turn long trajectories into two-dimensional maps~\cite{mcinnes2018umap}. Representation learning replaces the raw sequence with an embedding, as in contrastive encoders~\cite{yue2021ts2vec}, while prototype models keep the decision close to observed or learned examples, both in classification~\cite{voracek2022provably} and in forecasting~\cite{peng2025protots}. All these methods return a partition even when the generator has no groups~\cite{luxburg2010clustering}. Stability across resamples helps to choose the number of clusters~\cite{klassen2022cluster,luxburg2010clustering}, but autocorrelation or a shock shared by all economies can also look stable.
+
+A partition also needs an explanation of why an episode joined its group. Feature-attribution wrappers~\cite{ozyegen2022interpretable}, self-explainable networks~\cite{wang2025self}, and links between deep clusters and temporal saliency~\cite{schlegel2025explainable} point to influential segments. Counterfactual methods search instead for a small edit that changes the cluster~\cite{spagnol2024counterfactual,fragkathoulas2026galactic,schlegel2026if}. These explanations are plausible to read, yet plausibility does not show that the decision depends on the highlighted inputs~\cite{simic2025comprehensive,sood2022feature}. Evaluations of time-series explanations therefore perturb the input and plant discriminative features with known location, and ask whether an explainer recovers them~\cite{turbe2023evaluation,schlegel2023deep,nguyen2024robust}. Removal-based benchmarks have also shown that popular attributions can be no better than a random designation~\cite{hooker2019benchmark}. Infidelity addresses this point with a continuous measure that compares the effect predicted by an explanation with the observed change in the output~\cite{yeh2019fidelity}. Dependent features complicate the test, because naive replacements create unrealistic inputs~\cite{aas2019explaining}, and audits have found failures that aggregate accuracy hides~\cite{rozanec2021explaining}. For prototype assignments, the usual test is the label flip, with the saturation described in the introduction. Work on forecasting explanations has examined horizons~\cite{lee2026explaining} and latent trajectories~\cite{li2026nvexplain}, but has not addressed this saturation.
+
+When the evidence is weak, a system can decline to answer. Selective prediction sets a confidence threshold for a chosen coverage~\cite{geifman2017selective} or trains the reject option with the model~\cite{geifman2019selectivenet}, and recent work ties abstention to counterfactual distance~\cite{bonsignori2026i}. Statistical tools for judging whether evidence is sufficient include prediction strength~\cite{tibshirani2005cluster}, control of false selections~\cite{marandon2025false}, and permutation tests for dependent data~\cite{romano2022permutation}. In forecasting, memory-based models use past errors or analogs to adjust a prediction~\cite{jin2026murecast,he2026ratl,zhang2026echo,choi2026histories}, but they do not certify that the retrieved analog is faithful. For tabular classifiers under shift, confidence ranked errors better than the volatility of explanations~\cite{masood2026explanation}. It remains open whether perturbation evidence adds anything to margin + stability when the object being judged is a temporal analogy.
+%% paper-writing block related-work.rw-problem-blocks end
+%% paper-writing block related-work.rw-closing begin sha256=4666b356d260c7c0218a6977a465b12f23ce6039768cf1c5e55f8d05400bcb8e
+
+These gaps motivate the choices of this study. Forecasters are compared when trained on all economies and when trained on one. Analogies are scored with a continuous perturbation measure, computed on draws that are disjoint from those used to select the quarters, and may be refused. Reported analogies are then audited across structural layers. Forecast accuracy and explanation faithfulness are evaluated separately, since neither one implies the other. Table~\ref{tab:synthesis} compares FG-TPL with the closest works along these lines.
+%% paper-writing block related-work.rw-closing end
+%% paper-writing block related-work.rw-synthesis-artefact begin sha256=c9061ac92b75d913dd2f91c301d877f6899bfa9a568baf58bb351112dcc79c99
+\begin{table}[t]
+\centering
+\caption[Synthesis of closest related works and FG-TPL]{Comparison of representative works from the five families and FG-TPL. \checkmark: explicitly supported; $\circ$: partial or diagnostic; --: not addressed. Columns: calibration against nulls, continuous perturbation score, disjoint draws for selection and scoring, abstention, audit of structural layers, and forecasting evaluated separately.}
+\label{tab:synthesis}
+\footnotesize
+\begin{tabular}{llcccccc}
+\toprule
+Work & Family & Null & Cont. & Disj. & Abst. & Struct. & Decoup. \\
+     &        & Cal. & Score & Draws & Gate & Audit & Fcast \\
+\midrule
+P\'{e}rez-Rosero et al.~\cite{perezrosero2025explainable} & Unemployment & -- & -- & -- & -- & $\circ$ & -- \\
+Hall \& Kudlyak~\cite{hall2020inexorable} & Unemployment & $\circ$ & -- & -- & -- & -- & -- \\
+ProtoTS~\cite{peng2025protots} & Forecasting & -- & -- & -- & -- & -- & -- \\
+k-Shape~\cite{paparrizos2015k} & Clustering & -- & -- & -- & -- & -- & -- \\
+GALACTIC~\cite{fragkathoulas2026galactic} & Faithfulness & -- & -- & -- & -- & -- & -- \\
+Schlegel et al.~\cite{schlegel2025explainable} & Faithfulness & -- & -- & -- & -- & -- & -- \\
+Yeh et al.~\cite{yeh2019fidelity} & Faithfulness & -- & \checkmark & -- & -- & -- & -- \\
+Masood et al.~\cite{masood2026explanation} & Faithfulness & -- & $\circ$ & -- & $\circ$ & -- & $\circ$ \\
+Lee et al.~\cite{lee2026explaining} & Faithfulness & -- & $\circ$ & -- & -- & -- & $\circ$ \\
+Bonsignori et al.~\cite{bonsignori2026i} & Selective pred. & -- & $\circ$ & -- & \checkmark & -- & -- \\
+MURECAST~\cite{jin2026murecast} & Selective pred. & $\circ$ & -- & -- & \checkmark & -- & \checkmark \\
+\midrule
+\textbf{FG-TPL (ours)} & Integrated & $\circ$ & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The individual components have precedents. The contribution of FG-TPL lies in adapting them to temporal prototype assignment and in testing whether they improve on simpler abstention rules. Its null calibration is marked as partial because it covers the synthetic cluster statistics and the real-panel selectivity of margin drop, but not the real-panel partition.
+%% paper-writing block related-work.rw-synthesis-artefact end
+
+\section{Materials and Methods}\label{sec:materials-and-methods}
+%% paper-writing block materials-and-methods.mm-preamble begin sha256=767787a74284d2cc86ed463b934739a12c851d1c1b08f93af4039bcc68359feb
+This section states the two learning problems, defines the predictive models, and presents FG-TPL. The first problem is supervised: a model predicts the next four quarters of unemployment from the last eight. The second is unsupervised and selective: a model groups past episodes around prototypes and decides whether the resulting analogy can be reported. Figure~\ref{fig:pipeline} shows how the two parts connect. They share the panel but not their objective, so a better forecast is never counted as evidence for an analogy.
+%% paper-writing block materials-and-methods.mm-preamble end
+%% paper-writing block materials-and-methods.mm-dataset begin sha256=7ed61950fd35ebc4c623036ead15d2b9c5b6aa1bb253319d44a707eb630de7fa
+\subsection{Problem Formulation}
+Let $u_{c,t}$ be the unemployment rate, in percent, of economy $c\in\{1,\dots,C\}$ in quarter $t$. At a forecast origin $o$, the information used is the window of the last $W=8$ rates and the quarter of the year $q(o)\in\{0,1,2,3\}$, collected in the input vector
+\begin{equation}\label{eq:input}
+\mathbf{z}_{c,o}=\bigl[u_{c,o-W+1},\dots,u_{c,o},\ \sin(\pi q(o)/2),\ \cos(\pi q(o)/2)\bigr]^{\top}\in\mathbb{R}^{10}.
+\end{equation}
+The output is the vector of changes from the origin over the next $H=4$ quarters,
+\begin{equation}\label{eq:target}
+\mathbf{y}_{c,o}=\bigl[y_{c,o,1},\dots,y_{c,o,H}\bigr]^{\top}\in\mathbb{R}^{4},\qquad y_{c,o,h}=u_{c,o+h}-u_{c,o}.
+\end{equation}
+Predicting changes keeps the last observed rate as a common reference, and the forecast rate is $\hat{u}_{c,o+h}=u_{c,o}+\hat{y}_{c,o,h}$. The task is multi-horizon forecasting, treated as direct multi-output regression: a map $f_{\boldsymbol{\theta}}:\mathbb{R}^{10}\to\mathbb{R}^{4}$ from the input of Equation~\eqref{eq:input} to the output of Equation~\eqref{eq:target} gives the four horizons at once, so no forecast is fed back as an input, with one exception: the SARIMA model below produces its horizons recursively. With $n_c$ training origins in economy $c$, the parameters solve
+\begin{equation}\label{eq:objective}
+\boldsymbol{\theta}^{*}=\arg\min_{\boldsymbol{\theta}}\ \frac{1}{C}\sum_{c=1}^{C}\frac{1}{n_c}\sum_{o}\frac{1}{H}\bigl\|\mathbf{y}_{c,o}-f_{\boldsymbol{\theta}}(\mathbf{z}_{c,o})\bigr\|_2^2+\Omega(\boldsymbol{\theta}),
+\end{equation}
+where $\Omega$ is a regularizer that depends on the model. The weights $1/(C\,n_c)$ give each economy the same influence, whatever the length of its series.
+
+Equation~\eqref{eq:objective} defines a pooled, or economy-independent, model: one parameter vector $\boldsymbol{\theta}$ serves all economies, and the input contains no economy identifier. The economy-specific, or economy-dependent, alternative replaces $\boldsymbol{\theta}$ with a separate $\boldsymbol{\theta}_c$ fitted only on the origins of economy $c$. Pooling is the main choice here for two reasons. An economy has few training origins (Section~\ref{sec:experimental-setup} gives the range), too few to fit networks with hundreds or thousands of parameters, and a pooled model can be applied to an economy with a short record. Its cost is the assumption that the same input leads to the same expected change everywhere, which Section~\ref{sec:scope} examines by comparing both scopes.
+
+The second problem has no target. An episode $i$ is a window of $W$ quarters in one economy. Subtracting the rate of the same quarter two years earlier gives $\mathbf{d}_i\in\mathbb{R}^{8}$, and its shape is
+\begin{equation}\label{eq:shape}
+\mathbf{x}_i=\frac{\mathbf{d}_i-\bar{d}_i\mathbf{1}}{\|\mathbf{d}_i-\bar{d}_i\mathbf{1}\|_2},
+\end{equation}
+where $\bar{d}_i$ is the mean of $\mathbf{d}_i$ and $\mathbf{1}$ is a vector of ones. Equation~\eqref{eq:shape} removes the level and the size of the change, so two economies with different unemployment rates can have the same shape. The goal is to learn $K$ prototypes that summarize the shapes, together with a decision $A_i\in\{0,1\}$ that states whether the assignment of episode $i$ to its prototype should be reported.
+%% paper-writing block materials-and-methods.mm-dataset end
+%% paper-writing block materials-and-methods.mm-borrowed-machinery begin sha256=6bc118520dad6c778544cc0f08461d22dca9471dae976831254143efc7ba9c16
+\subsection{Multi-Horizon Forecasting Models}
+Nine forecasters are compared, ordered from fixed rules to deep networks. Seven are pooled and two use only the series being forecast. Let $\tilde{\mathbf{z}}$ denote the input standardized with training statistics. Table~\ref{tab:models} links each model to its equation and training settings.
+
+The two economy-specific references exploit seasonality. The seasonal naive forecast repeats the values of the previous year, $\hat{y}_{c,o,h}=u_{c,o+h-4}-u_{c,o}$, and has no parameters. The second reference, a seasonal autoregressive model $(1,0,0)(1,0,0)_4$ abbreviated SARIMA by convention although it has no integration or moving-average term, follows
+\begin{equation}\label{eq:sarima}
+(1-\phi_c L)(1-\Phi_c L^{4})\,u_{c,t}=\varepsilon_{c,t},
+\end{equation}
+where $L$ is the lag operator, $\phi_c$ and $\Phi_c$ are the regular and seasonal coefficients, and $\varepsilon_{c,t}$ is Gaussian noise~\cite{hyndman2008automatic}. Equation~\eqref{eq:sarima} has three parameters, including the noise variance. They are estimated again at every origin from all earlier quarters of economy $c$, with absent quarters treated as missing values. This history keeps the quarters flagged as survey breaks, whereas the windows of the other trained models exclude them.
+
+Three classical machine learning models are pooled. Direct ridge regression~\cite{hoerl1970ridge} is linear, $\hat{\mathbf{y}}=\mathbf{b}+\mathbf{W}^{\top}\mathbf{z}$ with intercept $\mathbf{b}$, and has a closed-form solution. With $\mathbf{Z}$ and $\mathbf{Y}$ the centered input and output matrices and $\boldsymbol{\Lambda}$ the diagonal matrix of economy weights,
+\begin{equation}\label{eq:ridge}
+\mathbf{W}=\bigl(\mathbf{Z}^{\top}\boldsymbol{\Lambda}\mathbf{Z}+\alpha\mathbf{I}\bigr)^{-1}\mathbf{Z}^{\top}\boldsymbol{\Lambda}\mathbf{Y},
+\end{equation}
+where $\alpha$ controls shrinkage. The elastic net~\cite{zou2005regularization} fits each horizon separately on standardized inputs and mixes two penalties, $\Omega(\mathbf{w}_h)=\alpha\bigl(\rho\|\mathbf{w}_h\|_1+\tfrac{1-\rho}{2}\|\mathbf{w}_h\|_2^2\bigr)$, where $\mathbf{w}_h$ holds the coefficients of horizon $h$ and $\rho\in[0,1]$ balances the two terms, so it can discard inputs. The Gaussian process~\cite{rasmussen2006gaussian} is nonlinear and also uses one model per horizon. For standardized training outputs $\mathbf{y}_h$, its prediction is
+\begin{equation}\label{eq:gp}
+\hat{y}_{h}(\mathbf{z})=\mathbf{k}(\mathbf{z})^{\top}\bigl(\mathbf{K}+\sigma^{2}\mathbf{I}\bigr)^{-1}\mathbf{y}_{h},\qquad \mathcal{K}(\mathbf{z},\mathbf{z}')=\exp\Bigl(-\tfrac{1}{2}\sum_{j}(\tilde z_j-\tilde z'_j)^2/\ell_j^2\Bigr),
+\end{equation}
+where $\mathbf{K}$ holds the values of the kernel $\mathcal{K}$ between training inputs, $\mathbf{k}(\mathbf{z})$ those between $\mathbf{z}$ and the training inputs, $\sigma^2$ is the noise variance, and the length scales $\ell_j$ weigh each input.
+
+Four neural networks complete the comparison, each a compact version of a published design. The multilayer perceptron (MLP)~\cite{rumelhart1986learning} applies one hidden layer,
+\begin{equation}\label{eq:mlp}
+\hat{\mathbf{y}}=\mathbf{W}_2\,\delta\bigl(\operatorname{ReLU}(\mathbf{W}_1\tilde{\mathbf{z}}+\mathbf{b}_1)\bigr)+\mathbf{b}_2,
+\end{equation}
+where $\delta$ is dropout. N-HiTS~\cite{challu2022n} adds the outputs of $J=3$ blocks that read the input at different resolutions,
+\begin{equation}\label{eq:nhits}
+\hat{\mathbf{y}}=\sum_{j=1}^{J}\operatorname{interp}\bigl(\boldsymbol{\kappa}_j\bigr),\qquad \boldsymbol{\kappa}_j=\operatorname{MLP}_j\bigl(\operatorname{pool}_j(\mathbf{r}_j)\bigr),\qquad \mathbf{r}_{j+1}=\mathbf{r}_j-\hat{\mathbf{r}}_j,
+\end{equation}
+with $\mathbf{r}_1=\tilde{\mathbf{z}}$. Each block predicts a few knots $\boldsymbol{\kappa}_j$, interpolates them to four horizons, and subtracts its reconstruction $\hat{\mathbf{r}}_j$ of the input. The Temporal Fusion Transformer (TFT)~\cite{lim2019temporal} is reduced to its main operations. Softmax weights select among the ten inputs, a gated recurrent unit (GRU) reads the weighted sequence, and attention relates its steps before a gated layer produces the four horizons. The inverted Transformer (iTransformer)~\cite{liu2023itransformer} receives eight labor-market variables, $\mathbf{V}_{c,o}\in\mathbb{R}^{8\times 8}$. Each variable, not each quarter, becomes a token, and attention acts across variables:
+\begin{equation}\label{eq:attention}
+\operatorname{Att}(\mathbf{Q},\mathbf{K}_{\mathrm{a}},\mathbf{U})=\operatorname{softmax}\Bigl(\frac{\mathbf{Q}\mathbf{K}_{\mathrm{a}}^{\top}}{\sqrt{\nu}}\Bigr)\mathbf{U},
+\end{equation}
+where $\mathbf{Q}$, $\mathbf{K}_{\mathrm{a}}$, and $\mathbf{U}$ are linear projections of the tokens and $\nu$ is their width. The token of the headline rate is mapped to the forecast. None of these models indicates which past episode resembles the present one, or whether such a comparison is reliable. FG-TPL addresses that task.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_fgtpl_pipeline.pdf}
+\caption[Overview of the two learning problems]{Overview. (a)~FG-TPL represents an episode, finds its decisive block $b_i^{\star}$ and a matched control $b_i^{\mathrm{c}}$, measures the margin drop $\Delta M_i$ on independent draws, and reports or abstains. (b)~Forecasters are trained and evaluated separately; the dashed arrow marks an optional correction.}
+\label{fig:pipeline}
+\end{figure}
+%% paper-writing block materials-and-methods.mm-borrowed-machinery end
+%% paper-writing block materials-and-methods.mm-proposal begin sha256=0c9536069d7a0e329da41c18cffabe4e36b55319612f5b86276552ac9981aec8
+\subsection{FG-TPL}
+FG-TPL has four components: a representation with prototype assignment, a continuous faithfulness score, a gate that decides whether an analogy is reported, and a structural audit. The gate has two forms, a conjunctive rule and a learned score. The audit, the localization checks, and the link to the forecasters close the subsection.
+
+\subsubsection{Representation and Prototype Assignment}
+FG-TPL starts from an encoder $g:\mathbb{R}^{8}\to\mathbb{R}^{p}$ that maps a shape to a vector. Two encoders are compared. The identity representation, $g(\mathbf{x})=\mathbf{x}$ with $p=8$, has nothing to train. The deep alternative is a masked Transformer autoencoder that learns temporal structure without labels: two adjacent quarters are hidden, and the network reconstructs them from the other six. Let $\mathcal{H}_i$ be the hidden quarters, $\mathbf{m}_i\in\{0,1\}^{8}$ the visibility mask, and $\psi$ the decoder. With $N$ training episodes, the network is trained with Equation~\eqref{eq:masked}:
+\begin{equation}\label{eq:masked}
+\mathcal{L}(g,\psi)=\frac{1}{N}\sum_{i=1}^{N}\frac{1}{|\mathcal{H}_i|}\sum_{j\in\mathcal{H}_i}\Bigl(x_{ij}-\psi\bigl(g(\mathbf{x}_i\odot\mathbf{m}_i,\mathbf{m}_i)\bigr)_j\Bigr)^2.
+\end{equation}
+The input and the target are centered and scaled with the visible entries only, which prevents information about the hidden quarters from leaking through the scale. After training, the encoder is frozen and receives all eight quarters.
+
+Prototypes are observed episodes, so each one can be named and inspected. They are the $K$ medoids of Equation~\eqref{eq:medoids}, chosen to minimize the distance between each training episode and its closest prototype,
+\begin{equation}\label{eq:medoids}
+\{\boldsymbol{\mu}_1,\dots,\boldsymbol{\mu}_K\}=\arg\min_{\boldsymbol{\mu}_k\in\{g(\mathbf{x}_1),\dots,g(\mathbf{x}_N)\}}\ \sum_{i=1}^{N}\min_{k}\bigl\|g(\mathbf{x}_i)-\boldsymbol{\mu}_k\bigr\|_2 .
+\end{equation}
+The solution is approximated by alternating updates from ten starting points, and each prototype must represent at least five episodes from two economies. The number of prototypes is the one whose partition is most stable across refits on resampled economies. Let $k_i$ be the prototype closest to episode $i$, called the incumbent. For any shape $\mathbf{x}$, let $d_{k}(\mathbf{x})=\|g(\mathbf{x})-\boldsymbol{\mu}_{k}\|_2$, and let $d_{\mathrm{riv}}(\mathbf{x})=\min_{k\neq k_i}d_k(\mathbf{x})$ be the distance to the closest rival. The incumbent-anchored margin is
+\begin{equation}\label{eq:margin}
+M(\mathbf{x};k_i)=\frac{d_{\mathrm{riv}}(\mathbf{x})-d_{k_i}(\mathbf{x})}{\max\{d_{\mathrm{riv}}(\mathbf{x}),d_{k_i}(\mathbf{x})\}+\eta}\in[-1,1],
+\end{equation}
+where $\eta>0$ is a small constant that avoids division by zero. The margin approaches $1$ at the incumbent, equals $0$ on the decision boundary, and becomes negative when an edit moves the episode closer to a rival. We write $M_i=M(\mathbf{x}_i;k_i)$. Because distances depend on the encoder, every threshold is calibrated separately for each representation.
+
+\subsubsection{Continuous Margin-Drop Faithfulness}
+The second component asks which quarters support the assignment. A block $b$ is a pair of consecutive interior quarters, giving five candidates per episode. Edits replace the values of a block with a segment taken from a training episode and shifted to the same mean level, and $\tilde{\mathbf{x}}_{i,b}$ denotes the shape after the edit. Each random choice of segment is called a draw. An edit is valid if the edited episode still has a well-defined shape, that is, if it is not almost flat. A label flip records whether the edit changes the assigned prototype and may never occur for a confident episode (Section~\ref{sec:introduction}). FG-TPL measures instead the drop in the margin, averaged over the draws,
+\begin{equation}\label{eq:drop}
+D_i(b)=\mathbb{E}\bigl[M(\mathbf{x}_i;k_i)-M(\tilde{\mathbf{x}}_{i,b};k_i)\bigr].
+\end{equation}
+The decisive block $b_i^{\star}$ maximizes $D_i$ on a first set of draws, called discovery draws. Its effect is then measured on a second, independent set of draws, called decision draws, and contrasted with one control block $b_i^{\mathrm{c}}$ of the same episode that does not overlap it and receives edits of similar size:
+\begin{equation}\label{eq:mdrop}
+\Delta M_i=D_i(b_i^{\star})-D_i(b_i^{\mathrm{c}}).
+\end{equation}
+The contrast is close to zero if the decisive block matters no more than the control. The flip contrast $F_i$ is the analogous difference in flip rates, for the block with the highest flip rate in the discovery draws. Separate draws avoid scoring a block with the noise that selected it. Selection can still favor influential blocks. The contrast $\Delta M_i^{\mathrm{pl}}$ is therefore also computed for a placebo, a block chosen at random that plays the role of the random explainer in perturbation benchmarks~\cite{nguyen2024robust,hooker2019benchmark}. The selectivity is the mean difference between the two contrasts,
+\begin{equation}\label{eq:xai}
+\Delta_{\mathrm{XAI}}=\frac{1}{|\mathcal{E}|}\sum_{i\in\mathcal{E}}\bigl(\Delta M_i-\Delta M_i^{\mathrm{pl}}\bigr)
+\end{equation}
+where $\mathcal{E}$ is the set of episodes with a valid control and placebo. It uses a third set of draws, called audit draws. These quantities describe how sensitive the assignment is to the edited quarters. They do not measure the causal importance of an economic event.
+
+\subsubsection{Selective Reporting}
+The third component turns the scores into a decision. Let $S_i$ be the share of refitted models that preserve the assignment, and let $R_i=1-\bar{D}_i$ be the edit resistance, where $\bar{D}_i$ is the mean drop over all eligible blocks. Resistance is close to one when edits barely change the margin and decreases as they reduce it. With thresholds $\tau_M$, $\tau_S$, $\tau_{\Delta}$, and $\tau_R$, FG-TPL reports an analogy only if four conditions hold:
+\begin{equation}\label{eq:gate}
+A_i=\mathbf{1}\{M_i\geq\tau_M\}\,\mathbf{1}\{S_i\geq\tau_S\}\,\mathbf{1}\{\Delta M_i\geq\tau_{\Delta}\}\,\mathbf{1}\{R_i\geq\tau_{R}\}.
+\end{equation}
+The thresholds are medians on calibration episodes, with positive floors. A stricter variant sets $\tau_{\Delta}$ to an upper quantile of the placebo contrast. A refused episode receives a code that names the failed condition, and its forecast stays unchanged. The gate cannot detect a sharp and stable assignment to the wrong prototype, because all four quantities describe the model and none observes the true class.
+
+The conjunctive rule needs no class labels. Where labels exist, as in synthetic calibration panels, a learned score can replace it. Let $y_i=1-\mathbf{1}\{\text{mismatch}_i\}$, and let $\mathbf{z}_i$ collect the features of episode $i$, each standardized with the mean and standard deviation of the fitting episodes. The score is a logistic regression of $y_i$ on the features,
+\begin{equation}\label{eq:learned}
+\hat{r}_i=\sigma\bigl(\beta_0+\boldsymbol{\beta}^{\top}\mathbf{z}_i\bigr),\qquad \sigma(u)=\frac{1}{1+e^{-u}},
+\end{equation}
+with the default $\ell_2$ penalty. The base score uses $\mathbf{z}_i=(M_i,S_i)$. Three variants append the resistance $R_i$ and the contrast between the nominated block and its control for one explanation method: margin drop $\Delta M_i$, Shapley values, or integrated gradients. Episodes are ranked by $\hat{r}_i$, and a coverage level reports the highest-ranked share. The score is fitted on unshifted (discrete) calibration panels and applied to shifted panels with two-fold cross-fitting by seed: the episodes of the seeds in one fold are scored by a model fitted on the calibration panels of the seeds in the other fold. Each encoder and feature set has its own model, and episodes with a missing feature are dropped for all arms. Unlike the conjunctive rule, the score uses the class labels of the calibration panels, so it cannot be fitted on the real panel.
+
+\subsubsection{Variants and Audits}
+A structural audit inspects matches after they are fixed. Four layers that did not take part in the matching are compared: age, education, participation and employment, and long-term unemployment. For each episode, the audit selects two episodes from other economies, called donors. The first is the nearest one in the same regional stratum. The second comes from a different stratum, at a headline distance as close as possible to that of the first. If headline similarity implied structural similarity, both donors would be equally close in every layer.
+
+The gate also links FG-TPL to the forecasters in two ways. As a confidence layer, it leaves every forecast unchanged and splits the evaluation origins by a reporting rule, either $A_i$ or margin + stability (the first two conditions of Equation~\eqref{eq:gate}, with the same thresholds), so that the error of any forecaster can be compared between reported and refused episodes. If reported analogies describe recurring dynamics, forecasts at those origins should be at least as accurate as the rest. As a correction, a reported analogy adjusts the forecast of a model $f$: the errors that $f$ made in the five most similar development windows of other economies are averaged with weights based on distance, and one fourth of this average is added to the forecast of $f$. The correction is applied to ridge and to SARIMA with the same settings. Neither use sets a threshold from forecast errors, and both are evaluated only by forecast accuracy.
+
+A separate procedure checks whether cluster statistics can tell discrete episode types from three nulls without classes: autocorrelated noise ($N_0$), continuous proportional recovery ($N_1$)~\cite{hall2020inexorable}, and a shock shared by all economies ($N_2$). Discreteness requires rejecting all three. The procedure is applied to synthetic panels only. The partition of the real panel was not tested against fitted nulls, so its clusters are descriptive. The selectivity of margin drop was. The fitted null is a linear model without episode classes: in each economy, quarterly changes follow an autoregression of order four with quarter-of-year effects, and residuals are resampled by calendar quarter jointly for all economies, so that shared shocks stay shared. Gaps and break flags are kept, and each null panel goes through the whole pipeline.
+
+Localization is checked on synthetic panels with one-quarter blocks. The candidates are the six single quarters with starts one to six, so exact Shapley values need $2^{6}=64$ coalitions. The donor rule above cannot edit a single quarter, because shifting one value to the mean level of its own block returns the donor value unchanged and makes the edit an identity edit for the episode. The edits are therefore window-anchored (single-quarter edits below): the donor quarter is shifted by the difference between the mean of the episode window and the mean of the donor window. A method nominates one quarter, and a hit occurs when it belongs to the true set. The declared ground truth is the planted event, the quarters generated by the event segments of the simulation. The discriminative ground truth contains the two quarters where the classes differ most. Let $\tau_c(q)$ be the noiseless template of class $c$ at quarter $q$ of the window after the same shape transform as the episodes (zero before the onset, centered, and scaled to unit norm), let $c_i$ be the true class of episode $i$, and let $c_i'$ be the class of the second-closest prototype, or of the closest prototype of another class if that class equals $c_i$. The true set holds the two candidates that maximize $|\tau_{c_i}(q)-\tau_{c_i'}(q)|$. Chance is the share of candidates in the true set, which is $2/|\mathcal{C}_i|$ for the set $\mathcal{C}_i$ of candidates with a valid control. The score of a method is hit minus chance, averaged over episodes within a seed. A sensitivity analysis changes the true set to the top one or top three quarters, keeps only the episodes whose rival is the second-closest prototype, and records the share of nominations that fall on the onset quarter and on the quarter before it, next to the share expected from a uniform nomination.
+
+A second generator tests the discriminative ground truth on data that share neither the templates nor the noise of the first. It adds one of four new templates (a two-quarter pulse, a ramp, a pulse with a rebound, and a hump) to real ILOSTAT windows, with the onset at the second or third quarter after the start of the window and an amplitude of one to three times the norm of the centered window. Training backgrounds end by 2016Q4 and test backgrounds in 2023Q1--2025Q4. The primary true set follows the same rule as before. A secondary one does not depend on the rival: it holds the two candidates with the largest mean difference from the templates of all other classes.
+%% paper-writing block materials-and-methods.mm-proposal end
+
+\section{Experimental Set-Up}\label{sec:experimental-setup}
+%% paper-writing block experimental-setup.es-preamble begin sha256=1e6dcc11e9d7fc5bd917455044181b29c788af7da4e2a6aeb45251ec39a66455
+The evaluation covers three questions: whether FG-TPL improves the decision to report an analogy, how accurately each model forecasts one to four quarters ahead, and whether one model should serve all economies. Synthetic panels with known classes answer the first; a public panel without class labels supports the other two and a descriptive audit.
+
+\subsection{Data and Sample Construction}
+The empirical data are quarterly labor-force survey indicators from ILOSTAT. The panel covers 28 economies in four strata, identified by ISO 3166 alpha-3 codes: 19 in Europe (AUT, BEL, CHE, CYP, CZE, DEU, FIN, GRC, HUN, ITA, LTU, NLD, NOR, POL, PRT, ROU, SVN, SWE, TUR), three in the Balkans (MKD, MNE, SRB), four in the Pacific Alliance (CHL, COL, MEX, PER), and two others in Latin America (DOM, URY). It runs from 2000Q1 to 2026Q3, with 2{,}712 economy-quarter rows and a headline rate (ages 15 and over) in every row. Coverage differs across economies: 104 quarters are absent within the series of seven of them, and 34 flags mark breaks in the surveys.
+
+Figure~\ref{fig:data} shows how the panel becomes training samples, using Austria as an example. For forecasting, one sample contains the eight rates up to the origin, the season of the origin, and the four subsequent changes. In 2023Q1 the Austrian rate was 5.75\%, and the outputs were $-0.67$, $-0.53$, $-0.72$, and $-0.08$ percentage points (pp). For matching, the same eight quarters are differenced against the values two years earlier, centered, and scaled to unit norm. A sample is discarded if any of its quarters is absent or carries a break flag, including the target quarters in forecasting and the reference quarters in matching.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_data_organization.pdf}
+\caption[Organization of inputs and outputs]{Organization of the data, with Austria as an example. (a)~Input and output of a forecasting sample. (b)~Construction of an episode shape from the same quarters. (c)~Samples stacked across economies, the array used by iTransformer, and the chronological partition.}
+\label{fig:data}
+\end{figure}
+
+Stacking all economies gives 1{,}697 development samples whose targets end by 2022Q4, between 8 (DOM) and 81 per economy. The evaluation uses the 212 origins from 2023Q1 to 2024Q4, whose targets end between 2024Q1 and 2025Q4. The iTransformer needs eight series: headline, youth (15--24), and adult (25+) unemployment, participation, the employment-to-population ratio, and unemployment by basic, intermediate, and advanced education. These are complete for 1{,}668 development and 196 evaluation samples in 26 economies, without MKD and MNE.
+
+Episodes for matching start every two quarters in the training and calibration periods and every quarter in the evaluation period. In the main audit, training ends in 2016Q4, calibration covers 2017Q1--2019Q4, and evaluation covers the 255 episodes that end in 2023Q1--2025Q4. The period 2020Q2--2021Q4 is treated as one shared shock. Consecutive windows overlap, so the real-panel results are descriptive, and episode counts do not represent independent observations.
+%% paper-writing block experimental-setup.es-preamble end
+%% paper-writing block experimental-setup.es-assessment begin sha256=90e220cce7ed596a3f1f01c4f915eede3ac37e92dbd705bd1b4f7338056b3bd9
+\subsection{Evaluation Protocol and Metrics}
+Three synthetic experiments use panels whose episode classes are known. The first measures the size and power of three statistics at a nominal size of 0.05, on 200 test panels per null: silhouette, which compares the distance of each episode to its own cluster with that to the nearest other cluster~\cite{rousseeuw1987silhouettes}; the ratio of between-cluster to within-cluster separation ($G_K$); and the adjusted Rand index (ARI), a measure of agreement between refits. Each statistic is compared with 999 replicates per null. A discrete replicate pools eight panels with windows centered on the planted event, whereas a null replicate uses one panel with regularly spaced windows. The protocol tolerates an upper 95\% bound on size of 0.10, twice the nominal value, and requires the conventional power of 0.80 for the lower 95\% bound. The second relates $F_i$ and $\Delta M_i$ to the margin over five seeds and records how often each rule reports episodes generated under a null. The third applies rules calibrated on development panels, without further tuning, to 500 panels (25 seeds, 20 panels each) from a generator with a delayed second shock and reversed common loadings. This change tests whether a rule remains useful when recoveries no longer follow the calibration data, as after a new crisis.
+
+Table~\ref{tab:arms} defines the abstention rules. Only the information used by each rule changes, while the episodes and prototypes are the same. Differences are averaged over seven coverage levels, with the seed as the unit of replication, and tested with exact two-sided Wilcoxon signed-rank tests~\cite{wilcoxon1945individual}. Holm correction covers the nine contrasts of each encoder.
+
+\begin{table}[t]
+\centering
+\caption[Abstention rules compared]{Abstention rules compared. A rule reports an episode only if every listed condition passes. The surrogate rules adapt the idea of explaining clusters through a second model~\cite{fragkathoulas2026galactic}; the shortest-flipping-edit rule follows the use of counterfactual distance as a proxy for uncertainty~\cite{bonsignori2026i}.}
+\label{tab:arms}
+\footnotesize
+\begin{tabular}{lp{0.66\textwidth}}
+\toprule
+Rule & Conditions \\
+\midrule
+Margin + stability & Margin $M_i$ and refit stability $S_i$ \\
+Label retention & Share of random block edits that leave the label unchanged \\
+Label flip & Margin + stability, and flip contrast $F_i$; the real-panel version also requires resistance $R_i$ \\
+FG-TPL & Margin + stability, margin drop $\Delta M_i$, and resistance $R_i$ \\
+Surrogate flip / margin & Margin + stability, and $F_i$ or $\Delta M_i$ for the block nominated by a logistic surrogate of the assignments \\
+Placebo flip / margin & Margin + stability, and $F_i$ or $\Delta M_i$ for a randomly chosen block \\
+Shortest flipping edit & Size of the smallest sampled edit that flips the label, set to the largest size found on development panels when none does \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two attribution methods replace margin drop in the same pipeline. Exact Shapley values~\cite{lundberg2017unified} of the five blocks are computed on the margin by enumerating all 32 coalitions, with the replacement segments and draws used by margin drop; a quarter shared by two blocks takes the replacement of the later block. Integrated gradients~\cite{sundararajan2017axiomatic} integrate the gradient of the margin along a straight path from the mean training shape and sum the result within each block. The planted event follows benchmarks with known discriminative features~\cite{turbe2023evaluation,nguyen2024robust}. Each method nominates its top block, which is compared with the true quarters defined in Section~\ref{sec:materials-and-methods}, scored by selectivity over placebo, and inserted in the gate in place of $\Delta M_i$, with the same seeds and draws for all methods.
+
+On the real panel, forecasting is compared along three axes: the model, the horizon, and the economy. A fourth comparison isolates the training scope. The same ridge model is fitted on one economy, on all economies, on all economies with an intercept for each one, and on all economies except the one being forecast. The last case shows what a pooled model can do for an economy it has never seen. Three checks accompany it: the MLP is also trained per economy in the 24 economies with at least 40 samples, because 16 of them are held out for early stopping, its limit of epochs is raised to 300, and the ridge penalty is chosen again from a wider grid with whole economies held out. Results are also reported separately for the 13 economies with fewer than 69 samples and the other 15, to compare short and long records, and the per-economy results are checked for the influence of single economies. The remaining analyses compare representations with k-Shape~\cite{paparrizos2015k} and UMAP followed by K-means~\cite{mcinnes2018umap}, leave out one stratum or economy at a time, and measure structural differences after matching. Representations are compared by distortion, the mean squared distance between the shape of an episode and that of its prototype, and by silhouette. In the structural audit, each episode and its two donors form a triplet, and distances within a layer are standardized. The mean difference between the two donors is tested against zero with a one-sided bootstrap of economies. Three secondary analyses use the same data: pandemic episodes in windows of four quarters, the forecast correction, and a version of the correction applied only when the quarters that drive the assignment, found with prototypes of undifferenced histories, agree with those that drive the forecast. The band that covers the four horizons jointly is a split-conformal interval around the pooled ridge forecast: its half-width is the finite-sample quantile of the largest absolute error over the four horizons among calibration origins, with ridge fitted on targets that end before calibration begins, and it is computed for a calibration period before the pandemic and for one that includes it.
+
+Both gate--forecaster analyses use the identity representation and the pre-pandemic calibration (Appendix~\ref{sec:departures} gives their timing). In the confidence layer, the mean absolute error averaged over the four horizons (path MAE, Equation~\eqref{eq:mae}) is compared between reported and refused origins, averaging within economies first, with 4{,}999 bootstrap resamples of the economies that have both. They were first run with the conjunctive gate and then repeated with margin + stability on the same episodes, forecasts, and thresholds. The declared criterion for the rerun was that the rule works as a confidence layer for a forecaster if the difference is negative and its two-sided bootstrap $p$, Holm-adjusted over the nine forecasters, is below 0.05.
+
+A qualitative view complements these scores. Training episodes are projected with UMAP, and evaluation episodes are placed on the same map without refitting it. A local biplot is then drawn for each prototype~\cite{perezrosero2025explainable}: a principal component analysis of its training episodes, mapped to the plane by least squares, whose arrows show the quarters that vary most within the group. Three numbers accompany the map. Trustworthiness measures how well neighbors are preserved, adjusted mutual information (AMI) relates prototypes to strata and years, with a permutation test that relabels whole economies, and a rank correlation relates the quarters in the biplot to those that lower the margin.
+
+Forecasts are scored with four metrics. Let $e_{c,o,h}=\hat{y}_{c,o,h}-y_{c,o,h}$ be the forecast error in pp and $m_c$ the number of evaluation origins of economy $c$. The mean absolute error (MAE) at horizon $h$ and its average over the four horizons, called the path MAE, are
+\begin{equation}\label{eq:mae}
+\mathrm{MAE}_h=\frac{1}{C}\sum_{c=1}^{C}\frac{1}{m_c}\sum_{o}|e_{c,o,h}|,\qquad \mathrm{MAE}=\frac{1}{H}\sum_{h=1}^{H}\mathrm{MAE}_h .
+\end{equation}
+Averaging within economies first prevents those with more origins from dominating the result. Two companions use the same averaging. The root mean squared error (RMSE) penalizes large misses, and the mean absolute scaled error (MASE)~\cite{hyndman2006another} makes economies comparable:
+\begin{equation}\label{eq:rmse}
+\mathrm{RMSE}=\Bigl(\frac{1}{CH}\sum_{c,h}\frac{1}{m_c}\sum_{o}e_{c,o,h}^{2}\Bigr)^{1/2},\qquad \mathrm{MASE}=\frac{1}{CH}\sum_{c,h}\frac{1}{s_c\,m_c}\sum_{o}|e_{c,o,h}|,
+\end{equation}
+where $s_c$ is the mean absolute four-quarter change of economy $c$ up to 2022Q4. A multi-output forecast can be right on average and still have the wrong path. We therefore also define an increment error that compares changes between consecutive horizons,
+\begin{equation}\label{eq:increment}
+\mathrm{INC}=\frac{1}{C(H-1)}\sum_{c=1}^{C}\frac{1}{m_c}\sum_{o}\sum_{h=2}^{H}\bigl|e_{c,o,h}-e_{c,o,h-1}\bigr|.
+\end{equation}
+Equations~\eqref{eq:mae}--\eqref{eq:increment} are computed on forecasts averaged over seeds. Models are also ranked within each economy by path MAE. Differences from pooled ridge are tested with 4{,}999 bootstrap resamples of economies. Holm correction is applied within two families: eight alternative models and three alternative training scopes.
+
+Selective reporting needs the two metrics of Equation~\eqref{eq:risk}. An episode is a mismatch when its generating class differs from that of its prototype. Coverage is the share of episodes reported, and mismatch risk is the share of mismatches among them:
+\begin{equation}\label{eq:risk}
+\mathrm{Cov}=\frac{1}{N}\sum_{i=1}^{N}A_i,\qquad \mathcal{R}=\frac{\sum_i A_i\,\mathbf{1}\{\text{mismatch}_i\}}{\sum_i A_i}.
+\end{equation}
+Native coverage is the share that a rule reports at its own thresholds. At matched coverage, episodes are ranked by the score of each rule, and all rules report the same share, from 0.3 to 0.9. For rules with several conditions, the score is the smallest ratio of a quantity to its threshold, so the ranking depends on this combination. The comparison uses only episodes that every rule can score.
+
+Four further experiments use the panels of the generator-shift evaluation, seeds \texttt{1701}--\texttt{1725}, and both encoders. The first fits the learned score. Its primary contrast is the difference in mismatch risk between the learned score with margin and stability and the same score with margin drop and resistance, averaged over coverages from 0.3 to 0.9 within each seed and tested one-sided over the 25 seeds with Wilcoxon signed-rank tests and Holm correction over the two encoders. The decision rule was that faithfulness adds value to a learned gate for an encoder if the mean difference is positive and the adjusted $p$ is below 0.05. Secondary two-sided contrasts compare the margin-drop variant with the Shapley and integrated-gradients variants, with margin + stability, and with the conjunctive FG-TPL rule, with Holm correction over these four within each encoder.
+
+The second experiment scores localization with one-quarter blocks against the planted event. For each of margin drop, Shapley values, and integrated gradients, it tests whether the per-seed mean of hit minus chance exceeds zero (one-sided Wilcoxon, Holm over three methods and two encoders), with paired contrasts of margin drop against the other two methods as secondary tests. The third experiment was added after the second had been run, in response to its results: it repeats this protocol against the discriminative ground truth, and also reports hits against the planted event extended with the onset quarter. A fourth experiment runs the sensitivity analysis of Section~\ref{sec:materials-and-methods}. Shift panels give the primary results and unshifted calibration panels the secondary ones. Appendix~\ref{sec:departures} states which experiments and contrasts were declared in advance.
+
+Four more analyses were declared before they were run. (i)~The second generator repeats the localization test with new seeds (\texttt{2701}--\texttt{2725}), 160 training and 160 test episodes per seed, and the same tests; localization is confirmed for an encoder if hit minus chance is positive with an adjusted $p$ below 0.05. (ii)~An ablation adds margin drop, resistance, or both to the min-ratio score of margin + stability on the 25 shift seeds, with Holm correction over two contrasts and two encoders. (iii)~The path MAE of each origin is regressed on the margin + stability flag with economy and origin-quarter effects, with a bootstrap of economies and Holm correction over the nine forecasters; a second model adds recent volatility, the log standard deviation of the seven quarterly changes in the history, and a baseline flags the same number of origins with the lowest volatility. (iv)~Real-panel selectivity is compared with 199 fitted null panels, one-sided, with Holm correction over the two encoders.
+%% paper-writing block experimental-setup.es-assessment end
+%% paper-writing block experimental-setup.es-training-details begin sha256=23543d9947f1962e8a4feb01f635cb4e7a997081c8969d941acf0d0997716b40
+\subsection{Architectures, Optimization, and Implementation}
+Figure~\ref{fig:architectures} shows the five networks, and Table~\ref{tab:models} summarizes how each forecaster was trained. All networks are small, with fewer than 18{,}000 parameters, because the pooled sample has fewer than 1{,}700 rows. They minimize the weighted squared error of Equation~\eqref{eq:objective} with Adam~\cite{kingma2015adam}, a learning rate of $10^{-3}$, batches of 32, and at most 80 epochs. Training stops after eight epochs without improvement in the validation MAE, and the best weights are restored. Their size and learning rate were fixed in advance and not tuned, so each architecture could perform better after tuning. The economy weights are rescaled within each batch.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_architectures.pdf}
+\caption[Neural architectures]{Neural architectures. (a)--(d)~Forecasting networks, from the input (blue) to the four-quarter output (orange). (e)~Masked Transformer autoencoder, whose embedding (yellow) is used for matching. Green blocks contain attention or variable selection. $\mathbf{z}_{c,o}$: input vector; $\mathbf{V}_{c,o}$: eight variables over eight quarters.}
+\label{fig:architectures}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption[Training of the forecasters]{Training of the forecasters. Scope: pooled models share their parameters across economies and receive no economy identifier. Output: joint models give the four horizons at once.}
+\label{tab:models}
+\footnotesize
+\begin{tabular}{lclll}
+\toprule
+Model & Eq. & Scope & Output & Regularization and selection \\
+\midrule
+Seasonal naive & -- & Economy & Joint & None \\
+SARIMA & \eqref{eq:sarima} & Economy & Recursive & Fixed orders, refitted at each origin \\
+Ridge & \eqref{eq:ridge} & Pooled & Joint & $\alpha=0.001$, four-fold cross-validation \\
+Elastic net & \eqref{eq:objective} & Pooled & Per horizon & $\alpha=0.01$, $\rho=0.5$, fixed \\
+Gaussian process & \eqref{eq:gp} & Pooled & Per horizon & Marginal likelihood, 200 sampled rows \\
+MLP & \eqref{eq:mlp} & Pooled & Joint & Dropout 0.1, early stopping, 10 seeds \\
+N-HiTS & \eqref{eq:nhits} & Pooled & Joint & Early stopping, 10 seeds \\
+TFT & \eqref{eq:attention} & Pooled & Joint & Dropout 0.1, early stopping, 10 seeds \\
+iTransformer & \eqref{eq:attention} & Pooled, 26 economies & Joint & Dropout 0.1, early stopping, 10 seeds \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The elastic net and the Gaussian process weigh all samples equally, unlike the other pooled models. The ridge penalty was chosen from $\{0.001,0.01,0.1,1\}$ on development data. For the scope comparison, the models fitted per economy and with economy intercepts chose theirs from powers of ten between 0.001 and 100, because small samples may need more shrinkage. The selected pooled penalty lies at the edge of its grid, its folds contain overlapping windows, and the fits for unseen economies reuse it. The validation set for early stopping is a random 20\% of the development samples. Its windows overlap those used for training, so the stopping point may be optimistic, although no evaluation quarter takes part in it. Forecasts of the neural models are averages over ten seeds (\texttt{1701}--\texttt{1710}).
+
+For matching, the masked Transformer uses the same optimizer, epoch limit, and stopping rule, with a single encoder layer and an embedding of four values. Stability uses 30 refits on resampled economies. Decisive and control blocks are paired when their edits differ by at most 0.50 standard deviations in displacement and boundary change, a departure from the protocol (Appendix~\ref{sec:departures}), and each block uses 64 valid draws per phase. On the real panel and the null panels of Table~\ref{tab:selectivity}, the number of prototypes is selected between two and six on training data. In the calibration, discrete, and shift experiments and on the second generator it is fixed at four, the true number of classes, which favors every rule. Scaling statistics, thresholds, and prototypes are computed without evaluation episodes.
+
+The code runs in Python~3.12 with NumPy~2.5 and PyTorch~2.8 on a laptop processor (AMD Ryzen AI~9 HX~470) without a graphics accelerator, with fixed seeds (\texttt{1701}--\texttt{1725} for the shift experiment). AI agents implemented and ran the experiments, as stated in the declaration at the end of the paper. Automated tests cover the code, and the main reported values were checked against the stored result files, which form the Supplementary Materials. The study followed an internal protocol that was not publicly preregistered. Appendix~\ref{sec:departures} lists the departures from it.
+%% paper-writing block experimental-setup.es-training-details end
+
+\section{Results and Discussion}\label{sec:results-and-discussion}
+%% paper-writing block results-and-discussion.rd-illustrative begin sha256=39b702899568e9981dee978d6413d39f228df5694de4b4ad4239ce0254c97b38
+\subsection{What FG-TPL Learns}
+The three prototypes learned from episode shapes have a direct economic reading (Figure~\ref{fig:map}c). In one, the two-year change in unemployment rises through the window; in another it falls; in the third it rises and then falls. Each prototype is an observed window: a Cypriot episode from 2011Q2 to 2013Q1 for the rising shape, and Greek episodes from 2011Q4 to 2013Q3 and from 2013Q2 to 2015Q1 for the hump-shaped and falling shapes, all within the euro-area debt crisis. Their local biplots show which quarters separate episodes within each group (Figure~\ref{fig:map}a), with $t_0$ denoting the last quarter of a window and $t_{-j}$ the quarter $j$ periods earlier. The leading quarter lies at an edge of the window in the rising ($t_{-7}$) and falling ($t_0$) groups, whereas in the hump-shaped group $t_{-5}$, $t_0$, and $t_{-7}$ have similar weight. The map preserves local neighborhoods well: over five seeds, trustworthiness was $0.91$ to $0.92$ for training episodes and $0.88$ to $0.89$ for evaluation episodes, which did not take part in fitting it.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_episode_map.pdf}
+\caption[Episode map with local biplots]{Episode map, identity representation. (a)~UMAP layout with the leading quarters of each local biplot (pale points: training episodes; marker: year of an evaluation episode). (b)~Evaluation episodes colored by $\Delta M_i$ where the flip contrast is zero; squares mark a nonzero contrast. (c)~Prototype shapes. (d)~A confident episode, its prototype, and its decisive block.}
+\label{fig:map}
+\end{figure}
+
+The groups follow the calendar more than geography. Agreement between prototypes and regional strata was null (AMI $-0.005$, $p=0.79$ when whole economies are relabeled), whereas agreement with the final year of the episode was positive (AMI $0.27$). Of the 72 evaluation episodes ending in 2023, 61 belong to the falling prototype, and in 2024 the rising prototype holds 73 of 83. A possible cause is the common rebound after the pandemic, which enters both the window and its two-year reference. Two economies may share a prototype only because their episodes cover the same years.
+
+Country groups confirm this reading (Figure~\ref{fig:groups}a,c). Episodes from the four groups are spread over the whole map, and in every group the rising prototype holds between 57\% and 71\% of the evaluation episodes. The explanation profile was also similar across groups. The median margin ranged from $0.40$ to $0.64$, the median margin drop from $0.012$ to $0.024$, and the share of zero flip contrasts from 71\% to 93\%, the lowest value coming from the eight episodes of the other Latin American group. The conjunctive gate reported analogies at 16 of 129 European forecast origins with a decision, at none of 16 in the Balkans, at one of six in the Pacific Alliance, and at one of four in the other Latin American economies; margin + stability reported 58, 4, 3, and 3, respectively. The 50 evaluation episodes from outside Europe come from six economies, so these profiles are descriptive.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_country_groups.pdf}
+\caption[Country groups]{Country groups. (a)~Episode map of Figure~\ref{fig:map} colored by regional group (pale points: training episodes; marker: year of an evaluation episode). (b)~MAE by horizon averaged within each group; the number of economies is in parentheses. (c)~Explanation profile of the evaluation episodes and analogies reported among the forecast origins with a decision.}
+\label{fig:groups}
+\end{figure}
+
+The deep representation did not improve the grouping of real episodes (Table~\ref{tab:additional}). With $K=3$ selected on development data, the identity representation had lower distortion on the 2023--2025 episodes ($0.6658$) than UMAP with K-means ($0.6860$), k-Shape ($0.8149$), and the masked Transformer ($1.0172$). Its silhouette was $0.2908$, against $0.2462$ for the masked Transformer. It also had lower distortion in the four tests that left out a regional stratum. Computing both criteria on shapes favors the identity representation. As in forecasting, the sample is small: the network learned from 596 episodes of eight values. Margin-drop selectivity was nevertheless positive in all eight combinations of excluded stratum and encoder ($0.026$ to $0.196$), although positive values also occur on panels without classes. With four-quarter windows, the 80 pandemic episodes were more tightly grouped than the 324 episodes from 2023--2025 (silhouette $0.3760$ against $0.2864$, Table~\ref{tab:additional}), as expected under a shared shock.
+%% paper-writing block results-and-discussion.rd-illustrative end
+%% paper-writing block results-and-discussion.rd-general-task begin sha256=d9d98b30190ecd760628afed9a5f682d01bc47c8035ed17b2316861cada5e44b
+\subsection{Forecasting by Horizon, Economy, and Training Scope}\label{sec:scope}
+A simple linear model shared by all economies was as accurate as any network. SARIMA and pooled ridge had path MAEs of $0.393$ and $0.408$~pp, a difference that the bootstrap interval does not distinguish from zero (Table~\ref{tab:forecast}, column $\Delta$). The MLP and N-HiTS were slightly worse, and the TFT clearly so. The iTransformer, which also sees age, education, and participation series, reached $0.402$~pp on 26 economies, against $0.400$~pp for ridge on the same origins. The additional variables and the attention across them did not improve the forecast at this sample size. Every trained pooled model improved on seasonal naive, whose errors were a third larger than those of ridge.
+
+\begin{table}[t]
+\centering
+\caption[Multi-output forecasting accuracy]{Forecasting accuracy on 212 origins in 28 economies, averaged within economies first. MAE, RMSE, and INC are in pp. $\Delta$: difference in path MAE from pooled ridge, with 95\% bootstrap interval and Holm-adjusted $p$. Wins: economies with lower path MAE than ridge. Bold marks the best model on the full panel. $^{\dagger}$196 origins in 26 economies; $\Delta$ uses the same origins for ridge.}
+\label{tab:forecast}
+\footnotesize
+\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+& \multicolumn{4}{c}{MAE by horizon} & \multicolumn{4}{c}{Path} & \multicolumn{2}{c}{Versus ridge} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-11}
+Model & $h=1$ & $h=2$ & $h=3$ & $h=4$ & MAE & RMSE & MASE & INC & $\Delta$ [95\% CI], $p$ & Wins \\
+\midrule
+Seasonal naive & 0.519 & 0.533 & 0.555 & 0.560 & 0.542 & 0.707 & 0.551 & 0.340 & $0.134$ $[0.059, 0.215]$, $0.006$ & 7 \\
+SARIMA & \textbf{0.310} & \textbf{0.384} & \textbf{0.431} & 0.447 & \textbf{0.393} & \textbf{0.525} & \textbf{0.429} & 0.322 & $-0.014$ $[-0.050, 0.020]$, $1.000$ & 15 \\
+Ridge & 0.312 & 0.413 & 0.442 & 0.463 & 0.408 & 0.555 & 0.435 & \textbf{0.315} & -- & -- \\
+Elastic net & 0.360 & 0.452 & 0.460 & 0.455 & 0.432 & 0.570 & 0.472 & 0.348 & $0.024$ $[0.010, 0.039]$, $0.007$ & 6 \\
+Gaussian process & 0.374 & 0.450 & 0.535 & 0.545 & 0.476 & 0.633 & 0.516 & 0.441 & $0.069$ $[0.027, 0.112]$, $0.010$ & 6 \\
+MLP & 0.340 & 0.439 & 0.459 & 0.458 & 0.424 & 0.560 & 0.453 & 0.365 & $0.017$ $[-0.004, 0.039]$, $0.474$ & 9 \\
+N-HiTS & 0.328 & 0.446 & 0.468 & 0.445 & 0.422 & 0.563 & 0.452 & 0.366 & $0.014$ $[-0.020, 0.055]$, $1.000$ & 11 \\
+TFT & 0.417 & 0.514 & 0.500 & \textbf{0.441} & 0.468 & 0.613 & 0.512 & 0.421 & $0.061$ $[0.027, 0.099]$, $0.003$ & 6 \\
+\midrule
+iTransformer$^{\dagger}$ & 0.308 & 0.395 & 0.450 & 0.457 & 0.402 & 0.533 & 0.451 & 0.312 & $0.002$ $[-0.029, 0.034]$, $1.000$ & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The ranking of the models changed with the horizon. The error of ridge grew from $0.312$~pp one quarter ahead to $0.463$~pp at four quarters, and SARIMA followed a similar profile (Figure~\ref{fig:forecast}b). The networks that see only the headline rate started from larger errors and closed the gap with the horizon: at $h=4$, the TFT and N-HiTS had the lowest values, $0.441$ and $0.445$~pp, although neither differed significantly from ridge ($p=0.154$ and $0.397$, unadjusted). The elastic net, which is linear, was also slightly below ridge at this horizon, so the narrowing cannot be attributed to nonlinearity. The increment error shows a cost of some of these models. The TFT and the Gaussian process predicted changes between consecutive quarters with errors above $0.42$~pp, against $0.315$~pp for ridge, so their paths were less regular even when a single horizon was accurate.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_forecasting.pdf}
+\caption[Forecasting by economy, horizon, and training scope]{Forecasting results. (a)~Path MAE for each economy and model; darker cells are larger errors, and bold marks the best model of each economy. (b)~MAE by horizon. (c)~The same ridge model under four training scopes; the curves for the pooled model and the unseen economy almost coincide.}
+\label{fig:forecast}
+\end{figure}
+
+Differences between economies were larger than differences between models (Figure~\ref{fig:forecast}a). The path error of ridge ranged from $0.09$~pp in the Netherlands to $0.85$~pp in Finland, with Montenegro ($0.81$) and Greece ($0.75$) close behind. No model won everywhere. Among the eight models that cover all economies, SARIMA was best in nine, ridge and seasonal naive in five each, the MLP and N-HiTS in four each, and the Gaussian process in one. Ridge had the best average rank ($3.1$), followed by SARIMA ($3.6$), N-HiTS ($3.7$), and the MLP ($3.9$). Results also differed by region. Ridge led in Europe ($0.373$ against $0.394$~pp for SARIMA), while SARIMA led in the Pacific Alliance ($0.336$ against $0.471$~pp) and in the other Latin American economies ($0.386$ against $0.479$~pp). 
+
+Country groups add the horizon to this picture (Figure~\ref{fig:groups}b). In Europe, ridge had the lowest MAE at the first three horizons ($0.299$ to $0.401$~pp) and N-HiTS at four quarters ($0.403$ against $0.423$~pp for ridge). Outside Europe, SARIMA was best at almost every horizon. In the Pacific Alliance, its advantage over ridge grew from $0.020$~pp one quarter ahead to $0.256$~pp at four quarters ($0.332$ against $0.588$~pp), and in the other Latin American economies from $0.006$ to $0.152$~pp. The errors of seasonal naive in the Balkans stayed close to $1$~pp at every horizon, far above those of the trained models, and the TFT, not shown in the figure, was lowest there only at four quarters ($0.431$~pp). The largest errors came from economies with long records and large recent swings: in Finland the four-quarter error exceeded $1$~pp for both SARIMA and ridge, and Greece and Lithuania followed. The four groups hold 19, 3, 4, and 2 economies, so the comparison outside Europe rests on few series.
+
+Training scope mattered more than the choice among pooled models. Fitted on a single economy, the same ridge model had an error of $0.617$~pp, $0.210$~pp above the pooled fit (95\% interval $[0.093, 0.355]$, $p_{\mathrm{Holm}}=0.001$), and it was better in only seven of 28 economies. The gap widened with the horizon, from $0.06$~pp at one quarter to $0.39$~pp at four (Figure~\ref{fig:forecast}c). With so few samples and ten inputs, an economy-specific regression overfits its own history, and its errors grow with the horizon. The loss was concentrated in economies with scarce data: $0.802$ against $0.421$~pp in the 13 economies with fewer than 69 samples, and $0.458$ against $0.396$~pp in the other 15. The MLP showed the same pattern. In the 24 economies in which it could be trained separately, its path MAE was $0.588$~pp, against $0.426$~pp for the pooled network ($p=0.002$, Table~\ref{tab:additional}). Montenegro accounts for part of this gap: without it, the mean difference falls from $0.162$ to $0.095$~pp. Adding only an intercept for each economy was also harmful ($0.470$~pp, $p_{\mathrm{Holm}}=0.001$), possibly because past average changes did not persist.
+
+The pooled model did not need the target economy. When all data from an economy were removed before training, its forecasts deteriorated by only $0.004$~pp on average ($[0.001, 0.007]$, $p_{\mathrm{Holm}}=0.009$; Table~\ref{tab:additional}). Development data support the same reading: leaving out one economy at a time, ridge had an error of $0.741$~pp against $1.020$~pp for seasonal naive and was better in 26 of 28 economies (Table~\ref{tab:additional}). The eight-quarter window appears to carry the information that an economy identifier would add, because it already contains the level and the recent direction of the series. Both results support pooled training for this problem.
+
+The success of SARIMA qualifies this conclusion. It is fitted on one economy at a time, yet it estimates three parameters from the whole past of the series, not ten coefficients per horizon from short windows. Economy-specific training is viable when the model is small enough for the data of one economy. Record length did not separate the two options clearly: SARIMA had the lower average error in the 13 economies with fewer samples ($0.375$ against $0.421$~pp), and ridge in the other 15 ($0.396$ against $0.409$~pp).
+%% paper-writing block results-and-discussion.rd-general-task end
+%% paper-writing block results-and-discussion.rd-contribution-blocks begin sha256=d12d284b031fbad8b5a2eb93db64701d38f8a06328226f4e76b6f8049e7f288a
+\subsection{Faithfulness and Selective Reporting}\label{sec:faithfulness}
+This subsection asks three questions in turn: whether margin drop resolves the zero-flip paradox, whether it identifies the quarters that support an assignment (on synthetic panels, with single-quarter edits), and whether it improves the decision to report an analogy.
+
+The map also shows that label-flip explanations lose resolution. In Figure~\ref{fig:map}b, $89.2\%$ of the evaluation episodes have zero flip contrast, meaning that edits to the decisive and control blocks changed the label equally often. The graded score still orders them: the median margin drop among these episodes was $0.019$, its interquartile range $0.006$ to $0.043$, and it was positive in $90.6\%$ (Table~\ref{tab:additional}). Belgium in 2023Q2 illustrates the case (Figure~\ref{fig:map}d). Its margin is $0.57$, no refit changes its assignment, and the flip contrast is zero, yet editing the second and third quarters lowers the margin by $0.21$ more than editing the control. The biplots cannot replace this test. Across the 15 combinations of prototype and block, the quarters that dominate the local biplots were only weakly related to those that lower the margin (rank correlation $0.21$, Table~\ref{tab:additional}).
+
+On synthetic panels with discrete classes, $68.4\%$ of episodes under the identity representation and $28.4\%$ under the masked Transformer had zero flip contrast. Flip contrast was negatively correlated with the margin ($\rho=-0.650$ and $-0.497$), while margin drop weakened this dependence, nearly to zero for the identity representation ($\rho=-0.072$) and partly for the masked Transformer ($\rho=-0.217$). On the real panel, zero contrasts covered $83.3\%$ to $89.2\%$ of the episodes with the identity encoder and $46.2\%$ to $49.4\%$ with the masked Transformer, for headline, youth, and adult unemployment (Figure~\ref{fig:zeroflip}a). Not every zero reflects saturation: for the headline rate, at least one sampled edit changed the label in $30.6\%$ of episodes. The label flip rule reported no episodes with the identity encoder and at most $3.14\%$ under the masked Transformer. FG-TPL reported $7.45\%$ to $17.65\%$ and $3.92\%$ to $7.84\%$, respectively. Greater coverage was not universal: the surrogate-flip rule exceeded FG-TPL in two of the three series under the masked Transformer.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_zero_flip_paradox.pdf}
+\caption[Zero flips and margin drop on ILOSTAT]{Real-panel results for headline 15+, youth 15--24, and adult 25+ unemployment with the identity (Id.) and masked Transformer (Tr.) representations. (a)~Share of episodes with zero flip contrast and with positive $\Delta M_i$. (b)~Selectivity net of placebo. Flip rates and margins have different scales, so bar heights should not be compared across scores.}
+\label{fig:zeroflip}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption[Selectivity on nulls, synthetic classes, and the real panel]{Selectivity net of placebo ($\Delta_{\mathrm{XAI}}$) for flip contrast $F$ and margin drop $\Delta M$, and share of episodes with $\Delta M_i>0$. The nulls contain no episode classes. Means are over 5 seeds (nulls and development panels) or 25 seeds (shift); real-panel rows are single fits. The settings differ in window extraction and number of prototypes, so the comparison is indicative.}
+\label{tab:selectivity}
+\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Identity} & \multicolumn{3}{c}{Masked Transformer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Setting & $F$ & $\Delta M$ & $\Delta M_i>0$ & $F$ & $\Delta M$ & $\Delta M_i>0$ \\
+\midrule
+$N_0$ autocorrelated noise & $0.066$ & $0.057$ & $93.0\%$ & $0.170$ & $0.159$ & $94.0\%$ \\
+$N_1$ continuous recovery  & $0.034$ & $0.033$ & $90.4\%$ & $0.130$ & $0.134$ & $93.5\%$ \\
+$N_2$ shared shock         & $0.137$ & $0.086$ & $76.5\%$ & $0.170$ & $0.174$ & $91.8\%$ \\
+\midrule
+Discrete classes           & $0.060$ & $0.076$ & $89.9\%$ & $0.220$ & $0.194$ & $97.5\%$ \\
+Generator shift            & $0.093$ & $0.075$ & --       & $0.187$ & $0.178$ & --       \\
+\midrule
+ILOSTAT headline 15+       & $0.013$ & $0.033$ & $90.8\%$ & $0.096$ & $0.104$ & $89.5\%$ \\
+ILOSTAT youth 15--24       & $0.016$ & $0.035$ & $87.8\%$ & $0.144$ & $0.187$ & $90.0\%$ \\
+ILOSTAT adult 25+          & $0.032$ & $0.037$ & $91.6\%$ & $0.097$ & $0.123$ & $92.0\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Yet $76.5\%$ to $94.0\%$ of episodes generated without any classes also had a positive margin drop, about the same share as on the real panel (Table~\ref{tab:selectivity}). Real-panel selectivity lay at the lower end of the null values for the identity representation and exceeded all of them in only one series under the masked Transformer. A positive score indicates that the assignment responds more to the selected quarters than to matched alternatives. It is not evidence of a shared economic mechanism. The fitted null gives a comparison with the dependence of the panel itself. For the headline rate, selectivity was $0.033$ against a null mean of $0.045$ (5th to 95th percentile $0.032$ to $0.062$, $p_{\mathrm{Holm}}=1.000$) with the identity representation and $0.104$ against a null mean of $0.111$ (5th to 95th percentile $0.080$ to $0.145$, $p_{\mathrm{Holm}}=1.000$) with the masked Transformer, so real-panel selectivity did not exceed what a linear model without episode classes produces with either encoder.
+
+Exact Shapley values~\cite{lundberg2017unified} and integrated gradients~\cite{sundararajan2017axiomatic} are two standard alternatives for naming the decisive block, and the question is whether the quarter that margin drop nominates is a right one. The answer depends on the ground truth, and the declared one proved to be mis-specified. The declared test nominates one-quarter blocks and counts a hit when the quarter lies inside the planted event; a random quarter hits in $0.551$ of the episodes on average. All three methods fell far below this value (Table~\ref{tab:localization}). With the identity representation, hit minus chance was $-0.253$ for margin drop, $-0.272$ for Shapley values, and $-0.257$ for integrated gradients, below zero in every seed, while the placebo block stayed at chance ($-0.005$). With the masked Transformer the values were $-0.076$, $-0.145$, and $-0.108$. The cause lies in the mask: the simulation marks ages 1--3 of the event as planted (ages 4--7 for the bump class) and excludes the onset step at age 0, but the onset dominates the normalized window, so the quarters that carry the signal lie outside the mask. A mask extended with the onset quarter covers $0.670$ of the candidates. It does not discriminate either: no method departed from chance on it by more than $0.054$. Shapley values did exceed margin drop on it with the identity representation (margin drop minus Shapley values $-0.032$, $p_{\mathrm{Holm}}=0.016$).
+
+The second ground truth was defined after these results were known and is therefore post hoc. For each episode it marks the two quarters where the noiseless template of the true class differs most from that of the class of the rival prototype (Section~\ref{sec:materials-and-methods}); chance is $0.340$. With the identity representation, margin drop nominated one of them in $0.622$ of the episodes, $0.283$ above chance (95\% interval $[0.247, 0.319]$, $p_{\mathrm{Holm}}<0.001$). Shapley values ($+0.261$) and integrated gradients ($+0.249$) were also above chance, and margin drop did not differ detectably from Shapley values ($+0.022$, $p_{\mathrm{Holm}}=0.143$) and exceeded integrated gradients by $0.033$ ($p_{\mathrm{Holm}}=0.021$). The placebo block stayed at chance ($+0.011$). Margin drop also exceeded chance with the masked Transformer, by $0.073$ ($[0.022, 0.126]$, $p_{\mathrm{Holm}}=0.015$), but both alternatives did better, by $0.048$ for Shapley values ($p_{\mathrm{Holm}}=0.006$) and by $0.066$ for integrated gradients ($p_{\mathrm{Holm}}=0.003$). The two tests are not equally independent. With the identity representation the discriminative truth lies in the same shape space as the margin, so the masked-Transformer test is the more independent one, and margin drop ranked last in it. Selectivity over placebo was higher for margin drop, $0.075$ and $0.178$ against at most $0.132$ for the alternatives (Table~\ref{tab:xai}), but this contrast is computed with margin drop itself and favors it by construction. Inside the conjunctive gate, both alternatives lowered mismatch risk relative to margin drop by $0.024$ to $0.037$ ($p_{\mathrm{Holm}}\le 0.019$), a difference that disappears in the learned score below.
+
+Two choices of this ground truth are arbitrary, the number of quarters kept and the rival rule, so a sensitivity analysis, also post hoc, changed both (Table~\ref{tab:sensitivity}). With the identity representation, margin drop exceeded chance under the top-one and top-three definitions ($+0.249$ and $+0.184$) and among the episodes whose rival was the second-closest prototype ($+0.314$, against $+0.283$ for all episodes). It exceeded integrated gradients in all three variants ($p_{\mathrm{Holm}}\le 0.043$) and Shapley values with the top-three definition ($p_{\mathrm{Holm}}=0.009$), and was level with Shapley values under the top-one definition ($+0.005$, $p_{\mathrm{Holm}}=0.855$). With the masked Transformer, margin drop stayed below Shapley values and integrated gradients under the top-one definition and in the second-closest-rival subset ($p_{\mathrm{Holm}}\le 0.012$), whereas its deficit under the top-three definition was not detectable ($p_{\mathrm{Holm}}\ge 0.079$). Nominations also concentrated on the onset quarter, which supports the explanation that the onset dominates the normalized window: with the identity representation it received $0.352$ of those of margin drop, $0.403$ of those of Shapley values, and $0.323$ of those of integrated gradients, against about $0.12$ for a uniform choice, while the quarter before the onset stayed near chance ($0.144$ to $0.157$). With the masked Transformer the shares were $0.179$ to $0.253$.
+
+A pre-declared test on the second generator confirmed that margin drop localizes above chance and ranked it below both alternatives on this generator (Table~\ref{tab:semisynthetic}). Hit minus chance was $+0.164$ with the identity representation and $+0.086$ with the masked Transformer ($p_{\mathrm{Holm}}<0.001$ for both), so the declared criterion was met for each encoder. Shapley values and integrated gradients did better in both cases, by $0.105$ and $0.106$ with the identity representation ($p_{\mathrm{Holm}}<0.001$) and by $0.049$ and $0.063$ with the masked Transformer ($p_{\mathrm{Holm}}=0.009$ and $0.005$). The ground truth without the rival rule gave the same order. The parity with Shapley values that margin drop showed on the first generator therefore did not carry over. Assignments were harder here, with $60.1\%$ and $51.1\%$ of the episodes matched to a prototype of their class.
+
+\begin{table}[t]
+\centering
+\caption[Localization on a second generator]{Pre-declared localization on the second generator (new templates on real ILOSTAT windows), 25 seeds. Hit $-$ chance with 95\% bootstrap interval for the primary ground truth, and for the ground truth without the rival rule. Chance is $0.338$.}
+\label{tab:semisynthetic}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Identity} & \multicolumn{2}{c}{Masked Transformer} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Primary & No rival & Primary & No rival \\
+\midrule
+Margin drop (FG-TPL) & $+0.164$ $[0.145, 0.185]$ & $+0.264$ & $+0.086$ $[0.055, 0.114]$ & $+0.159$ \\
+Shapley values & $+0.269$ $[0.248, 0.290]$ & $+0.322$ & $+0.135$ $[0.096, 0.172]$ & $+0.221$ \\
+Integrated gradients & $+0.270$ $[0.242, 0.297]$ & $+0.340$ & $+0.149$ $[0.106, 0.192]$ & $+0.280$ \\
+Placebo block & $+0.005$ $[-0.007, 0.017]$ & $-0.003$ & $-0.003$ $[-0.014, 0.008]$ & $-0.002$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}[t]
+\centering
+\caption[Localization of the decisive quarter]{Localization with single-quarter edits on the generator-shift panels, 25 seeds. Hit: share of episodes whose nominated quarter is one of the two discriminative quarters (post hoc ground truth). Chance: hit rate of a random nomination. Hit $-$ chance is computed within seed before averaging, so it can differ from the difference of the rounded columns. Mask: hit $-$ chance against the planted-event mask as declared (chance $0.551$).}
+\label{tab:localization}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{Identity} & \multicolumn{4}{c}{Masked Transformer} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & Hit & Chance & Hit $-$ chance & Mask & Hit & Chance & Hit $-$ chance & Mask \\
+\midrule
+Margin drop (FG-TPL) & $0.622$ & $0.340$ & $+0.283$ & $-0.253$ & $0.412$ & $0.340$ & $+0.073$ & $-0.076$ \\
+Shapley values & $0.600$ & $0.340$ & $+0.261$ & $-0.272$ & $0.461$ & $0.340$ & $+0.121$ & $-0.145$ \\
+Integrated gradients & $0.589$ & $0.340$ & $+0.249$ & $-0.257$ & $0.479$ & $0.340$ & $+0.139$ & $-0.108$ \\
+Placebo block & $0.351$ & $0.340$ & $+0.011$ & $-0.005$ & $0.342$ & $0.340$ & $+0.003$ & $-0.016$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption[Sensitivity of the localization result]{Sensitivity of the localization result to the ground truth (post hoc), generator-shift panels, 25 seeds. Hit $-$ chance for the top one (chance $0.170$) and top three (chance $0.510$) discriminative quarters, and for the top two among the episodes whose rival was the second-closest prototype (2nd; chance $0.339$ to $0.340$). Onset: share of nominations on the onset quarter (a uniform nomination gives about $0.12$).}
+\label{tab:sensitivity}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{Identity} & \multicolumn{4}{c}{Masked Transformer} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Method & Top 1 & Top 3 & 2nd & Onset & Top 1 & Top 3 & 2nd & Onset \\
+\midrule
+Margin drop (FG-TPL) & $+0.249$ & $+0.184$ & $+0.314$ & $0.352$ & $+0.063$ & $+0.040$ & $+0.080$ & $0.179$ \\
+Shapley values & $+0.243$ & $+0.144$ & $+0.283$ & $0.403$ & $+0.116$ & $+0.066$ & $+0.129$ & $0.253$ \\
+Integrated gradients & $+0.192$ & $+0.159$ & $+0.268$ & $0.323$ & $+0.125$ & $+0.087$ & $+0.162$ & $0.243$ \\
+Placebo block & $+0.013$ & $+0.010$ & $+0.011$ & $0.130$ & $+0.002$ & $+0.009$ & $-0.006$ & $0.122$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption[Attribution methods compared]{Attribution methods on the generator-shift panels, 25 seeds. $\Delta_{\mathrm{XAI}}$: selectivity over placebo, Equation~\eqref{eq:xai}. Risk: mismatch risk averaged over seven matched coverages when the score of the method replaces $\Delta M_i$ in the conjunctive gate. Time: seconds per episode. Localization appears in Table~\ref{tab:localization}.}
+\label{tab:xai}
+\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Identity} & \multicolumn{3}{c}{Masked Transformer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & $\Delta_{\mathrm{XAI}}$ & Risk & Time & $\Delta_{\mathrm{XAI}}$ & Risk & Time \\
+\midrule
+Margin drop (FG-TPL) & $0.075$ & $0.189$ & $0.0023$ & $0.178$ & $0.313$ & $0.0065$ \\
+Shapley values & $0.046$ & $0.152$ & $0.0025$ & $0.132$ & $0.286$ & $0.0234$ \\
+Integrated gradients & $0.023$ & $0.165$ & $0.0008$ & $0.057$ & $0.284$ & $0.0026$ \\
+Margin + stability & -- & $0.144$ & -- & -- & $0.241$ & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+The third question is whether the faithfulness signal improves the decision to report an analogy when the generator changes. The 25-seed shift experiment tests this first for the conjunctive FG-TPL gate. Both faithfulness scores remained selective under shift (Table~\ref{tab:selectivity}, row Generator shift; Wilcoxon $p<10^{-6}$ for each encoder), and margin drop was the more consistent one across seeds for the identity representation (mean-to-standard-deviation ratio $4.07$ against $2.62$, Table~\ref{tab:additional}). The conjunctive gate, however, had higher mismatch risk than margin + stability under both encoders (Table~\ref{tab:shift25}, Figure~\ref{fig:shift}). It did not differ detectably from label retention for the identity representation and was worse for the masked Transformer. The shortest-flipping-edit rule also had lower risk than the conjunctive gate under both encoders. The gain over placebo margin held for the masked Transformer but not for the identity representation after correction ($p_{\mathrm{Holm}}=0.059$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_shift_risk_coverage.pdf}
+\caption[Matched-coverage risk under generator shift]{Mismatch risk at matched coverage, averaged over 25 seeds (500 generator-shift panels), for (a)~the identity representation and (b)~the masked Transformer.}
+\label{fig:shift}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption[Matched-coverage risk differences under shift]{Differences in mismatch risk at matched coverage, $\mathcal{R}_{\mathrm{comparator}}-\mathcal{R}_{\mathrm{FG\text{-}TPL}}$, averaged over seven coverage levels and 25 seeds. Positive values favor FG-TPL. $p$-values are Holm-adjusted, and $r$ is the rank-biserial correlation, an effect size between $-1$ and $1$. The last row reports $\mathcal{R}_{\mathrm{margin+stability}}-\mathcal{R}_{\mathrm{label\ flip}}$.}
+\label{tab:shift25}
+\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Identity} & \multicolumn{3}{c}{Masked Transformer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Comparator & Mean & $p_{\mathrm{Holm}}$ & $r$ & Mean & $p_{\mathrm{Holm}}$ & $r$ \\
+\midrule
+Margin + stability        & $-0.0458$ & $8.4\times10^{-4}$ & $-0.809$ & $-0.0710$ & $1.6\times10^{-4}$ & $-0.865$ \\
+Label retention           & $-0.0021$ & $0.263$            & $-0.262$ & $-0.0289$ & $0.037$            & $-0.477$ \\
+Placebo margin            & $[PHONE]$ & $0.059$            & $+0.495$ & $[PHONE]$ & $0.005$            & $+0.686$ \\
+\midrule
+Label flip                & $[PHONE]$ & $8.0\times10^{-6}$ & $+0.957$ & $[PHONE]$ & $1.1\times10^{-4}$ & $+0.889$ \\
+Surrogate flip            & $[PHONE]$ & $5.6\times10^{-5}$ & $+0.908$ & $[PHONE]$ & $<10^{-6}$         & $+0.982$ \\
+Surrogate margin          & $[PHONE]$ & $0.010$            & $+0.680$ & $[PHONE]$ & $1.1\times10^{-4}$ & $+0.889$ \\
+Placebo flip              & $[PHONE]$ & $0.022$            & $+0.619$ & $[PHONE]$ & $8.7\times10^{-4}$ & $+0.791$ \\
+Shortest flipping edit    & $-0.0292$ & $0.022$            & $-0.619$ & $-0.0206$ & $0.032$            & $-0.545$ \\
+\midrule
+Label flip vs. margin + stability & $-0.1368$ & $<10^{-6}$ & $-0.975$ & $-0.1325$ & $8.0\times10^{-6}$ & $-0.963$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The conjunctive gate contains both conditions of the margin + stability rule, so this contrast measures what the added terms contribute. The label flip rule raised risk considerably more than the conjunctive gate did. Of the two faithfulness signals, margin drop gates better, but under this scoring neither improved the ranking already provided by margin + stability. This matches the tabular audit cited in Section~\ref{sec:related-work}~\cite{masood2026explanation}, where only a batch-level shift in the explanation distribution tracked error best. One plausible reason is that faithfulness describes how the model reaches an assignment, while mismatch depends on the true class. A wrong assignment can still have a high margin drop.
+
+At their own thresholds, the rules operate at very different coverages. For the identity representation, the conjunctive gate reported $5.30\%$ of episodes with risk $0.076$, and margin + stability reported $36.9\%$ with risk $0.102$. Under the masked Transformer, the order reversed: the conjunctive gate reported $3.81\%$ with risk $0.205$, and margin + stability $36.4\%$ with risk $0.177$. The label flip rule reported any episode in only 10 of 25 seeds under the identity representation. These risks rest on few reported episodes, with a standard deviation across seeds of up to $0.31$ for the conjunctive gate, and do not support a ranking.
+
+A learned score can be fitted instead. Fitted on unshifted synthetic calibration panels and applied to shifted panels by cross-fitting, it reached a mean mismatch risk of $0.139$ with the identity representation and $0.224$ with the masked Transformer (Table~\ref{tab:learned}), against $0.189$ and $0.313$ for the conjunctive FG-TPL gate. Relative to the conjunctive gate it lowered risk by $0.050$ ($[0.030, 0.067]$, Wilcoxon $p=10^{-4}$) and $0.090$ ($[0.069, 0.108]$, $p<10^{-6}$). Most of this gain comes from dropping the added conditions, because margin + stability is already $0.046$ and $0.071$ lower in risk than the conjunctive gate. The learned score improved on it by only $0.005$ ($[0.001, 0.010]$, $p=0.055$) and $0.017$ ($[0.004, 0.030]$, $p=0.022$), post hoc and unadjusted, so learning adds a small benefit that is not established.
+
+Margin drop gave no detectable gain inside the learned score. Risk without margin drop minus risk with it was $+0.005$ ($[-0.003, 0.014]$, $p_{\mathrm{Holm}}=0.339$) with the identity representation and $-0.003$ ($[-0.008, 0.002]$, $p_{\mathrm{Holm}}=0.843$) with the masked Transformer, so the declared decision was that faithfulness does not add value to a learned gate for either encoder. The Shapley and integrated-gradients variants did not do better: their risks differed from that of the margin-drop variant by between $-0.004$ and $0.002$ ($p_{\mathrm{Holm}}\ge 0.110$). The margin-drop variant also had lower risk than the conjunctive gate ($p_{\mathrm{Holm}}<10^{-4}$ for both encoders, Table~\ref{tab:learned}), but this gain is that of the learned score, not of margin drop. Its smaller advantage over margin + stability is not established (two-sided $p_{\mathrm{Holm}}$ of $0.110$ and $0.126$).
+
+\begin{table}[t]
+\centering
+\caption[Learned score under shift]{Mean mismatch risk at matched coverage under generator shift, averaged over seven coverage levels and 25 seeds. $\Delta_{\mathrm{MD}}$ and $\Delta_{\mathrm{L2}}$: risk of the arm minus that of the learned score with margin drop and resistance, or with margin + stability only (post hoc; --: not computed). Positive values favor the reference arm.}
+\label{tab:learned}
+\footnotesize
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Identity} & \multicolumn{3}{c}{Masked Transformer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Arm & Risk & $\Delta_{\mathrm{MD}}$ & $\Delta_{\mathrm{L2}}$ & Risk & $\Delta_{\mathrm{MD}}$ & $\Delta_{\mathrm{L2}}$ \\
+\midrule
+Learned score: margin + stability & $0.139$ & $+0.005$ & -- & $0.224$ & $-0.003$ & -- \\
+Learned score: + margin drop & $0.134$ & -- & $-0.005$ & $0.227$ & -- & $+0.003$ \\
+Learned score: + Shapley contrast & $0.130$ & $-0.004$ & -- & $0.228$ & $+0.002$ & -- \\
+Learned score: + integrated-gradients contrast & $0.136$ & $+0.001$ & -- & $0.227$ & $0.000$ & -- \\
+Margin + stability (min-ratio) & $0.144$ & $+0.010$ & $+0.005$ & $0.241$ & $+0.014$ & $+0.017$ \\
+FG-TPL, conjunctive & $0.189$ & $+0.055$ & $+0.050$ & $0.313$ & $+0.087$ & $+0.090$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These results separate two roles, within the limits of synthetic panels. Explanation asks which quarters support an assignment. With single-quarter edits, margin drop answers this better than a random block with both encoders and on both generators, but Shapley values and integrated gradients answered it better in three of the four settings, including both in the pre-declared test. Reliability asks whether to report an analogy. The best answers in the shift panels were margin + stability and the learned score, and margin drop did not improve either. The declared ablation locates the loss of the conjunctive gate. Adding margin drop alone to margin + stability raised risk by $0.045$ ($[0.025, 0.064]$) with the identity representation and $0.073$ ($[0.050, 0.093]$) with the masked Transformer ($p_{\mathrm{Holm}}<0.001$ for both). This accounts for all of the loss of that gate on the same episodes ($0.045$ and $0.073$; Table~\ref{tab:shift25} uses a slightly different set, because the ablation keeps only episodes with every score available). Adding resistance alone raised it by $0.002$ ($p_{\mathrm{Holm}}=0.375$) and, with the masked Transformer, by $0.012$ ($p_{\mathrm{Holm}}=0.007$), so it also met the declared criterion there. Margin drop did not raise risk detectably inside the learned score, where its standardized weight was modest with the identity representation (0.23 to 0.26) and small with the masked Transformer (0.09 to 0.10). The harm may therefore come from the way the minimum of the ratios combines the conditions, which was not tested separately.
+
+\subsection{FG-TPL as a Confidence Layer for Forecasters}\label{sec:confidence}
+Table~\ref{tab:confidence} shows how the two label-free rules mark forecasts without changing them. Of the 212 evaluation origins, 155 had an episode with a gate decision. The other 57, from ten economies, have the 12 contiguous quarters without breaks that a forecast needs but not the 16 that an episode needs. Their path MAE was higher ($0.457$ against $0.369$~pp for ridge and $0.390$ against $0.381$~pp for SARIMA), so the comparison leaves out origins with a higher average error, clearly so only for ridge. Of the 155, margin + stability reported 68, against 18 for the conjunctive gate, and 20 economies instead of 13 had both reported and refused origins. Under margin + stability, the average path MAE was lower at reported origins than at refused ones for every forecaster, by between $0.004$~pp for seasonal naive and $0.064$~pp for the TFT. These are not nine independent confirmations, because the forecasters share the same origins, and between 9 and 15 of the economies agreed in sign, depending on the model (12 of 20 for the TFT and 11 of 20 for SARIMA). The flag also matters less than the choice of model: the error of the TFT at its reported origins ($0.413$~pp) was no lower than that of SARIMA at refused ones ($0.403$~pp), although these averages cover different economies. The declared criterion was met only for the TFT ($[-0.112, -0.018]$, $p_{\mathrm{Holm}}=0.032$). The interval for N-HiTS also excluded zero, but not after correction ($p_{\mathrm{Holm}}=0.298$). The conjunctive gate gave differences of the same sign, with wider intervals for every model; only the iTransformer interval excluded zero, and not after correction ($p_{\mathrm{Holm}}=0.191$).
+
+The score of margin + stability, the smaller of the two ratios to their thresholds, was also related to forecast error. The 30\% of origins with the highest score had a lower path MAE than the 90\% with the highest score for eight of the nine forecasters, by $0.029$~pp for SARIMA and $0.050$~pp for the TFT; seasonal naive was the exception. The error did not rise steadily with coverage, and these differences were not tested. The margin alone gave a lower error at 30\% for four forecasters, and margin drop raised it for eight. Margin + stability reports more origins, but the evidence for the most accurate forecasters remains weak. The rules are compared formally on the synthetic panels, where labels exist. On the real panel they are nested, differ in coverage, and can be judged only by forecast errors, so the difference between the two rules is not tested.
+
+\begin{table}[t]
+\centering
+\caption[Reporting rules as a confidence layer]{Reporting rules as a confidence layer on the 155 evaluation origins with a decision. Path MAE in pp, averaged within economies first; $\Delta$: reported minus refused, with 95\% bootstrap interval.}
+\label{tab:confidence}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccc}
+\toprule
+& \multicolumn{6}{c}{Margin + stability (68 reported)} & Conjunctive (18 reported) \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-8}
+Forecaster & Reported & Refused & $\Delta$ [95\% CI] & $p_{\mathrm{H}}$ & 30\% & 90\% & $\Delta$ [95\% CI] \\
+\midrule
+Seasonal naive & $0.472$ & $0.493$ & $-0.004$ $[-0.052, 0.040]$ & $1.000$ & $0.477$ & $0.472$ & $-0.018$ $[-0.114, 0.064]$ \\
+SARIMA & $0.332$ & $0.403$ & $-0.053$ $[-0.113, 0.007]$ & $0.591$ & $0.343$ & $0.372$ & $-0.028$ $[-0.111, 0.066]$ \\
+Ridge & $0.356$ & $0.377$ & $-0.027$ $[-0.072, 0.017]$ & $1.000$ & $0.354$ & $0.368$ & $-0.005$ $[-0.079, 0.082]$ \\
+Elastic net & $0.381$ & $0.401$ & $-0.028$ $[-0.085, 0.028]$ & $1.000$ & $0.370$ & $0.392$ & $-0.030$ $[-0.105, 0.073]$ \\
+Gaussian process & $0.446$ & $0.483$ & $-0.048$ $[-0.171, 0.066]$ & $1.000$ & $0.447$ & $0.453$ & $-0.057$ $[-0.186, 0.062]$ \\
+MLP & $0.376$ & $0.395$ & $-0.033$ $[-0.073, 0.006]$ & $0.614$ & $0.374$ & $0.378$ & $-0.042$ $[-0.104, 0.032]$ \\
+N-HiTS & $0.363$ & $0.406$ & $-0.049$ $[-0.094, -0.004]$ & $0.298$ & $0.350$ & $0.377$ & $-0.042$ $[-0.109, 0.038]$ \\
+TFT & $0.413$ & $0.473$ & $-0.064$ $[-0.112, -0.018]$ & $0.032$ & $0.389$ & $0.439$ & $-0.038$ $[-0.119, 0.058]$ \\
+iTransformer$^{\dagger}$ & $0.332$ & $0.402$ & $-0.058$ $[-0.127, 0.016]$ & $0.642$ & $0.326$ & $0.361$ & $-0.096$ $[-0.179, -0.015]$ \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\parbox{0.92\textwidth}{Reported and Refused average over different economies, whereas $\Delta$ is paired within the economies that have both (20 for margin + stability, 13 for the conjunctive gate). $p_{\mathrm{H}}$: Holm-adjusted over the nine forecasters. 30\% and 90\%: MAE of the origins with the highest margin + stability score. $^{\dagger}$139 origins in 26 economies; 18 have both under margin + stability.}
+\end{table}
+
+The difference did not survive the declared controls. With economy and origin-quarter effects, the coefficient of the margin + stability flag was negative for eight of the nine forecasters but not distinguishable from zero for any of them ($p_{\mathrm{Holm}}\ge 0.878$). The two estimators differ, since the first averages differences within economies and the second is a regression, but the estimates moved from $-0.064$ to $-0.051$~pp for the TFT ($[-0.113, 0.010]$) and from $-0.053$ to $-0.037$~pp for SARIMA ($[-0.092, 0.018]$), and adding recent volatility changed little. A trivial rule that reports the same number of origins, those with the lowest recent volatility, had a lower average error at its reported origins than margin + stability for all nine forecasters ($0.282$ against $0.356$~pp for ridge and $0.318$ against $0.332$~pp for SARIMA). It does so by selecting calm economies: within economies and quarters it showed no advantage either. With 155 origins in eight quarters, these tests have little power, but they give no support for using the gate as a confidence layer.
+
+Corrections based on reported analogies did not improve accuracy under either rule. With pre-pandemic calibration, the conjunctive gate corrected 18 of 212 forecasts. Relative to a ridge model fitted with the same calibration split, one-quarter MAE changed by $-0.0023$~pp (95\% interval $[-0.0052, 0.0003]$) and path MAE by $-0.0010$~pp ($[-0.0043, 0.0022]$). Margin + stability corrected 68 forecasts, with changes of $[PHONE]$~pp ($[-0.0055, 0.0059]$) and $[PHONE]$~pp ($[-0.0036, 0.0091]$). A separate test, with prototypes of undifferenced histories, asked whether corrections help when the quarters that drive the assignment agree with those that drive the forecast. They did not: at every tested coverage, corrections raised the path MAE from $0.395$ to between $0.397$ and $0.399$~pp, with or without this requirement.
+
+Applied to SARIMA, the most accurate forecaster, the correction under the conjunctive gate changed the same 18 forecasts and left its path MAE almost unchanged, from $0.3932$ to $0.3922$~pp ($-0.0010$, 95\% interval $[-0.0034, 0.0011]$). The one-quarter error fell by $0.0028$~pp ($[-0.0055, -0.0003]$, unadjusted), and the later horizons showed no detectable change. Under margin + stability the one-quarter error changed by $-0.0031$~pp ($[-0.0086, 0.0027]$) and the path MAE rose to $0.3987$~pp ($[PHONE]$, $[-0.0032, 0.0156]$), with the largest increase at four quarters ($[PHONE]$, $[0.0003, 0.0344]$, unadjusted). Two episodes reported by both rules illustrate that a shared shape need not imply a shared continuation. Slovenia in 2024Q3 was matched to the rising prototype, whose medoid is the Cypriot window ending in 2013Q1, and Belgium in 2023Q2 to the falling prototype, whose medoid is the Greek window ending in 2015Q1. In neither case did the path that followed the analog resemble the one that followed the episode. The Greek rate was $1.9$ to $2.8$~pp lower in the four quarters after 2015Q1, whereas the Belgian rate stayed within $0.3$~pp of its value in 2023Q2. A reported analogy therefore describes the episode rather than forecasting it.
+
+Interval width depended strongly on the training and calibration periods. The joint 95\% band for the four horizons (Section~\ref{sec:experimental-setup}) was $\pm 2.77$~pp with pre-pandemic calibration and $\pm 6.18$~pp when the pandemic was included, and the pre-pandemic 80\% band covered $88.2\%$ of the paths. A shared shock widens intervals for every economy, whether or not its recent path is unusual.
+
+\subsection{Structural Audit of Matched Episodes}
+Similar headline paths concealed different labor markets (Figure~\ref{fig:real}). The audit uses 784 development episodes and retains pairs of donors whose headline distances differ by at most 0.35. Donors from another regional stratum were farther from the episode than donors from the same stratum in age ($[PHONE]$, 775 triplets), education ($[PHONE]$, 696 triplets), and participation and employment ($[PHONE]$, 775 triplets), each with one-sided $p_{\mathrm{Holm}}=0.0006$. The participation and employment difference was near zero within Europe ($-0.0058$) and large in the Balkans ($[PHONE]$) and the other Latin American economies ($[PHONE]$). Long-term unemployment differed by $[PHONE]$ (423 triplets, 26 economies). Headline clusters explained less than $4\%$ of the variance in any layer. The average headline distance was $0.358$ for same-stratum donors and $0.454$ for the others, so part of the difference may reflect the level of unemployment.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\textwidth]{Figures/fig_structural_layers.pdf}
+\caption[Structural differences after matching]{Difference in layer distance between donors from another and from the same regional stratum, with 95\% intervals clustered by economy. Positive values mean that the donor from another stratum is structurally farther. $n$: number of triplets.}
+\label{fig:real}
+\end{figure}
+
+\subsection{Validity Checks}
+Whether the prototypes describe discrete types depends on the statistic used to detect them. Only silhouette under the identity representation met the power target (Figure~\ref{fig:e1pareto}a). Its power was $1.000$ against $N_0$, $0.950$ against $N_1$, and $0.889$ against $N_2$, with a lower bound of $0.846$. Separation ($G_K$) could not distinguish discrete classes from a shared shock, with power of $0.080$ for the identity representation and $0.220$ for the masked Transformer. Unemployment data need this test: economies often move together. The power of refit ARI was $0.508$ against $N_1$ and $0.608$ against $N_2$ under the identity representation. Silhouette with the masked Transformer met the target against none of the nulls: power was $0.825$ against $N_0$ (lower bound $0.775$), $0.665$ against $N_1$, and $0.595$ against $N_2$.
+
+Size was not always controlled. For the identity representation, silhouette rejected $N_0$ in $9.5\%$ of the 200 planned test panels, and its upper bound of $0.136$ exceeded the $0.10$ tolerance. All three upper bounds for the masked Transformer also exceeded the tolerance slightly ($0.101$ to $0.107$). No cluster statistic therefore met both the size and the power criteria: silhouette under the identity representation reached power $0.889$ but not the size bound, so discreteness was not established even on synthetic panels.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/fig_e1_power_pareto.pdf}
+\caption[Cluster-statistic power and null acceptance]{(a)~Power against autocorrelated noise ($N_0$), continuous recovery ($N_1$), and shared shocks ($N_2$) at a nominal size of 0.05. (b)~Coverage on discrete panels versus the highest acceptance rate across the three nulls; the dashed line marks $5\%$. Id.: identity; Tr.: masked Transformer; Sil.: silhouette.}
+\label{fig:e1pareto}
+\end{figure}
+
+Strict calibration leaves little to report (Figure~\ref{fig:e1pareto}b). Thresholds taken from the $N_2$ null cut coverage to $1.1\%$ for the identity representation and $3.6\%$ for the masked Transformer. At its median thresholds, FG-TPL under the identity representation reported $9.7\%$ of episodes but accepted up to $7.1\%$ of null episodes, above the $5\%$ reference, and its placebo-quantile variant reported $8.5\%$ and accepted at most $4.9\%$. Under the masked Transformer, FG-TPL and the label flip rule with edit resistance had similar coverage ($5.0\%$ and $4.6\%$) and maximum null acceptance ($4.2\%$ and $5.9\%$). Their mismatch risks ($0.000$ and $0.167$) rest on four and three seeds with few reported episodes and do not support a ranking.
+%% paper-writing block results-and-discussion.rd-contribution-blocks end
+%% paper-writing block results-and-discussion.rd-cost begin sha256=24fa93ef07848251fc661d3593dfca8a64af9044a95c3705404b873bb3d67b1e
+\paragraph{Computational footprint.}
+The main experiments ran on a laptop in less than four minutes each (Table~\ref{tab:additional}). The forecasting comparison took under one minute on ten processes, and the 25-seed shift evaluation $166.5$~s. At this scale, computing cost gives no reason to prefer one model over another.
+%% paper-writing block results-and-discussion.rd-cost end
+
+\section{Limitations}\label{sec:limitations}
+%% paper-writing block limitations.lim-opening-concession begin sha256=18f09ead228bd8cd3046f876d7a6d27b95be33bc8582e4b9fc24b57ef28d54b0
+These results should be read with several limitations in mind.
+%% paper-writing block limitations.lim-opening-concession end
+%% paper-writing block limitations.lim-proposal-items begin sha256=f3a9035f76294d0591a696c3ac0521a9c68d2d18100d8042de2b58a870f1f6b3
+The advantage of the learned score over margin + stability is small and not established (post hoc, Appendix~\ref{sec:departures}). The score is fitted on the class labels of synthetic calibration panels and evaluated on synthetic panels from a shifted version of the same generator. Its transfer to real panels, where no labels exist, is untested. On the real panel, margin + stability could be judged only by forecast errors, because no labels show whether a reported analogy is correct.
+
+The localization evidence is limited to single-quarter, window-anchored edits on episodes with a planted signal. The ground truth was first defined after the declared test against the planted event had failed. The second generator removes that dependence and that on the first templates, but its 25 seeds share one pool of real windows, and a planted signal is not a labeled economic episode. The synthetic nulls show at low cost that positive selectivity arises without classes, and the fitted null extends the comparison to the real panel, although it is a single linear family whose residuals are resampled independently over quarters. Pooling the eight panels of each discrete replicate gives each test enough episodes. It may also overstate the power available with a single panel.
+%% paper-writing block limitations.lim-proposal-items end
+%% paper-writing block limitations.lim-validation-items begin sha256=4a217d879b785b0179d2b3af5ed7dd60bbf11b7708ea4bd437cc209d6c2f7a3d
+
+The forecasting comparison is retrospective, which allows nine models to be compared on identical origins. It uses one data vintage, 212 origins, and compact networks with fixed settings, conditions under which rankings can change~\cite{hewamalage2022forecast}. Only ridge and the MLP were trained under several scopes. The link between the reporting rules and the forecasters rests on few reported origins and economies (Table~\ref{tab:confidence}), and consecutive origins overlap. The difference in error was no longer distinguishable from zero after controlling for economy and quarter, which is not evidence that it is zero. The evidence supports pooling and simplicity at this sample size; it does not show that deep learning is unsuitable for unemployment in general. Forecasts logged before each release, from 2026Q4 onward, would provide a cleaner test. The panel is also unbalanced. Nineteen of the 28 economies are European, so shared parameters lean toward their dynamics. Some survey breaks in the Balkans may remain because additional Eurostat flags were inspected but not applied. Outside Europe, explanation profiles rest on 3, 2, and 1 economies and forecasts on 3, 4, and 2, so a policy analogy drawn from them could mislead.
+%% paper-writing block limitations.lim-validation-items end
+%% paper-writing block limitations.lim-failure-mode begin sha256=3c8e850165ff5520816e048314f7e64367ab2022b1efaed37e33f92af1fb0154
+A severe shock common to all economies is the main operational risk. Each episode draws on 16 quarters, and every evaluation episode ending by 2025Q3 includes at least one quarter from 2020Q2--2021Q4 in its window or its reference~period. Such a shock can dominate both the similarity between economies and the calendar pattern of the prototypes.
+%% paper-writing block limitations.lim-failure-mode end
+%% paper-writing block limitations.lim-closing begin sha256=01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+
+%% paper-writing block limitations.lim-closing end
+
+\section{Conclusions}\label{sec:conclusions}
+%% paper-writing block conclusions.concl-block-1 begin sha256=e383766a13b193222e351c4a61c59b825a06b8393bc3ffb857462c2ca570e8fe
+
+This paper proposed FG-TPL, which learns prototypes of unemployment episodes, scores them with a continuous margin drop, and withholds unsupported analogies. It also examined how such analogies relate to machine and deep learning forecasts of the next four quarters.
+%% paper-writing block conclusions.concl-block-1 end
+%% paper-writing block conclusions.concl-block-2 begin sha256=dc9ba4990950fde0410145b357c1abcd113cf8cdd64620b9e6a11cd49e8b27ae
+
+Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, so a positive score describes how FG-TPL responds to the selected quarters and not a shared economic mechanism, and the prototypes followed the calendar more than geography.
+
+Under generator shift, margin drop was a better gating signal than label flips, yet the conjunctive gate that added faithfulness and edit resistance to margin + stability increased mismatch risk by 0.046 to 0.071. A learned score lowered risk by 0.050 to 0.090 relative to that gate, mostly by dropping the added conditions, and adding margin drop gave no detectable gain. An ablation traced the loss of the conjunctive gate mainly to its margin-drop condition. Margin drop did explain, in single-quarter edits: it located the quarters that separate the true class from its rival above chance on the synthetic panels (post hoc) and, in a pre-declared test, on a second generator with real backgrounds, by 0.164 with the identity representation and 0.086 with the masked Transformer. Shapley values and integrated gradients did better in that test. The declared test against the planted event, whose mask omits the onset quarter, had placed all three methods far below chance. For the headline rate of the real panel, the selectivity of margin drop did not exceed that of a null fitted to the panel. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. No cluster statistic met both the size and the power criteria on synthetic panels, so the discreteness of episode types was not established.
+
+In forecasting, accuracy depended more on whether a model was shared across economies than on which pooled model was used. One ridge model for all economies had an error of 0.408 pp, against 0.617 pp when it was fitted per economy, and it lost almost nothing on economies excluded from training. Compact neural networks, including Transformers, did not improve on it, although their disadvantage faded at four quarters. A small economy-specific model, SARIMA, had a similar error (0.393 pp), with no detectable difference, and it was the best model outside Europe at almost every horizon. Used with the forecasters, margin + stability reported 68 of 155 origins, where average errors were lower, but no difference survived controls for economy and quarter. Corrections based on analogies did not improve path errors (Section~\ref{sec:confidence}). With a few dozen quarterly windows per economy, the most accurate models either shared their parameters across economies or had few of them.
+%% paper-writing block conclusions.concl-block-2 end
+%% paper-writing block conclusions.concl-block-3 begin sha256=a05ea0632408ddddf9b8c9f9783088aba7dea0c3d135c20647ea4ddca5d1a9a8
+
+For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused with margin + stability, a recommendation based on synthetic panels whose validity on real ones is untested; a learned score of the same two features is worth fitting only when labeled calibration panels exist, because its gain was small. The supporting quarters should be explained with Shapley values or integrated gradients, which located them better in the pre-declared test (the latter also at the lowest cost, Table~\ref{tab:xai}), or with margin drop when a direct measure of the lost margin is wanted, next to the value expected under a null, and structural layers should accompany every analogy that is shown.
+%% paper-writing block conclusions.concl-block-3 end
+%% paper-writing block conclusions.concl-block-4 begin sha256=2e06eb6b2814b2f0a3d24865917d83324301b5275934b34f7cadd01b39879069
+
+Future work should fit the learned score on episodes with known outcomes and obtain expert labels for reported analogies, the only direct test of their validity on real panels. Tests of selectivity should use disjoint windows and block resampling to respect temporal dependence~\cite{romano2022permutation}. Prospective evaluation on archived labor-force releases from 2026Q4 onward would remove the reliance on one revised data vintage~\cite{hewamalage2022forecast}. Transfer to subnational series would provide more units than the 28 economies studied here~\cite{verajaramillo2025reconstructing}.
+%% paper-writing block conclusions.concl-block-4 end
+
+\section*{Back matter}
+%% paper-writing block back-matter.bm-author-contributions begin sha256=7bb9579ae01c29ca2bfdcecc6e1ff9c8ad8125df1cb8d2de87e00ee2f9757813
+
+\textbf{Author Contributions (CRediT):} Conceptualization, D.A.M.-C. and A.M.\'{A}.-M.; methodology, G.M.-S. and A.M.\'{A}.-M.; software, D.A.M.-C. and G.M.-S.; validation, G.M.-S.; formal analysis, G.M.-S.; investigation, D.A.M.-C.; resources, A.M.\'{A}.-M.; data curation, D.A.M.-C.; writing - original draft, D.A.M.-C. and G.M.-S.; writing - review and editing, G.M.-S. and A.M.\'{A}.-M.; visualization, D.A.M.-C.; supervision, A.M.\'{A}.-M.; project administration, A.M.\'{A}.-M. All authors have read and agreed to the published version of the manuscript.
+%% paper-writing block back-matter.bm-author-contributions end
+%% paper-writing block back-matter.bm-funding begin sha256=9ab67a6e3c5d0da3ea845c0ac5cbf6cf267a0737756760ad2220a408ee30e2a4
+
+\textbf{Funding:} This work was funded by Universidad Nacional de Colombia under grant code Hermes 68557, through the project ``\foreignlanguage{spanish}{Apropiación de ecosistemas de agentes inteligentes autónomos para el desarrollo de software con IA}'' (\foreignlanguage{spanish}{Semillero de Investigación en Ciencia de Datos e Inteligencia Artificial, convocatoria de semilleros de investigación, Universidad Nacional de Colombia, Sede Manizales, 2026}).
+%% paper-writing block back-matter.bm-funding end
+%% paper-writing block back-matter.bm-data-availability begin sha256=023fa71b2e28aef7bbbf5eb6843c10dad41ca465b09925b10eecb4ee140475c5
+
+\textbf{Data Availability Statement.} The frozen ILOSTAT panel (CC BY 4.0; 28 economies, 2000Q1--2026Q3, 2{,}712 rows, 34 break flags) is public at \url{https://github.com/amalvarezme/hamiltonianEconomia/tree/ec84d4640b684625c37666adc53b4f289c8439fd/datasets/mixed-panel} (accessed 21 December 2026; file \path{panel.csv}, SHA-256 \nolinkurl{2068f33fb771239df052eda6776a2013aa29a6095ce3b965713bde74c74f5f50}). Only this data file is taken from that repository; no model, forecast, or result from it is used here. The synthetic panels are generated from fixed random seeds by the study code.
+%% paper-writing block back-matter.bm-data-availability end
+%% paper-writing block back-matter.bm-code-availability begin sha256=f300eda8a0b5903f0a2a4b19a19f7527c518f2fc6cd4d3d32a3ab540c52cb6e0
+
+\textbf{Code Availability.} The FG-TPL implementation, comparators, replication scripts, and figure generators will be available at \url{https://github.com/amalvarezme/fg-tpl} (accessed 21 December 2026) upon publication.
+%% paper-writing block back-matter.bm-code-availability end
+%% paper-writing block back-matter.bm-ethics-statement begin sha256=4ccbe2f1feaf02da7031edc165613f3e7c161ebca86af398bc2f52505999f05f
+
+\textbf{Institutional Review Board Statement.} Not applicable; the study uses only public aggregate labor-market statistics (ILOSTAT) and involves no human participants, no animals and no personal data, so no ethics approval was required.
+%% paper-writing block back-matter.bm-ethics-statement end
+%% paper-writing block back-matter.bm-informed-consent begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-informed-consent end
+%% paper-writing block back-matter.bm-conflicts-of-interest begin sha256=38ea848436f25d0d0c096d4a9ed556378c27f468472d22761b10e4eaa4607369
+
+\textbf{Conflicts of Interest.} The authors declare no conflicts of interest.
+%% paper-writing block back-matter.bm-conflicts-of-interest end
+%% paper-writing block back-matter.bm-acknowledgments begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-acknowledgments end
+%% paper-writing block back-matter.bm-supplementary-materials begin sha256=e0a14cb3a1500ab277a4e4d1f507239455d988f03be6746f3f2696c9b395a9ad
+
+\textbf{Supplementary Materials.} The results behind the tables and figures of Section~\ref{sec:results-and-discussion} and Appendix~\ref{sec:additional} will be released as machine-readable JSON files alongside the replication scripts.
+%% paper-writing block back-matter.bm-supplementary-materials end
+%% paper-writing block back-matter.bm-abbreviations begin sha256=1dc75a35be1a3780c59274c51751d954c702b62faf89c9fa9faa9765cd191ac7
+
+\textbf{Abbreviations.} AMI: Adjusted Mutual Information; ARI: Adjusted Rand Index; FG-TPL: Faithfulness-Gated Temporal Prototype Learning; GRU: Gated Recurrent Unit; ILOSTAT: International Labour Organization Statistics; INC: Increment Error; iTransformer: Inverted Transformer; MAE: Mean Absolute Error; MASE: Mean Absolute Scaled Error; MLP: Multilayer Perceptron; N-HiTS: Neural Hierarchical Interpolation for Time Series; pp: Percentage Points; RMSE: Root Mean Squared Error; SARIMA: Seasonal Autoregressive Model (conventional acronym); TFT: Temporal Fusion Transformer; UMAP: Uniform Manifold Approximation and Projection.
+%% paper-writing block back-matter.bm-abbreviations end
+%% paper-writing block back-matter.bm-highlights begin sha256=72dcbf7061e949d1992f2f0ce5a44a9d2dfa972d64202842ef86687d44166009
+
+\textbf{Highlights.} \begin{itemize}
+\item One model shared by 28 economies beats the same model fitted per economy
+\item Compact neural networks do not improve on ridge with short quarterly data
+\item Margin drop beats chance on two generators but trails Shapley in the declared test
+\item A learned score lowers risk relative to the conjunctive gate
+\item Similar scores on nulls without classes show selectivity is not validity
+\end{itemize}
+%% paper-writing block back-matter.bm-highlights end
+%% paper-writing block back-matter.bm-graphical-abstract begin sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+%% paper-writing block back-matter.bm-graphical-abstract end
+%% paper-writing block back-matter.bm-ai-use-declaration begin sha256=3719b556625a32c14b4fcb8df906d38285ec62a95b4a035bb390a4648f974b7d
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work, the authors used AI agents orchestrated by the papersmith framework~\cite{perezrosero2026papersmith} (version 0.92.12, \url{https://github.com/LIAUNAL/papersmith-ai}), run in Claude Code with Claude Opus 5.5, in Codex with GPT-6.1 Sol, GPT-6.2 Sol and Astra 6.3, and in Antigravity, to screen and ingest the literature, deliberate the proposal and the experimental protocol, implement, review and run the experiments, and draft and audit the sections of the manuscript. After using papersmith, the authors reviewed and edited all generated content at its approval gates and take full responsibility for the content of the published article.
+%% paper-writing block back-matter.bm-ai-use-declaration end
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+%% paper-writing block back-matter.bm-appendices begin sha256=8ae6bbd3d1e31a03004fed99e637451da0695cdf8ad8d7eba977ae47d445d104
+
+\appendix
+\section{Departures From the Study Protocol}\label{sec:departures}
+The internal protocol fixed the comparisons before the shift panels were scored. Nine departures affect interpretation. First, silhouette became the primary cluster statistic after $G_K$ failed against $N_2$ in development runs. Second, margin drop was introduced after label flips failed on development data, but it was fixed before the shift panels were scored. Third, seeds \texttt{1701}--\texttt{1705} had been scored in an earlier run, so 100 of the 500 shift panels were not new when the evaluation was extended to 25 seeds, and results were not recomputed on the 20 new seeds alone. Fourth, stability used 30 refits instead of 200, the matching caliper was 0.50 instead of 0.25 standard deviations, and Wilcoxon tests replaced the planned bootstrap bounds. Fifth, real-panel windows overlap, although the protocol planned disjoint histories for the main comparison.
+
+Sixth, two-year differencing replaced the planned quarter-of-year effects. Seventh, only ILOSTAT break flags were applied, although the protocol planned their union with Eurostat flags. Eighth, each decisive block has one matched control and not an average over controls. Ninth, structural matching used a wider tolerance than planned, did not match the calendar quarter, and included all development episodes instead of only reported ones. A planned test of whether the order of quarters adds selectivity was not evaluated.
+
+Seven analyses were added after the main results were known: the comparison of training scopes, the results by economy, the episode map with local biplots, the Shapley and integrated-gradient baselines, the confidence layer, the SARIMA correction, and the country-group analyses. The two gate--forecaster analyses, the confidence layer and the SARIMA correction, were specified before they were run. Three checks followed an internal review: the MLP trained per economy, its higher limit of epochs, and the ridge penalty chosen with whole economies held out. The rerun of the two gate--forecaster analyses with margin + stability followed a later review and the shift results; its hypothesis, metric, and decision rule were declared before it was run, when the conjunctive results and the share of episodes reported by margin + stability were already known. Two errors in the forecasting runs were also corrected. The initial weights of three networks had been drawn before the seed was set, and SARIMA had treated absent quarters as if they did not exist, which misaligned its seasonal lag in seven economies. The second correction changed its path MAE from $0.399$ to $0.393$~pp.
+
+The gain of FG-TPL over label flips could reflect its resistance term, which the label flip rule lacks. In the earlier run on seeds \texttt{1701}--\texttt{1705}, margin drop without that term lowered risk relative to label flips by $0.101$ for the identity representation and $0.058$ for the masked Transformer, against $0.101$ and $0.056$ for the full rule. The score itself therefore appears to account for most of the difference.
+
+Four experiments followed the main results. The learned score and the one-quarter localization against the planted event were declared before they were run, with hypotheses, primary metrics, decision rules, and seeds in declaration files, and their results are reported whatever their sign. The discriminative ground truth was added after the one-quarter results were known, in response to them, and is post hoc; the declared results are reported next to it. The window-anchored edit rule for one-quarter blocks also departs from the donor rule of the main pipeline, because level-anchored edits of a single quarter are identity edits. The sensitivity analysis of this ground truth was declared before it was run, but after the discriminative results were known; both it and the learned-score contrasts in Section~\ref{sec:faithfulness} are post hoc. These contrasts are stored in \texttt{learned-gate/posthoc\_contrasts.json}.
+
+Four more analyses followed a fifth internal review: the second generator, the gate ablation, the controls of the confidence layer, and the fitted null. Their hypotheses, tests, and decision rules were declared before they were run, and the secondary results not given in the text appear in Table~\ref{tab:secondary}. What was known beforehand differs. For the second generator, only the assignment accuracy on four development seeds had been inspected, and no setting was changed. The uncontrolled differences in error were known before the controls of the confidence layer were declared. Real-panel selectivity was also known, and three fitted null panels per encoder had been run to measure time, without inspecting their values. The ablation is exploratory, because the risks of its two extreme rules and the learned weights were already known.
+\section{Additional Measurements}\label{sec:additional}
+Table~\ref{tab:additional} collects measurements cited in the text that do not appear in the main tables. The two checks on the pooled models did not change the comparison: a penalty chosen with whole economies held out, from powers of ten between $10^{-5}$ and 100, was again the smallest value in the grid and gave the same ridge error to three decimals, and a limit of 300 epochs lowered the path MAE of the MLP from $0.424$ to $0.421$~pp.
+
+\begin{table}[ht]
+\centering
+\caption[Additional measurements]{Additional measurements. Id.: identity representation; Tr.: masked Transformer. MAE values are path MAEs in pp.}
+\label{tab:additional}
+\footnotesize
+\begin{tabular}{p{0.62\textwidth}l}
+\toprule
+Measurement & Value \\
+\midrule
+\multicolumn{2}{l}{\textit{Training scope}} \\
+Ridge per economy / pooled, 13 economies with fewer than 69 samples & 0.802 / 0.421 \\
+Ridge per economy / pooled, 15 economies with at least 69 samples & 0.458 / 0.396 \\
+MLP per economy / pooled, 24 economies, 300 epochs & 0.588 / 0.426 \\
+\quad difference, 95\% interval & 0.162 [0.041, 0.328] \\
+\quad difference without Montenegro & 0.095 \\
+Ridge / seasonal naive on development data, economy left out & 0.741 / 1.020 \\
+Pooled ridge without the target economy: MAE / difference & 0.411 / 0.004 [0.001, 0.007] \\
+Pooled ridge with economy intercepts: MAE / difference & 0.470 / 0.062 [0.030, 0.099] \\
+Ridge, penalty chosen with economies held out & 0.408 \\
+MLP, limit of 80 / 300 epochs & 0.424 / 0.421 \\
+\midrule
+\multicolumn{2}{l}{\textit{Episode map, identity representation}} \\
+Trustworthiness over five seeds, training / evaluation & 0.91--0.92 / 0.88--0.89 \\
+AMI of prototypes with strata / with final year & $-0.005$ / 0.27 \\
+$\Delta M_i$ where $F_i=0$: median [interquartile range] & 0.019 [0.006, 0.043] \\
+$\Delta M_i$ where $F_i=0$: share positive & 90.6\% \\
+Rank correlation, biplot quarters and margin drop, 15 pairs & 0.21 \\
+\midrule
+\multicolumn{2}{l}{\textit{Representations and scores}} \\
+Distortion: Id. / UMAP + K-means / k-Shape / Tr. & 0.666 / 0.686 / 0.815 / 1.017 \\
+Silhouette: Id. / Tr. & 0.291 / 0.246 \\
+Silhouette, four-quarter windows: pandemic / 2023--2025 & 0.376 / 0.286 \\
+Mean-to-deviation ratio over 25 shift seeds, Id.: $\Delta M$ / $F$ & 4.07 / 2.62 \\
+Headline distance of donors: same stratum / other strata & 0.358 / 0.454 \\
+\midrule
+\multicolumn{2}{l}{\textit{Running time (s)}} \\
+Forecasting comparison, ten processes & 22.6 \\
+Cluster calibration & 48.9 \\
+Pre-pandemic audit, five Transformer seeds & 153.3 \\
+Generator shift, 25 seeds & 166.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption[Secondary results of the declared follow-up analyses]{Secondary results of the follow-up analyses, not adjusted for multiplicity. Brackets: 95\% bootstrap intervals. Low-volatility rule: path MAE at reported minus refused origins, within the seven economies that have both (six for the iTransformer).}
+\label{tab:secondary}
+\footnotesize
+\begin{tabular}{p{0.52\textwidth}ll}
+\toprule
+\multicolumn{3}{l}{\textit{Fitted null, share of episodes with $\Delta M_i>0$}} \\
+\midrule
+Representation & Observed / null mean & One-sided $p$ \\
+Identity & 0.908 / 0.900 & 0.410 \\
+Masked Transformer & 0.895 / 0.918 & 0.840 \\
+\midrule
+\multicolumn{3}{l}{\textit{Ablation, risk of the conjunctive gate minus smaller rule}} \\
+\midrule
+Smaller rule & Identity & Masked Transformer \\
+Margin + stability & $0.045$ $[0.024, 0.063]$ & $0.073$ $[0.050, 0.092]$ \\
+\quad with margin drop & $-0.001$ $[-0.001, 0.000]$ & $-0.001$ $[-0.002, 0.001]$ \\
+\quad with resistance & $0.043$ $[0.021, 0.060]$ & $0.061$ $[0.038, 0.080]$ \\
+\midrule
+\multicolumn{3}{l}{\textit{Low-volatility rule, difference in path MAE (pp)}} \\
+\midrule
+SARIMA / ridge & $0.097$ $[0.006, 0.191]$ & $0.017$ $[-0.062, 0.099]$ \\
+Elastic net / Gaussian process & $0.045$ $[-0.082, 0.174]$ & $-0.061$ $[-0.202, 0.066]$ \\
+MLP / N-HiTS & $0.078$ $[-0.005, 0.152]$ & $0.078$ $[-0.025, 0.160]$ \\
+TFT / iTransformer & $0.059$ $[-0.063, 0.173]$ & $0.028$ $[-0.058, 0.125]$ \\
+Seasonal naive & $0.037$ $[-0.013, 0.097]$ & \\
+\bottomrule
+\end{tabular}
+\end{table}
+%% paper-writing block back-matter.bm-appendices end
+\end{document}

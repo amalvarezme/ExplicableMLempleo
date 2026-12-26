@@ -1,0 +1,158 @@
+# Journal Candidates — Q1–Q2 (SCImago SJR 2025)
+
+- **Generated:** `2026-12-21T17:26:07+00:00`
+- **Providers:** `similar_works=['openalex']`, `cited_venues=[]`, `metadata=['openalex', 'sjr']`, `quartile=sjr`
+- **SJR source:** `~/.cache/papersmith/sjr/scimagojr-2025.csv` (year `2025`, `imported`)
+- **Fallback used:** `False`
+- **Works read:** `200` | **Excluded (`quartile_range`):** `12`
+- **Important run caveats:**
+  - `paper/refs.bib` is currently empty, so the `cited_in_paper` signal is inactive (`weights: similar_works=0.6429, topic_overlap=0.3571`).
+  - `paper/main.tex` contains the canonical empty preamble `\title{}` written by `paper_frame.py` before the `title-and-keywords.title` block, so `journal_cli.py` read `query.title = ""` and searched the method facet from keywords + abstract only (no application-tail gate). Re-run `/journal-finder Q1-Q2` after populating `refs.bib` and drafting the body.
+  - `review_time` estimates **submission-to-acceptance** from public Crossref/PubMed article histories (including revision rounds); it is **not** time to first decision.
+
+## Ranked Shortlist (SJR 2025, `Q1–Q2`)
+
+### 1. IEEE Access
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `0.884`, categories: Computer Science (miscellaneous) (Q1); Engineering (miscellaneous) (Q1); Materials Science (miscellaneous) (Q1))
+- **Fit:** `fit_score=0.7506` | `refined_score=0.7788` | components: `similar_works=1.0000` (count `13`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.3018`
+- **OA / APC / h-index:** Open Access (DOAJ: `True`) | USD 2075 | `h_index=446`
+- **Review time:** no public data (n=2, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** http://ieeexplore.ieee.org/servlet/opac?punumber=6287639
+- **Similar works:** *Explainable Artificial Intelligence in CyberSecurity: A Survey* (2022, DOI: `10.1109/access.2022.3204171`); *A Review of Trustworthy and Explainable Artificial Intelligence (XAI)* (2023, DOI: `10.1109/access.2023.3294569`); *Explainable Artificial Intelligence for Tabular Data: A Survey* (2021, DOI: `10.1109/access.2021.3116481`)
+- **Why it fits (scope summary):** Original research or development across IEEE fields, explicitly including multidisciplinary/applications-oriented work and applied engineering articles with new experiments or negative results (source: ieeeaccess.ieee.org About/Scope).
+- **Scope risks:** Multidisciplinary megajournal rather than a specialized XAI or labor-economics venue; requires strong framing of the applied AI methodology and negative-result honesty.
+- **Style match (top-5 lexical profile):** `style_match=0.5575`, `works_sampled=10`, `shares={"n": 10, "approach": {"quantitative": 1.0}, "kind": {"use-inspired": 0.6, "review": 0.4}, "math": {"moderate": 0.8333, "descriptive": 0.1667}, "ai": 1.0}` (lexical cues only; paper profile: `{"approach": "quantitative", "ai": true, "kind": "use-inspired", "math": "descriptive", "kind_basis": "contribution_type", "math_basis": "equations", "math_density": 0.0}`)
+
+### 2. Machine Learning and Knowledge Extraction
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `1.548`, categories: Artificial Intelligence (Q1); Engineering (miscellaneous) (Q1))
+- **Fit:** `fit_score=0.5055` | `refined_score=0.6442` | components: `similar_works=0.2308` (count `3`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=1.0000`
+- **OA / APC / h-index:** Open Access (DOAJ: `True`) | USD 2171 | `h_index=69`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.mdpi.com/journal/make
+- **Similar works:** *Classification of Explainable Artificial Intelligence Methods through Their Output Formats* (2021, DOI: `10.3390/make3030032`); *Explainable Artificial Intelligence for Human Decision Support System in the Medical Domain* (2021, DOI: `10.3390/make3030037`); *A Multi-Component Framework for the Analysis and Design of Explainable Artificial Intelligence* (2021, DOI: `10.3390/make3040045`)
+- **Why it fits (scope summary):** Open-access forum (MDPI) covering machine learning, knowledge extraction, Explainable AI (XAI), interpretability, human-centered explanation evaluation, perturbation-based methods, uncertainty, and reproducibility without page limits (source: mdpi.com/journal/make/about).
+- **Scope risks:** Strong thematic alignment with XAI faithfulness and perturbation audits; confirm institutional policy on MDPI venues before submitting.
+- **Style match (top-5 lexical profile):** `style_match=0.615`, `works_sampled=10`, `shares={"n": 10, "approach": {"quantitative": 1.0}, "kind": {"review": 0.1667, "use-inspired": 0.5, "general": 0.3333}, "math": {"moderate": 1.0}, "ai": 1.0}` (lexical cues only; paper profile: `{"approach": "quantitative", "ai": true, "kind": "use-inspired", "math": "descriptive", "kind_basis": "contribution_type", "math_basis": "equations", "math_density": 0.0}`)
+
+### 3. Information Fusion
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `4.197`, categories: Hardware and Architecture (Q1); Information Systems (Q1); Signal Processing (Q1); Software (Q1))
+- **Fit:** `fit_score=0.3965` | `refined_score=0.5658` | components: `similar_works=0.5385` (count `7`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.1410`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 4130 | `h_index=240`
+- **Review time:** no public data (n=1, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.journals.elsevier.com/information-fusion
+- **Similar works:** *Notions of explainability and evaluation approaches for explainable artificial intelligence* (2021, DOI: `10.1016/j.inffus.2021.05.009`); *Adversarial attacks and defenses in explainable artificial intelligence: A survey* (2024, DOI: `10.1016/j.inffus.2024.102303`); *Counterfactuals and causability in explainable artificial intelligence: Theory, algorithms, and applications* (2021, DOI: `10.1016/j.inffus.2021.11.003`)
+- **Why it fits (scope summary):** Multi-sensor, multi-source, and multi-process information fusion spanning architectures, algorithms, and applications, including trustworthy/responsible AI and XAI evaluation for high-stakes black-box systems (source: Elsevier Information Fusion aims and scope).
+- **Scope risks:** High selectivity (SJR 4.197) and core emphasis on multi-source/multimodal fusion; FG-TPL would need to foreground the fusion of headline shapes, structural labor-market layers, and multi-horizon forecasting diagnostics.
+- **Style match (top-5 lexical profile):** `style_match=0.6033`, `works_sampled=10`, `shares={"n": 10, "approach": {"quantitative": 0.6667, "mixed": 0.3333}, "kind": {"use-inspired": 0.8333, "general": 0.1667}, "math": {"moderate": 0.4, "descriptive": 0.6}, "ai": 1.0}` (lexical cues only; paper profile: `{"approach": "quantitative", "ai": true, "kind": "use-inspired", "math": "descriptive", "kind_basis": "contribution_type", "math_basis": "equations", "math_density": 0.0}`)
+
+### 4. Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `2.556`, categories: Computer Science (miscellaneous) (Q1))
+- **Fit:** `fit_score=0.3465` | `refined_score=0.4975` | components: `similar_works=0.2308` (count `3`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.5547`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 4700 | `h_index=114`
+- **Review time:** 214 days median (p25=116.8, p75=340.5, n=38, source=crossref, submission-to-acceptance estimate)
+- **Sources:** `openalex, sjr` | **Homepage:** https://onlinelibrary.wiley.com/journal/19424795
+- **Similar works:** *Explainable artificial intelligence: an analytical review* (2021, DOI: `10.1002/widm.1424`); *The Role of Causality in Explainable Artificial Intelligence* (2025, DOI: `10.1002/widm.70015`); *Explaining artificial intelligence with visual analytics in healthcare* (2021, DOI: `10.1002/widm.1427`)
+- **Why it fits (scope summary):** Encyclopedic reference and peer-reviewed review journal synthesizing developments across data science, machine learning, and statistics (source: Wiley Online Library overview).
+- **Scope risks:** MAJOR SCOPE RISK: publishes primarily review/survey articles rather than original empirical research manuscripts like FG-TPL.
+- **Style match (top-5 lexical profile):** `style_match=0.5333`, `works_sampled=10`, `shares={"n": 10, "approach": {"quantitative": 1.0}, "kind": {"review": 0.5, "use-inspired": 0.5}, "math": {"mathematical": 0.1111, "moderate": 0.6667, "descriptive": 0.2222}, "ai": 1.0}` (lexical cues only; paper profile: `{"approach": "quantitative", "ai": true, "kind": "use-inspired", "math": "descriptive", "kind_basis": "contribution_type", "math_basis": "equations", "math_density": 0.0}`)
+
+### 5. Electronics
+- **Quartile:** `Q2` (source: `sjr`, year `2025`, SJR `0.623`, categories: Computer Networks and Communications (Q2); Control and Systems Engineering (Q2); Electrical and Electronic Engineering (Q2); Hardware and Architecture (Q2); Signal Processing (Q2))
+- **Fit:** `fit_score=0.3107` | `refined_score=0.4882` | components: `similar_works=0.3077` (count `4`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.3162`
+- **OA / APC / h-index:** Open Access (DOAJ: `False`) | USD 2895 | `h_index=193`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** http://www.mdpi.com/journal/electronics
+- **Similar works:** *The Explanation Cost of Fairness: How Bias Mitigation Affects Explanation Faithfulness in Machine Learning Intrusion Detection* (2026, DOI: `10.3390/electronics15153457`); *Explainable Artificial Intelligence for Intrusion Detection System* (2022, DOI: `10.3390/electronics11193079`); *LIMETREE: Consistent and Faithful Surrogate Explanations of Multiple Classes* (2025, DOI: `10.3390/electronics14050929`)
+- **Why it fits (scope summary):** Open-access journal (MDPI) with an Artificial Intelligence section covering algorithmic deep learning/ML, signal processing, and engineering applications (source: mdpi.com/journal/electronics/about).
+- **Scope risks:** Hardware/circuits/communications emphasis sits far from macroeconomic unemployment monitoring; lower topical fit than MAKE.
+- **Style match (top-5 lexical profile):** `style_match=0.5625`, `works_sampled=10`, `shares={"n": 10, "approach": {"quantitative": 1.0}, "kind": {"general": 0.5, "use-inspired": 0.5}, "math": {"moderate": 0.9, "descriptive": 0.1}, "ai": 1.0}` (lexical cues only; paper profile: `{"approach": "quantitative", "ai": true, "kind": "use-inspired", "math": "descriptive", "kind_basis": "contribution_type", "math_basis": "equations", "math_density": 0.0}`)
+
+### 6. Frontiers in Computer Science
+- **Quartile:** `Q2` (source: `sjr`, year `2025`, SJR `0.646`, categories: Computer Science Applications (Q2); Computer Science (miscellaneous) (Q2); Computer Vision and Pattern Recognition (Q2); Human-Computer Interaction (Q2))
+- **Fit:** `fit_score=0.2809` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.5096`
+- **OA / APC / h-index:** Open Access (DOAJ: `True`) | USD 1417 | `h_index=71`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.frontiersin.org/journals/computer-science#
+- **Similar works:** *Are explanations faithful under fire? Evaluating XAI reliability on live honeypot intrusion-detection telemetry* (2026, DOI: `10.3389/fcomp.2026.1972293`); *Visualization of explainable artificial intelligence for GeoAI* (2024, DOI: `10.3389/fcomp.2024.1414923`)
+- **Aims & scope:** scope page unread
+
+### 7. IEEE Transactions on Artificial Intelligence
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `1.196`, categories: Artificial Intelligence (Q1); Computer Science Applications (Q1))
+- **Fit:** `fit_score=0.2314` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.3710`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 2645 | `h_index=80`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://cis.ieee.org/publications/ieee-transactions-on-artificial-intelligence
+- **Similar works:** *A Review on Explainable Artificial Intelligence for Healthcare: Why, How, and When?* (2023, DOI: `10.1109/tai.2023.3266418`); *Recent Advances in Trustworthy Explainable Artificial Intelligence: Status, Challenges, and Perspectives* (2021, DOI: `10.1109/tai.2021.3133846`)
+- **Aims & scope:** scope page unread
+
+### 8. IEEE Transactions on Industrial Informatics
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `2.983`, categories: Computer Science Applications (Q1); Control and Systems Engineering (Q1); Electrical and Electronic Engineering (Q1); Information Systems (Q1))
+- **Fit:** `fit_score=0.2209` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.3417`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 2645 | `h_index=277`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** http://ieeexplore.ieee.org/xpl/recentissue.jsp?punumber=9424
+- **Similar works:** *Explainable Artificial Intelligence for Fault Diagnosis of Industrial Processes* (2023, DOI: `10.1109/tii.2023.3240601`); *From Artificial Intelligence to Explainable Artificial Intelligence in Industry 4.0: A Survey on What, How, and Where* (2022, DOI: `10.1109/tii.2022.3146552`)
+- **Aims & scope:** scope page unread
+
+### 9. Finance research letters
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `1.672`, categories: Finance (Q1))
+- **Fit:** `fit_score=0.2173` | components: `similar_works=0.3077` (count `4`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.0545`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 3540 | `h_index=204`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.sciencedirect.com/journal/finance-research-letters
+- **Similar works:** *Explainable artificial intelligence in finance: A bibliometric review* (2023, DOI: `10.1016/j.frl.2023.104145`); *Explainable artificial intelligence for digital finance and consumption upgrading* (2023, DOI: `10.1016/j.frl.2023.104489`); *Explainable artificial intelligence for crypto asset allocation* (2022, DOI: `10.1016/j.frl.2022.102941`)
+- **Aims & scope:** scope page unread
+
+### 10. Applied Sciences
+- **Quartile:** `Q2` (source: `sjr`, year `2025`, SJR `0.555`, categories: Computer Science Applications (Q2); Engineering (miscellaneous) (Q2); Fluid Flow and Transfer Processes (Q2); Instrumentation (Q2); Materials Science (miscellaneous) (Q2); Process Chemistry and Technology (Q3))
+- **Fit:** `fit_score=0.2053` | components: `similar_works=0.2308` (count `3`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.1595`
+- **OA / APC / h-index:** Open Access (DOAJ: `True`) | USD 2895 | `h_index=277`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** http://www.mdpi.com/journal/applsci
+- **Similar works:** *Explainable AI for Forensic Analysis: A Comparative Study of SHAP and LIME in Intrusion Detection Models* (2025, DOI: `10.3390/app15137329`); *Robustness, Stability, and Fidelity of Explanations for a Deep Skin Cancer Classification Model* (2022, DOI: `10.3390/app12199545`); *Fuzzy Cognitive Maps: Their Role in Explainable Artificial Intelligence* (2023, DOI: `10.3390/app13063412`)
+- **Aims & scope:** scope page unread
+
+### 11. Scientific Reports
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `0.893`, categories: Multidisciplinary (Q1))
+- **Fit:** `fit_score=0.1927` | components: `similar_works=0.2308` (count `3`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.1240`
+- **OA / APC / h-index:** Open Access (DOAJ: `True`) | USD 2850 | `h_index=494`
+- **Review time:** 146 days median (p25=108.2, p75=181.2, n=40, source=crossref, submission-to-acceptance estimate)
+- **Sources:** `openalex, sjr` | **Homepage:** http://www.nature.com/srep/index.html
+- **Similar works:** *A multilayer multimodal detection and prediction model based on explainable artificial intelligence for Alzheimer’s disease* (2021, DOI: `10.1038/s41598-021-82098-3`); *Explainable artificial intelligence for botnet detection in internet of things* (2025, DOI: `10.1038/s41598-025-90420-6`); *Explainable artificial intelligence to diagnose early Parkinson’s disease via voice analysis* (2025, DOI: `10.1038/s41598-025-96575-6`)
+- **Aims & scope:** scope page unread
+
+### 12. ACM Computing Surveys
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `5.985`, categories: Computer Science (miscellaneous) (Q1); Theoretical Computer Science (Q1))
+- **Fit:** `fit_score=0.1894` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.2536`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | APC not published | `h_index=413`
+- **Review time:** 470 days median (p25=350.5, p75=648.5, n=40, source=crossref, submission-to-acceptance estimate)
+- **Sources:** `openalex, sjr` | **Homepage:** http://csur.acm.org/
+- **Similar works:** *Concept-based Explainable Artificial Intelligence: A Survey* (2026, DOI: `10.1145/3774643`); *A Survey of Explainable Artificial Intelligence (XAI) in Financial Time Series Forecasting* (2025, DOI: `10.1145/3729531`)
+- **Aims & scope:** scope page unread
+
+### 13. Data Mining and Knowledge Discovery
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `1.2`, categories: Computer Networks and Communications (Q1); Computer Science Applications (Q1); Information Systems (Q1))
+- **Fit:** `fit_score=0.1880` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.2496`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 3390 | `h_index=159`
+- **Review time:** 305 days median (p25=194.2, p75=365.5, n=40, source=crossref, submission-to-acceptance estimate)
+- **Sources:** `openalex, sjr` | **Homepage:** http://www.springer.com/computer/database+management+&+information+retrieval/journal/10618
+- **Similar works:** *A comprehensive taxonomy for explainable artificial intelligence: a systematic survey of surveys on methods and concepts* (2023, DOI: `10.1007/s10618-022-00867-8`); *Stable and actionable explanations of black-box models through factual and counterfactual rules* (2022, DOI: `10.1007/s10618-022-00878-5`)
+- **Aims & scope:** scope page unread
+
+### 14. International Journal of Production Research
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `2.215`, categories: Industrial and Manufacturing Engineering (Q1); Management Science and Operations Research (Q1); Strategy and Management (Q1))
+- **Fit:** `fit_score=0.1788` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.2238`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | APC not published | `h_index=297`
+- **Review time:** 229 days median (p25=187.0, p75=288.0, n=37, source=crossref, submission-to-acceptance estimate)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.tandfonline.com/toc/tprs20/current
+- **Similar works:** *A review of explainable artificial intelligence in smart manufacturing* (2025, DOI: `10.1080/00207543.2025.2513574`); *A review of explainable artificial intelligence in supply chain management using neurosymbolic approaches* (2023, DOI: `10.1080/00207543.2023.2281663`)
+- **Aims & scope:** scope page unread
+
+### 15. Computers & Electrical Engineering
+- **Quartile:** `Q1` (source: `sjr`, year `2025`, SJR `1.102`, categories: Computer Science (miscellaneous) (Q1); Control and Systems Engineering (Q1); Electrical and Electronic Engineering (Q1))
+- **Fit:** `fit_score=0.1785` | components: `similar_works=0.1538` (count `2`), `cited_in_paper=0.0000` (count `0`), `topic_overlap=0.2230`
+- **OA / APC / h-index:** Subscription/Hybrid (DOAJ: `False`) | USD 3270 | `h_index=144`
+- **Review time:** no public data (n=0, source=none)
+- **Sources:** `openalex, sjr` | **Homepage:** https://www.journals.elsevier.com/computers-and-electrical-engineering
+- **Similar works:** *A review of Explainable Artificial Intelligence in healthcare* (2024, DOI: `10.1016/j.compeleceng.2024.109370`); *Explainable Artificial Intelligence for Cybersecurity* (2022, DOI: `10.1016/j.compeleceng.2022.108356`)
+- **Aims & scope:** scope page unread

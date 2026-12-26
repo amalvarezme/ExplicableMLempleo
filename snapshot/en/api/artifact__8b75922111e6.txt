@@ -1,0 +1,151 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Faithfulness-gated temporal prototype learning
+
+## When to decline a cross-country unemployment analogy
+
+Faithfulness-gated temporal prototype learning. When to decline a cross-country unemployment analogy.
+
+Similar unemployment paths can reflect a shared shock date, a survey break or a seasonal pattern. Even a stable assignment can depend on quarters other than those an explanation identifies. Two economies with similar headline movements may also differ in who absorbs the adjustment. The study asks whether independent tests of a proposed explanation can help decide which episode comparisons to report across 28 European, Balkan and Latin American economies.
+
+FG-TPL is a working name. The candidate contribution is a selective decision rule evaluated across representations. The proposal does not claim novelty for clustering, counterfactuals, recurrent networks or abstention in isolation. The method concerns the behavior of a model, not the causal effects of labor-market policies.
+
+## Research questions and predictions
+
+The five pillars are temporal representation, explanation faithfulness, selective abstention, structural comparison and external forecast utility. The following predictions refine thesis H1. None is a measured result.
+
+- H1a. Episode shapes transfer to omitted economies, groups and shock periods beyond seasonal, level and date effects, autocorrelated surrogates and a continuous proportional-recovery reference.
+- H1b. Perturbing the selected segment changes the original assignment more often than perturbing matched controls on independent draws. The one-sided 95% lower confidence bound for aggregate selectivity should exceed zero.
+- H1c. At equal coverage, adding the faithfulness check to margin and stability reduces incorrect analogies in synthetic episodes with known correspondences. Real episodes have no such ground truth.
+- H1d. Matched headline paths differ systematically across economy groups in age, education, participation, employment and long-term unemployment. These indicators enter the audit only after matching.
+- H1e. Adding historical analogues to the OE2 reference forecast is non-inferior at one quarter. The one-sided 95% upper bound on the paired MAE difference, assisted minus unassisted, should be below 0.05 percentage points.
+
+## 1. Episode representation
+
+Let $i$ index an economy, $t$ the final quarter and $q(\tau)$ the calendar quarter. Use complete windows of $W\in\{4,8\}$ quarters within one continuous survey segment. Split at the union of ILOSTAT and Eurostat breaks. Estimate each national seasonal profile from observations available before the window.
+
+$$
+\mathbf{x}_{i,t}^{(W)}=\left[u_{i,\tau}-\widehat{s}_{i,q(\tau)}\right]_{\tau=t-W+1}^{t}.
+\tag{1}
+$$
+
+For a single episode, suppress the economy and time indices. Separate its level, intensity and shape:
+
+$$
+\mu_x=\frac{1}{W}\sum_{j=1}^{W}x_j,\qquad
+a_x=\|\mathbf{x}-\mu_x\mathbf{1}\|_2,\qquad
+\mathbf{z}_x=\frac{\mathbf{x}-\mu_x\mathbf{1}}{a_x}.
+\tag{2}
+$$
+
+Use the shape only when intensity exceeds a near-flat cutoff to be calibrated in development. Retain level and intensity for interpretation and sensitivity analysis. For masked reconstruction, select the visible set $V$ before computing either statistic. Supply an explicit mask. The numerical floor below prevents division by zero when the hidden segment contains the only variation.
+
+$$
+\mu_V=\frac{1}{|V|}\sum_{j\in V}x_j,\qquad
+a_V=\max\left\{\sqrt{\sum_{j\in V}(x_j-\mu_V)^2},\varepsilon\right\},\qquad
+z_{j,V}=\frac{x_j-\mu_V}{a_V}\quad(j\in V).
+\tag{3}
+$$
+
+The floor is not a test of whether the complete episode is flat. For each scale fit a separate representation for each model $m$. From here on, $i$ indexes episodes within that scale.
+
+$$
+\mathbf{h}_i^{(m)}=f_{\theta_m}(\mathbf{z}_{x_i}).
+\tag{4}
+$$
+
+Use the identity representation as a reference. Compare an echo state network and a masked one-dimensional convolutional autoencoder. A masked Transformer is a challenger; an LSTM autoencoder is optional. Preserve the UMAP and local biplot comparison from the Colombian study. Do not pool coordinates across spaces.
+
+## 2. Observed prototypes and competing assignments
+
+For each representation, select $K$ observed medoids from training embeddings $\mathcal{H}_m$. Keep each source economy, date and trajectory attached to its medoid.
+
+$$
+\mathcal{P}_m^*\in\underset{\mathcal{P}\subseteq\mathcal{H}_m,\ |\mathcal{P}|=K}{\operatorname{argmin}}
+\sum_{i\in\mathcal{I}_{\mathrm{train}}}\min_{\mathbf{p}\in\mathcal{P}}
+d_m(\mathbf{h}_i^{(m)},\mathbf{p}).
+\tag{5}
+$$
+
+Choose $K$ within development, then test the frozen choice outside the selection folds. Keep k-Shape and UMAP with K-means as independent comparators. On centered unit-norm shapes, squared Euclidean distance equals twice one minus correlation. Use restricted dynamic time warping as a timing sensitivity check on ordered trajectories, not arbitrary latent coordinates.
+
+For at least two prototypes, let $d_{i,1}^{(m)}$ and $d_{i,2}^{(m)}$ be the smallest and second-smallest distances. The provisional assignment and its geometric margin are
+
+$$
+g_m(\mathbf{x}_i)=\underset{k}{\operatorname{argmin}}\ d_m(\mathbf{h}_i^{(m)},\mathbf{p}_k^{(m)}),\qquad
+M_i^{(m)}=\frac{d_{i,2}^{(m)}-d_{i,1}^{(m)}}{d_{i,2}^{(m)}+\varepsilon}.
+\tag{6}
+$$
+
+A tie gives zero margin. Geometry does not establish faithfulness. If discrete types fail the transfer and continuous-recovery comparisons, report a continuum or evaluate pairwise analogues separately. The prototype rule does not establish a pairwise result by itself.
+
+## 3. Decisive quarters and independent controls
+
+Freeze the preprocessing policy, encoder and prototypes. Perturb a contiguous block $S$ of the episode before recomputing its shape. Compare interpolation, compatible historical replacements and conditional Gaussian process draws. The Gaussian process proposes alternative segments, not forecasts. Reject invalid replacements rather than bridge gaps or breaks.
+
+$$
+\widetilde{\mathbf{x}}_{i,S}=\mathcal{T}_S(\mathbf{x}_i,\xi),\qquad
+I_i^{(m)}(S)=\mathbb{E}_{\xi\sim Q_{i,S}}\left[\mathbf{1}\{g_m(\widetilde{\mathbf{x}}_{i,S})\ne g_m(\mathbf{x}_i)\}\right].
+\tag{7}
+$$
+
+Here $Q_{i,S}$ is the specified perturbation law. For a fixed representation and mechanism, estimate the probability in (7) separately on discovery, gate and audit draws. Deterministic interpolation is a sensitivity check, not three independent repetitions. Suppress $m$ below. Use only discovery estimates to select a candidate segment. Fix the eligible control set $\mathcal{C}_i$ by length, perturbation magnitude and boundary compatibility before examining gate or audit flips.
+
+$$
+S_i^*\in\underset{S}{\operatorname{argmax}}\ \widehat I_{i,\mathrm{discover}}(S),\qquad
+F_{i,r}=\widehat I_{i,r}(S_i^*)-
+\frac{1}{|\mathcal{C}_i|}\sum_{C\in\mathcal{C}_i}\widehat I_{i,r}(C),
+\quad r\in\{\mathrm{gate},\mathrm{audit}\}.
+\tag{8}
+$$
+
+A missing matched control makes this contrast undefined. Do not count it as a zero flip rate or a successful explanation. Attention weights, local biplots, gradients and surrogate predictions may suggest segments but cannot validate themselves.
+
+## 4. Selective assignment and typed abstention
+
+To estimate stability, resample economies and temporal blocks while respecting dependence. Refit the model in each replicate. Align its labels to the reference using training observations only. For $R$ aligned bootstrap replicates, estimate
+
+$$
+B_i=\frac{1}{R}\sum_{b=1}^{R}\mathbf{1}\{\pi_b(g^{(b)}(\mathbf{x}_i))=g(\mathbf{x}_i)\}.
+\tag{9}
+$$
+
+For admissible episodes with all three measurements available, require each criterion separately. All thresholds are calibrated on development data and frozen before held-out evaluation.
+
+$$
+A_i=\mathbf{1}\{M_i\geq\tau_M\}\,\mathbf{1}\{B_i\geq\tau_B\}\,\mathbf{1}\{F_{i,\mathrm{gate}}\geq\tau_F\},\qquad
+\widehat c_i=\begin{cases}g(\mathbf{x}_i),& A_i=1,\\ \bot,& A_i=0.\end{cases}
+\tag{10}
+$$
+
+A large margin cannot override an unfaithful explanation. The audit draws never decide acceptance. Keep all applicable reasons for refusal: BREAK_ADJACENT, MISSING_WINDOW, NUISANCE_DOMINATED, LOW_MARGIN, UNSTABLE_BOOTSTRAP, UNFAITHFUL_EXPLANATION and OUT_OF_SUPPORT_GROUP. Record supporting measurements on each analogue card. Distinguish unavailable evidence from a measured failure in the audit record.
+
+For a common eligible population of $N$ episodes, report the acceptance fraction and disclose prior exclusions separately.
+
+$$
+\mathrm{Coverage}=\frac{1}{N}\sum_{i=1}^{N}A_i.
+\tag{11}
+$$
+
+Compare margin alone, margin plus stability and the full rule over their common coverage range. Always assigning is the full-coverage reference. Compare the rules using independent audit draws; report incorrect matches only when the generating process supplies the truth.
+
+## Scope of the next deliberation
+
+Block 5 will specify validation and uncertainty. Retain the 2022Q4 development boundary, leave out economies, groups and the pandemic block, and treat 2023 to 2025 as previously seen by the companion forecaster. Reserve 2026Q4 onward for prospective checks. At every forecast origin, use only analogues whose continuations were already published. Transfer frozen prototypes and refusal rules to OE3 without using territorial test outcomes to select them.
+
+The historical guide below supplies background only. The current design does not assume that discrete clusters exist.
+
+## Paper Guide Reference
+
+### guidance/paper-guide/unemployment-patterns.md
+
+\# Working idea for Smith
+Cross-country unemployment series can show similar deterioration, persistence
+and recovery despite different national averages, while gaps and survey
+changes can create false patterns. We will cluster comparable country–time
+windows using classical and compact deep machine learning, then verify
+assignments with representative episodes, realistic perturbations and
+country/time holdouts so that explanations are faithful to the model.
+
+The complete source, data gate and experimental ladder are in
+[Initial plan](../../docs/INITIAL-PLAN.md). This is a local seed, not an
+approved plausibility result or managed proposal.

@@ -1,0 +1,1587 @@
+{
+ "version": 1,
+ "generated": "2026-12-26T01:24:33Z",
+ "workspace": "ExplicableMLempleo",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "ai_history": false,
+ "entries": {
+  "/api/agents": {
+   "file": "snapshot/en/api/agents.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/agents?lang=es": {
+   "file": "snapshot/es/api/agents__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-20.json": {
+   "file": "snapshot/en/api/artifact__f8efa4106ba6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v01.md": {
+   "file": "snapshot/en/api/artifact__202f03bc3cd6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md": {
+   "file": "snapshot/en/api/artifact__9cb5c4e7e26b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md": {
+   "file": "snapshot/en/api/artifact__14b77dea2f61.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md": {
+   "file": "snapshot/en/api/artifact__185a5df83e88.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v05.md": {
+   "file": "snapshot/en/api/artifact__951806d6fac9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v06.md": {
+   "file": "snapshot/en/api/artifact__8ba42de1909f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v07.md": {
+   "file": "snapshot/en/api/artifact__a6efb803e1cb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v08.md": {
+   "file": "snapshot/en/api/artifact__3a5894480704.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v09.md": {
+   "file": "snapshot/en/api/artifact__03209ccdee0b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": {
+   "file": "snapshot/en/api/artifact__adbc23282c45.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Fsynthetic-pilot-v02%2Fhistory.csv": {
+   "file": "snapshot/en/api/artifact__ac741c3c6988.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Fsynthetic-pilot-v02%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__5565f87f9e9a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__17fd355a697b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__bbf840387857.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Faudit.csv": {
+   "file": "snapshot/en/api/artifact__b7e6756667ae.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fgains.csv": {
+   "file": "snapshot/en/api/artifact__a1f96dff02e0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fmedoids.csv": {
+   "file": "snapshot/en/api/artifact__fef72b9fba69.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fnative.csv": {
+   "file": "snapshot/en/api/artifact__471baa176c3a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Frisk_grid.csv": {
+   "file": "snapshot/en/api/artifact__d5196459c1e5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fsupport.csv": {
+   "file": "snapshot/en/api/artifact__c1845b86186d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__dbf7bef418a6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r01.md": {
+   "file": "snapshot/en/api/artifact__8b75922111e6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r02.md": {
+   "file": "snapshot/en/api/artifact__8f675a307e5a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r03.md": {
+   "file": "snapshot/en/api/artifact__2576745c0d10.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r04.md": {
+   "file": "snapshot/en/api/artifact__5b7ed45c547f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r05.md": {
+   "file": "snapshot/en/api/artifact__266831957fe1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r06.md": {
+   "file": "snapshot/en/api/artifact__28e8ecd573b4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r07.md": {
+   "file": "snapshot/en/api/artifact__34a8d0c220d2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r08.md": {
+   "file": "snapshot/en/api/artifact__0953a60047ea.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r09.md": {
+   "file": "snapshot/en/api/artifact__778c83ff54ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r10.md": {
+   "file": "snapshot/en/api/artifact__7266390314f3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r11.md": {
+   "file": "snapshot/en/api/artifact__c9d8121a3655.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r12.md": {
+   "file": "snapshot/en/api/artifact__2bd891d2268e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r13.md": {
+   "file": "snapshot/en/api/artifact__c35b4562f73a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r14.md": {
+   "file": "snapshot/en/api/artifact__4ea64007aff5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r15.md": {
+   "file": "snapshot/en/api/artifact__e2a8d574493d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r16.md": {
+   "file": "snapshot/en/api/artifact__fb3ef56d8a90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r17.md": {
+   "file": "snapshot/en/api/artifact__3d246107965e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r18.md": {
+   "file": "snapshot/en/api/artifact__7d6b23a26905.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-20.json": {
+   "file": "snapshot/en/api/artifact__f8efa4106ba6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v01.md": {
+   "file": "snapshot/en/api/artifact__202f03bc3cd6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v02.md": {
+   "file": "snapshot/en/api/artifact__9cb5c4e7e26b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v03.md": {
+   "file": "snapshot/en/api/artifact__14b77dea2f61.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v04.md": {
+   "file": "snapshot/en/api/artifact__185a5df83e88.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v05.md": {
+   "file": "snapshot/en/api/artifact__951806d6fac9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v06.md": {
+   "file": "snapshot/en/api/artifact__8ba42de1909f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v07.md": {
+   "file": "snapshot/en/api/artifact__a6efb803e1cb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v08.md": {
+   "file": "snapshot/en/api/artifact__3a5894480704.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v09.md": {
+   "file": "snapshot/en/api/artifact__03209ccdee0b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": {
+   "file": "snapshot/en/api/artifact__adbc23282c45.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Fsynthetic-pilot-v02%2Fhistory.csv": {
+   "file": "snapshot/en/api/artifact__ac741c3c6988.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Fsynthetic-pilot-v02%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__5565f87f9e9a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Ffg-tpl%2FFG-TPL%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__17fd355a697b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__bbf840387857.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Faudit.csv": {
+   "file": "snapshot/en/api/artifact__b7e6756667ae.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fgains.csv": {
+   "file": "snapshot/en/api/artifact__a1f96dff02e0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fmedoids.csv": {
+   "file": "snapshot/en/api/artifact__fef72b9fba69.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fnative.csv": {
+   "file": "snapshot/en/api/artifact__471baa176c3a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Frisk_grid.csv": {
+   "file": "snapshot/en/api/artifact__d5196459c1e5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftables%2Fsupport.csv": {
+   "file": "snapshot/en/api/artifact__c1845b86186d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fgctf-falsification%2FGCTF-Falsification%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__dbf7bef418a6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r01.md": {
+   "file": "snapshot/en/api/artifact__8b75922111e6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r02.md": {
+   "file": "snapshot/en/api/artifact__8f675a307e5a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r03.md": {
+   "file": "snapshot/en/api/artifact__2576745c0d10.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r04.md": {
+   "file": "snapshot/en/api/artifact__5b7ed45c547f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r05.md": {
+   "file": "snapshot/en/api/artifact__266831957fe1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r06.md": {
+   "file": "snapshot/en/api/artifact__28e8ecd573b4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r07.md": {
+   "file": "snapshot/en/api/artifact__34a8d0c220d2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r08.md": {
+   "file": "snapshot/en/api/artifact__0953a60047ea.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r09.md": {
+   "file": "snapshot/en/api/artifact__778c83ff54ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r10.md": {
+   "file": "snapshot/en/api/artifact__7266390314f3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r11.md": {
+   "file": "snapshot/en/api/artifact__c9d8121a3655.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r12.md": {
+   "file": "snapshot/en/api/artifact__2bd891d2268e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r13.md": {
+   "file": "snapshot/en/api/artifact__c35b4562f73a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r14.md": {
+   "file": "snapshot/en/api/artifact__4ea64007aff5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r15.md": {
+   "file": "snapshot/en/api/artifact__e2a8d574493d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r16.md": {
+   "file": "snapshot/en/api/artifact__fb3ef56d8a90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r17.md": {
+   "file": "snapshot/en/api/artifact__3d246107965e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-faithfulness-gated-temporal-prototype-learning-r18.md": {
+   "file": "snapshot/en/api/artifact__7d6b23a26905.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/candidates/view": {
+   "file": "snapshot/en/api/atlas/candidates/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/candidates/view?lang=es": {
+   "file": "snapshot/es/api/atlas/candidates/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/cited-papers": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/cited-papers?lang=es": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage?lang=es": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view": {
+   "file": "snapshot/en/api/atlas/manuscript-graph/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view?lang=es": {
+   "file": "snapshot/es/api/atlas/manuscript-graph/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/novelty/view": {
+   "file": "snapshot/en/api/atlas/novelty/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/novelty/view?lang=es": {
+   "file": "snapshot/es/api/atlas/novelty/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Faisy.202400304": {
+   "file": "snapshot/en/api/atlas/reference__6c0a9a1601ca.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Faisy.202400304&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6c0a9a1601ca.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3220": {
+   "file": "snapshot/en/api/atlas/reference__6093c215dfd9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3220&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6093c215dfd9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2907": {
+   "file": "snapshot/en/api/atlas/reference__ccc1b8db09b8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2907&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ccc1b8db09b8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.3030": {
+   "file": "snapshot/en/api/atlas/reference__a452f60f1780.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.3030&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a452f60f1780.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2F978-3-030-66891-4_3": {
+   "file": "snapshot/en/api/atlas/reference__2f1457071cac.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2F978-3-030-66891-4_3&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__2f1457071cac.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs00138-024-01620-5": {
+   "file": "snapshot/en/api/atlas/reference__44e39fec184f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs00138-024-01620-5&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__44e39fec184f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10489-022-04231-7": {
+   "file": "snapshot/en/api/atlas/reference__ab77eec575d6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10489-022-04231-7&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ab77eec575d6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10489-026-07278-y": {
+   "file": "snapshot/en/api/atlas/reference__ca0588ce92a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10489-026-07278-y&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ca0588ce92a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-022-00894-5": {
+   "file": "snapshot/en/api/atlas/reference__99a1e031b2e3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-022-00894-5&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__99a1e031b2e3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-024-01045-8": {
+   "file": "snapshot/en/api/atlas/reference__61f2ed23395a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-024-01045-8&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__61f2ed23395a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-026-01267-y": {
+   "file": "snapshot/en/api/atlas/reference__aa48d4767ce9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10618-026-01267-y&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__aa48d4767ce9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10994-023-06312-1": {
+   "file": "snapshot/en/api/atlas/reference__2df4e17af831.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs10994-023-06312-1&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__2df4e17af831.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs12065-026-01145-y": {
+   "file": "snapshot/en/api/atlas/reference__a5be76de7946.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs12065-026-01145-y&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a5be76de7946.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs44163-026-02012-6": {
+   "file": "snapshot/en/api/atlas/reference__2c379d35679a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs44163-026-02012-6&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__2c379d35679a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ecoinf.2024.102892": {
+   "file": "snapshot/en/api/atlas/reference__3312361bc42e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ecoinf.2024.102892&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__3312361bc42e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.econmod.2023.106490": {
+   "file": "snapshot/en/api/atlas/reference__4f26a9601d64.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.econmod.2023.106490&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__4f26a9601d64.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.heliyon.2022.e08898": {
+   "file": "snapshot/en/api/atlas/reference__0a8bf7f64a9b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.heliyon.2022.e08898&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__0a8bf7f64a9b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2022.05.005": {
+   "file": "snapshot/en/api/atlas/reference__72c78e515710.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2022.05.005&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__72c78e515710.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.strueco.2022.11.009": {
+   "file": "snapshot/en/api/atlas/reference__8839197ba20b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.strueco.2022.11.009&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8839197ba20b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.techfore.2025.124094": {
+   "file": "snapshot/en/api/atlas/reference__8855af7ea259.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.techfore.2025.124094&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8855af7ea259.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1038%2Fs42256-023-00620-w": {
+   "file": "snapshot/en/api/atlas/reference__581bb9206372.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1038%2Fs42256-023-00620-w&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__581bb9206372.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1057%2Fs41294-026-00286-4": {
+   "file": "snapshot/en/api/atlas/reference__45833e3a66b6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1057%2Fs41294-026-00286-4&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__45833e3a66b6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1073%2Fpnas.2305016120": {
+   "file": "snapshot/en/api/atlas/reference__8932dd46bafd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1073%2Fpnas.2305016120&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8932dd46bafd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F24694452.2024.2350982": {
+   "file": "snapshot/en/api/atlas/reference__7ce1275eb29f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F24694452.2024.2350982&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__7ce1275eb29f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1086%2F718588": {
+   "file": "snapshot/en/api/atlas/reference__7ea67a1d2da5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1086%2F718588&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__7ea67a1d2da5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1093%2Fbiomet%2F58.3.453": {
+   "file": "snapshot/en/api/atlas/reference__ff549192d2bc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1093%2Fbiomet%2F58.3.453&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ff549192d2bc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FACCESS.2026.3705102": {
+   "file": "snapshot/en/api/atlas/reference__bfb0a17860c2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FACCESS.2026.3705102&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__bfb0a17860c2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fjtsa.12638": {
+   "file": "snapshot/en/api/atlas/reference__6ab29857a08f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fjtsa.12638&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6ab29857a08f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1145%2F2723372.2737793": {
+   "file": "snapshot/en/api/atlas/reference__34b00e7f0be6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1145%2F2723372.2737793&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__34b00e7f0be6.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1257%2Fmac.20200312": {
+   "file": "snapshot/en/api/atlas/reference__0873f61dd8a5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1257%2Fmac.20200312&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__0873f61dd8a5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1609%2Faaai.v36i8.20810": {
+   "file": "snapshot/en/api/atlas/reference__570fe1a87150.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1609%2Faaai.v36i8.20810&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__570fe1a87150.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3386%2Fw18668": {
+   "file": "snapshot/en/api/atlas/reference__7f9600938ae8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3386%2Fw18668&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__7f9600938ae8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3386%2Fw28111": {
+   "file": "snapshot/en/api/atlas/reference__50edb6508b76.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3386%2Fw28111&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__50edb6508b76.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fcomputation13050116": {
+   "file": "snapshot/en/api/atlas/reference__4c37783fb589.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fcomputation13050116&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__4c37783fb589.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fsym18091485": {
+   "file": "snapshot/en/api/atlas/reference__723f39b5b691.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fsym18091485&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__723f39b5b691.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1703.01365": {
+   "file": "snapshot/en/api/atlas/reference__6704f7e97fdd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1703.01365&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6704f7e97fdd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1705.07874": {
+   "file": "snapshot/en/api/atlas/reference__b5caa2695aa5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1705.07874&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__b5caa2695aa5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1908.08474": {
+   "file": "snapshot/en/api/atlas/reference__80581ce9a1cd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1908.08474&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__80581ce9a1cd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2006.16234": {
+   "file": "snapshot/en/api/atlas/reference__5ca1d20f5fb7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2006.16234&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__5ca1d20f5fb7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.10466": {
+   "file": "snapshot/en/api/atlas/reference__cf8e04be3a47.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.10466&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__cf8e04be3a47.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.12228": {
+   "file": "snapshot/en/api/atlas/reference__d82bbc56dae7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.12228&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__d82bbc56dae7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2110.13369": {
+   "file": "snapshot/en/api/atlas/reference__8b72007773ad.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2110.13369&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8b72007773ad.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.01602": {
+   "file": "snapshot/en/api/atlas/reference__13d773671e93.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.01602&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__13d773671e93.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.07304": {
+   "file": "snapshot/en/api/atlas/reference__ee8279eb078c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.07304&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ee8279eb078c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.04216": {
+   "file": "snapshot/en/api/atlas/reference__4cb657fb3d12.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2205.04216&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__4cb657fb3d12.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2211.06507": {
+   "file": "snapshot/en/api/atlas/reference__f2dacd0dead8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2211.06507&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__f2dacd0dead8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.05602": {
+   "file": "snapshot/en/api/atlas/reference__6de8e69ae651.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.05602&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6de8e69ae651.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.12921": {
+   "file": "snapshot/en/api/atlas/reference__0ee1aea1651b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.12921&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__0ee1aea1651b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.19072": {
+   "file": "snapshot/en/api/atlas/reference__59e917f5de89.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.19072&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__59e917f5de89.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2408.16987": {
+   "file": "snapshot/en/api/atlas/reference__68d4855d473e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2408.16987&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__68d4855d473e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2502.12525": {
+   "file": "snapshot/en/api/atlas/reference__cf8390174ead.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2502.12525&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__cf8390174ead.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2506.05035": {
+   "file": "snapshot/en/api/atlas/reference__5414ec7ea71c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2506.05035&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__5414ec7ea71c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2508.12514": {
+   "file": "snapshot/en/api/atlas/reference__17129aaf7aa9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2508.12514&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__17129aaf7aa9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2510.21249": {
+   "file": "snapshot/en/api/atlas/reference__45c2a25323b1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2510.21249&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__45c2a25323b1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.02224": {
+   "file": "snapshot/en/api/atlas/reference__466de562679c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.02224&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__466de562679c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.06114": {
+   "file": "snapshot/en/api/atlas/reference__ea504759b210.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.06114&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ea504759b210.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.12654": {
+   "file": "snapshot/en/api/atlas/reference__3c70720549aa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2601.12654&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__3c70720549aa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2603.05318": {
+   "file": "snapshot/en/api/atlas/reference__e87a4bb132a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2603.05318&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__e87a4bb132a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2603.15821": {
+   "file": "snapshot/en/api/atlas/reference__39934fcba2b0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2603.15821&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__39934fcba2b0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2607.18271": {
+   "file": "snapshot/en/api/atlas/reference__4c00bfe897f1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2607.18271&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__4c00bfe897f1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.04547": {
+   "file": "snapshot/en/api/atlas/reference__671733901bf2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.04547&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__671733901bf2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.08126": {
+   "file": "snapshot/en/api/atlas/reference__e60ad57fa915.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.08126&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__e60ad57fa915.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.23221": {
+   "file": "snapshot/en/api/atlas/reference__3f3556454b33.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2608.23221&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__3f3556454b33.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.03937": {
+   "file": "snapshot/en/api/atlas/reference__1151a3ea7b7f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.03937&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__1151a3ea7b7f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.12639": {
+   "file": "snapshot/en/api/atlas/reference__473be7064e54.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.12639&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__473be7064e54.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.38869": {
+   "file": "snapshot/en/api/atlas/reference__ac6a8d0d4bb8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2609.38869&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ac6a8d0d4bb8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2610.29036": {
+   "file": "snapshot/en/api/atlas/reference__811e9a7e86df.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2610.29036&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__811e9a7e86df.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2610.33330": {
+   "file": "snapshot/en/api/atlas/reference__ec4a8db2a44f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2610.33330&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ec4a8db2a44f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2612.05165": {
+   "file": "snapshot/en/api/atlas/reference__c0bbdfd8a0bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2612.05165&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__c0bbdfd8a0bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/view": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/view?lang=es": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/candidates": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/candidates?lang=es": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations?lang=es": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments?lang=es": {
+   "file": "snapshot/es/api/experiments__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/flow": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/flow?lang=es": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/idea": {
+   "file": "snapshot/en/api/idea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/idea?lang=es": {
+   "file": "snapshot/en/api/idea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals?lang=es": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model": {
+   "file": "snapshot/en/api/model.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/findings": {
+   "file": "snapshot/en/api/model/findings.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/findings?lang=es": {
+   "file": "snapshot/en/api/model/findings.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math?lang=es": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps?lang=es": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model?lang=es": {
+   "file": "snapshot/es/api/model__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status?lang=es": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper-type": {
+   "file": "snapshot/en/api/paper-type.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper-type?lang=es": {
+   "file": "snapshot/en/api/paper-type.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa?lang=es": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/review": {
+   "file": "snapshot/en/api/paper/review.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/review?lang=es": {
+   "file": "snapshot/en/api/paper/review.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf": {
+   "file": "snapshot/en/api/pdf.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/pdf/annotations": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf/annotations?lang=es": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf?lang=es": {
+   "file": "snapshot/en/api/pdf.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/revisions": {
+   "file": "snapshot/en/api/revisions.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions/draft-evaluation": {
+   "file": "snapshot/en/api/revisions/draft-evaluation.json",
+   "type": "application/json",
+   "status": 422
+  },
+  "/api/revisions/draft-evaluation?lang=es": {
+   "file": "snapshot/en/api/revisions/draft-evaluation.json",
+   "type": "application/json",
+   "status": 422
+  },
+  "/api/revisions/plan": {
+   "file": "snapshot/en/api/revisions/plan.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions/plan?lang=es": {
+   "file": "snapshot/en/api/revisions/plan.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions?lang=es": {
+   "file": "snapshot/en/api/revisions.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/section-translation?file=01-materials-and-methods.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__89dffa3b1b1a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=02-experimental-setup.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__90124568da6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=03-results-and-discussion.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__62078028c72e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=04-limitations.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__4bf8814d069b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=05-related-work.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__9ae4580de6ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=06-introduction.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__25c8f80062b5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=07-conclusions.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__c2b4c1be78c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=08-abstract.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__0cf9643d8d0a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=09-title-and-keywords.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__532e030d5ee3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=10-back-matter.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__5858c1cbabe0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/status": {
+   "file": "snapshot/en/api/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/status?lang=es": {
+   "file": "snapshot/es/api/status__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/translations?lang=es": {
+   "file": "snapshot/es/api/translations__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues?lang=es": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  }
+ }
+}

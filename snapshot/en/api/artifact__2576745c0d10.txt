@@ -1,0 +1,305 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Faithfulness-gated temporal prototype learning
+
+## When to decline a cross-country unemployment analogy
+
+Faithfulness-gated temporal prototype learning. When to decline a cross-country unemployment analogy.
+
+Similar unemployment paths can reflect a shared shock date, a survey break or a seasonal pattern. Even a stable assignment can depend on quarters other than those an explanation identifies. Two economies with similar headline movements may also differ in who absorbs the adjustment. The study asks whether independent tests of a proposed explanation can help decide which episode comparisons to report across 28 European, Balkan and Latin American economies.
+
+FG-TPL is a working name. The candidate contribution is a selective decision rule evaluated across representations. The proposal does not claim novelty for clustering, counterfactuals, recurrent networks or abstention in isolation. The method concerns the behavior of a model, not the causal effects of labor-market policies.
+
+## Research questions and predictions
+
+The five pillars are temporal representation, explanation faithfulness, selective abstention, structural comparison and external forecast utility. The following predictions refine thesis H1. None is a measured result.
+
+- H1a. Episode shapes transfer across economies, groups and periods with greater held-out representation gain, separation and stability than under autocorrelated noise, continuous recovery or shared nuisance variation.
+- H1b. Before selection, decisive segments change assignments more often than matched controls and outperform a budget-matched placebo on the same auditable episodes.
+- H1c. Under simulated shifts with known correspondences, adding faithfulness reduces incorrect query-to-medoid analogies at matched coverage relative to margin and stability, general sensitivity and a placebo explanation.
+- H1d. At comparable headline similarity, cross-group analogues diverge more than within-group analogues in age, education and participation or employment. Duration is a complementary sensitivity analysis.
+- H1e. At one quarter, a common-donor correction of the frozen OE2 path is non-inferior to OE2 alone. Test superiority separately. Four-quarter level and change errors assess trajectory utility as secondary outcomes.
+
+## 1. Episode representation
+
+Let $i$ index an economy, $t$ the final quarter and $q(\tau)$ the calendar quarter. Use complete windows of $W\in\{4,8\}$ quarters within one continuous survey segment. Split at the union of ILOSTAT and Eurostat breaks. Estimate each national seasonal profile from observations available before the window.
+
+$$
+\mathbf{x}_{i,t}^{(W)}=\left[u_{i,\tau}-\widehat{s}_{i,q(\tau)}\right]_{\tau=t-W+1}^{t}.
+\tag{1}
+$$
+
+For a single episode, suppress the economy and time indices. Separate its level, intensity and shape:
+
+$$
+\mu_x=\frac{1}{W}\sum_{j=1}^{W}x_j,\qquad
+a_x=\|\mathbf{x}-\mu_x\mathbf{1}\|_2,\qquad
+\mathbf{z}_x=\frac{\mathbf{x}-\mu_x\mathbf{1}}{a_x}.
+\tag{2}
+$$
+
+Use the shape only when intensity exceeds a near-flat cutoff to be calibrated in development. Retain level and intensity for interpretation and sensitivity analysis. For masked reconstruction, select the visible set $V$ before computing either statistic. Supply an explicit mask. The numerical floor below prevents division by zero when the hidden segment contains the only variation.
+
+$$
+\mu_V=\frac{1}{|V|}\sum_{j\in V}x_j,\qquad
+a_V=\max\left\{\sqrt{\sum_{j\in V}(x_j-\mu_V)^2},\varepsilon\right\},\qquad
+z_{j,V}=\frac{x_j-\mu_V}{a_V}\quad(j\in V).
+\tag{3}
+$$
+
+The floor is not a test of whether the complete episode is flat. For each scale fit a separate representation for each model $m$. From here on, $i$ indexes episodes within that scale.
+
+$$
+\mathbf{h}_i^{(m)}=f_{\theta_m}(\mathbf{z}_{x_i}).
+\tag{4}
+$$
+
+Use the identity representation as a reference. Compare an echo state network and a masked one-dimensional convolutional autoencoder. A masked Transformer is a challenger; an LSTM autoencoder is optional. Preserve the UMAP and local biplot comparison from the Colombian study. Do not pool coordinates across spaces.
+
+## 2. Observed prototypes and competing assignments
+
+For each representation, select $K$ observed medoids from training embeddings $\mathcal{H}_m$. Keep each source economy, date and trajectory attached to its medoid.
+
+$$
+\mathcal{P}_m^*\in\underset{\mathcal{P}\subseteq\mathcal{H}_m,\ |\mathcal{P}|=K}{\operatorname{argmin}}
+\sum_{i\in\mathcal{I}_{\mathrm{train}}}\min_{\mathbf{p}\in\mathcal{P}}
+d_m(\mathbf{h}_i^{(m)},\mathbf{p}).
+\tag{5}
+$$
+
+Choose $K$ within development, then test the frozen choice outside the selection folds. Keep k-Shape and UMAP with K-means as independent comparators. On centered unit-norm shapes, squared Euclidean distance equals twice one minus correlation. Use restricted dynamic time warping as a timing sensitivity check on ordered trajectories, not arbitrary latent coordinates.
+
+For at least two prototypes, let $d_{i,1}^{(m)}$ and $d_{i,2}^{(m)}$ be the smallest and second-smallest distances. The provisional assignment and its geometric margin are
+
+$$
+g_m(\mathbf{x}_i)=\underset{k}{\operatorname{argmin}}\ d_m(\mathbf{h}_i^{(m)},\mathbf{p}_k^{(m)}),\qquad
+M_i^{(m)}=\frac{d_{i,2}^{(m)}-d_{i,1}^{(m)}}{d_{i,2}^{(m)}+\varepsilon}.
+\tag{6}
+$$
+
+A tie gives zero margin. Geometry does not establish faithfulness. If discrete types fail the transfer and continuous-recovery comparisons, report a continuum or evaluate pairwise analogues separately. The prototype rule does not establish a pairwise result by itself.
+
+## 3. Decisive quarters and independent controls
+
+Freeze the preprocessing policy, encoder and prototypes. Perturb a contiguous block $S$ of the episode before recomputing its shape. Compare interpolation, compatible historical replacements and conditional Gaussian process draws. The Gaussian process proposes alternative segments, not forecasts. Reject invalid replacements rather than bridge gaps or breaks.
+
+$$
+\widetilde{\mathbf{x}}_{i,S}=\mathcal{T}_S(\mathbf{x}_i,\xi),\qquad
+I_i^{(m)}(S)=\mathbb{E}_{\xi\sim Q_{i,S}}\left[\mathbf{1}\{g_m(\widetilde{\mathbf{x}}_{i,S})\ne g_m(\mathbf{x}_i)\}\right].
+\tag{7}
+$$
+
+In (7), $Q_{i,S}$ is the perturbation law conditional on a valid replacement. Define validity before inspecting assignment flips. Reject gaps, break crossings, unsupported replacements and trajectories below the near-flat cutoff after the intervention. An undefined assignment is not a flip or a non-flip. Record attempted and valid draws by mechanism, episode and intervention arm. If either arm lacks the prespecified minimum number of valid draws, report the contrast as unavailable.
+
+Recomputing (2) can change every normalized coordinate after an intervention on a single quarter. Report the resulting change in normalized shape alongside the raw intervention size. This contrast measures sensitivity of the full assignment pipeline, not the causal importance of an economic event. For a fixed representation and mechanism, estimate the probability in (7) separately on discovery, gate and audit draws. Deterministic interpolation is a sensitivity check, not three independent repetitions. Suppress $m$ below. Use only discovery estimates to select a candidate segment. Fix the eligible control set $\mathcal{C}_i$ by length, perturbation magnitude and boundary compatibility before examining gate or audit flips.
+
+$$
+S_i^*\in\underset{S}{\operatorname{argmax}}\ \widehat I_{i,\mathrm{discover}}(S),\qquad
+F_{i,r}=\widehat I_{i,r}(S_i^*)-
+\frac{1}{|\mathcal{C}_i|}\sum_{C\in\mathcal{C}_i}\widehat I_{i,r}(C),
+\quad r\in\{\mathrm{gate},\mathrm{audit}\}.
+\tag{8}
+$$
+
+Select the segment and its controls without using the gate or audit outcomes. Run a placebo selector over the same eligible blocks, with the same search and perturbation budgets, but choose the nominated segment at random rather than by its discovery score. Match its controls by the same rules. A missing matched control makes this contrast undefined. Do not count it as a zero flip rate or a successful explanation. Attention weights, local biplots, gradients and surrogate predictions may suggest segments but cannot validate themselves.
+
+## 4. Selective assignment and typed abstention
+
+To estimate stability, resample economies and temporal blocks while respecting dependence. Refit the model in each replicate. Align its labels to the reference using training observations only. For $R$ aligned bootstrap replicates, estimate
+
+$$
+B_i=\frac{1}{R}\sum_{b=1}^{R}\mathbf{1}\{\pi_b(g^{(b)}(\mathbf{x}_i))=g(\mathbf{x}_i)\}.
+\tag{9}
+$$
+
+For admissible episodes with all three measurements available, require each criterion separately. All thresholds are calibrated on development data and frozen before held-out evaluation.
+
+$$
+A_i=\mathbf{1}\{M_i\geq\tau_M\}\,\mathbf{1}\{B_i\geq\tau_B\}\,\mathbf{1}\{F_{i,\mathrm{gate}}\geq\tau_F\},\qquad
+\widehat c_i=\begin{cases}g(\mathbf{x}_i),& A_i=1,\\ \bot,& A_i=0.\end{cases}
+\tag{10}
+$$
+
+A large margin cannot override an unfaithful explanation. The audit draws never decide acceptance. Keep all applicable reasons for refusal: BREAK_ADJACENT, MISSING_WINDOW, NUISANCE_DOMINATED, LOW_MARGIN, UNSTABLE_BOOTSTRAP, UNFAITHFUL_EXPLANATION and OUT_OF_SUPPORT_GROUP. Record supporting measurements on each analogue card. Distinguish unavailable evidence from a measured failure in the audit record.
+
+For a common eligible population of $N$ episodes, report the acceptance fraction and disclose prior exclusions separately.
+
+$$
+\mathrm{Coverage}=\frac{1}{N}\sum_{i=1}^{N}A_i.
+\tag{11}
+$$
+
+Compare margin alone, margin plus stability and the full rule over their common coverage range. Always assigning is the full-coverage reference. Compare the rules using independent audit draws; report incorrect matches only when the generating process supplies the truth.
+
+## 5. Statistical, experimental and economic validation
+
+The primary comparisons ask whether the segment selector beats a placebo before abstention (H1b) and whether the gate reduces incorrect synthetic analogies at equal coverage (H1c). H1a tests the case for discrete patterns. H1d examines differences behind similar headline paths. H1e tests forecast utility separately. These are planned tests, not results.
+
+### 5.1 Transfer across economies, groups and shocks
+
+Use the 28-economy panel through 2022Q4 for development. In each outer split, reserve one economy, one group (Europe, the Balkans, the Pacific Alliance or other Latin American economies), or the shock interval. Fit representations, medoids, control generators and thresholds inside the training split. Select the model and number of prototypes without consulting the outer evaluation data.
+
+The primary shock test uses four-quarter windows entirely within 2020Q2 to 2021Q4. Those seven quarters cannot contain a complete eight-quarter episode. For the separate eight-quarter sensitivity analysis, hold out 2020Q2 to 2022Q1 and describe it as shock and recovery. In each analysis, exclude from training and calibration every window that intersects the reserved interval. The shared pandemic constitutes one shock, not an independent shock per economy.
+
+Measure assignment agreement on the same evaluation episodes across refits using the adjusted Rand index and agreement after training-only label alignment. Compare with autocorrelated surrogates and a continuous proportional-recovery reference. A stable partition alone does not establish discrete recovery types. If discrete types fail these checks, report a continuous spectrum or evaluate pairwise analogues separately.
+
+For each representation and window, let $p_K(i)$ index the training medoid assigned to test episode $i$ before abstention. Measure distortion in the original normalized shape space, not in the encoder's coordinates. Use $D_K=N_{\mathrm{test}}^{-1}\sum_{i\in\mathrm{test}}\|\mathbf z_{x_i}-\mathbf z_{x_{p_K(i)}}\|_2^2$ on the same eligible episodes for every comparison. Compare with a single training medoid. Define $G_K=1-D_K/D_1$ only for $D_1>0$. A comparison without a defined baseline is not evidence of separation.
+
+A continuous trajectory can also admit good prototypes. For example, with fixed $0<r<1$, (2) maps all admissible paths $x_t=b+ar^t$ with $a>0$ to the same shape. Continuously varying $r$ can produce stable partitions without discrete classes. Fit the following null families on training data alone:
+
+- N0: autocorrelated noise around a level, $x_t=\mu+\rho(x_{t-1}-\mu)+\varepsilon_t$.
+- N1: proportional recovery, $x_t=b+a\exp(-\lambda t)+\varepsilon_t$, with a continuously distributed positive decay rate and no class labels.
+- N2: national levels and seasonality with shared shocks, $x_{i,t}=\mu_i+s_{i,q(t)}+\beta_i g_t+\eta_{i,t}$, where $g_t$ is a common time factor rather than an episode type.
+
+For each null $j$, repeat the entire split, preprocessing, representation and prototype selection procedure on each simulated panel. Preserve the observation schedule and apply the same break masks. Write $G^{\mathrm{obs}}$ and $G_b^{(j)}$ for gains after selection, allowing the chosen $K$ to vary by replicate. Report the observed gain minus the mean null gain and the one-sided Monte Carlo tail estimate $p_j=(1+\sum_{b=1}^{B}\mathbf{1}\{G_b^{(j)}\geq G^{\mathrm{obs}}\})/(B+1)$ for $B$ replicates. Check false positives under each fitted null and power under separated and hybrid alternatives. This simulation comparison is conditional on the chosen null families.
+
+Assess density near assignment boundaries, separation and stability on held-out episodes against the same simulated references. Freeze the boundary statistic, thresholds and multiplicity families before scoring. Require concordant transfer, separation and stability beyond all three nulls to support discrete types. Excess gain alone cannot establish them. If a test lacks power, report it as inconclusive.
+
+### 5.2 Synthetic episodes with known structure
+
+Construct controlled episodes before seasonal correction. Here $i$ identifies a synthetic episode and $t$ indexes its quarters. The generator specifies a baseline $\mu_i$, amplitude $a_i$, class $c_i$, template $f_{c_i}$, seasonal term $s_i(t)$ and autocorrelated disturbance $\eta_{i,t}$. Generator parameters need not equal statistics estimated from a noisy window.
+
+$$
+x_{i,t}=\mu_i+a_i f_{c_i}(t)+s_i(t)+\eta_{i,t}.
+\tag{12}
+$$
+
+Include rapid recovery, slow recovery, persistence and relapse. Specify the decisive segments before fitting and vary nuisance factors independently of the intended correspondence. Run continuous scenarios without discrete classes as negative controls. For those scenarios, report spurious partitions and abstention rather than scoring invented class labels.
+
+### 5.3 Independent faithfulness and selective risk
+
+For discrete synthetic generators define a single decision: do the query and its assigned observed medoid share a generating class? With $p_K(i)$ fixed before rejection, the loss is $\ell_i=\mathbf{1}\{c_i\ne c_{p_K(i)}\}$. Generator labels are used only for scoring. This definition does not equate a cluster ID with a class or require $K$ to equal the number of classes. Label alignment remains necessary for (9), not for this loss. Never compute this loss on continuous nulls or real episodes. Use the common eligible population and the coverage definition in (11). If no episode is accepted, risk is undefined, not zero.
+
+$$
+R_{\mathrm{sel}}=\frac{\sum_{i=1}^{N} A_i\ell_i}{\sum_{i=1}^{N} A_i},\qquad \sum_{i=1}^{N}A_i>0.
+\tag{13}
+$$
+
+Contrast the full rule with the same representation, prototypes, margin and stability criteria but without the faithfulness requirement. Compare their risk curves only at supported common coverage $c$. Report the coverage each frozen rule achieves; do not extrapolate beyond their overlap or tune on audit outcomes. H1c predicts
+
+$$
+\Delta R(c)=R_{\mathrm{FG\text{-}TPL}}(c)-R_{\mathrm{margin+stability}}(c)<0.
+\tag{14}
+$$
+
+Hold the representation, training medoids, admissibility rules and evaluation episodes fixed. B0 always assigns. B1 rejects at random. B2 uses distance alone, B3 the margin, and B4 margin plus bootstrap stability. B5 measures general sensitivity to random perturbations without selecting explanatory segments. B6 uses faithfulness alone and B7 applies (10). A separate placebo keeps the B7 margin and stability checks but replaces the proposed explanation with the random selector from Section 3. Match perturbation budgets across methods that use them.
+
+Use the target coverage grid $\{0.3,0.4,0.5,0.6,0.7,0.8,0.9\}$. Freeze rankings, threshold paths, rounding, tie handling and minimum common support in development. For matched-coverage comparisons select the same number of episodes from each ordering at supported grid points, never using test errors. This diagnostic does not change the deployed thresholds. Report native coverage separately. B0 is a reference at full coverage only.
+
+Define $G_F(c)=R_{\mathrm{B4}}(c)-R_{\mathrm{B7}}(c)=-\Delta R(c)$. Average it with equal weight over the prespecified supported grid shared by B4, B5, B7 and the matched placebo. Report all unsupported points. If support is insufficient, the primary comparison is inconclusive. Require a positive one-sided 95% lower bound on mean gain over B4 and check superiority against B5 and the matched placebo with the same paired procedure and multiplicity control. A gain over B4 alone cannot isolate explanatory content.
+
+For H1b, audit all eligible episodes irrespective of the gate decision. Define $\mathcal E$ by predeclared auditability criteria, including matched controls and valid draws for both selectors, without consulting scores, flips or acceptance. Record exclusions by reason and group. This estimand concerns auditable episodes only. Use independent audit draws for each mechanism and report the contrasts separately. Let $F_i=F_{i,\mathrm{audit}}$ and let $F_i^{\mathrm{pl}}$ denote the placebo contrast on the same episode.
+
+$$
+\begin{aligned}
+F_{\mathrm{pop}}&=\frac{1}{|\mathcal E|}\sum_{i\in\mathcal E} F_i,\\
+\Delta F_{\mathrm{XAI}}&=\frac{1}{|\mathcal E|}\sum_{i\in\mathcal E}(F_i-F_i^{\mathrm{pl}}).
+\end{aligned}
+\tag{15}
+$$
+
+H1b requires both one-sided 95% lower bounds to exceed zero after accounting for multiplicity. On this same support, report $F_{\mathrm{acc}}$ and $F_{\mathrm{rej}}$ as means for accepted and rejected episodes. For acceptance fraction $c$ within $\mathcal E$, the check $F_{\mathrm{pop}}=cF_{\mathrm{acc}}+(1-c)F_{\mathrm{rej}}$ holds when both strata exist. Report empty strata as undefined. Report the rate of unavailable contrasts, compare exclusion patterns and examine sensitivity to restricted support. Neither independent draws nor an accepted-only mean resolves missing audit support. On synthetic data also compare the selected segment with the known decisive segment.
+
+### 5.4 Economic differences after matching
+
+Use leave-one-economy-out evaluation. Before inspecting secondary indicators, freeze the headline matches. For each accepted query $i$, choose a donor from a different economy in the same group and another from a different group. Require comparable headline shape distances within a tolerance and with tie rules set in development. Neither donor may be the query economy. Do not replace a donor based on a secondary outcome. A group held out in its entirety cannot supply the required within-group training donor.
+
+Use three primary layers: youth and adult unemployment; basic, intermediate and advanced education unemployment; and participation and employment. Treat participation and employment as one related layer, not two independent tests. Long-term unemployment is a complementary fourth layer. For each layer $\ell$, require its fixed indicator set $\mathcal V_\ell$ throughout the full window for all three episodes. Let $\mathcal A_\ell$ contain the reference episodes with complete triplets for that layer. Standardize each indicator using training statistics only.
+
+$$
+\begin{aligned}
+D_\ell(i,j)&=\sqrt{\frac{1}{W|\mathcal V_\ell|}\sum_{t=1}^{W}\sum_{k\in\mathcal V_\ell}
+(\widetilde v_{ikt}-\widetilde v_{jkt})^2},\\
+\Delta_\ell&=\frac{1}{|\mathcal A_\ell|}\sum_{i\in\mathcal A_\ell}
+\left[D_\ell(i,j_i^{\mathrm{inter}})-D_\ell(i,j_i^{\mathrm{intra}})\right].
+\end{aligned}
+\tag{16}
+$$
+
+H1d predicts a positive difference for the primary layers. Report each contrast with its interval, coverage by group, donor reuse and losses from matching or missing indicators. Rebuild matches in each economy and time-block resample. Treat empty support as undefined. Do not infer a full-panel effect from complete triplets or compare layers as if their samples were identical. Report duration separately without dropping otherwise usable primary triplets. Interpret the contrasts as associations.
+
+### 5.5 External utility and transfer
+
+Keep the OE2 predictor fixed across variants. For each origin, retrieve only analogues whose complete continuation was published by that origin. Compare the assisted and unassisted OE2 forecaster on identical origins and targets. At one quarter, test non-inferiority with the one-sided 95% upper confidence bound $U_{95\%}$:
+
+$$
+\Delta_{\mathrm{MAE}}=\mathrm{MAE}_{\mathrm{OE2+analogues}}-\mathrm{MAE}_{\mathrm{OE2}},\qquad
+U_{95\%}(\Delta_{\mathrm{MAE}})<0.05\ \text{percentage points}.
+\tag{17}
+$$
+
+Equation (17) is H1e.1, a non-inferiority test. The thesis margin of 0.05 percentage points is provisional. Justify the tolerable loss using development data and an external economic tolerance before confirmatory evaluation. Prespecify sensitivity at 0.01, 0.02, 0.03 and 0.05 percentage points. Do not select a margin by its test outcome. For H1e.2, superiority requires $U_{95\%}(\Delta_{\mathrm{MAE}})<0$. Without a justified margin, report the bounds without claiming economically acceptable non-inferiority.
+
+At each issue $i$, use the frozen four-output OE2 forecast $\widehat{\mathbf U}^{\mathrm{OE2}}_i$ from one fit and one data vintage, with $H=4$ future quarters. The historical episode length $W$ is not the forecast horizon. Require training targets, inputs, preprocessing, validation choices and calibration outcomes to have been released by their respective issues. Never join forecasts from different annual fits to form a path. The year of the target alone does not enforce this restriction.
+
+A donor $j$ contributes one historical out-of-sample error vector $\mathbf e_j$ (observed minus forecast). Its forecast must have been issued with only the information available then. Every outcome through lead $H$ must have been released by the query issue, with no intervening survey break. Exclude incomplete vectors, fitted residuals and the query itself. Select the common set $\mathcal N_i$ and nonnegative similarity weights $w_{ij}$ from past episode information alone. Normalize the weights to sum to one and keep them fixed across leads. Calibrate $\boldsymbol\Lambda=\operatorname{diag}(\lambda_1,\ldots,\lambda_H)$ in development only.
+
+$$
+\begin{aligned}
+\mathbf e_j&=\left(u_{j+h}-\widehat u^{\mathrm{OE2}}_{j+h\mid j}\right)_{h=1}^{H},\\
+\widehat{\mathbf U}^{\mathrm{FG}}_i&=\widehat{\mathbf U}^{\mathrm{OE2}}_i+
+\begin{cases}
+\boldsymbol\Lambda\sum_{j\in\mathcal N_i} w_{ij}\mathbf e_j,&
+A_i=1,\ \mathcal N_i\ne\varnothing,\\
+\mathbf 0,&\text{otherwise}.
+\end{cases}
+\end{aligned}
+\tag{18}
+$$
+
+This correction changes the path, not the OE2 training loss. Use the complete donor rule even for the first component of (18). Retain the earlier lead-specific correction as a sensitivity analysis to quantify the price of waiting for all four donor outcomes. If the gate declines or no eligible path exists, return the original vector unchanged. Denote genuine nonzero adjustments separately from accepted matches.
+
+Compare F0 (OE2 alone), F1 (mean available historical error), F2 (random analogues), F3 (distance), F4 (margin and stability) and F5 (FG-TPL). Apply the same release cutoff to all corrections. Report use, nonzero adjustment and fallback frequencies. Compare paired MAE on all common forecast origins first and separately on the same F5-corrected subset for every comparator. If that subset is empty, its MAE is undefined. Always falling back to F0 provides no evidence of incremental value. A gain over F0 alone does not isolate the value of faithfulness.
+
+For the secondary trajectory analysis, let $\mathcal I$ be the common set of complete evaluation paths, $n=|\mathcal I|$ and $r_{ih}=\widehat u_{i+h\mid i}-u_{i+h}$ the evaluation error for a given method. This sign is the reverse of the historical correction residual. Report separate lead MAEs, terminal MAE and the following paired summaries:
+
+$$
+\begin{aligned}
+L_{\mathrm{path}}&=\frac{1}{nH}\sum_{i\in\mathcal I}\sum_{h=1}^{H}|r_{ih}|,\\
+L_{\Delta}&=\frac{1}{n(H-1)}\sum_{i\in\mathcal I}\sum_{h=2}^{H}|r_{ih}-r_{i,h-1}|.
+\end{aligned}
+\tag{19}
+$$
+
+The first score averages level errors. The second measures errors in the three changes between future points. A constant offset affects only the first. Also report the error in the four-quarter mean, pooled path RMSE, direction agreement, shape correlation for non-flat paths and peak or recovery timing when observable. Report ties, missing support and censoring. If intervals are available, distinguish per-lead coverage from simultaneous coverage; recalibrate the corrected forecast on past data before interpreting its bands.
+
+Report gains as comparator loss minus F5 loss, so positive values favor F5. Keep the opposite sign for the non-inferiority criterion in (17). The paired F4 versus F5 comparison isolates the contribution of explanation-based selection only if the donor universe, correction policy, tuning budget and effective coverage are comparable. Contrast against F0 as well. Report all four leads even if the average improves. Use paired country and calendar-block resampling with entire paths intact; with too few issue dates report descriptive contrasts only. These secondary comparisons cannot rescue a failed primary endpoint or establish economic causality.
+
+Keep $H=8$ exploratory. It requires eight genuine OE2 forecasts from the same issue, mature donor paths and new calibration. Do not concatenate four-quarter predictions or confuse this extension with the eight-quarter input window.
+
+Treat 2023 to 2025 as retrospective and previously seen by the companion forecaster. Report 2026Q1 to 2026Q3 separately where available. Reserve 2026Q4 onward for prospective checks with archived releases, issue dates and forecasts frozen before the target release. A later download without verifiable release history supports retrospective analysis only. Transfer frozen prototypes and refusal rules to OE3 without using territorial test outcomes to select them.
+
+### 5.6 Uncertainty and comparisons
+
+Use paired bootstrap resampling across economies and temporal blocks. Preserve common calendar shocks and pair the variants within each replicate. Overlapping windows, seeds and perturbation draws do not provide independent economic observations. Report effect sizes and intervals. Use $\alpha=0.05$ and apply Holm correction within prespecified families of multiple tests. Before scoring, specify the block length, resampling budget, seeds, minimum grid support and comparison families in the experimental protocol. Check interval behavior in the synthetic scenarios.
+
+### 5.7 Experimental matrix
+
+| ID | Planned comparison or check | Hypotheses |
+| --- | --- | --- |
+| E0 | Check fit cutoffs, release vintages, single-issue path keys, survey breaks, missingness and split leakage. | Prerequisite |
+| E1 | Check recovery of synthetic correspondences and segments, false positives under N0 to N2 and power under discrete and hybrid alternatives. | H1a, H1b, H1c |
+| E2 | Compare representations on held-out shape distortion, boundary density, separation and stability. | H1a |
+| E3 | Compare B0 to B7 and the matched placebo. Audit before selection and by stratum. Test risk at common coverage. | H1b, H1c |
+| E4 | Rebuild within-group and cross-group triplets by layer. Report support and complementary duration results. | H1d |
+| E5 | Compare F0 to F5 at one quarter and on four-quarter paths. Separate level and change error, late-lead harm, use and fallback. Keep eight leads exploratory. | H1e |
+| E6 | Repeat transfer checks under economy, group and shock exclusions. Use synthetic shifts for known errors and economy holdouts for H1d. | H1a, H1b, H1c, H1d |
+
+[Proposal and literature graph for r03](research-concept-faithfulness-gated-temporal-prototype-learning-r03.graph.html)
+
+The historical guide below supplies background only. The current design does not assume that discrete clusters exist.
+
+## Paper Guide Reference
+
+### guidance/paper-guide/unemployment-patterns.md
+
+\# Working idea for Smith
+Cross-country unemployment series can show similar deterioration, persistence
+and recovery despite different national averages, while gaps and survey
+changes can create false patterns. We will cluster comparable country–time
+windows using classical and compact deep machine learning, then verify
+assignments with representative episodes, realistic perturbations and
+country/time holdouts so that explanations are faithful to the model.
+
+The complete source, data gate and experimental ladder are in
+[Initial plan](../../docs/INITIAL-PLAN.md). This is a local seed, not an
+approved plausibility result or managed proposal.
