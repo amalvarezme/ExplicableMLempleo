@@ -1,19 +1,19 @@
 {
-  "title": "An explained forecast of unemployment for 28 economies",
+  "title": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
   "target_journal": "",
   "authors": "",
-  "trl": "Proposal r18 published locally on 2026-12-23. Owed: X6 (a person checks quotes), and the protocol for X1 and X4.",
-  "executive_summary": "Unemployment in 28 economies is forecast four quarters ahead by an acceptable forecaster that uses six labour inputs, and the forecast arrives with its reasons. The parts are exact Shapley values nested by input and by moment, so they add up to the forecast and separate where an economy stands from what moved in the last year. Its two members, of different families, agree on what they expect: high unemployment lowers the forecast and a recent rise raises it, at every horizon. A linear forecaster expects the same. They differ on which unemployment rate carries the rise. Each last-year reason carries the sentence, document, date and period of a public report that saw the movement behind it, or the note that none did, in two linked local biplots.",
+  "trl": "Proposal r19 published on 2026-12-29, as the paper reports the study. Owed: X6 (several people check the quotes), X4 (analysts), X7 (data known at each date), X8 and X1.",
+  "executive_summary": "PTAH, the mean of boosted trees and a transformer, forecasts unemployment one to four quarters ahead in 28 economies from up to 26 series. DLEA explains each forecast: Shapley values set the size of each reason, integrated gradients confirm its sign and date it, and a verbatim quote of a public report, or a recorded silence, says whether an institution saw the movement. PTAH is among the most accurate of twelve forecasters. Confirmed reasons keep their sign more often than others of equal size, and on labor inputs reports match their own economy more often than other reports do. The reasons explain the forecast, not the causes of unemployment.",
   "novelty": {
-    "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
+    "problem_statement": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies.",
     "problem_tree": {
       "central": {
-        "text": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies."
+        "text": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies."
       },
       "causes": [
         {
           "id": "DC1",
-          "text": "Forecasters that use the labour inputs join them, and each method divides the forecast in its own way."
+          "text": "Each explanation method and each model divides the same forecast in its own way."
         },
         {
           "id": "DC2",
@@ -27,7 +27,7 @@
       "effects": [
         {
           "id": "EF1",
-          "text": "The reasons given for a forecast change with the method chosen.",
+          "text": "The reason given for a forecast depends on how it was computed.",
           "caused_by": [
             "DC1"
           ]
@@ -51,81 +51,93 @@
     "pillars": [
       {
         "id": "P1",
-        "name": "Exact parts in two forecasters",
-        "summary": "Explains an acceptable forecaster with exact Shapley values between and inside the six inputs, in each of its two members, and reads the sign of each relation again with integrated gradients and relevance.",
+        "name": "Confirmed reasons in a two-model hybrid",
+        "summary": "Forecasts with trees and a transformer, divides the forecast with Shapley values, and marks a reason when integrated gradients and both members give it one sign.",
         "contribution": "contribution1"
       },
       {
         "id": "P2",
         "name": "Level and movement",
-        "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
+        "summary": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast over the panel.",
         "contribution": "contribution2"
       },
       {
         "id": "P3",
         "name": "Documented reasons",
-        "summary": "Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots.",
+        "summary": "Gives each last-year part the quote, document, date and quarters of the report that saw the movement behind it, or a recorded silence.",
         "contribution": "contribution3"
       }
     ],
     "hypotheses": [
       {
         "id": "H1",
-        "statement": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+        "statement": "Over four quarters, no paired test separates PTAH from the best of the other forecasters.",
         "pillars": [
           "P1"
         ],
-        "experiments": [],
-        "title": "Acceptable forecaster (precondition)",
-        "status": "Holds over economies, not with years resampled",
-        "evidence": "Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, over economies; with years resampled both intervals include zero. Against no change the gain at four quarters is not established."
+        "experiments": [
+          "E1",
+          "E7"
+        ],
+        "title": "Accurate enough to be explained",
+        "status": "Holds. Among the most accurate of twelve, not the most accurate",
+        "evidence": "Error over the path in 2023-2025: PTAH 0.401 points, PSANH 0.416, TabICLv2 0.429; not separated from PSANH, SARIMA, TabICLv2 or Chronos-2. When the others read only the 18 labor series, PSANH has 0.399 and TabICLv2 0.408."
       },
       {
         "id": "H2",
-        "statement": "The level of each of the three unemployment rates (total, youth, low education) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+        "statement": "Reasons that two methods confirm in both members keep their sign under other choices of the explanation more often than other reasons of equal size.",
         "pillars": [
           "P1"
         ],
-        "experiments": [],
-        "title": "Two forecasters, one sign",
-        "status": "Holds in 11 of 12 under the choices tried, 9 of them also in a linear forecaster; reworded after seeing results; exploratory",
-        "evidence": "Firm in both forecasters in 11 of 12 levels of the three unemployment rates; youth at one quarter is the exception. With the six inputs of r14, 14 of 24."
+        "experiments": [
+          "E2",
+          "E6"
+        ],
+        "title": "Confirmed reasons are more stable",
+        "status": "Holds for the last year; the largest reasons are more stable still",
+        "evidence": "Confirmed less others of equal size: 0.064 [0.020, 0.110]. The largest reasons less the confirmed ones: 0.085 [0.050, 0.122]."
       },
       {
         "id": "H3",
-        "statement": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two forecasters.",
+        "statement": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two members.",
         "pillars": [
           "P2"
         ],
-        "experiments": [],
+        "experiments": [
+          "E3"
+        ],
         "title": "A high level lowers the forecast and a recent rise raises it",
-        "status": "Holds for the whole forecast at every horizon in both forecasters and in a linear one, without season, and within economies except the level at one quarter in the trees; read this way after a review; exploratory",
-        "evidence": "Whole forecast, level and last-year change together. Level: trees -0.06 to -0.30, transformer -0.07 to -0.31. Change: trees +0.06 to +0.31, transformer +0.12 to +0.30. All clear, and within economies too except the level at one quarter in the trees."
+        "status": "Holds over the panel; inside economies the level is clear in neither member",
+        "evidence": "Both members lower the forecast with a high level and raise it with a recent rise, at every horizon. Inside economies the recent rise remains."
       },
       {
         "id": "H4",
-        "statement": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
+        "statement": "The weights of PTAH fall on the movements that the report of the economy documents more than weights made only from the size of each change do.",
         "pillars": [
           "P3"
         ],
-        "experiments": [],
-        "title": "Reports describe the economy of the forecast",
-        "status": "Holds, declared test",
-        "evidence": "Declared test, 66 cases: gain 0.101 [0.051, 0.154] and 0.088 [0.034, 0.146], one for each reader. Weights without a forecaster give 0.087 and 0.080."
+        "experiments": [
+          "E4"
+        ],
+        "title": "PTAH favors documented movements",
+        "status": "Not established with observed sentences",
+        "evidence": "PTAH less weights made from the size of each change: 0.000 [-0.025, 0.026] with observed sentences; 0.040 [0.008, 0.071] when estimates and tables count too."
       },
       {
         "id": "H5",
-        "statement": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
+        "statement": "The observed statements of the report of an economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
         "pillars": [
           "P3"
         ],
-        "experiments": [],
+        "experiments": [
+          "E5"
+        ],
         "title": "Reports match their own economy more often than others",
-        "status": "Holds with the rule fixed before reading and with observed sentences, over all years and in 2017-2025; not established in 2022-2025; measure, rule or scope changed three times after seeing results; exploratory",
-        "evidence": "Own minus others, observed sentences: 0.220 [0.133, 0.312] over 409; rule fixed before reading: 0.187 [0.128, 0.250] over 898. 2017-2025: 0.135 [0.021, 0.262] and 0.119 [0.045, 0.203]. 2022-2025: 0.092 [-0.069, 0.240] and 0.111 [-0.020, 0.239]."
+        "status": "Holds over 2008-2025 on labor inputs; for 2022-2025 only with a second report and all the inputs",
+        "evidence": "Own report less the others on labor inputs: 0.220 [0.133, 0.312] over 409 statements. 2022-2025 with a second report and all the inputs: 0.128 [0.022, 0.228]."
       }
     ],
-    "source_revision": "r18",
+    "source_revision": "r19",
     "retired": {
       "causes": [
         {
@@ -287,15 +299,15 @@
         },
         {
           "id": "H2",
-          "statement": "The level of each of the four unemployment inputs (total, youth, low education, long-term) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+          "statement": "The level of each of the three unemployment rates (total, youth, low education) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
           "pillars": [
             "P1"
           ],
           "experiments": [],
           "title": "Two forecasters, one sign",
-          "status": "Holds from two quarters on, under every choice of the explanation; exploratory",
-          "evidence": "Firm in both forecasters in 14 of 16 levels of the four unemployment inputs: total and low education at every horizon, youth and long-term from two quarters on. The levels of participation and employment are not firm.",
-          "last_revision": "r15"
+          "status": "Holds in 11 of 12 under the choices tried, 9 of them also in a linear forecaster; reworded after seeing results; exploratory",
+          "evidence": "Firm in both forecasters in 11 of 12 levels of the three unemployment rates; youth at one quarter is the exception. With the six inputs of r14, 14 of 24.",
+          "last_revision": "r18"
         },
         {
           "id": "H5",
@@ -320,6 +332,30 @@
           "status": "Level: holds in both forecasters. Recent rise: only in the transformer; not supported as stated; exploratory",
           "evidence": "Level of the total: negative and firm in both at every horizon. Last-year change: transformer +0.06, +0.15, +0.29, +0.35; trees -0.08, -0.09, -0.07, +0.01.",
           "last_revision": "r15"
+        },
+        {
+          "id": "H1",
+          "statement": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "title": "Acceptable forecaster (precondition)",
+          "status": "Holds over economies, not with years resampled",
+          "evidence": "Path error minus SARIMA -0.084 [-0.149, -0.024] in 2012-2021 and -0.042 [-0.082, -0.003] in 2022-2025, over economies; with years resampled both intervals include zero. Against no change the gain at four quarters is not established.",
+          "last_revision": "r18"
+        },
+        {
+          "id": "H4",
+          "statement": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
+          "pillars": [
+            "P3"
+          ],
+          "experiments": [],
+          "title": "Reports describe the economy of the forecast",
+          "status": "Holds, declared test",
+          "evidence": "Declared test, 66 cases: gain 0.101 [0.051, 0.154] and 0.088 [0.034, 0.146], one for each reader. Weights without a forecaster give 0.087 and 0.080.",
+          "last_revision": "r18"
         }
       ]
     }
@@ -327,49 +363,49 @@
   "conceptual_map": {
     "layers": [
       {
-        "name": "Exact parts in two forecasters",
-        "description": "Mean of boosted trees and a transformer with six inputs, explained with exact Shapley values nested by input and moment; integrated gradients and relevance as other readings (Eqs. 1 to 6).",
+        "name": "Confirmed reasons in a two-model hybrid",
+        "description": "Mean of the trees and the transformer, nested Shapley parts that add up to the forecast, integrated gradients along the path, and the mark and dates of a confirmed reason (Eqs. 1 to 6).",
         "tag": "Block 1",
         "nodes": []
       },
       {
         "name": "Level and movement",
-        "description": "Slope of each part on the level and the last-year change of its input, in each forecaster and by horizon, and when it is clear in both and stays so under other choices of the explanation (Eqs. 7 and 8).",
+        "description": "Slope of each part on the level and the last-year change of its input, in each member and by horizon, and when it is firm under other choices of the explanation (Eqs. 7 and 8).",
         "tag": "Block 2",
         "nodes": []
       },
       {
         "name": "Documented reasons",
-        "description": "Share of the last-year weight whose movement a report saw, contrast of two economies and two linked local biplots (Eqs. 9 to 11).",
+        "description": "Share of the last-year weight whose movement a report saw, contrast of two economies, and one local biplot for each cluster with its arrows from the center (Eqs. 9 to 11).",
         "tag": "Block 3",
         "nodes": []
       }
     ]
   },
-  "contribution_type_revision": "r18",
+  "contribution_type_revision": "r19",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst who must say why a country's forecast moves and tell a documented reason from one only the forecaster gives. Contribution (iii), H5, the documented share (9) and the contrast (10) serve that reader on public data for 28 economies; the exact parts (2) are a known method applied well.",
+    "why": "The use decides it: an analyst must say why a forecast moves and tell a documented reason from one only the forecaster gives. DLEA, H5, the documented share (9) and the contrast (10) serve that reader in 28 economies. Whether the display helps analysts is not tested (X4).",
     "affinity": {
       "General": {
-        "score": 46,
-        "why": "H3 holds in two forecasters and, pooled, in a linear one, but the attribution method and the recovery fact are known, and the evidence is one panel."
+        "score": 50,
+        "why": "DLEA is tested in PTAH and four other forecasters, and 11 relations hold in all that read the input. But Shapley values (2) and integrated gradients (4) are known, the added series bring no established accuracy gain, and there is one panel."
       },
       "Theory": {
-        "score": 5,
-        "why": "Equations (2), (3), (6) and (10) are standard identities, and there is no theorem or new proof."
+        "score": 4,
+        "why": "Equations (2) to (4) apply known attributions, and (6), (10) and (11) are a rescaling, a difference and a least-squares fit. Neither r19 nor the paper offers a theorem or a proof."
       },
       "Use-Inspired": {
-        "score": 80,
-        "why": "Real public data, a named reader, SARIMA and a ridge as rivals and dated reports beside each reason fit the type; a test with analysts (X4) is missing."
+        "score": 82,
+        "why": "Public data on 28 economies, dated reports, SARIMA among the rivals and a four-step use section fit the type. Limits: no test with analysts (X4), revised data (X7), and only 4 of 1,176 held-out intervals exclude a change of zero."
       },
       "Concept & Feasibility": {
-        "score": 56,
-        "why": "A quote or a recorded silence for each exact part is a new idea shown on 480 cases, but it documents 0.13 of the weight and nobody has used it."
+        "score": 55,
+        "why": "Joining each exact part to a verbatim quote or a recorded silence is shown on 480 cases. One report documents only 0.13 of the last-year weight, H4 is not established with observed sentences, and the human check of quotes missed its condition."
       },
       "Negative Results": {
-        "score": 30,
-        "why": "Reports do not test the explanation, joining principles loses to sampling and a linear model shares H3, but the central claims stay positive."
+        "score": 27,
+        "why": "H4 is not established, the eight added series bring no established accuracy gain, and the level parts do not tell a usual high rate from a recent one. These qualify the work; its main claims, H1, H2 and H5, are reported as holding with limits."
       }
     }
   }

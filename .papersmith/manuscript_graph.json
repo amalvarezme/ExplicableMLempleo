@@ -6,9 +6,29 @@
       "to": "hypothesis:H1"
     },
     {
+      "from": "hypothesis:H1",
+      "rel": "tested_in",
+      "to": "experiment:E1"
+    },
+    {
+      "from": "hypothesis:H1",
+      "rel": "tested_in",
+      "to": "experiment:E7"
+    },
+    {
       "from": "pillar:P1",
       "rel": "predicts",
       "to": "hypothesis:H2"
+    },
+    {
+      "from": "hypothesis:H2",
+      "rel": "tested_in",
+      "to": "experiment:E2"
+    },
+    {
+      "from": "hypothesis:H2",
+      "rel": "tested_in",
+      "to": "experiment:E6"
     },
     {
       "from": "pillar:P2",
@@ -16,14 +36,54 @@
       "to": "hypothesis:H3"
     },
     {
+      "from": "hypothesis:H3",
+      "rel": "tested_in",
+      "to": "experiment:E3"
+    },
+    {
       "from": "pillar:P3",
       "rel": "predicts",
       "to": "hypothesis:H4"
     },
     {
+      "from": "hypothesis:H4",
+      "rel": "tested_in",
+      "to": "experiment:E4"
+    },
+    {
       "from": "pillar:P3",
       "rel": "predicts",
       "to": "hypothesis:H5"
+    },
+    {
+      "from": "hypothesis:H5",
+      "rel": "tested_in",
+      "to": "experiment:E5"
+    },
+    {
+      "from": "hypothesis:exp-E0",
+      "rel": "tested_in",
+      "to": "experiment:E0"
+    },
+    {
+      "from": "base_concept:eq:forecaster",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:pieces"
+    },
+    {
+      "from": "base_concept:eq:scales",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:additive"
+    },
+    {
+      "from": "base_concept:eq:output",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:close"
+    },
+    {
+      "from": "base_concept:eq:attention",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:attshare"
     },
     {
       "from": "topic",
@@ -46,21 +106,6 @@
       "to": "pillar:P3"
     },
     {
-      "from": "sota:lim2019tft",
-      "rel": "about",
-      "to": "pillar:P1"
-    },
-    {
-      "from": "sota:monteromanso2020globallocal",
-      "rel": "about",
-      "to": "pillar:P1"
-    },
-    {
-      "from": "sota:turbe2023interpretabilityevaluation",
-      "rel": "addresses",
-      "to": "pillar:P2"
-    },
-    {
       "from": "sota:lee2026hrx",
       "rel": "about",
       "to": "pillar:P2"
@@ -69,30 +114,25 @@
       "from": "sota:perez2025biplots",
       "rel": "about",
       "to": "pillar:P3"
-    },
-    {
-      "from": "sota:masood2026explanationaudits",
-      "rel": "about",
-      "to": "pillar:P3"
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "cc6004f7e83fe7ab3865861d9f77e0e9c3717526e0a3e02970806809e2757d15",
-    "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md": "30ac48a23593cfc1e2a2f5424ed50bc235c3c51c31a1a960292ece577d09fb28",
+    ".papersmith/model_spec.json": "aba8c68e5aaad199a1748abd3615642c8af302e96e29fb9d5bf73e4860e699f4",
+    "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md": "da0722011191e54204008f6c8987ebbbe7de0db00394694d15e270f12a81b9df",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "757fe97ed486ca242be03820077d6b22062567a17ec1c15ad1b9a9e42a2912a8",
-    "paper/refs.bib": "cfffcd26ee702378137f9189106f919f8abd2ed315733cd0a6f51aa9ee59c24a",
-    "papersmith.yaml": "0f0775c98cd4f21eef180a58907f5a7bc897a8154730fa278699f5cbd3b94cc6",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.md": "7a07677face7fa01079b753c3ea4d6fbccbbc5367ac5102d2737260bccb80756",
-    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json": "6d791cc3fefee0a8005ed9d7cc04a504cbf47fe770e37076837e5db4174bb953",
+    "paper/main.tex": "6b90c98d77f7b10c1dce589ed5991aade7acbb8fc2e878c097749d7e7cff2205",
+    "paper/refs.bib": "3bc466ec216f50c4c78f7ec225db287bcdbb21c6e2b1c415a7dcc7bb15e11708",
+    "papersmith.yaml": "ebc6f8b9ebc5a193d74370399ae1d900b04787c5bcfb9ea8bc4489455c59224f",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md": "457464b2f0373240f9691821ec4a356bb397e3970c4b4e916b8699ba59467e0d",
+    "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json": "0226a51e7c3ac2c76e14ee0b445ae69c1cada254f385c960f116b86d4fd86d3a",
     "sota-pool/atlas.json": "d5dce6fe39923374cbb081ff8925e3d17cac237251846f408bc197b58777aab3",
     "sota-pool/candidates.json": "7c112970922f430c0962ef326366ae9837a769879b7006c2023bcb3669fce1b1"
   },
   "nodes": [
     {
-      "detail": "Unemployment forecasts for 28 economies; Exact Shapley parts in two forecasters",
+      "detail": "Unemployment forecasts for 28 economies; Two methods in a hybrid of trees and attention",
       "id": "topic",
-      "label": "Explainable machine and deep learning for cross-country clustering of unemployment episodes",
+      "label": "Explained forecasts of unemployment for 28 economies with PTAH and DLEA: two methods, two models and public reports",
       "paper_blocks": [],
       "source": {
         "locator": "topic",
@@ -104,13 +144,13 @@
       "type": "topic"
     },
     {
-      "detail": "Low traceability of multi-quarter unemployment forecasts to the labour inputs that move them in each of 28 economies.",
+      "detail": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies.",
       "id": "problem",
       "label": "Low traceability of forecasts",
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
@@ -119,13 +159,13 @@
     },
     {
       "contribution": "contribution1",
-      "detail": "Explains an acceptable forecaster with exact Shapley values between and inside the six inputs, in each of its two members, and reads the sign of each relation again with integrated gradients and relevance.",
+      "detail": "Forecasts with trees and a transformer, divides the forecast with Shapley values, and marks a reason when integrated gradients and both members give it one sign.",
       "id": "pillar:P1",
-      "label": "Exact parts in two forecasters",
+      "label": "Confirmed reasons in a two-model hybrid",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
@@ -134,13 +174,13 @@
     },
     {
       "contribution": "contribution2",
-      "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast by horizon and group.",
+      "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast over the panel.",
       "id": "pillar:P2",
       "label": "Level and movement",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
@@ -149,13 +189,13 @@
     },
     {
       "contribution": "contribution3",
-      "detail": "Gives each last-year part the quote, document, date and period of the report that saw the movement behind it, or the note that none did, and shows it in linked local biplots.",
+      "detail": "Gives each last-year part the quote, document, date and quarters of the report that saw the movement behind it, or a recorded silence.",
       "id": "pillar:P3",
       "label": "Documented reasons",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
@@ -163,46 +203,46 @@
       "type": "pillar"
     },
     {
-      "detail": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+      "detail": "Over four quarters, no paired test separates PTAH from the best of the other forecasters.",
       "id": "hypothesis:H1",
-      "label": "The mean of the trees and the transformer with the six inputs has a lower error over the four-quarter path than SARIMA.",
+      "label": "Over four quarters, no paired test separates PTAH from the best of the other forecasters.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Acceptable forecaster (precondition)",
+      "title": "Accurate enough to be explained",
       "type": "hypothesis"
     },
     {
-      "detail": "The level of each of the three unemployment rates (total, youth, low education) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+      "detail": "Reasons that two methods confirm in both members keep their sign under other choices of the explanation more often than other reasons of equal size.",
       "id": "hypothesis:H2",
-      "label": "The level of each of the three unemployment rates (total, youth, low education) lowers its part of the forecast in the trees and in the transformer, also with other past origins, another replacement and the origins of every quarter.",
+      "label": "Reasons that two methods confirm in both members keep their sign under other choices of the explanation more often than other reasons of equal size.",
       "paper_blocks": [],
       "pillar": "P1",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Two forecasters, one sign",
+      "title": "Confirmed reasons are more stable",
       "type": "hypothesis"
     },
     {
-      "detail": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two forecasters.",
+      "detail": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two members.",
       "id": "hypothesis:H3",
-      "label": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two forecasters.",
+      "label": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two members.",
       "paper_blocks": [],
       "pillar": "P2",
       "source": {
         "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
@@ -211,35 +251,49 @@
       "type": "hypothesis"
     },
     {
-      "detail": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
+      "detail": "The weights of PTAH fall on the movements that the report of the economy documents more than weights made only from the size of each change do.",
       "id": "hypothesis:H4",
-      "label": "The inputs that weigh in a forecast moved as the reports of that economy state, more than as the reports of other economies of the year state.",
+      "label": "The weights of PTAH fall on the movements that the report of the economy documents more than weights made only from the size of each change do.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
       },
-      "title": "Reports describe the economy of the forecast",
+      "title": "PTAH favors documented movements",
       "type": "hypothesis"
     },
     {
-      "detail": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
+      "detail": "The observed statements of the report of an economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
       "id": "hypothesis:H5",
-      "label": "Among the observed statements about the last year, those of the report of the economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
+      "label": "The observed statements of the report of an economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
       "paper_blocks": [],
       "pillar": "P3",
       "source": {
         "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r18.sky.json"
+        "path": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json"
       },
       "status": {
         "state": "present"
       },
       "title": "Reports match their own economy more often than others",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "precondition of all the others. It covers the inputs of the forecaster [claims:1] and the documents [claims:9].",
+      "id": "hypothesis:exp-E0",
+      "label": "precondition of all the others. It covers the inputs of the forecaster [claims:1] and the documents [claims:9].",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E0] Hypothesis",
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
+      },
+      "status": {
+        "state": "present"
+      },
       "type": "hypothesis"
     },
     {
@@ -252,40 +306,6 @@
       "paper_blocks": [],
       "source": {
         "locator": "systems[perez2025biplots]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "boda2026synchronicity"
-      ],
-      "detail": "",
-      "id": "sota:boda2026okun",
-      "label": "(A)synchronicity in Okun Coefficients Amongst 38 OECD Countries",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[boda2026okun]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "altunoz2024context"
-      ],
-      "detail": "",
-      "id": "sota:altunoz2024okun",
-      "label": "In the Context of Okun Law, the Relationship Between Real Output and Unemployment Rate in Oecd: a Panel Error Correction and Panel Ardl Approaches",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[altunoz2024okun]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -312,57 +332,6 @@
     },
     {
       "cite_keys": [
-        "hall2020inexorable"
-      ],
-      "detail": "",
-      "id": "sota:hall2020recoveries",
-      "label": "The Inexorable Recoveries of US Unemployment",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[hall2020recoveries]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "javed2020benchmark"
-      ],
-      "detail": "",
-      "id": "sota:javed2020benchmark",
-      "label": "A Benchmark Study on Time Series Clustering",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[javed2020benchmark]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "paparrizos2015k"
-      ],
-      "detail": "",
-      "id": "sota:paparrizos2015kshape",
-      "label": "k-Shape: Efficient and Accurate Clustering of Time Series",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[paparrizos2015kshape]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
         "mcinnes2018umap"
       ],
       "detail": "",
@@ -371,176 +340,6 @@
       "paper_blocks": [],
       "source": {
         "locator": "systems[mcinnes2018umap]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "fragkathoulas2026galactic"
-      ],
-      "detail": "",
-      "id": "sota:fragkathoulas2026galactic",
-      "label": "GALACTIC: Global and Local Agnostic Counterfactuals for Time-series Clustering",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[fragkathoulas2026galactic]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "spagnol2024counterfactual"
-      ],
-      "detail": "",
-      "id": "sota:spagnol2024clustering",
-      "label": "Counterfactual Explanations for Clustering Models",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[spagnol2024clustering]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "ozyegen2022interpretable"
-      ],
-      "detail": "",
-      "id": "sota:ozyegen2022local",
-      "label": "Interpretable Time Series Clustering Using Local Explanations",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[ozyegen2022local]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "wang2025self"
-      ],
-      "detail": "",
-      "id": "sota:wang2025excap",
-      "label": "A Self-explainable Model of Long Time Series by Extracting Informative Structured Causal Patterns",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[wang2025excap]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "schlegel2026if"
-      ],
-      "detail": "",
-      "id": "sota:schlegel2026cfts",
-      "label": "What-If Explanations Over Time: Counterfactuals for Time Series Classification",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[schlegel2026cfts]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "yeh2019fidelity"
-      ],
-      "detail": "",
-      "id": "sota:yeh2019infidelity",
-      "label": "On the (In)fidelity and Sensitivity for Explanations.",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[yeh2019infidelity]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "schlegel2023deep"
-      ],
-      "detail": "",
-      "id": "sota:schlegel2023perturbations",
-      "label": "A Deep Dive into Perturbations as Evaluation Technique for Time Series XAI",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[schlegel2023perturbations]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "hooker2019benchmark"
-      ],
-      "detail": "",
-      "id": "sota:hooker2018roar",
-      "label": "A Benchmark for Interpretability Methods in Deep Neural Networks",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[hooker2018roar]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "geifman2017selective"
-      ],
-      "detail": "",
-      "id": "sota:geifman2017selective",
-      "label": "Selective Classification for Deep Neural Networks",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[geifman2017selective]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "tibshirani2005cluster"
-      ],
-      "detail": "",
-      "id": "sota:tibshirani2005predstrength",
-      "label": "Cluster Validation by Prediction Strength",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[tibshirani2005predstrength]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -567,245 +366,7 @@
     },
     {
       "cite_keys": [
-        "nguyen2024robust"
-      ],
-      "detail": "",
-      "id": "sota:nguyen2024robustexplainer",
-      "label": "Robust explainer recommendation for time series classification",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[nguyen2024robustexplainer]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "klassen2022cluster"
-      ],
-      "detail": "",
-      "id": "sota:klassen2022temporalstability",
-      "label": "Cluster-based stability evaluation in time series data sets",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[klassen2022temporalstability]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "fukui2022women"
-      ],
-      "detail": "",
-      "id": "sota:fukui2022slowrecoveries",
-      "label": "Women, Wealth Effects, and Slow Recoveries",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[fukui2022slowrecoveries]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "paparrizos2025time"
-      ],
-      "detail": "",
-      "id": "sota:paparrizos2025clusteringstudy",
-      "label": "Time-Series Clustering: A Comprehensive Study of Data Mining, Machine Learning, and Deep Learning Methods",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[paparrizos2025clusteringstudy]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "hegelund2022determines"
-      ],
-      "detail": "",
-      "id": "sota:hegelund2022bandspectrum",
-      "label": "What determines unemployment in the long run? Band spectrum regression on ten countries 1913–2016",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[hegelund2022bandspectrum]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "durso2026clustering"
-      ],
-      "detail": "",
-      "id": "sota:durso2026densityclustering",
-      "label": "Clustering Large-scale Time Series",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[durso2026densityclustering]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "bonsignori2026i"
-      ],
-      "detail": "",
-      "id": "sota:bonsignori2026counterfactualabstention",
-      "label": "“I Know That I Don’t know…and I Explain Why” Robust Abstention via Counterfactual Explanations",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[bonsignori2026counterfactualabstention]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "marandon2025false"
-      ],
-      "detail": "",
-      "id": "sota:marandon2025selectivemixtures",
-      "label": "False selection rate control in mixture models",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[marandon2025selectivemixtures]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "turbe2023evaluation"
-      ],
-      "detail": "",
-      "id": "sota:turbe2023interpretabilityevaluation",
-      "label": "Evaluation of post-hoc interpretability methods in time-series classification",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[turbe2023interpretabilityevaluation]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "simic2025comprehensive"
-      ],
-      "detail": "",
-      "id": "sota:simic2025perturbationvalidation",
-      "label": "A comprehensive analysis of perturbation methods in explainable AI feature attribution validation for neural time series classifiers",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[simic2025perturbationvalidation]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "romano2022permutation"
-      ],
-      "detail": "",
-      "id": "sota:romano2022permutationdependence",
-      "label": "Permutation testing for dependence in time series",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[romano2022permutationdependence]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "sood2022feature"
-      ],
-      "detail": "",
-      "id": "sota:sood2022timefeatureimportance",
-      "label": "Feature Importance Explanations for Temporal Black-Box Models",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[sood2022timefeatureimportance]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "voracek2022provably"
-      ],
-      "detail": "",
-      "id": "sota:voracek2022nearestprototype",
-      "label": "Provably Adversarially Robust Nearest Prototype Classifiers",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[voracek2022nearestprototype]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "jin2026murecast"
-      ],
-      "detail": "",
-      "id": "sota:jin2026murecast",
-      "label": "MURECAST: Memory-Based Utility-Aligned Residual Evidence with Calibrated Activation for Selective Correction of Traffic-Flow Forecasts",
-      "paper_blocks": [],
-      "source": {
-        "locator": "systems[jin2026murecast]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "lee2026explaining"
+        "horizon2026attribution"
       ],
       "detail": "",
       "id": "sota:lee2026hrx",
@@ -822,14 +383,14 @@
     },
     {
       "cite_keys": [
-        "peng2025protots"
+        "goulet2024forest"
       ],
       "detail": "",
-      "id": "sota:peng2025protots",
-      "label": "ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting",
+      "id": "sota:gouletcoulombe2024mrf",
+      "label": "The macroeconomy as a random forest",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[peng2025protots]",
+        "locator": "systems[gouletcoulombe2024mrf]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -839,14 +400,14 @@
     },
     {
       "cite_keys": [
-        "li2026nvexplain"
+        "okun2023heterogeneity"
       ],
       "detail": "",
-      "id": "sota:li2026nvexplain",
-      "label": "NVExplain: Explaining Time Series Forecasting with Latent Trajectory Analysis and Structure-Preserving Surrogates",
+      "id": "sota:porrasarena2023okun",
+      "label": "The heterogeneity of Okun's law: A metaregression analysis",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[li2026nvexplain]",
+        "locator": "systems[porrasarena2023okun]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -856,14 +417,14 @@
     },
     {
       "cite_keys": [
-        "he2026ratl"
+        "persistence2022europe"
       ],
       "detail": "",
-      "id": "sota:he2026ratl",
-      "label": "RATL: Learning from Retrieved Residuals for Robust Multivariate Time-Series Forecasting",
+      "id": "sota:caporale2022persistence",
+      "label": "Unemployment persistence in Europe: evidence from the 27 EU countries",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[he2026ratl]",
+        "locator": "systems[caporale2022persistence]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -873,14 +434,14 @@
     },
     {
       "cite_keys": [
-        "zhang2026echo"
+        "hall2020consistently"
       ],
       "detail": "",
-      "id": "sota:zhang2026echo",
-      "label": "ECHO: Correcting Time Series Foundation Model Forecasts with Historical Analogues and Errors",
+      "id": "sota:hall2020consistent",
+      "label": "Why Has the US Economy Recovered So Consistently from Every Recession in the Past 70 Years?",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[zhang2026echo]",
+        "locator": "systems[hall2020consistent]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -890,14 +451,14 @@
     },
     {
       "cite_keys": [
-        "choi2026histories"
+        "gabriel1971biplot"
       ],
       "detail": "",
-      "id": "sota:choi2026prr",
-      "label": "Which Histories Matter for Time Series Forecasting? Learning Predictive Relevance with Future Supervision",
+      "id": "sota:gabriel1971biplot",
+      "label": "The Biplot Graphic Display of Matrices with Application to Principal Component Analysis",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[choi2026prr]",
+        "locator": "systems[gabriel1971biplot]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -907,14 +468,14 @@
     },
     {
       "cite_keys": [
-        "yue2021ts2vec"
+        "sundararajan2017axiomatic"
       ],
       "detail": "",
-      "id": "sota:yue2021ts2vec",
-      "label": "TS2Vec: Towards Universal Representation of Time Series",
+      "id": "sota:sundararajan2017axiomatic",
+      "label": "Axiomatic Attribution for Deep Networks",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[yue2021ts2vec]",
+        "locator": "systems[sundararajan2017axiomatic]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -924,14 +485,14 @@
     },
     {
       "cite_keys": [
-        "lim2019temporal"
+        "sundararajan2019many"
       ],
       "detail": "",
-      "id": "sota:lim2019tft",
-      "label": "Temporal Fusion Transformers for Interpretable Multi-horizon Time Series Forecasting",
+      "id": "sota:sundararajan2019manyshapley",
+      "label": "The many Shapley values for model explanation",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[lim2019tft]",
+        "locator": "systems[sundararajan2019manyshapley]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -941,14 +502,14 @@
     },
     {
       "cite_keys": [
-        "rozanec2021explaining"
+        "laberge2021partial"
       ],
       "detail": "",
-      "id": "sota:rozanec2021badforecasts",
-      "label": "Explaining Bad Forecasts in Global Time Series Models",
+      "id": "sota:laberge2021partialorder",
+      "label": "Partial Order in Chaos: Consensus on Feature Attributions in the Rashomon Set",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[rozanec2021badforecasts]",
+        "locator": "systems[laberge2021partialorder]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -958,14 +519,14 @@
     },
     {
       "cite_keys": [
-        "masood2026explanation"
+        "krishna2022disagreement"
       ],
       "detail": "",
-      "id": "sota:masood2026explanationaudits",
-      "label": "Explanation audits reveal silent failures of machine learning models under distribution shift",
+      "id": "sota:krishna2022disagreement",
+      "label": "The Disagreement Problem in Explainable Machine Learning: A Practitioner's Perspective",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[masood2026explanationaudits]",
+        "locator": "systems[krishna2022disagreement]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -975,14 +536,14 @@
     },
     {
       "cite_keys": [
-        "verajaramillo2025reconstructing"
+        "wang2022combinations"
       ],
       "detail": "",
-      "id": "sota:vera2025colombialaborreconstruction",
-      "label": "Reconstructing Subnational Labor Indicators in Colombia: An Integrated Machine and Deep Learning Approach",
+      "id": "sota:wang2022combinations",
+      "label": "Forecast combinations: An over 50-year review",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[vera2025colombialaborreconstruction]",
+        "locator": "systems[wang2022combinations]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -992,14 +553,14 @@
     },
     {
       "cite_keys": [
-        "monteromanso2020principles"
+        "wang2024misinterpretation"
       ],
       "detail": "",
-      "id": "sota:monteromanso2020globallocal",
-      "label": "Principles and Algorithms for Forecasting Groups of Time Series: Locality and Globality",
+      "id": "sota:wang2024misinterpretation",
+      "label": "From Model Explanation to Data Misinterpretation: A Cautionary Analysis of Post Hoc Explainers in Business Research",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[monteromanso2020globallocal]",
+        "locator": "systems[wang2024misinterpretation]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -1009,14 +570,14 @@
     },
     {
       "cite_keys": [
-        "challu2022n"
+        "qu2026tabiclv2"
       ],
       "detail": "",
-      "id": "sota:challu2022nhits",
-      "label": "N-HiTS: Neural Hierarchical Interpolation for Time Series Forecasting",
+      "id": "sota:qu2026tabiclv2",
+      "label": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[challu2022nhits]",
+        "locator": "systems[qu2026tabiclv2]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -1026,14 +587,14 @@
     },
     {
       "cite_keys": [
-        "liu2023itransformer"
+        "borup2022anatomy"
       ],
       "detail": "",
-      "id": "sota:liu2023itransformer",
-      "label": "iTransformer: Inverted Transformers Are Effective for Time Series Forecasting",
+      "id": "sota:pbsv2022",
+      "label": "The Anatomy of Out-of-Sample Forecasting Accuracy",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[liu2023itransformer]",
+        "locator": "systems[pbsv2022]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -1043,14 +604,286 @@
     },
     {
       "cite_keys": [
-        "nie2022time"
+        "jullum2021groupshapley"
       ],
       "detail": "",
-      "id": "sota:nie2022patchtst",
-      "label": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers",
+      "id": "sota:groupshapley2021",
+      "label": "groupShapley: Efficient prediction explanation with Shapley values for feature groups",
       "paper_blocks": [],
       "source": {
-        "locator": "systems[nie2022patchtst]",
+        "locator": "systems[groupshapley2021]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "windowshap2022"
+      ],
+      "detail": "",
+      "id": "sota:windowshap2022",
+      "label": "WindowSHAP: An Efficient Framework for Explaining Time-series Classifiers based on Shapley Values",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[windowshap2022]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wang2024timexer"
+      ],
+      "detail": "",
+      "id": "sota:timexer2024",
+      "label": "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[timexer2024]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kalamara2022text"
+      ],
+      "detail": "",
+      "id": "sota:newspapertext2022",
+      "label": "Making text count: Economic forecasting using newspaper text",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[newspapertext2022]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "chen2020true"
+      ],
+      "detail": "",
+      "id": "sota:truemodel2020",
+      "label": "True to the Model or True to the Data?",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[truemodel2020]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lookahead2026bias"
+      ],
+      "detail": "",
+      "id": "sota:engelberg2026lookahead",
+      "label": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[engelberg2026lookahead]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gilardi2023annotation"
+      ],
+      "detail": "",
+      "id": "sota:gilardi2023annotation",
+      "label": "ChatGPT outperforms crowd workers for text-annotation tasks",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[gilardi2023annotation]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "pratama2026narratives"
+      ],
+      "detail": "",
+      "id": "sota:pratama2026narratives",
+      "label": "Accurate Ensembles, Fragile Narratives: Multi-Scale Stacking and a Fidelity Audit of LLM-Generated Explanations for Credit Risk",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[pratama2026narratives]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "ali2022xai"
+      ],
+      "detail": "",
+      "id": "sota:ali2022conservative",
+      "label": "XAI for Transformers: Better Explanations through Conservative Propagation",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[ali2022conservative]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "groupsegment2026shap"
+      ],
+      "detail": "",
+      "id": "sota:kim2026groupsegment",
+      "label": "GroupSegment-SHAP: Shapley Value Explanations with Group-Segment Players for Multivariate Time Series",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[kim2026groupsegment]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "menadjiev2026grail"
+      ],
+      "detail": "",
+      "id": "sota:menadjiev2026grail",
+      "label": "GRAIL: From Saliency to Semantics in Time-Series Explanation",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[menadjiev2026grail]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "zhao2026tempshap"
+      ],
+      "detail": "",
+      "id": "sota:zhao2026tempshap",
+      "label": "TempShap: When and How Much a Feature Matters in Time-Series Forecasting",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[zhao2026tempshap]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "buckmann2021opening"
+      ],
+      "detail": "",
+      "id": "sota:buckmann2021blackbox",
+      "label": "Opening the Black Box: Machine Learning Interpretability and Inference Tools with an Application to Economic Forecasting",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[buckmann2021blackbox]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "insight2026"
+      ],
+      "detail": "",
+      "id": "sota:mundhra2026insight",
+      "label": "Using LLMs for Explainable, Data-Driven Insight Generation from Time Series",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[mundhra2026insight]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "attributing2026differences"
+      ],
+      "detail": "",
+      "id": "sota:mei2026forecastgap",
+      "label": "Attributing Differences Between Forecast Runs to Input Changes, With Applications to CCAR and CECL Exercises",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[mei2026forecastgap]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hypothesis2026class"
+      ],
+      "detail": "",
+      "id": "sota:thackshanaramana2026lottery",
+      "label": "Hypothesis Class Determines Explanation: Why Accurate Models Disagree on Feature Attribution",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[thackshanaramana2026lottery]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kim2026externalization"
+      ],
+      "detail": "",
+      "id": "sota:kim2026externalization",
+      "label": "Reasoning Externalization for Faithful Large Language Model Narratives of Stock Return Predictions",
+      "paper_blocks": [],
+      "source": {
+        "locator": "systems[kim2026externalization]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -1063,12 +896,13 @@
         "aas2019explaining"
       ],
       "detail": "",
-      "id": "sota:aas2019dependent",
-      "label": "Explaining individual predictions when features are dependent: More accurate approximations to Shapley values",
+      "id": "sota:cite:aas2019explaining",
+      "label": "Explaining individual predictions when features are dependent: More accurate approximations to {Shapley} values",
+      "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "systems[aas2019dependent]",
-        "path": "sota-pool/atlas.manuscript.json"
+        "locator": "aas2019explaining",
+        "path": "paper/refs.bib"
       },
       "status": {
         "state": "present"
@@ -1077,15 +911,465 @@
     },
     {
       "cite_keys": [
-        "geifman2019selectivenet"
+        "aickin1996holm"
       ],
       "detail": "",
-      "id": "sota:cite:geifman2019selectivenet",
-      "label": "SelectiveNet: A Deep Neural Network with an Integrated Reject Option",
+      "id": "sota:cite:aickin1996holm",
+      "label": "Adjusting for multiple testing when reporting research results: the {Bonferroni} vs {Holm} methods.",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "geifman2019selectivenet",
+        "locator": "aickin1996holm",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "ansari2025chronos2"
+      ],
+      "detail": "",
+      "id": "sota:cite:ansari2025chronos2",
+      "label": "{Chronos-2: From Univariate to Universal Forecasting}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "ansari2025chronos2",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "asai2023selfrag"
+      ],
+      "detail": "",
+      "id": "sota:cite:asai2023selfrag",
+      "label": "{Self-RAG}: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "asai2023selfrag",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "bach2015relevance"
+      ],
+      "detail": "",
+      "id": "sota:cite:bach2015relevance",
+      "label": "On Pixel-Wise Explanations for Non-Linear Classifier Decisions by Layer-Wise Relevance Propagation",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "bach2015relevance",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "barber2023conformal"
+      ],
+      "detail": "",
+      "id": "sota:cite:barber2023conformal",
+      "label": "Conformal prediction beyond exchangeability",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "barber2023conformal",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "barnichon2016inouts"
+      ],
+      "detail": "",
+      "id": "sota:cite:barnichon2016inouts",
+      "label": "{Forecasting unemployment across countries: The ins and outs}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "barnichon2016inouts",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "benihaddadene2026ticda"
+      ],
+      "detail": "",
+      "id": "sota:cite:benihaddadene2026ticda",
+      "label": "{TICDA: Tabular In-Context Data Attribution}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "benihaddadene2026ticda",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "blanchard2000shocks"
+      ],
+      "detail": "",
+      "id": "sota:cite:blanchard2000shocks",
+      "label": "{The Role of Shocks and Institutions in the Rise of European Unemployment: the Aggregate Evidence}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "blanchard2000shocks",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "buckmann2023workflow"
+      ],
+      "detail": "",
+      "id": "sota:cite:buckmann2023workflow",
+      "label": "An Interpretable Machine Learning Workflow with an Application to Economic Forecasting",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "buckmann2023workflow",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "carriero2024macro"
+      ],
+      "detail": "",
+      "id": "sota:cite:carriero2024macro",
+      "label": "{Macroeconomic Forecasting with Large Language Models}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "carriero2024macro",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "carriero2026macrocast"
+      ],
+      "detail": "",
+      "id": "sota:cite:carriero2026macrocast",
+      "label": "{MACROCAST: A Vintage-Consistent Time Series Foundation Model for Real-Time Macroeconomic Forecasting}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "carriero2026macrocast",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "chen2023tsmixer"
+      ],
+      "detail": "",
+      "id": "sota:cite:chen2023tsmixer",
+      "label": "{TSMixer: An All-MLP Architecture for Time Series Forecasting}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "chen2023tsmixer",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "cohen1960kappa"
+      ],
+      "detail": "",
+      "id": "sota:cite:cohen1960kappa",
+      "label": "{A Coefficient of Agreement for Nominal Scales}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "cohen1960kappa",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "diebold1995comparing"
+      ],
+      "detail": "",
+      "id": "sota:cite:diebold1995comparing",
+      "label": "Comparing Predictive Accuracy",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "diebold1995comparing",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "edge2024graphrag"
+      ],
+      "detail": "",
+      "id": "sota:cite:edge2024graphrag",
+      "label": "From Local to Global: A {Graph RAG} Approach to Query-Focused Summarization",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "edge2024graphrag",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "elsby2013dynamics"
+      ],
+      "detail": "",
+      "id": "sota:cite:elsby2013dynamics",
+      "label": "{Unemployment Dynamics in the OECD}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "elsby2013dynamics",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "feder2022causal"
+      ],
+      "detail": "",
+      "id": "sota:cite:feder2022causal",
+      "label": "Causal Inference in Natural Language Processing: Estimation, Prediction, Interpretation and Beyond",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "feder2022causal",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "friedman2001greedy"
+      ],
+      "detail": "",
+      "id": "sota:cite:friedman2001greedy",
+      "label": "{Greedy function approximation: A gradient boosting machine}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "friedman2001greedy",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gibbs2021adaptive"
+      ],
+      "detail": "",
+      "id": "sota:cite:gibbs2021adaptive",
+      "label": "Adaptive Conformal Inference Under Distribution Shift",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "gibbs2021adaptive",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "giupponi2022insure"
+      ],
+      "detail": "",
+      "id": "sota:cite:giupponi2022insure",
+      "label": "{Should We Insure Workers or Jobs During Recessions?}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "giupponi2022insure",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gneiting2007scoring"
+      ],
+      "detail": "",
+      "id": "sota:cite:gneiting2007scoring",
+      "label": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "gneiting2007scoring",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "goulet2024dual"
+      ],
+      "detail": "",
+      "id": "sota:cite:goulet2024dual",
+      "label": "{Dual Interpretation of Machine Learning Forecasts}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "goulet2024dual",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hall2022recoveries"
+      ],
+      "detail": "",
+      "id": "sota:cite:hall2022recoveries",
+      "label": "{The inexorable recoveries of unemployment}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "hall2022recoveries",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "harvey1997testing"
+      ],
+      "detail": "",
+      "id": "sota:cite:harvey1997testing",
+      "label": "Testing the equality of prediction mean squared errors",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "harvey1997testing",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hertel2026load"
+      ],
+      "detail": "",
+      "id": "sota:cite:hertel2026load",
+      "label": "{Explainable Load Forecasting with Covariate-Informed Time Series Foundation Models}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "hertel2026load",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "heskes2020causal"
+      ],
+      "detail": "",
+      "id": "sota:cite:heskes2020causal",
+      "label": "Causal {Shapley} Values: Exploiting Causal Knowledge to Explain Individual Predictions of Complex Models",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "heskes2020causal",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1113,15 +1397,15 @@
     },
     {
       "cite_keys": [
-        "hyndman2006another"
+        "jain2019attention"
       ],
       "detail": "",
-      "id": "sota:cite:hyndman2006another",
-      "label": "Another Look at Measures of Forecast Accuracy",
+      "id": "sota:cite:jain2019attention",
+      "label": "{Attention is not Explanation}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "hyndman2006another",
+        "locator": "jain2019attention",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1131,15 +1415,15 @@
     },
     {
       "cite_keys": [
-        "hyndman2008automatic"
+        "janzing2020causal"
       ],
       "detail": "",
-      "id": "sota:cite:hyndman2008automatic",
-      "label": "Automatic Time Series Forecasting: The forecast Package for {R}",
+      "id": "sota:cite:janzing2020causal",
+      "label": "Feature Relevance Quantification in Explainable {AI}: A Causal Problem",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "hyndman2008automatic",
+        "locator": "janzing2020causal",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1149,15 +1433,105 @@
     },
     {
       "cite_keys": [
-        "kingma2015adam"
+        "jutte2025cshap"
       ],
       "detail": "",
-      "id": "sota:cite:kingma2015adam",
-      "label": "Adam: A Method for Stochastic Optimization",
+      "id": "sota:cite:jutte2025cshap",
+      "label": "{C-SHAP} for Time Series: An Approach to High-Level Temporal Explanations",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "kingma2015adam",
+        "locator": "jutte2025cshap",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kobayashi2020norms"
+      ],
+      "detail": "",
+      "id": "sota:cite:kobayashi2020norms",
+      "label": "{Attention is Not Only a Weight: Analyzing Transformers with Vector Norms}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "kobayashi2020norms",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lai2017lstnet"
+      ],
+      "detail": "",
+      "id": "sota:cite:lai2017lstnet",
+      "label": "Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "lai2017lstnet",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lewis2020retrieval"
+      ],
+      "detail": "",
+      "id": "sota:cite:lewis2020retrieval",
+      "label": "Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "lewis2020retrieval",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lim2019temporal"
+      ],
+      "detail": "",
+      "id": "sota:cite:lim2019temporal",
+      "label": "{Temporal Fusion Transformers for interpretable multi-horizon time series forecasting}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "lim2019temporal",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lucas1976critique"
+      ],
+      "detail": "",
+      "id": "sota:cite:lucas1976critique",
+      "label": "{Econometric policy evaluation: A critique}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "lucas1976critique",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1185,15 +1559,141 @@
     },
     {
       "cite_keys": [
-        "luxburg2010clustering"
+        "manrique2026psanh"
       ],
       "detail": "",
-      "id": "sota:cite:luxburg2010clustering",
-      "label": "Clustering Stability: An Overview",
+      "id": "sota:cite:manrique2026psanh",
+      "label": "{Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "luxburg2010clustering",
+        "locator": "manrique2026psanh",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "marcellino2006direct"
+      ],
+      "detail": "",
+      "id": "sota:cite:marcellino2006direct",
+      "label": "{A comparison of direct and iterated multistep AR methods for forecasting macroeconomic time series}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "marcellino2006direct",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "monteromanso2020principles"
+      ],
+      "detail": "",
+      "id": "sota:cite:monteromanso2020principles",
+      "label": "Principles and algorithms for forecasting groups of time series: Locality and globality",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "monteromanso2020principles",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "mortensen1994job"
+      ],
+      "detail": "",
+      "id": "sota:cite:mortensen1994job",
+      "label": "{Job Creation and Job Destruction in the Theory of Unemployment}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "mortensen1994job",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "oreshkin2019nbeats"
+      ],
+      "detail": "",
+      "id": "sota:cite:oreshkin2019nbeats",
+      "label": "{N-BEATS: Neural basis expansion analysis for interpretable time series forecasting}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "oreshkin2019nbeats",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "owen1977unions"
+      ],
+      "detail": "",
+      "id": "sota:cite:owen1977unions",
+      "label": "Values of Games with a Priori Unions",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "owen1977unions",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "owen2007pigeonhole"
+      ],
+      "detail": "",
+      "id": "sota:cite:owen2007pigeonhole",
+      "label": "{The Pigeonhole Bootstrap}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "owen2007pigeonhole",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "pearl2009causality"
+      ],
+      "detail": "",
+      "id": "sota:cite:pearl2009causality",
+      "label": "Causality: Models, Reasoning, and Inference",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "pearl2009causality",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1221,15 +1721,15 @@
     },
     {
       "cite_keys": [
-        "rasmussen2006gaussian"
+        "rieger2019aggregating"
       ],
       "detail": "",
-      "id": "sota:cite:rasmussen2006gaussian",
-      "label": "Gaussian Processes for Machine Learning",
+      "id": "sota:cite:rieger2019aggregating",
+      "label": "{Aggregating explanation methods for stable and robust explainability}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "rasmussen2006gaussian",
+        "locator": "rieger2019aggregating",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1239,15 +1739,15 @@
     },
     {
       "cite_keys": [
-        "rousseeuw1987silhouettes"
+        "romano2019conformalized"
       ],
       "detail": "",
-      "id": "sota:cite:rousseeuw1987silhouettes",
-      "label": "Silhouettes: A Graphical Aid to the Interpretation and Validation of Cluster Analysis",
+      "id": "sota:cite:romano2019conformalized",
+      "label": "Conformalized Quantile Regression",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "rousseeuw1987silhouettes",
+        "locator": "romano2019conformalized",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1257,15 +1757,15 @@
     },
     {
       "cite_keys": [
-        "rumelhart1986learning"
+        "rundel2024tabpfn"
       ],
       "detail": "",
-      "id": "sota:cite:rumelhart1986learning",
-      "label": "Learning Representations by Back-Propagating Errors",
+      "id": "sota:cite:rundel2024tabpfn",
+      "label": "{Interpretable Machine Learning for TabPFN}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "rumelhart1986learning",
+        "locator": "rundel2024tabpfn",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1275,15 +1775,15 @@
     },
     {
       "cite_keys": [
-        "schlegel2025explainable"
+        "sharpe2023narrative"
       ],
       "detail": "",
-      "id": "sota:cite:schlegel2025explainable",
-      "label": "Towards Explainable Deep Clustering for Time Series Data",
+      "id": "sota:cite:sharpe2023narrative",
+      "label": "{The power of narrative sentiment in economic forecasts}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "schlegel2025explainable",
+        "locator": "sharpe2023narrative",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1293,15 +1793,15 @@
     },
     {
       "cite_keys": [
-        "sundararajan2017axiomatic"
+        "singh2025agentic"
       ],
       "detail": "",
-      "id": "sota:cite:sundararajan2017axiomatic",
-      "label": "Axiomatic Attribution for Deep Networks",
+      "id": "sota:cite:singh2025agentic",
+      "label": "Agentic Retrieval-Augmented Generation: A Survey on Agentic {RAG}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "sundararajan2017axiomatic",
+        "locator": "singh2025agentic",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1311,15 +1811,87 @@
     },
     {
       "cite_keys": [
-        "wilcoxon1945individual"
+        "taieb2012review"
       ],
       "detail": "",
-      "id": "sota:cite:wilcoxon1945individual",
-      "label": "Individual Comparisons by Ranking Methods",
+      "id": "sota:cite:taieb2012review",
+      "label": "{A review and comparison of strategies for multi-step ahead time series forecasting based on the NN5 forecasting competition}",
       "outside_pool": true,
       "paper_blocks": [],
       "source": {
-        "locator": "wilcoxon1945individual",
+        "locator": "taieb2012review",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "verga2024juries"
+      ],
+      "detail": "",
+      "id": "sota:cite:verga2024juries",
+      "label": "Replacing Judges with Juries: Evaluating {LLM} Generations with a Panel of Diverse Models",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "verga2024juries",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wallat2024faithfulness"
+      ],
+      "detail": "",
+      "id": "sota:cite:wallat2024faithfulness",
+      "label": "Correctness is not Faithfulness in {RAG} Attributions",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "wallat2024faithfulness",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "wiegreffe2019attention"
+      ],
+      "detail": "",
+      "id": "sota:cite:wiegreffe2019attention",
+      "label": "{Attention is not not Explanation}",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "wiegreffe2019attention",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "winter1989levels"
+      ],
+      "detail": "",
+      "id": "sota:cite:winter1989levels",
+      "label": "A Value for Cooperative Games with Levels Structure of Cooperation",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "winter1989levels",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1346,28 +1918,10 @@
       "type": "sota"
     },
     {
-      "cite_keys": [
-        "zou2005regularization"
-      ],
-      "detail": "",
-      "id": "sota:cite:zou2005regularization",
-      "label": "Regularization and Variable Selection Via the Elastic Net",
-      "outside_pool": true,
-      "paper_blocks": [],
-      "source": {
-        "locator": "zou2005regularization",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
       "concept_kind": "equation",
-      "detail": "(1-\\phi_c L)(1-\\Phi_c L^{4})\\,u_{c,t}=\\varepsilon_{c,t},",
-      "id": "base_concept:eq:sarima",
-      "label": "eq:sarima",
+      "detail": "f_h(\\mathbf{X},\\mathbf{c})=\\tfrac12\\bigl[f^{\\mathrm{tree}}_h(\\mathbf{X},\\mathbf{c})+f^{\\mathrm{att}}_h(\\mathbf{X},\\mathbf{c})\\bigr],\\qquad h\\in\\{1,2,3,4\\}.",
+      "id": "base_concept:eq:forecaster",
+      "label": "eq:forecaster",
       "paper_blocks": [
         "materials-and-methods.mm-borrowed-machinery"
       ],
@@ -1382,9 +1936,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\mathbf{W}=\\bigl(\\mathbf{Z}^{\\top}\\boldsymbol{\\Lambda}\\mathbf{Z}+\\alpha\\mathbf{I}\\bigr)^{-1}\\mathbf{Z}^{\\top}\\boldsymbol{\\Lambda}\\mathbf{Y},",
-      "id": "base_concept:eq:ridge",
-      "label": "eq:ridge",
+      "detail": "\\tilde x_{\\tau\\kappa}=o_{\\tau\\kappa}\\,\\frac{x_{\\tau\\kappa}-\\ell_\\kappa}{\\sigma_\\kappa},\\qquad \\tilde\\ell_\\kappa=\\frac{\\ell_\\kappa-\\mu_\\kappa}{\\varsigma_\\kappa},\\qquad \\tilde y_{i,t,h}=\\frac{y_{i,t,h}}{s_i},",
+      "id": "base_concept:eq:scales",
+      "label": "eq:scales",
       "paper_blocks": [
         "materials-and-methods.mm-borrowed-machinery"
       ],
@@ -1399,9 +1953,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{y}_{h}(\\mathbf{z})=\\mathbf{k}(\\mathbf{z})^{\\top}\\bigl(\\mathbf{K}+\\sigma^{2}\\mathbf{I}\\bigr)^{-1}\\mathbf{y}_{h},\\qquad \\mathcal{K}(\\mathbf{z},\\mathbf{z}')=\\exp\\Bigl(-\\tfrac{1}{2}\\sum_{j}(\\tilde z_j-\\tilde z'_j)^2/\\ell_j^2\\Bigr),",
-      "id": "base_concept:eq:gp",
-      "label": "eq:gp",
+      "detail": "F^{(k)}_h(\\mathbf{w})=F^{(k-1)}_h(\\mathbf{w})+\\eta\\sum_{b=1}^{8}\\gamma_{kb}\\,\\mathbf{1}[\\mathbf{w}\\in B_{kb}],\\qquad f^{\\mathrm{tree}}_h=s_i\\,F^{(200)}_h,",
+      "id": "base_concept:eq:trees",
+      "label": "eq:trees",
       "paper_blocks": [
         "materials-and-methods.mm-borrowed-machinery"
       ],
@@ -1416,9 +1970,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{\\mathbf{y}}=\\mathbf{W}_2\\,\\delta\\bigl(\\operatorname{ReLU}(\\mathbf{W}_1\\tilde{\\mathbf{z}}+\\mathbf{b}_1)\\bigr)+\\mathbf{b}_2,",
-      "id": "base_concept:eq:mlp",
-      "label": "eq:mlp",
+      "detail": "\\mathcal{L}^{\\mathrm{tree}}_h=\\sum_{(i,t)\\in\\Omega_h}\\bigl|\\tilde y_{i,t,h}-F_h(\\mathbf{w}_{i,t})\\bigr|.",
+      "id": "base_concept:eq:treeloss",
+      "label": "eq:treeloss",
       "paper_blocks": [
         "materials-and-methods.mm-borrowed-machinery"
       ],
@@ -1433,9 +1987,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{\\mathbf{y}}=\\sum_{j=1}^{J}\\operatorname{interp}\\bigl(\\boldsymbol{\\kappa}_j\\bigr),\\qquad \\boldsymbol{\\kappa}_j=\\operatorname{MLP}_j\\bigl(\\operatorname{pool}_j(\\mathbf{r}_j)\\bigr),\\qquad \\mathbf{r}_{j+1}=\\mathbf{r}_j-\\hat{\\mathbf{r}}_j,",
-      "id": "base_concept:eq:nhits",
-      "label": "eq:nhits",
+      "detail": "\\begin{split} \\mathbf{h}_p&=A_1\\bigl(\\tilde x_{2p-1,1},\\tilde x_{2p,1},o_{2p-1,1},o_{2p,1}\\bigr)+\\boldsymbol\\pi_p,\\quad p=1,\\dots,4,\\\\ \\mathbf{h}_5&=A_2(\\mathbf{r}_1)+\\boldsymbol\\pi_5,\\qquad \\mathbf{e}_\\kappa=A_3(\\mathbf{r}_\\kappa)+\\boldsymbol\\iota_\\kappa,\\quad \\kappa=2,\\dots,26, \\end{split}",
+      "id": "base_concept:eq:tokens",
+      "label": "eq:tokens",
       "paper_blocks": [
         "materials-and-methods.mm-borrowed-machinery"
       ],
@@ -1450,7 +2004,7 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\operatorname{Att}(\\mathbf{Q},\\mathbf{K}_{\\mathrm{a}},\\mathbf{U})=\\operatorname{softmax}\\Bigl(\\frac{\\mathbf{Q}\\mathbf{K}_{\\mathrm{a}}^{\\top}}{\\sqrt{\\nu}}\\Bigr)\\mathbf{U},",
+      "detail": "\\operatorname{head}_a(\\mathbf{Q},\\mathbf{S})=\\operatorname{softmax}\\!\\Bigl(\\tfrac{1}{\\sqrt{8}}\\,\\mathbf{Q}\\mathbf{W}^{q}_a\\bigl(\\mathbf{S}\\mathbf{W}^{k}_a\\bigr)^{\\top}\\Bigr)\\mathbf{S}\\mathbf{W}^{v}_a,\\qquad a=1,\\dots,4,",
       "id": "base_concept:eq:attention",
       "label": "eq:attention",
       "paper_blocks": [
@@ -1467,9 +2021,94 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\mathcal{L}(g,\\psi)=\\frac{1}{N}\\sum_{i=1}^{N}\\frac{1}{|\\mathcal{H}_i|}\\sum_{j\\in\\mathcal{H}_i}\\Bigl(x_{ij}-\\psi\\bigl(g(\\mathbf{x}_i\\odot\\mathbf{m}_i,\\mathbf{m}_i)\\bigr)_j\\Bigr)^2.",
-      "id": "novelty_concept:eq:masked",
-      "label": "eq:masked",
+      "detail": "\\begin{split} \\mathbf{H}'&=\\mathbf{H}+\\operatorname{Att}\\bigl(N(\\mathbf{H}),N(\\mathbf{H})\\bigr),\\qquad \\mathbf{H}''=\\mathbf{H}'+\\operatorname{FF}\\bigl(N(\\mathbf{H}')\\bigr),\\\\ \\mathbf{h}_5&\\leftarrow\\mathbf{h}''_5+\\operatorname{Att}\\bigl(N(\\mathbf{h}''_5),\\mathbf{E}\\bigr), \\end{split}",
+      "id": "base_concept:eq:layers",
+      "label": "eq:layers",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 7",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{G}(\\mathbf{X},\\mathbf{c})=\\underbrace{A_4\\bigl(\\operatorname{vec}\\mathbf{H},\\boldsymbol\\epsilon_i,\\boldsymbol\\zeta_i,\\mathbf{q}_t\\bigr)}_{\\text{attention}}+\\underbrace{A_5\\bigl(\\tilde x_{1,1},\\dots,\\tilde x_{7,1},\\tilde\\ell_1,\\mathbf{q}_t\\bigr)+\\boldsymbol\\omega_{i,q}}_{\\text{direct}}\\in\\mathbb{R}^4,",
+      "id": "base_concept:eq:output",
+      "label": "eq:output",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 8",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathcal{L}^{\\mathrm{att}}=\\frac{1}{|\\Omega|}\\sum_{(i,t,h)\\in\\Omega}\\lambda\\bigl(\\tilde y_{i,t,h}-G_h\\bigr),\\qquad \\lambda(e)=\\begin{cases}e^2,&|e|<\\tfrac12,\\\\ |e|-\\tfrac14,&\\text{otherwise,}\\end{cases}",
+      "id": "base_concept:eq:attloss",
+      "label": "eq:attloss",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 9",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\lambda_\\nu(e)=\\max\\bigl\\{\\nu e,\\,(\\nu-1)e\\bigr\\},\\qquad \\nu\\in\\{0.05,\\,0.95\\},",
+      "id": "base_concept:eq:pinball",
+      "label": "eq:pinball",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 10",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\xi_{i,t,h}=\\max\\bigl\\{\\underline f_h-y_{i,t,h},\\;y_{i,t,h}-\\overline f_h\\bigr\\},\\qquad \\mathcal{I}_{i,t,h}=\\bigl[\\underline f_h-\\hat q,\\;\\overline f_h+\\hat q\\,\\bigr],",
+      "id": "base_concept:eq:interval",
+      "label": "eq:interval",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "x_\\tau=x_8-\\sum_{s=\\tau}^{7}\\delta_s ,\\qquad \\tau=1,\\dots,7.",
+      "id": "novelty_concept:eq:pieces",
+      "label": "eq:pieces",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1484,9 +2123,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\{\\boldsymbol{\\mu}_1,\\dots,\\boldsymbol{\\mu}_K\\}=\\arg\\min_{\\boldsymbol{\\mu}_k\\in\\{g(\\mathbf{x}_1),\\dots,g(\\mathbf{x}_N)\\}}\\ \\sum_{i=1}^{N}\\min_{k}\\bigl\\|g(\\mathbf{x}_i)-\\boldsymbol{\\mu}_k\\bigr\\|_2 .",
-      "id": "novelty_concept:eq:medoids",
-      "label": "eq:medoids",
+      "detail": "f(\\mathbf{z})-f(\\mathbf{z}^{\\circ})=\\sum_{j=1}^{J}a_j(\\mathbf{z},\\mathbf{z}^{\\circ}).",
+      "id": "novelty_concept:eq:additive",
+      "label": "eq:additive",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1501,9 +2140,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "M(\\mathbf{x};k_i)=\\frac{d_{\\mathrm{riv}}(\\mathbf{x})-d_{k_i}(\\mathbf{x})}{\\max\\{d_{\\mathrm{riv}}(\\mathbf{x}),d_{k_i}(\\mathbf{x})\\}+\\eta}\\in[-1,1],",
-      "id": "novelty_concept:eq:margin",
-      "label": "eq:margin",
+      "detail": "\\phi_j=\\sum_{S\\subseteq\\{1,\\dots,J\\}\\setminus\\{j\\}}\\frac{|S|!\\,(J-1-|S|)!}{J!}\\bigl[v(S\\cup\\{j\\})-v(S)\\bigr].",
+      "id": "novelty_concept:eq:shapley",
+      "label": "eq:shapley",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1518,9 +2157,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "D_i(b)=\\mathbb{E}\\bigl[M(\\mathbf{x}_i;k_i)-M(\\tilde{\\mathbf{x}}_{i,b};k_i)\\bigr].",
-      "id": "novelty_concept:eq:drop",
-      "label": "eq:drop",
+      "detail": "\\psi_e(\\mathbf{z},\\mathbf{z}^{\\circ})=(z_e-z^{\\circ}_e)\\int_0^1\\frac{\\partial f}{\\partial z_e}\\bigl(\\mathbf{z}^{\\circ}+\\alpha(\\mathbf{z}-\\mathbf{z}^{\\circ})\\bigr)\\,d\\alpha .",
+      "id": "novelty_concept:eq:ig",
+      "label": "eq:ig",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1535,9 +2174,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\Delta M_i=D_i(b_i^{\\star})-D_i(b_i^{\\mathrm{c}}).",
-      "id": "novelty_concept:eq:mdrop",
-      "label": "eq:mdrop",
+      "detail": "\\begin{split} \\phi_{jm}=\\sum_{S\\not\\ni g}\\frac{|S|!\\,(7-|S|)!}{8!}&\\sum_{K\\subseteq g\\setminus\\{j\\}}\\frac{|K|!\\,(n_g-1-|K|)!}{n_g!}\\\\ &\\times\\sum_{T\\subseteq W\\setminus\\{m\\}}\\frac{|T|!\\,(2-|T|)!}{3!}\\bigl[v_j(S,K,T\\cup\\{m\\})-v_j(S,K,T)\\bigr]. \\end{split}",
+      "id": "novelty_concept:eq:nested",
+      "label": "eq:nested",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1552,9 +2191,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\Delta_{\\mathrm{XAI}}=\\frac{1}{|\\mathcal{E}|}\\sum_{i\\in\\mathcal{E}}\\bigl(\\Delta M_i-\\Delta M_i^{\\mathrm{pl}}\\bigr)",
-      "id": "novelty_concept:eq:xai",
-      "label": "eq:xai",
+      "detail": "f=b+\\sum_{j=1}^{J}\\phi_j=b+\\sum_{j=1}^{J}\\sum_{m\\in W}\\phi_{jm}.",
+      "id": "novelty_concept:eq:sum",
+      "label": "eq:sum",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1569,9 +2208,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "A_i=\\mathbf{1}\\{M_i\\geq\\tau_M\\}\\,\\mathbf{1}\\{S_i\\geq\\tau_S\\}\\,\\mathbf{1}\\{\\Delta M_i\\geq\\tau_{\\Delta}\\}\\,\\mathbf{1}\\{R_i\\geq\\tau_{R}\\}.",
-      "id": "novelty_concept:eq:gate",
-      "label": "eq:gate",
+      "detail": "\\psi_{jm}=\\frac1R\\sum_{r=1}^{R}\\,\\sum_{e\\in E_{jm}}\\psi_e\\bigl(\\mathbf{z},\\mathbf{z}^{(r)}\\bigr),",
+      "id": "novelty_concept:eq:path",
+      "label": "eq:path",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1586,9 +2225,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{r}_i=\\sigma\\bigl(\\beta_0+\\boldsymbol{\\beta}^{\\top}\\mathbf{z}_i\\bigr),\\qquad \\sigma(u)=\\frac{1}{1+e^{-u}},",
-      "id": "novelty_concept:eq:learned",
-      "label": "eq:learned",
+      "detail": "\\operatorname{sign}\\phi^{\\mathrm{tree}}_{jm}=\\operatorname{sign}\\phi^{\\mathrm{att}}_{jm}=\\operatorname{sign}\\psi^{\\mathrm{tree}}_{jm}=\\operatorname{sign}\\psi^{\\mathrm{att}}_{jm}.",
+      "id": "novelty_concept:eq:confirmed",
+      "label": "eq:confirmed",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -1602,13 +2241,200 @@
       "type": "novelty_concept"
     },
     {
-      "detail": "Success criterion: zero conflicting keys, forward-dependent statistics, mixed-fit paths or post-issue releases in the admitted set. Inject a late donor, a revised input, an unknown vintage, a constant history and a break as rejection fixtures. Require each to produce its intended exclusion or retrospective-only status. Unsupported inputs must not be silently imputed.",
+      "concept_kind": "equation",
+      "detail": "\\phi_{js}=\\psi_{js}+\\Bigl(\\phi_{j}^{\\mathrm{ly}}-\\sum_{l=4}^{7}\\psi_{jl}\\Bigr)\\frac{|\\psi_{js}|}{\\sum_{l=4}^{7}|\\psi_{jl}|},\\qquad s\\in\\{4,\\dots,7\\},",
+      "id": "novelty_concept:eq:placed",
+      "label": "eq:placed",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 9",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\beta^{k}_{jm,h}=\\operatorname{Cov}\\bigl(\\phi^{k}_{jm,h},z_{jm}\\bigr)/\\operatorname{Var}\\bigl(z_{jm}\\bigr),\\qquad k\\in\\{\\mathrm{tree},\\mathrm{att}\\},",
+      "id": "novelty_concept:eq:slope",
+      "label": "eq:slope",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 10",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\operatorname{sign}\\beta^{\\mathrm{tree}}_{jm,h}=\\operatorname{sign}\\beta^{\\mathrm{att}}_{jm,h},\\qquad 0\\notin I(\\beta^{\\mathrm{tree}}_{jm,h})\\cup I(\\beta^{\\mathrm{att}}_{jm,h}),",
+      "id": "novelty_concept:eq:clear",
+      "label": "eq:clear",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\begin{split} C^{\\mathrm{tree}}(\\mathbf{z},\\mathbf{z}')&=\\frac14\\sum_{h=1}^{4}\\frac{\\sum_{k}\\varrho_{hk}\\,\\mathbf{1}[b_{hk}(\\mathbf{z})=b_{hk}(\\mathbf{z}')]}{\\sum_{k}\\varrho_{hk}},\\\\ C^{\\mathrm{att}}(\\mathbf{z},\\mathbf{z}')&=\\cos\\bigl(\\mathbf{m}(\\mathbf{z})-\\bar{\\mathbf{m}},\\,\\mathbf{m}(\\mathbf{z}')-\\bar{\\mathbf{m}}\\bigr), \\end{split}",
+      "id": "novelty_concept:eq:close",
+      "label": "eq:close",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 12",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\chi_\\kappa=\\frac{\\vartheta_\\kappa}{\\sum_{\\kappa'=2}^{26}\\vartheta_{\\kappa'}},\\qquad \\vartheta_\\kappa=\\frac12\\sum_{l=1}^{2}\\Bigl\\lVert\\sum_{a=1}^{4}\\varpi^{(l)}_{a\\kappa}\\bigl(\\mathbf{e}_\\kappa\\mathbf{W}^{v,(l)}_a+\\mathbf{b}^{v,(l)}_a\\bigr)\\mathbf{W}^{o,(l)}_a\\Bigr\\rVert .",
+      "id": "novelty_concept:eq:attshare",
+      "label": "eq:attshare",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 13",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\rho^{(r)}_{ij}=\\bigl(d^{(r)}_{ij},\\,[\\underline{t}^{(r)}_{ij},\\overline{t}^{(r)}_{ij}],\\,c^{(r)}_{ij},\\,\\theta^{(r)}_{ij}\\bigr),",
+      "id": "novelty_concept:eq:record",
+      "label": "eq:record",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 14",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "s_{ij}=\\begin{cases}d,&\\text{if } \\sum_{r=1}^{3}\\mathbf{1}\\bigl[\\rho^{(r)}_{ij}\\in\\mathcal{V}\\bigr]\\,\\mathbf{1}\\bigl[d^{(r)}_{ij}=d\\bigr]\\ge 2 \\text{ for a direction } d,\\\\ \\text{silence},&\\text{otherwise,}\\end{cases}",
+      "id": "novelty_concept:eq:vote",
+      "label": "eq:vote",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 15",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "D_i=\\sum_{j=1}^{J}w_{ij}\\,\\mathbf{1}\\bigl[s_{ij}=d^{\\circ}_{ij},\\,n_{ij}\\ge 2\\bigr],\\qquad w_{ij}=\\frac{|\\phi_{i,j,\\text{last year}}|}{\\sum_{l}|\\phi_{i,l,\\text{last year}}|}.",
+      "id": "novelty_concept:eq:share",
+      "label": "eq:share",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 16",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\Delta_{ij}=\\mathbf{1}\\bigl[s_{ij}=d^{\\circ}_{ij}\\bigr]-\\frac{1}{|P_{ij}|}\\sum_{k\\in P_{ij}}\\mathbf{1}\\bigl[s_{kj}=d^{\\circ}_{ij}\\bigr],",
+      "id": "novelty_concept:eq:own",
+      "label": "eq:own",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 17",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{r}_{jc}=\\mathbf{A}_c^{\\top}\\mathbf{v}_{jc},\\qquad (\\mathbf{A}_c,\\mathbf{t}_c)=\\operatorname*{arg\\,min}_{\\mathbf{A},\\mathbf{t}}\\sum_{i\\in c}\\bigl\\|\\mathbf{p}_i-\\mathbf{A}^{\\top}\\boldsymbol\\tau_i-\\mathbf{t}\\bigr\\|^2,\\qquad \\lambda_{jc}\\propto\\sum_{k=1}^{2}e_{ck}\\,|v_{jc,k}| .",
+      "id": "novelty_concept:eq:plane",
+      "label": "eq:plane",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 18",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "f_i-f_{i'}=(b_i-b_{i'})+\\sum_{j=1}^{J}\\sum_{m\\in W}\\bigl(\\phi_{i,jm}-\\phi_{i',jm}\\bigr),",
+      "id": "novelty_concept:eq:contrast",
+      "label": "eq:contrast",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 19",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "detail": "Hypothesis: precondition of all the others. It covers the inputs of the forecaster [claims:1] and the documents [claims:9].; Success criterion: no origin uses a value dated after it, no target crosses a survey break, and every explained case has a report assigned by economy and year.",
       "id": "experiment:E0",
-      "label": "| Which histories and issues are observable?",
+      "label": "| Which quarters, series and reports can be used?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E0]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1616,13 +2442,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: report the binomial interval around the simulated false-positive probability in each null. The upper one-sided 95% bound must not exceed 0.10 at nominal 0.05. Require a lower one-sided 95% power bound of at least 0.80 for the declared separated alternative. Otherwise treat downstream null rejection as uncalibrated or underpowered. This is a design tolerance, not proof of power for real data.",
+      "detail": "Hypothesis: H1, on the mean of the two members [claims:1].; Success criterion: over the path of four quarters no corrected paired test separates PTAH from the best of the other forecasters, and PTAH is separated from persistence.",
       "id": "experiment:E1",
-      "label": "| Synthetic falsification with known truth",
+      "label": "| Is PTAH accurate enough to be explained?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E1]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1630,13 +2456,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: all four favorable effects (more gain, separation and stability, less boundary mass) must exceed each fitted null under the prespecified H1a family. Require the Monte Carlo rule and Holm adjustment for the twelve contrasts. Undefined partitions or insufficient power are inconclusive. Otherwise report which conditions fail and retain continuous or pairwise descriptions instead of declaring economic types.",
+      "detail": "Hypothesis: H2, on the nested parts [claims:2] [claims:3], the second method [claims:4], the mark [claims:5] and the dates [claims:6].; Success criterion: the share of confirmed last-year reasons that keep their sign under the other choices of the explanation exceeds that of other reasons of equal size, with an interval above zero.",
       "id": "experiment:E2",
-      "label": "| Transferable shapes and deep representations",
+      "label": "| Are confirmed reasons more stable?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E2]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1644,13 +2470,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: H1b needs both contrasts. H1c needs a positive lower bound on equal-weight mean risk gain of B7 against each of B4, B5 and the matched placebo. For each control subtract B7 risk from its risk and average the seven differences with equal weights. Use paired redraws with reselection and the common five-test family. Do not count B0 as a matched-quota winner. Report raw and supported counts even if comparison is inconclusive.",
+      "detail": "Hypothesis: H3, on the slopes [claims:7] and on the rule for a firm relation [claims:8].; Success criterion: in both members, at every horizon, the slope of the whole forecast on the level of unemployment is below zero and the one on its last-year change is above zero.",
       "id": "experiment:E3",
-      "label": "| Explanation, refusal and the order ablation",
+      "label": "| What does the forecast expect after a high level and after a rise?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E3]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1658,13 +2484,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: require a positive adjusted lower bound on each primary contrast at the prespecified scale. A subset of positive contrasts is partial support, not a full-panel difference. With no comparable triplets record the missing scope. Repeat with a tighter distance caliper and a balanced date distribution as sensitivities; neither rescues the primary comparison.",
+      "detail": "Hypothesis: H4, on the documented share of the weight [claims:9].; Success criterion: the documented share, beyond what the reports of other economies document, is larger with the weights of PTAH than with weights made from the size of each change, with an interval above zero under the observed rule.",
       "id": "experiment:E4",
-      "label": "| Similar headlines, different adjustments",
+      "label": "| Do the weights fall on documented movements?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E4]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1672,13 +2498,13 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: for paired absolute error at lead one require the one-sided 95% upper confidence bound on F5 minus F0 below 0.05 percentage points for non-inferiority, conditional on independent economic justification before testing. Also show 0.01, 0.02 and 0.03 without selecting a margin by outcome. Without justification report bounds only. Test superiority separately against zero and use Holm over the declared H1e family. An all-fallback outcome gives no incremental evidence.",
+      "detail": "Hypothesis: H5, on the statements behind the documented share [claims:9] and on the display that carries them [claims:10] [claims:11].; Success criterion: the statements of the own report match the data more often than those of the reports of other economies of the year, with an interval above zero.",
       "id": "experiment:E5",
-      "label": "| Does the historical correction help?",
+      "label": "| Does a report describe its own economy?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E5]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1686,27 +2512,27 @@
       "type": "experiment"
     },
     {
-      "detail": "Success criterion: a positive adjusted lower bound for F6 path MAE minus F7 path MAE on the prespecified population. Verify Eq. (35) by comparing direct paired losses with the sum of signed gains on switched decisions over all origins. Rebuild the quota within replicated cohorts; fixed issued decisions are a separate sensitivity. Report lead-one and terminal harm as well as gains. Prioritize gains that do not increase either paired endpoint; flag any adverse point estimate and withhold a safety claim. Do not claim safety from a positive average.",
-      "id": "experiment:E5g",
-      "label": "| Does agreement change the right decisions?",
-      "paper_blocks": [],
-      "source": {
-        "locator": "[exp:E5g]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "experiment"
-    },
-    {
-      "detail": "Success criterion: preserve each parent test's direction, support and multiplicity rules in its declared holdout. For each of the twelve H1a tests, use the larger one-sided Monte Carlo p-value for pooled country transfer and group transfer before Holm correction. Require directional consistency on the separate shock stress test, without interpreting one event as repeated shock evidence. Report individual folds even when pooled tests pass. Name the folds preventing transfer. For the deterministic identity require agreement to absolute tolerance 0.00000001 pp. An unsupported fold is inconclusive; a sign reversal …",
+      "detail": "Hypothesis: H2 and H3 in other designs, with the same parts [claims:2] and the same rule for a relation [claims:8].; Success criterion: descriptive. Count the relations with one sign in every forecaster that reads the input, and compare the parts by rank correlation.",
       "id": "experiment:E6",
-      "label": "| Transport, negative controls and transfer limits",
+      "label": "| Do other forecasters give the same reasons?",
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E6]",
-        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md"
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Hypothesis: H1 and the relations of the added series [claims:1] [claims:8].; Success criterion: an established fall of the error over the origins of 2012 to 2021 without a rise over those of 2022 to 2025.",
+      "id": "experiment:E7",
+      "label": "| Which inputs, and known when?",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E7]",
+        "path": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md"
       },
       "status": {
         "state": "present"
@@ -1724,15 +2550,15 @@
       },
       "status": {
         "phase": "proposal-implementation / experimental-implementation (Results/discussion.json)",
-        "reason": "no Results/discussion.json for the current protocol experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md yet; 1 product(s) answer an older protocol",
+        "reason": "no Results/discussion.json for the current protocol experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md yet; 1 product(s) answer an older protocol",
         "state": "missing"
       },
       "type": "finding"
     },
     {
-      "detail": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, scores them with a continuous margin drop, and withholds unsupported analogies. It also examined how such analogies relate to machine and deep learning forecasts of the next four quarters.",
+      "detail": "This work presented PTAH, a mean of boosted trees and a transformer that forecasts unemployment over four quarters in 28 economies, and DLEA, which says what its forecasts rest on. DLEA responds to three problems of current explanations, which change with the method and the model, mix where an economy stands with what moved lately, and cite no document about the economy. PTAH was among the most accurate of twelve forecasters, and its error is not separated from those of PSANH, SARIMA, and the pre-trained TabICLv2 and Chronos-2, also when PSANH and the pre-trained models read only the labor series. DLEA divides the forecast by input and by level, last year, and older changes, confirms the sign of a reason with a second method in both members, attaches to it a dated quote or a recorded silence, and sets it beside the other economies and the past cases that resemble it.",
       "id": "conclusion:conclusions.concl-block-1",
-      "label": "This paper proposed FG-TPL, which learns prototypes of unemployment episodes, scores them with a continuous margin drop, and withholds unsupported analogies.",
+      "label": "This work presented PTAH, a mean of boosted trees and a transformer that forecasts unemployment over four quarters in 28 economies, and DLEA, which says what its forecasts rest on.",
       "paper_blocks": [
         "conclusions.concl-block-1"
       ],
@@ -1746,9 +2572,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy. Selectivity of similar size also appeared on synthetic nulls without episode classes, so a positive score describes how FG-TPL responds to the selected quarters and not a shared economic mechanism, and the prototypes followed the calendar more than geography. Under generator shift, margin drop was a better gating signal than label flips, yet the conjunctive gate that added faithfulness and edit resistance to margin + stability increased mismatch risk by 0.046 to 0.071. A learned score lowered risk by 0.050 to 0.090 relative to that gate, mostly by dropping the added conditions, and adding margin drop gave no detectable gain. An ablation traced the loss of the conjunctive gate mainly to its margin-drop condition. Margin drop did explain, in single-quarter edits: it located the quarters that separate the true class from its rival above chance on the synthetic panels (post hoc) and, in a pre-declared test, on a second generator with real backgrounds, by 0.164 with the identity representation and 0.086 with the masked Transformer. Shapley values and integrated gradients did better in that test. The declared test against the planted event, whose mask omits the onset quarter, had placed all three methods far below chance. For the headline rate of the real panel, the selectivity of margin drop did not exceed that of a null fitted to the panel. The structural audit found a different source of error: donors from other strata, with similar headline paths, differed more in age and education, and in employment conditions outside Europe. No cluster statistic met both the size and the power criteria on synthetic panels, so the discreteness of episode types was not established. In forecasting, accuracy depended more on whether a model was shared across economies than on which pooled model was used. One ridge model for all e",
+      "detail": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters explained over the years that read the input, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series brought no established gain in accuracy; sentiment gives the clearest new reason, and the relations of GDP are not firm when its figure arrives one quarter late. The level parts do not tell a rate that is usually high from one that has just risen, although the forecast as a whole expects a larger fall where the rate is usually high. PTAH answers to a past slowdown of GDP in the direction of Okun's law, with a size well below that of the panel. The reports fit their own economy better than those of others do, an advantage not established for 2022--2025 alone with the first report of each case. Their advantage over a guess from the common movement of the year comes from the first half of the period and is not established for the European Commission alone. They document a minority of the reasons, even with a second document, and agreement among forecasters did not bring more support from them. The quotes still need a check from outside, since the only one made by a person, an author, did not meet the condition set beforehand. Precedents common to both members were nearer to the outcome than the others of the same case up to 2022, which is not established in the held-out years.",
       "id": "conclusion:conclusions.concl-block-2",
-      "label": "Margin drop gives graded scores where the flip contrast is zero, which was the case in up to 89.2\\% of real-panel episodes, but it does not certify an analogy.",
+      "label": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both.",
       "paper_blocks": [
         "conclusions.concl-block-2"
       ],
@@ -1762,9 +2588,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest. Analogies should be refused with margin + stability, a recommendation based on synthetic panels whose validity on real ones is untested; a learned score of the same two features is worth fitting only when labeled calibration panels exist, because its gain was small. The supporting quarters should be explained with Shapley values or integrated gradients, which located them better in the pre-declared test (the latter also at the lowest cost, Table \\ref{tab:xai}), or with margin drop when a direct measure of the lost margin is wanted, next to the value expected under a null, and structural layers should accompany every analogy that is shown.",
+      "detail": "For an analyst, the practical outcome is a forecast that can be presented reason by reason, where those supported by two methods and by a dated sentence are set apart from those with one support and from the open ones. The reasons also name the series to watch in the next release: a forecast that leans on the last-year change of one input should be read again if that movement turns back. The recorded silences point to information that the yearly outlooks could add, above all on the unemployment of young people and of people with little education. All this holds for the economies, the reports, and the period studied.",
       "id": "conclusion:conclusions.concl-block-3",
-      "label": "For applied labor-market systems, we recommend starting from a pooled linear model and a seasonal autoregression, and adding a deep network only if it improves on both at the horizon of interest.",
+      "label": "For an analyst, the practical outcome is a forecast that can be presented reason by reason, where those supported by two methods and by a dated sentence are set apart from those with one support and from the open ones.",
       "paper_blocks": [
         "conclusions.concl-block-3"
       ],
@@ -1778,9 +2604,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "Future work should fit the learned score on episodes with known outcomes and obtain expert labels for reported analogies, the only direct test of their validity on real panels. Tests of selectivity should use disjoint windows and block resampling to respect temporal dependence . Prospective evaluation on archived labor-force releases from 2026Q4 onward would remove the reliance on one revised data vintage . Transfer to subnational series would provide more units than the 28 economies studied here .",
+      "detail": "Future work can take two directions. The first improves the explanation itself. DLEA could also divide the width of the interval and say which inputs make a forecast uncertain. The parts of tied inputs could respect their identity, so that the reasons of PSANH, whose error is close to that of PTAH, are delivered without large parts that cancel, and causal Shapley values would offer another division of the forecast. The reading of TabICLv2 should be extended to more origins. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. The data of each date should be used in place of the revised ones, in the forecaster and in the contrast with the reports. The three readers should be compared with several independent annotators, who see the title of the chapter beside each passage, and a reading task with analysts would show whether documented reasons improve their judgment. The second direction goes from explaining the forecast to identifying causes of unemployment, which this work does not do and which needs assumptions or variation that a forecaster does not supply. A causal graph of the labor market would state those assumptions , and reforms that reach economies at different dates, or shocks identified outside the panel, would supply the variation. Models that join the labor series with reports, news, and legal texts could date those reforms and measure their intensity, with text acting as treatment, outcome, or control . Such a study would have to fix its design before looking at outcomes and use only text published before each event, since a language model may remember what happened later .",
       "id": "conclusion:conclusions.concl-block-4",
-      "label": "Future work should fit the learned score on episodes with known outcomes and obtain expert labels for reported analogies, the only direct test of their validity on real panels.",
+      "label": "Future work can take two directions.",
       "paper_blocks": [
         "conclusions.concl-block-4"
       ],
@@ -1794,22 +2620,22 @@
       "type": "conclusion"
     }
   ],
-  "protocol": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v10.md",
+  "protocol": "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
-      "base_concept": 6,
+      "base_concept": 11,
       "conclusion": 4,
       "experiment": 8,
       "finding": 0,
-      "hypothesis": 5,
-      "novelty_concept": 8,
+      "hypothesis": 6,
+      "novelty_concept": 19,
       "pillar": 3,
       "problem": 1,
-      "sota": 65,
+      "sota": 92,
       "topic": 1
     },
-    "edges": 15,
+    "edges": 23,
     "missing": [
       "finding"
     ]

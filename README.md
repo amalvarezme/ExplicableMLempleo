@@ -1,41 +1,51 @@
-# Explainable Unemployment Patterns Across Countries
+# Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports
 
-This paper workspace is managed by `papersmith` 0.92.12.
+This workspace holds the paper on **PTAH** and **DLEA**, managed by `papersmith` 0.92.16.
 
-- **Project**: `ExplicableMLempleo`
-- **Research topic**: Explainable machine and deep learning for cross-country clustering of unemployment episodes
-- **Configuration**: `papersmith.yaml`
-- **Proposals**: `proposals/`
-- **Implementations**: `implementations/`
-- **Reference literature**: `guidance/reference-papers/`
-- **Execution drops**: `kaggle-inbox/`
-
-Framework files are synchronized with `smith upgrade`; research
-artifacts remain protected by the workspace preservation contract.
+- **PTAH** (Pooled Tree–Attention Hybrid) forecasts unemployment one to four quarters
+  ahead for 28 economies. It is the mean of boosted trees and a transformer and reads up
+  to 26 series on the labor market, activity, prices, expectations and institutions.
+- **DLEA** (Document-Linked Evidence and Attribution) explains each forecast. Shapley
+  values set the size of each reason, integrated gradients confirm its sign and date it,
+  and a quote from a public report shows who saw the same movement.
 
 ## Paper
 
-*FG-TPL: Faithfulness-Gated Temporal Prototype Learning for Reliable Unemployment Episode Analogies* (working draft).
+- [Paper (PDF)](https://amalvarezme.github.io/ExplicableMLempleo/explained-forecasts.pdf)
+- [Read-only project dashboard](https://amalvarezme.github.io/ExplicableMLempleo/), a dated snapshot
+- [Code, tests, tables of reports and quotes](https://github.com/amalvarezme/ptah-dlea), with the
+  [main tables and figures](https://github.com/amalvarezme/ptah-dlea/tree/main/PTAH-DLEA) apart
+- Companion study, PSANH: [arXiv:2612.42420](https://arxiv.org/abs/2612.42420) and its
+  [code](https://github.com/amalvarezme/unemployment-forecast)
 
-- [Compiled PDF](https://amalvarezme.github.io/ExplicableMLempleo/snapshot/en/api/pdf.pdf)
-- [Read-only project dashboard](https://amalvarezme.github.io/ExplicableMLempleo/)
+## Main findings
 
-Continuous margin drop is a better gating signal than label flips under synthetic
-shift, but the complete rule does not improve on margin plus refit stability.
-Results on the real panel are descriptive. The manuscript, proposals, protocols
-and implementation stay in the local workspace; the dashboard is a dated snapshot.
+- In 2023–2025 PTAH was among the most accurate of twelve forecasters, with a mean error of
+  0.401 points over four quarters. Paired tests did not separate it from PSANH, a seasonal
+  autoregressive model, TabICLv2 or Chronos-2.
+- The series on activity, prices, expectations and institutions brought no established gain
+  in accuracy. They widen the reasons that the forecast can give.
+- Confirmed last-year reasons kept their sign under other choices of the explanation more
+  often than others of equal size, by 0.064 (95% interval 0.020 to 0.110).
+- On labor inputs, reports matched their own economy more often than other reports did, by
+  0.220 (0.133 to 0.312). Over all inputs they documented 0.13 of the total size of the
+  last-year reasons, and 0.20 with a second report.
+- The reasons explain the forecast, not the causes of unemployment.
 
-## Research design
+## Layout
 
-- [OE1 design on the 28-economy quarterly panel (shared with OE2)](docs/OE1-MIXED-PANEL-DESIGN.md)
-- [OE1 provisional plausibility report (25-abstract pool & constellation)](docs/OE1-PLAUSIBILITY-REPORT.md)
-- [Comparing unemployment episodes across countries: problem tree, hypotheses and proof of concept](docs/COMPARATIVE-UNEMPLOYMENT-DESIGN.md)
-- [Initial research plan](docs/INITIAL-PLAN.md)
-- [Candidate panel coverage](docs/data-coverage.csv)
-- [Episode transfer: problem tree, pillars and tests](docs/EPISODE-TRANSFER-DESIGN.md)
-- [Provisional plausibility and Smith status (earlier 22-abstract pass)](docs/PLAUSIBILITY-READBACK.md)
+| Path | Content |
+|---|---|
+| `paper-explained/main.pdf` | The paper |
+| `odd/tasks/evidence-checked-explanations.md` | Specification, tasks and log of the work |
+| `datasets/` | Dataset cards |
+| `papersmith.yaml`, `skills/`, `sections/` | Workspace configuration and tooling |
 
-This is an experimental Smith workspace for explainable clustering of
-country–time unemployment windows, separate from the Hamiltonian scenario
-study. The raw panels and thesis are not vendored. Local tooling and research
-files can be reviewed without the raw data or the resolver cache, which are not published.
+The LaTeX sources, proposals, protocols and implementation stay in the local workspace. The
+raw panels and reports are not included.
+
+## Earlier line of work
+
+The project began with episode analogies between economies (FG-TPL, faithfulness-gated
+temporal prototype learning). That line is closed and is not part of the paper. Its design
+documents stay in [`docs/`](docs/) as a record.

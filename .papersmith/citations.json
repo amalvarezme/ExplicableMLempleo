@@ -207,31 +207,36 @@
     ],
     "equation:5": [
       {
-        "id": "2202.07304",
-        "why": "Source of holding attention heads and normalisation fixed.",
-        "quote": "We identify Attention Heads and LayerNorm as main reasons for such unreliable explanations"
+        "id": "2202.01602",
+        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output",
+        "why": "Two methods can disagree on one prediction, so a reason asks for the sign of both."
       },
       {
-        "id": "2402.05602",
-        "why": "A later refinement of the rules for attention layers.",
-        "quote": "extending the Layer-wise Relevance Propagation attribution method to handle attention layers"
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "they produce different results when applied to a given task",
+        "why": "Same finding on time series, where no single method can be taken as the right one."
       },
       {
-        "id": "1908.08474",
-        "why": "Subtracting the mean over past origins fixes a reference, which is a choice.",
-        "quote": "These differ in how they reference the model, the training data, and the explanation context"
+        "id": "2603.15821",
+        "quote": "models with identical predictive behavior can produce substantially different feature attributions",
+        "why": "The class of the model changes the attributions, so the sign is asked in trees and in a transformer."
       }
     ],
     "equation:6": [
       {
-        "id": "1705.07874",
-        "why": "Parts that add up to the prediction are the property the joined reading restores.",
-        "quote": "a new class of additive feature importance measures"
+        "id": "1703.01365",
+        "quote": "guide the design of a new attribution method called Integrated Gradients",
+        "why": "Source of the path that gives each quarter its share."
       },
       {
-        "id": "2202.01602",
-        "why": "Methods disagree, so the joined reading is one more and not the explanation.",
-        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output"
+        "id": "2211.06507",
+        "quote": "partitioning a sequence into time windows",
+        "why": "Precedent of giving windows of the past an amount of their own with Shapley values."
+      },
+      {
+        "id": "2609.12639",
+        "quote": "different forecast steps depend on different past values",
+        "why": "Reason to date the parts at each horizon."
       }
     ],
     "equation:13": [
@@ -379,19 +384,19 @@
     ],
     "pillar:P1": [
       {
-        "id": "10.1080/24694452.2024.2350982",
-        "why": "Precedent of checking Shapley values against a known process.",
-        "quote": "GeoShapley values are validated against known data-generating processes"
-      },
-      {
         "id": "10.1038/s42256-023-00620-w",
-        "why": "Reason to read a relation with more than one method.",
-        "quote": "they produce different results when applied to a given task"
+        "quote": "they produce different results when applied to a given task",
+        "why": "Reason to read a relation with more than one method."
       },
       {
         "id": "10.1007/s12065-026-01145-y",
-        "why": "Precedent of reading several explanation methods together; it weights them, here they are read one by one.",
-        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods"
+        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods",
+        "why": "Precedent of reading several methods together. It weights them; here the amount is always the Shapley part and the second method only marks and dates it."
+      },
+      {
+        "id": "10.1002/aisy.202400304",
+        "quote": "SHAP and LIME are highly affected by the adopted ML model and feature collinearity",
+        "why": "Reason to ask for the same sign in two classes of model."
       }
     ],
     "pillar:P2": [
@@ -530,13 +535,13 @@
     "equation:1": [
       {
         "id": "2402.19072",
-        "why": "Transformer with exogenous inputs, one of the two forecasters.",
-        "quote": "time series forecasting with exogenous variables"
+        "quote": "time series forecasting with exogenous variables",
+        "why": "Design of the transformer, one of the two members."
       },
       {
         "id": "2205.04216",
-        "why": "Averaging several forecasts is an established way to lower error.",
-        "quote": "mitigating the risk of identifying a single\"best\"forecast"
+        "quote": "mitigating the risk of identifying a single\"best\"forecast",
+        "why": "Averaging several forecasts is an established way to lower error."
       }
     ],
     "equation:3": [
@@ -869,161 +874,104 @@
       {
         "id": "10.1007/s10618-022-00894-5",
         "quote": "data partitioning, error calculation, statistical testing",
-        "why": "Grounds the separation of fitting cutoffs and forecast evaluation; availability must still be proven from the local ledger."
+        "why": "Grounds the count of windows and partitions before any comparison."
       },
       {
         "id": "10.1016/j.strueco.2022.11.009",
         "quote": "Taking potential structural breaks into consideration in each of the ten countries",
-        "why": "Motivates checking discontinuities before window extraction. The union of survey flags is panel-specific."
-      },
-      {
-        "id": "2508.12514",
-        "quote": "departments have annual figures, and cities and informality are published as moving windows",
-        "why": "Motivates explicit time units. Reconstructed indicators do not certify first-release availability."
+        "why": "Reason to exclude the targets that cross a survey break."
       }
     ],
     "experiment:E1": [
       {
-        "id": "10.1038/s42256-023-00620-w",
-        "quote": "a synthetic dataset with known discriminative features and tunable complexity",
-        "why": "Supports planted segments and independent tests of recovery."
+        "id": "10.1007/s10618-022-00894-5",
+        "quote": "selecting valid and suitable error measures",
+        "why": "Grounds the error by horizon, over the path and by period."
       },
       {
-        "id": "10.3386/w28111",
-        "quote": "unemployment declines slowly and smoothly at a near-constant proportional rate",
-        "why": "Motivates the continuous-recovery null without invented classes."
+        "id": "2602.11139",
+        "quote": "TabICLv2 without any tuning surpasses the performance of the current state of the art",
+        "why": "Reason to include a pre-trained tabular model among the rivals."
       },
       {
-        "id": "2402.12921",
-        "quote": "their tendency to rely on spurious correlations",
-        "why": "Motivates nuisance-preserving shifts and class-independent calendar cues."
+        "id": "2402.19072",
+        "quote": "time series forecasting with exogenous variables",
+        "why": "Design of one member. The published model is not a rival here."
       }
     ],
     "experiment:E2": [
       {
-        "id": "10.1145/2723372.2737793",
-        "quote": "a normalized version of the cross-correlation measure",
-        "why": "Basis for the k-Shape comparison, not evidence for economic clusters."
+        "id": "2601.12654",
+        "quote": "substantial disagreement arises even within SHAP across reruns of the same estimator on the same trained model",
+        "why": "Reason to repeat the parts with other draws of past origins."
       },
       {
-        "id": "2106.10466",
-        "quote": "A linear regression trained on top of the learned representations",
-        "why": "Supports measuring predictive content without using forecast labels to create the embedding."
+        "id": "2202.01602",
+        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output",
+        "why": "Reason to set agreement between methods against a rival chosen by size."
       },
       {
-        "id": "10.1007/s10489-022-04231-7",
-        "quote": "temporal stability of time series with respect to their cluster neighbors",
-        "why": "Supports stability as a distinct measure from distortion."
-      },
-      {
-        "id": "10.3390/computation13050116",
-        "quote": "local affine transformations as an unsupervised representation",
-        "why": "Motivates the matched local-biplot adaptation rather than transferring national monthly labels."
+        "id": "10.1007/s12065-026-01145-y",
+        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods",
+        "why": "Precedent of measuring agreement between methods."
       }
     ],
     "experiment:E3": [
       {
-        "id": "10.1007/s10618-024-01045-8",
-        "quote": "perturbing discriminative parts of the time series",
-        "why": "Motivates independent decisive-block checks against matched controls."
+        "id": "2609.12639",
+        "quote": "different forecast steps depend on different past values",
+        "why": "Reason to read the slopes at each horizon."
       },
       {
-        "id": "10.1007/s00138-024-01620-5",
-        "quote": "constraints on the accuracy or coverage of the selected predictions",
-        "why": "Motivates comparing selection on a common coverage grid."
+        "id": "10.1086/718588",
+        "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment",
+        "why": "The slope of the observed changes that stands beside that of the forecast: in US recoveries the yearly fall depends on the level."
       },
       {
-        "id": "2603.05318",
-        "quote": "the transitions that move an instance across cluster boundaries",
-        "why": "Motivates a competing segment selector evaluated on the original assignment."
-      },
-      {
-        "id": "10.1609/aaai.v36i8.20810",
-        "quote": "their temporal ordering as well as localized windows of influence",
-        "why": "Motivates a randomized-order reference apart from the original fidelity condition."
-      },
-      {
-        "id": "10.1109/ACCESS.2026.3705102",
-        "quote": "the distance between an instance and its counterfactuals",
-        "why": "Supports the distance control without interpreting failed search as robustness."
+        "id": "2408.16987",
+        "quote": "the explanations they generate are treated as evidence about underlying data relationships",
+        "why": "Limit of the reading: a slope describes the forecaster."
       }
     ],
     "experiment:E4": [
       {
-        "id": "10.1057/s41294-026-00286-4",
-        "quote": "labour market flows into and outside the labour force",
-        "why": "Motivates comparing participation and employment after selecting on headline unemployment."
+        "id": "10.1073/pnas.2305016120",
+        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks",
+        "why": "Supports reading the direction with language models. It speaks of tweets and news."
       },
       {
-        "id": "10.3386/w18668",
-        "quote": "This variation is partly explained by idiosyncratic features of national labor markets",
-        "why": "Motivates within-group and cross-group comparisons without attributing causal effects."
-      },
-      {
-        "id": "10.1257/mac.20200312",
-        "quote": "slowdown in the growth of female employment rates",
-        "why": "Motivates looking behind aggregate recovery paths. The demographic variables and triplet design are specific to this protocol."
+        "id": "2607.18271",
+        "quote": "The design explicitly constrains generation to verifiable evidence, reducing unsupported claims",
+        "why": "Reason to count only what a passage supports."
       }
     ],
     "experiment:E5": [
       {
-        "id": "10.1007/s10618-022-00894-5",
-        "quote": "selecting valid and suitable error measures",
-        "why": "Supports distinct lead, level and change errors; the non-inferiority margin needs separate justification."
+        "id": "2612.05165",
+        "quote": "so the model cannot link them to its training data",
+        "why": "Names the risk that a reader remembers the economy, which the decoys and the reports of others address."
       },
       {
-        "id": "2609.03937",
-        "quote": "retrieves residual trajectories from similar historical contexts",
-        "why": "Supports a mature historical residual library, not the specific donor weighting rule."
+        "id": "10.1057/s41294-026-00286-4",
+        "quote": "countries do not synchronize in their business cycle dynamics",
+        "why": "Reason to expect that the reports of others fit worse."
       },
       {
-        "id": "2608.23221",
-        "quote": "predictive relevance and forecast utility are empirically distinct objectives",
-        "why": "Motivates measuring realized gains and fallbacks rather than retrieval quality alone."
-      }
-    ],
-    "experiment:E5g": [
-      {
-        "id": "10.3390/sym18091485",
-        "quote": "applying the proposal or retaining the base forecast",
-        "why": "Supports the calibrated utility comparison. F6 adapts the principle; it is not a reproduction of MURECAST."
-      },
-      {
-        "id": "2609.12639",
-        "quote": "every forecast step receives its own importance map",
-        "why": "Motivates preserving lead labels when contrasting matched episodes and using wrong-lead controls."
-      },
-      {
-        "id": "10.1007/s44163-026-02012-6",
-        "quote": "confidence-derived scores are effective for pointwise screening",
-        "why": "Motivates a competitive comparator and a separate check of individual decisions."
-      },
-      {
-        "id": "10.1007/s10489-026-07278-y",
-        "quote": "simultaneously partitions features and time instances into co-clusters",
-        "why": "Structured interpretation precedent. It does not establish a forecast benefit from cross-task agreement."
+        "id": "10.1073/pnas.2305016120",
+        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks",
+        "why": "Supports a rule of agreement between readers."
       }
     ],
     "experiment:E6": [
       {
-        "id": "2608.23221",
-        "quote": "a retrieval function that remains strictly past-only at inference",
-        "why": "Motivates transfer under a past-only retrieval restriction."
+        "id": "2603.15821",
+        "quote": "models with identical predictive behavior can produce substantially different feature attributions",
+        "why": "Reason to ask whether other classes of forecaster give the same relations."
       },
       {
-        "id": "10.1111/jtsa.12638",
-        "quote": "permutation tests are not necessarily level",
-        "why": "Motivates preserving time dependence rather than shuffling dates as independent evidence."
-      },
-      {
-        "id": "2510.21249",
-        "quote": "variables that are formed as ratios such as mortality rates and unemployment rates",
-        "why": "Motivates the constructed joint-rate consistency test; not evidence of actual territorial improvement."
-      },
-      {
-        "id": "2508.12514",
-        "quote": "hierarchical reconciliation under exact accounting identities",
-        "why": "Motivates checking both alternatives under common reconciliation and separating reconstructed data from observed targets."
+        "id": "2110.13369",
+        "quote": "consistent across all models with good empirical performance",
+        "why": "Precedent of keeping what all good models say."
       }
     ],
     "equation:38": [
@@ -1099,30 +1047,30 @@
     "hypothesis:H1": [
       {
         "id": "2205.04216",
-        "why": "Averages of forecasts usually lower the error against a single one.",
-        "quote": "mitigating the risk of identifying a single\"best\"forecast"
+        "quote": "mitigating the risk of identifying a single\"best\"forecast",
+        "why": "Averages of forecasts usually lower the error against a single one."
       },
       {
         "id": "10.1002/jae.3030",
-        "why": "A machine learning forecaster improved on usual models in a case with US unemployment.",
-        "quote": "The approach delivers clear forecasting gains over numerous alternatives"
-      },
-      {
-        "id": "10.1016/j.ijforecast.2022.05.005",
-        "why": "Partial support: added data improved short-term forecasts of unemployment claims.",
-        "quote": "substantially outperform those based on models that ignore the information"
+        "quote": "The approach delivers clear forecasting gains over numerous alternatives",
+        "why": "Partial support: trees improved on usual models in a case with US unemployment."
       }
     ],
     "hypothesis:H2": [
       {
-        "id": "10.1007/s10994-023-06312-1",
-        "why": "Partial support: different models can share the inputs they use, for images.",
-        "quote": "some common features might be used by the majority of models"
+        "id": "10.1038/s42256-023-00620-w",
+        "quote": "they produce different results when applied to a given task",
+        "why": "Methods differ on one task, so their agreement says something about a reason."
       },
       {
-        "id": "10.1086/718588",
-        "why": "Partial support for the sign: in US recoveries the yearly fall depends on the level.",
-        "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
+        "id": "10.1007/s12065-026-01145-y",
+        "quote": "analyzes explanations from multiple XAI methods using faithfulness-driven weighting methods",
+        "why": "Partial support: agreement between methods is used as a sign of consistency. That agreement marks more stable reasons at equal size is ours."
+      },
+      {
+        "id": "10.3390/risks13120238",
+        "quote": "the feature SHAP stability is strongly associated with feature importance level",
+        "why": "Reason to compare confirmed reasons with others of equal size: the largest are the most stable. The study is on credit data."
       }
     ],
     "hypothesis:H3": [
@@ -1140,18 +1088,18 @@
     "hypothesis:H4": [
       {
         "id": "10.1002/jae.2907",
-        "why": "Partial support: text carries timely signals on the economy. It speaks of newspapers.",
-        "quote": "timely economic signals from newspaper text"
-      },
-      {
-        "id": "10.1073/pnas.2305016120",
-        "why": "Supports the reading: language models agree on labels of text.",
-        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks"
+        "quote": "timely economic signals from newspaper text",
+        "why": "Partial support: text carries timely signals on the economy. It speaks of newspapers."
       },
       {
         "id": "10.1057/s41294-026-00286-4",
-        "why": "Partial support: countries move apart at one date, so their reports can differ.",
-        "quote": "countries do not synchronize in their business cycle dynamics"
+        "quote": "countries do not synchronize in their business cycle dynamics",
+        "why": "Partial support: countries move apart at one date, so what their reports document can differ."
+      },
+      {
+        "id": "10.1073/pnas.2305016120",
+        "quote": "intercoder agreement exceeds that of both crowd workers and trained annotators for all tasks",
+        "why": "Supports the reading: language models agree on labels of text."
       }
     ],
     "hypothesis:H5": [
@@ -1194,7 +1142,7 @@
       },
       {
         "id": "10.3386/w28111",
-        "why": "The fall from a high level is known, in the US and six other advanced countries; what is ours is that both forecasters expect it.",
+        "why": "The fall from a high level is known, in the US and six other advanced countries. What is read here is that both members expect it.",
         "quote": "similar properties hold for other measures of the US unemployment rate and for the unemployment rates of six other advanced countries"
       }
     ],
@@ -1225,7 +1173,19 @@
         "quote": "LLM choice dominates all other factors"
       }
     ],
-    "layer:Exact parts in two forecasters": [
+    "experiment:E7": [
+      {
+        "id": "10.1016/j.ijforecast.2022.05.005",
+        "quote": "substantially outperform those based on models that ignore the information",
+        "why": "Partial support: added data improved short-term forecasts of unemployment claims."
+      },
+      {
+        "id": "10.3386/w18668",
+        "quote": "This variation is partly explained by idiosyncratic features of national labor markets",
+        "why": "Reason to add GDP and the institutions: the link between output and unemployment differs between countries."
+      }
+    ],
+    "layer:Confirmed reasons in a two-model hybrid": [
       {
         "id": "2106.12228",
         "why": "Shapley values between a few groups of series.",
@@ -1242,14 +1202,14 @@
         "quote": "guide the design of a new attribution method called Integrated Gradients"
       },
       {
-        "id": "2202.07304",
-        "why": "Source of the relevance used in the transformer.",
-        "quote": "a proper extension of the well-established LRP method to Transformers"
-      },
-      {
         "id": "10.1002/for.3220",
         "why": "Precedent of one value for all the lags of a variable.",
         "quote": "the proposed vector SHAP measures the contribution of the vector of the lags of each variable"
+      },
+      {
+        "id": "2202.01602",
+        "quote": "state-of-the-art explanation methods often disagree in terms of the explanations they output",
+        "why": "Reason to ask a second method for the sign of each part."
       }
     ]
   }

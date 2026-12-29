@@ -1,7 +1,7 @@
 version: "1"
 name: "ExplicableMLempleo"
-title: "Explainable Unemployment Patterns Across Countries"
-topic: "Explainable machine and deep learning for cross-country clustering of unemployment episodes"
+title: "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports"
+topic: "Explained forecasts of unemployment for 28 economies with PTAH and DLEA: two methods, two models and public reports"
 venue_target: "unspecified"
 
 # false keeps research content local: the workspace .gitignore versions the
