@@ -40,8 +40,8 @@ The companion study, PSANH, is in [arXiv:2612.42420](https://arxiv.org/abs/2612.
 - In 2023–2025 PTAH was among the most accurate of twelve forecasters, with a mean error of
   0.401 points over four quarters. Paired tests did not separate it from PSANH, a seasonal
   autoregressive model, TabICLv2 or Chronos-2.
-- The series on activity, prices, expectations and institutions brought no established gain
-  in accuracy. They widen the reasons that the forecast can give.
+- The series on activity, prices, expectations and institutions widen the reasons that the
+  forecast can give, at a similar error.
 - Confirmed last-year reasons kept their sign under other choices of the explanation more
   often than others of equal size, by 0.064 (95% interval 0.020 to 0.110).
 - On labor inputs, reports matched their own economy more often than other reports did, by
