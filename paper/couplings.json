@@ -1,0 +1,380 @@
+{
+  "blocks": {
+    "abstract.slot-1": {
+      "qualified_id": "abstract.slot-1"
+    },
+    "abstract.slot-2": {
+      "qualified_id": "abstract.slot-2"
+    },
+    "abstract.slot-3": {
+      "qualified_id": "abstract.slot-3"
+    },
+    "abstract.slot-4": {
+      "qualified_id": "abstract.slot-4"
+    },
+    "abstract.slot-5": {
+      "qualified_id": "abstract.slot-5"
+    },
+    "abstract.slot-6": {
+      "qualified_id": "abstract.slot-6"
+    },
+    "abstract.slot-7": {
+      "qualified_id": "abstract.slot-7"
+    },
+    "back-matter.bm-ai-use-declaration": {
+      "qualified_id": "back-matter.bm-ai-use-declaration"
+    },
+    "back-matter.bm-author-contributions": {
+      "qualified_id": "back-matter.bm-author-contributions"
+    },
+    "back-matter.bm-code-availability": {
+      "qualified_id": "back-matter.bm-code-availability"
+    },
+    "back-matter.bm-conflicts-of-interest": {
+      "qualified_id": "back-matter.bm-conflicts-of-interest"
+    },
+    "back-matter.bm-data-availability": {
+      "qualified_id": "back-matter.bm-data-availability"
+    },
+    "back-matter.bm-ethics-statement": {
+      "qualified_id": "back-matter.bm-ethics-statement"
+    },
+    "back-matter.bm-funding": {
+      "qualified_id": "back-matter.bm-funding"
+    },
+    "block-1": {
+      "qualified_id": "introduction.block-1"
+    },
+    "block-2": {
+      "qualified_id": "introduction.block-2"
+    },
+    "block-3": {
+      "qualified_id": "introduction.block-3"
+    },
+    "block-4a": {
+      "qualified_id": "introduction.block-4a"
+    },
+    "block-4b": {
+      "qualified_id": "introduction.block-4b"
+    },
+    "block-5": {
+      "qualified_id": "introduction.block-5"
+    },
+    "block-6": {
+      "qualified_id": "introduction.block-6"
+    },
+    "bm-ai-use-declaration": {
+      "qualified_id": "back-matter.bm-ai-use-declaration"
+    },
+    "bm-author-contributions": {
+      "qualified_id": "back-matter.bm-author-contributions"
+    },
+    "bm-code-availability": {
+      "qualified_id": "back-matter.bm-code-availability"
+    },
+    "bm-conflicts-of-interest": {
+      "qualified_id": "back-matter.bm-conflicts-of-interest"
+    },
+    "bm-data-availability": {
+      "qualified_id": "back-matter.bm-data-availability"
+    },
+    "bm-ethics-statement": {
+      "qualified_id": "back-matter.bm-ethics-statement"
+    },
+    "bm-funding": {
+      "qualified_id": "back-matter.bm-funding"
+    },
+    "concl-block-1": {
+      "qualified_id": "conclusions.concl-block-1"
+    },
+    "concl-block-2": {
+      "qualified_id": "conclusions.concl-block-2"
+    },
+    "concl-block-3": {
+      "qualified_id": "conclusions.concl-block-3"
+    },
+    "concl-block-4": {
+      "qualified_id": "conclusions.concl-block-4"
+    },
+    "conclusions.concl-block-1": {
+      "qualified_id": "conclusions.concl-block-1"
+    },
+    "conclusions.concl-block-2": {
+      "qualified_id": "conclusions.concl-block-2"
+    },
+    "conclusions.concl-block-3": {
+      "qualified_id": "conclusions.concl-block-3"
+    },
+    "conclusions.concl-block-4": {
+      "qualified_id": "conclusions.concl-block-4"
+    },
+    "es-baselines": {
+      "qualified_id": "experimental-setup.es-baselines"
+    },
+    "es-datasets": {
+      "qualified_id": "experimental-setup.es-datasets"
+    },
+    "es-metrics": {
+      "qualified_id": "experimental-setup.es-metrics"
+    },
+    "es-preamble": {
+      "qualified_id": "experimental-setup.es-preamble"
+    },
+    "es-protocol": {
+      "qualified_id": "experimental-setup.es-protocol"
+    },
+    "experimental-setup.es-baselines": {
+      "qualified_id": "experimental-setup.es-baselines"
+    },
+    "experimental-setup.es-datasets": {
+      "qualified_id": "experimental-setup.es-datasets"
+    },
+    "experimental-setup.es-metrics": {
+      "qualified_id": "experimental-setup.es-metrics"
+    },
+    "experimental-setup.es-preamble": {
+      "qualified_id": "experimental-setup.es-preamble"
+    },
+    "experimental-setup.es-protocol": {
+      "qualified_id": "experimental-setup.es-protocol"
+    },
+    "introduction.block-1": {
+      "qualified_id": "introduction.block-1"
+    },
+    "introduction.block-2": {
+      "qualified_id": "introduction.block-2"
+    },
+    "introduction.block-3": {
+      "qualified_id": "introduction.block-3"
+    },
+    "introduction.block-4a": {
+      "qualified_id": "introduction.block-4a"
+    },
+    "introduction.block-4b": {
+      "qualified_id": "introduction.block-4b"
+    },
+    "introduction.block-5": {
+      "qualified_id": "introduction.block-5"
+    },
+    "introduction.block-6": {
+      "qualified_id": "introduction.block-6"
+    },
+    "keywords": {
+      "qualified_id": "title-and-keywords.keywords"
+    },
+    "lim-closing": {
+      "qualified_id": "limitations.lim-closing"
+    },
+    "lim-failure-mode": {
+      "qualified_id": "limitations.lim-failure-mode"
+    },
+    "lim-opening-concession": {
+      "qualified_id": "limitations.lim-opening-concession"
+    },
+    "lim-proposal-items": {
+      "qualified_id": "limitations.lim-proposal-items"
+    },
+    "lim-validation-items": {
+      "qualified_id": "limitations.lim-validation-items"
+    },
+    "limitations.lim-closing": {
+      "qualified_id": "limitations.lim-closing"
+    },
+    "limitations.lim-failure-mode": {
+      "qualified_id": "limitations.lim-failure-mode"
+    },
+    "limitations.lim-opening-concession": {
+      "qualified_id": "limitations.lim-opening-concession"
+    },
+    "limitations.lim-proposal-items": {
+      "qualified_id": "limitations.lim-proposal-items"
+    },
+    "limitations.lim-validation-items": {
+      "qualified_id": "limitations.lim-validation-items"
+    },
+    "materials-and-methods.mm-borrowed-machinery": {
+      "qualified_id": "materials-and-methods.mm-borrowed-machinery"
+    },
+    "materials-and-methods.mm-dataset": {
+      "qualified_id": "materials-and-methods.mm-dataset"
+    },
+    "materials-and-methods.mm-preamble": {
+      "qualified_id": "materials-and-methods.mm-preamble"
+    },
+    "materials-and-methods.mm-proposal": {
+      "qualified_id": "materials-and-methods.mm-proposal"
+    },
+    "mm-borrowed-machinery": {
+      "qualified_id": "materials-and-methods.mm-borrowed-machinery"
+    },
+    "mm-dataset": {
+      "qualified_id": "materials-and-methods.mm-dataset"
+    },
+    "mm-preamble": {
+      "qualified_id": "materials-and-methods.mm-preamble"
+    },
+    "mm-proposal": {
+      "qualified_id": "materials-and-methods.mm-proposal"
+    },
+    "rd-accuracy": {
+      "qualified_id": "results-and-discussion.rd-accuracy"
+    },
+    "rd-documents": {
+      "qualified_id": "results-and-discussion.rd-documents"
+    },
+    "rd-illustrative": {
+      "qualified_id": "results-and-discussion.rd-illustrative"
+    },
+    "rd-parts": {
+      "qualified_id": "results-and-discussion.rd-parts"
+    },
+    "rd-practice": {
+      "qualified_id": "results-and-discussion.rd-practice"
+    },
+    "rd-preamble": {
+      "qualified_id": "results-and-discussion.rd-preamble"
+    },
+    "rd-relations": {
+      "qualified_id": "results-and-discussion.rd-relations"
+    },
+    "related-work.rw-closing": {
+      "qualified_id": "related-work.rw-closing"
+    },
+    "related-work.rw-panorama": {
+      "qualified_id": "related-work.rw-panorama"
+    },
+    "related-work.rw-preamble": {
+      "qualified_id": "related-work.rw-preamble"
+    },
+    "related-work.rw-problem-blocks": {
+      "qualified_id": "related-work.rw-problem-blocks"
+    },
+    "related-work.rw-synthesis-artefact": {
+      "qualified_id": "related-work.rw-synthesis-artefact"
+    },
+    "results-and-discussion.rd-accuracy": {
+      "qualified_id": "results-and-discussion.rd-accuracy"
+    },
+    "results-and-discussion.rd-documents": {
+      "qualified_id": "results-and-discussion.rd-documents"
+    },
+    "results-and-discussion.rd-illustrative": {
+      "qualified_id": "results-and-discussion.rd-illustrative"
+    },
+    "results-and-discussion.rd-parts": {
+      "qualified_id": "results-and-discussion.rd-parts"
+    },
+    "results-and-discussion.rd-practice": {
+      "qualified_id": "results-and-discussion.rd-practice"
+    },
+    "results-and-discussion.rd-preamble": {
+      "qualified_id": "results-and-discussion.rd-preamble"
+    },
+    "results-and-discussion.rd-relations": {
+      "qualified_id": "results-and-discussion.rd-relations"
+    },
+    "rw-closing": {
+      "qualified_id": "related-work.rw-closing"
+    },
+    "rw-panorama": {
+      "qualified_id": "related-work.rw-panorama"
+    },
+    "rw-preamble": {
+      "qualified_id": "related-work.rw-preamble"
+    },
+    "rw-problem-blocks": {
+      "qualified_id": "related-work.rw-problem-blocks"
+    },
+    "rw-synthesis-artefact": {
+      "qualified_id": "related-work.rw-synthesis-artefact"
+    },
+    "slot-1": {
+      "qualified_id": "abstract.slot-1"
+    },
+    "slot-2": {
+      "qualified_id": "abstract.slot-2"
+    },
+    "slot-3": {
+      "qualified_id": "abstract.slot-3"
+    },
+    "slot-4": {
+      "qualified_id": "abstract.slot-4"
+    },
+    "slot-5": {
+      "qualified_id": "abstract.slot-5"
+    },
+    "slot-6": {
+      "qualified_id": "abstract.slot-6"
+    },
+    "slot-7": {
+      "qualified_id": "abstract.slot-7"
+    },
+    "title": {
+      "qualified_id": "title-and-keywords.title"
+    },
+    "title-and-keywords.keywords": {
+      "qualified_id": "title-and-keywords.keywords"
+    },
+    "title-and-keywords.title": {
+      "qualified_id": "title-and-keywords.title"
+    }
+  },
+  "entities": {
+    "datasets": [
+      {
+        "name": "ILOSTAT",
+        "slug": "oe1-ilostat-quarterly"
+      }
+    ],
+    "methods": [
+      {
+        "name": "PTAH",
+        "own": true
+      },
+      {
+        "name": "DLEA",
+        "own": true
+      },
+      {
+        "name": "PSANH"
+      },
+      {
+        "name": "LSTNet"
+      },
+      {
+        "name": "SARIMA"
+      },
+      {
+        "name": "TSMixer"
+      },
+      {
+        "name": "TabICLv2"
+      },
+      {
+        "name": "Chronos-2"
+      }
+    ],
+    "metrics": [
+      {
+        "aliases": [
+          "MAE"
+        ],
+        "name": "mean absolute error"
+      }
+    ]
+  },
+  "facts": {
+    "contributions": [
+      "PTAH",
+      "DLEA"
+    ],
+    "limitations": [
+      "explanation of the forecast, not of unemployment",
+      "parts depend on how they are computed",
+      "reports are partial evidence",
+      "few quotes read by a person",
+      "revised data"
+    ]
+  },
+  "spelling": "american"
+}

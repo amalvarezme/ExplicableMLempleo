@@ -116,6 +116,16 @@
       "to": "pillar:P3"
     },
     {
+      "from": "novelty_concept:contribution:PTAH",
+      "rel": "tested_by",
+      "to": "hypothesis:H1"
+    },
+    {
+      "from": "novelty_concept:contribution:PTAH",
+      "rel": "tested_by",
+      "to": "hypothesis:H4"
+    },
+    {
       "from": "experiment:E1",
       "rel": "yields",
       "to": "finding:H1",
@@ -176,7 +186,8 @@
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md": "da0722011191e54204008f6c8987ebbbe7de0db00394694d15e270f12a81b9df",
     "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json": "96adcf1aa24052dfd6f21c02f1fcfe59bf3ef906e716cc1442d1d7afc0d94b08",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "a06da3ad31888139ef62101a2e186cb2357bf11845a9568897a4d8aa74c6c184",
+    "paper/couplings.json": "aea63d2c34a04830b27f24225fb9489b0ac0d592cead9aec6e89e215f6af1eb3",
+    "paper/main.tex": "38c9c42cd5c3c136239b1e4f22709621bd23aead357dfe1eba8f590038745727",
     "paper/refs.bib": "3bc466ec216f50c4c78f7ec225db287bcdbb21c6e2b1c415a7dcc7bb15e11708",
     "papersmith.yaml": "ebc6f8b9ebc5a193d74370399ae1d900b04787c5bcfb9ea8bc4489455c59224f",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md": "457464b2f0373240f9691821ec4a356bb397e3970c4b4e916b8699ba59467e0d",
@@ -2484,6 +2495,36 @@
       "type": "novelty_concept"
     },
     {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:PTAH",
+      "label": "PTAH",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:DLEA",
+      "label": "DLEA",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
       "detail": "Hypothesis: precondition of all the others. It covers the inputs of the forecaster [claims:1] and the documents [claims:9].; Success criterion: no origin uses a value dated after it, no target crosses a survey break, and every explained case has a report assigned by economy and year.",
       "id": "experiment:E0",
       "label": "| Which quarters, series and reports can be used?",
@@ -2819,13 +2860,13 @@
       "experiment": 8,
       "finding": 6,
       "hypothesis": 6,
-      "novelty_concept": 19,
+      "novelty_concept": 21,
       "pillar": 3,
       "problem": 1,
       "sota": 92,
       "topic": 1
     },
-    "edges": 33,
+    "edges": 35,
     "missing": []
   },
   "superseded": [

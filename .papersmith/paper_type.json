@@ -155,8 +155,8 @@
  "agreed": "applied-ai",
  "agreed_variant": null,
  "agreed_by": "operator",
- "agreed_at": "2026-12-19T20:44:04Z",
- "agreed_idea_sha256": "0603fec333a13a18830f487a353f32fde77509bb1043b9da044512bbed810870",
- "agreed_rationale": "Core contribution is a selective faithfulness-gated episode-analogue algorithm evaluated via synthetic sanity checks and controlled empirical comparisons against baselines under economy, group, and shock-block shift.",
- "agreed_stale": true
+ "agreed_at": "2027-01-02T13:32:19Z",
+ "agreed_idea_sha256": "259dde3b4c1712fa4ec50c3dfca96abd68e35c98ff3e23f390918700ebb0494c",
+ "agreed_rationale": "Operator, 2027-01-02: asked that the three papers have their phases and gates approved. The type does not change: a pooled hybrid forecaster (PTAH) and its document-linked explanation (DLEA), compared with baselines on held-out data.",
+ "agreed_stale": false
 }

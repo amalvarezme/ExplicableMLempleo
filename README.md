@@ -1,6 +1,6 @@
 # Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports
 
-This workspace holds the paper on **PTAH** and **DLEA**, managed by [papersmith](https://github.com/LIAUNAL/papersmith-ai) (`smith`) 0.93.2.
+This workspace holds the paper on **PTAH** and **DLEA**, managed by [papersmith](https://github.com/LIAUNAL/papersmith-ai) (`smith`) 0.94.0.
 
 - **PTAH** (Pooled Tree–Attention Hybrid) forecasts unemployment one to four quarters
   ahead for 28 economies. It is the mean of boosted trees and a transformer and reads up
