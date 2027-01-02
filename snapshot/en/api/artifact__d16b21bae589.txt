@@ -1,0 +1,10 @@
+Hypothesis,Quantity,Value,Low,High,Interval excludes zero
+H2,"Confirmed last-year reasons less others of equal size, share that keeps its sign",0.064,0.020,0.110,yes
+H2,"Confirmed levels less others of equal size, share that keeps its sign",0.103,0.059,0.145,yes
+H2,Confirmed last-year reasons less the same number chosen by size,-0.085,-0.122,-0.050,yes
+H4,"Documented weight, PTAH less weights from the size of each change, observed sentences",0.000,-0.025,0.026,no
+H4,"The same, estimates and tables count too",0.040,0.007,0.071,yes
+H5,"Statements right, own report less the others, labor inputs",0.220,0.133,0.312,yes
+H5,"The same, GDP and prices",0.151,0.078,0.221,yes
+H5,"The same, last six inputs",0.093,-0.083,0.264,no
+H5,"The same, 2022-2025, all inputs, second documents",0.128,0.022,0.228,yes
