@@ -127,6 +127,11 @@
       "to": "conclusion:conclusions.concl-block-2"
     },
     {
+      "from": "finding:H1",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-4"
+    },
+    {
       "from": "experiment:E2",
       "rel": "yields",
       "to": "finding:H2",
@@ -137,6 +142,11 @@
       "rel": "yields",
       "to": "finding:H3",
       "verdict": "supported"
+    },
+    {
+      "from": "finding:H3",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
     },
     {
       "from": "experiment:E4",
@@ -154,6 +164,11 @@
       "from": "finding:H5",
       "rel": "summarized_in",
       "to": "conclusion:conclusions.concl-block-2"
+    },
+    {
+      "from": "finding:H5",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-4"
     }
   ],
   "generated_from": {
@@ -161,7 +176,7 @@
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md": "da0722011191e54204008f6c8987ebbbe7de0db00394694d15e270f12a81b9df",
     "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json": "96adcf1aa24052dfd6f21c02f1fcfe59bf3ef906e716cc1442d1d7afc0d94b08",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "fbebd239ea22112ec30e5c99c5bbe809325caf3a768602f5395cad5496f9d9c7",
+    "paper/main.tex": "a06da3ad31888139ef62101a2e186cb2357bf11845a9568897a4d8aa74c6c184",
     "paper/refs.bib": "3bc466ec216f50c4c78f7ec225db287bcdbb21c6e2b1c415a7dcc7bb15e11708",
     "papersmith.yaml": "ebc6f8b9ebc5a193d74370399ae1d900b04787c5bcfb9ea8bc4489455c59224f",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md": "457464b2f0373240f9691821ec4a356bb397e3970c4b4e916b8699ba59467e0d",
@@ -2747,7 +2762,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters explained over the years that read the input, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series brought no established gain in accuracy; sentiment gives the clearest new reason, and the relations of GDP are not firm when its figure arrives one quarter late. The level parts do not tell a rate that is usually high from one that has just risen, although the forecast as a whole expects a larger fall where the rate is usually high. PTAH answers to a past slowdown of GDP in the direction of Okun's law, with a size well below that of the panel. The reports fit their own economy better than those of others do, an advantage that, for 2022--2025 alone, is not established over all the first reports. Their advantage over a guess from the common movement of the year comes from the first half of the period and is not established for the European Commission alone. It is not established that PTAH favors the movements that they document over others of similar size. They document a minority of the reasons, even with a second document, and agreement among forecasters did not bring more support from them. The quotes still need a check from outside, since the only person who read them is an author, and the condition set beforehand was met only for the first labor inputs, once the chapter was shown. Precedents common to both members were nearer to the outcome than the others of the same case up to 2022, which is not established in the held-out years.",
+      "detail": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters explained over the years that read the input, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series widened the reasons at a similar error; sentiment gives the clearest new one, and the firm relations of GDP rest on having its figure without delay. The level parts respond alike to a rate that is usually high and to one that has just risen, while the forecast as a whole expects a larger fall where the rate is usually high. PTAH answers to a past slowdown of GDP in the direction of Okun's law, with a size well below that of the panel. The reports fit their own economy better than those of others do, by 0.220 on labor inputs over the whole period. They also beat a guess from the common movement of the year, above all in its first half and in the reports of ECLAC and national offices. PTAH gives the movements that they document about the weight that their size implies. They document a minority of the reasons, 0.13 of the weight with one document and 0.20 with two, and agreement among forecasters is a separate kind of evidence. With the beginning of the chapter in view, an author found right 0.93 of the quotes on the first labor inputs, 0.86 of those on GDP and inflation, and 0.83 of those on the last six. Precedents common to both members were nearer to the outcome than the others of the same case up to 2022, by 0.092 usual changes.",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both.",
       "paper_blocks": [
@@ -2779,7 +2794,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Future work can take two directions. The first improves the explanation itself. DLEA could also divide the width of the interval and say which inputs make a forecast uncertain. The parts of tied inputs could respect their identity, so that the reasons of PSANH, whose error is close to that of PTAH, are delivered without large parts that cancel, and causal Shapley values would offer another division of the forecast. The reading of TabICLv2 should be extended to more origins. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. The data of each date should be used in place of the revised ones, in the forecaster and in the contrast with the reports. The three readers should be compared with several independent annotators, who see the title of the chapter beside each passage, and a reading task with analysts would show whether documented reasons improve their judgment. The contrast with the reports should also be repeated on economies outside the panel, with its rule fixed before reading them. None of these experiments has been run. The second direction goes from explaining the forecast to identifying causes of unemployment, which this work does not do and which needs assumptions or variation that a forecaster does not supply. A causal graph of the labor market would state those assumptions , and reforms that reach economies at different dates, or shocks identified outside the panel, would supply the variation. Models that join the labor series with reports, news, and legal texts could date those reforms and measure their intensity, with text acting as treatment, outcome, or control . Such a study would have to fix its design before looking at outcomes and use only text published before each event, since a language model may remember what happened later .",
+      "detail": "Future work can take two directions. The first improves the explanation itself. DLEA could also divide the width of the interval and say which inputs make a forecast uncertain. The parts of tied inputs could respect their identity, so that the reasons of PSANH, whose error is close to that of PTAH, are delivered without large parts that cancel, and causal Shapley values would offer another division of the forecast. The reading of TabICLv2 should be extended to more origins. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. The data of each date should be used in place of the revised ones, in the forecaster and in the contrast with the reports. The three readers should be compared with several independent annotators, who see the title of the chapter beside each passage, and a reading task with analysts would show whether documented reasons improve their judgment. The contrast with the reports should also be repeated on economies outside the panel, with its rule fixed before reading them, and the documented weight should be given apart for the own report and for those of other economies. Two further steps concern the forecaster: an evaluation on origins after 2025, which no design has seen, and the relations and the stability of the reasons with each group of the last six series alone. All these experiments remain to be run. The second direction goes from explaining the forecast to identifying causes of unemployment, which this work does not do and which needs assumptions or variation that a forecaster does not supply. A causal graph of the labor market would state those assumptions , and reforms that reach economies at different dates, or shocks identified outside the panel, would supply the variation. Models that join the labor series with reports, news, and legal texts could date those reforms and measure their intensity, with text acting as treatment, outcome, or control . Such a study woul",
       "id": "conclusion:conclusions.concl-block-4",
       "label": "Future work can take two directions.",
       "paper_blocks": [
@@ -2810,7 +2825,7 @@
       "sota": 92,
       "topic": 1
     },
-    "edges": 30,
+    "edges": 33,
     "missing": []
   },
   "superseded": [
