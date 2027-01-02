@@ -1,0 +1,158 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,line cap=round]
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (0.0,.5) {(a) One quarter};
+\draw[cGray!25,line width=.4pt] (1.073,.3) -- (1.073,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (1.073,-6.500) {$-$0.3};
+\draw[cGray!25,line width=.4pt] (2.414,.3) -- (2.414,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (2.414,-6.500) {$-$0.2};
+\draw[cGray!25,line width=.4pt] (3.755,.3) -- (3.755,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (3.755,-6.500) {$-$0.1};
+\draw[cDark!70,line width=.6pt] (5.095,.3) -- (5.095,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (5.095,-6.500) {0};
+\draw[cGray!70,line width=.5pt] (-3.1,-5.350) -- (5.9,-5.350);
+\node[anchor=west] at (-3.2,0.00) {PSANH};
+\draw[cBlue,line width=.9pt] (4.766,0.090) -- (5.317,0.090);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (5.044,0.090) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.812,-0.090) -- (5.250,-0.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.959,-0.175) rectangle (5.129,-0.005);
+\node[anchor=west] at (-3.2,-0.50) {TabICLv2};
+\draw[cBlue,line width=.9pt] (4.977,-0.410) -- (5.446,-0.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (5.212,-0.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.991,-0.590) -- (5.438,-0.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (5.127,-0.675) rectangle (5.297,-0.505);
+\node[anchor=west] at (-3.2,-1.00) {Chronos-2};
+\draw[cBlue,line width=.9pt] (4.513,-0.910) -- (5.170,-0.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.844,-0.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.400,-1.090) -- (5.303,-1.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.759,-1.175) rectangle (4.929,-1.005);
+\node[anchor=west] at (-3.2,-1.50) {TSMixer};
+\draw[cBlue,line width=.9pt] (4.529,-1.410) -- (5.173,-1.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.885,-1.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.455,-1.590) -- (5.253,-1.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.800,-1.675) rectangle (4.970,-1.505);
+\node[anchor=west] at (-3.2,-2.00) {SARIMA};
+\draw[cBlue,line width=.9pt] (4.189,-1.910) -- (5.103,-1.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.686,-1.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.360,-2.090) -- (4.979,-2.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.601,-2.175) rectangle (4.771,-2.005);
+\node[anchor=west] at (-3.2,-2.50) {Gradient boosting};
+\draw[cBlue,line width=.9pt] (4.214,-2.410) -- (4.778,-2.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.504,-2.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.027,-2.590) -- (4.949,-2.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.419,-2.675) rectangle (4.589,-2.505);
+\node[anchor=west] at (-3.2,-3.00) {Pooled LSTNet};
+\draw[cBlue,line width=.9pt] (2.966,-2.910) -- (4.502,-2.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.786,-2.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.785,-3.090) -- (4.624,-3.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (3.701,-3.175) rectangle (3.871,-3.005);
+\node[anchor=west] at (-3.2,-3.50) {Pooled ridge};
+\draw[cBlue,line width=.9pt] (3.034,-3.410) -- (4.468,-3.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.805,-3.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.905,-3.590) -- (4.566,-3.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (3.720,-3.675) rectangle (3.890,-3.505);
+\node[anchor=west] at (-3.2,-4.00) {Local linear};
+\draw[cBlue,line width=.9pt] (1.651,-3.910) -- (3.382,-3.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (2.552,-3.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (1.078,-4.090) -- (3.735,-4.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (2.467,-4.175) rectangle (2.637,-4.005);
+\node[anchor=west] at (-3.2,-4.50) {Seasonal naive};
+\draw[cBlue,line width=.9pt] (0.526,-4.410) -- (2.911,-4.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (1.833,-4.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (1.366,-4.590) -- (2.284,-4.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (1.748,-4.675) rectangle (1.918,-4.505);
+\node[anchor=west] at (-3.2,-5.00) {Persistence};
+\draw[cBlue,line width=.9pt] (2.041,-4.910) -- (3.996,-4.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.092,-4.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.288,-5.090) -- (3.838,-5.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (3.007,-5.175) rectangle (3.177,-5.005);
+\node[anchor=west] at (-3.2,-5.70) {Trees alone};
+\draw[cBlue,line width=.9pt] (4.771,-5.610) -- (5.083,-5.610);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.925,-5.610) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.770,-5.790) -- (5.096,-5.790);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.840,-5.875) rectangle (5.010,-5.705);
+\node[anchor=west] at (-3.2,-6.20) {Transformer alone};
+\draw[cBlue,line width=.9pt] (4.819,-6.110) -- (5.133,-6.110);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.983,-6.110) circle (0.085);
+\draw[cOrange,line width=.9pt] (4.832,-6.290) -- (5.121,-6.290);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (4.898,-6.375) rectangle (5.068,-6.205);
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (6.7,.5) {(b) Whole path};
+\draw[cGray!25,line width=.4pt] (7.983,.3) -- (7.983,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (7.983,-6.500) {$-$0.3};
+\draw[cGray!25,line width=.4pt] (9.265,.3) -- (9.265,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (9.265,-6.500) {$-$0.2};
+\draw[cGray!25,line width=.4pt] (10.548,.3) -- (10.548,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (10.548,-6.500) {$-$0.1};
+\draw[cDark!70,line width=.6pt] (11.830,.3) -- (11.830,-6.500);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (11.830,-6.500) {0};
+\draw[cGray!70,line width=.5pt] (6.7,-5.350) -- (12.600000000000001,-5.350);
+\draw[cBlue,line width=.9pt] (11.077,0.090) -- (12.139,0.090);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (11.630,0.090) circle (0.085);
+\draw[cOrange,line width=.9pt] (11.396,-0.090) -- (11.846,-0.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (11.545,-0.175) rectangle (11.715,-0.005);
+\draw[cBlue,line width=.9pt] (11.167,-0.410) -- (11.796,-0.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (11.467,-0.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (10.936,-0.590) -- (11.929,-0.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (11.382,-0.675) rectangle (11.552,-0.505);
+\draw[cBlue,line width=.9pt] (9.845,-0.910) -- (11.724,-0.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.856,-0.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (10.358,-1.090) -- (11.459,-1.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.771,-1.175) rectangle (10.941,-1.005);
+\draw[cBlue,line width=.9pt] (10.055,-1.410) -- (11.462,-1.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.838,-1.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.913,-1.590) -- (11.624,-1.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.753,-1.675) rectangle (10.923,-1.505);
+\draw[cBlue,line width=.9pt] (10.141,-1.910) -- (12.111,-1.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (11.234,-1.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (10.795,-2.090) -- (11.679,-2.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (11.149,-2.175) rectangle (11.319,-2.005);
+\draw[cBlue,line width=.9pt] (9.571,-2.410) -- (11.066,-2.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.324,-2.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.647,-2.590) -- (11.094,-2.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.239,-2.675) rectangle (10.409,-2.505);
+\draw[cBlue,line width=.9pt] (9.920,-2.910) -- (10.894,-2.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.419,-2.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.578,-3.090) -- (11.261,-3.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.334,-3.175) rectangle (10.504,-3.005);
+\draw[cBlue,line width=.9pt] (9.328,-3.410) -- (10.795,-3.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.111,-3.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.405,-3.590) -- (10.815,-3.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.026,-3.675) rectangle (10.196,-3.505);
+\draw[<-,cBlue,line width=.9pt] (6.720,-4.000) -- (7.200,-4.000);
+\node[anchor=west,font=\scriptsize] at (7.200,-4.00) {$-$0.72 [$-$1, $-$0.47]};
+\draw[cBlue,line width=.9pt] (8.851,-4.410) -- (11.270,-4.410);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.161,-4.410) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.705,-4.590) -- (10.599,-4.590);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.076,-4.675) rectangle (10.246,-4.505);
+\draw[cBlue,line width=.9pt] (9.176,-4.910) -- (11.035,-4.910);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.154,-4.910) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.317,-5.090) -- (10.853,-5.090);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.069,-5.175) rectangle (10.239,-5.005);
+\draw[cBlue,line width=.9pt] (11.423,-5.610) -- (11.791,-5.610);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (11.615,-5.610) circle (0.085);
+\draw[cOrange,line width=.9pt] (11.548,-5.790) -- (11.691,-5.790);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (11.530,-5.875) rectangle (11.700,-5.705);
+\draw[cBlue,line width=.9pt] (11.501,-6.110) -- (11.813,-6.110);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (11.648,-6.110) circle (0.085);
+\draw[cOrange,line width=.9pt] (11.528,-6.290) -- (11.752,-6.290);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (11.563,-6.375) rectangle (11.733,-6.205);
+\node[anchor=north] at (6.3,-6.85) {Error of PTAH minus error of the row (points)};
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (2.200,-7.550) circle (0.085);
+\node[anchor=west] at (2.3200000000000003,-7.55) {Economies resampled};
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (6.715,-7.635) rectangle (6.885,-7.465);
+\node[anchor=west] at (6.92,-7.55) {Quarters resampled};
+\end{tikzpicture}
+\end{document}

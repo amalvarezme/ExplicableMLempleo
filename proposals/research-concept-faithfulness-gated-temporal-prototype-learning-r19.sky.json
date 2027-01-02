@@ -1,0 +1,348 @@
+{
+  "system": {
+    "id": "proposal",
+    "title": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
+    "family": "Explanation Faithfulness & Shortcut Audits",
+    "year": 2026,
+    "planets": [
+      {
+        "id": "sun",
+        "label": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
+        "slot": "sun",
+        "detail": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
+        "orbit": 0,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "topic_app",
+        "label": "Unemployment forecasts for 28 economies",
+        "slot": "topic_app",
+        "detail": "Which inputs move them, and whether a public report saw the same movement.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Why does the forecast of unemployment of an economy rise or fall, which inputs move it, do two methods and two models agree on the reason, and did a public report see the same movement?",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "topic_ai",
+        "label": "Two methods in a hybrid of trees and attention",
+        "slot": "topic_ai",
+        "detail": "Shapley values set the amount; integrated gradients confirm the sign and date it.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Shapley values set the amount, integrated gradients confirm the sign and date it",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "problem",
+        "label": "Low traceability of forecasts",
+        "slot": "problem",
+        "detail": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "application",
+        "label": "Why the forecast of an economy moves",
+        "slot": "application",
+        "detail": "Analysts who follow many economies and must tell a reason with evidence from one without it.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "An analyst who follows many economies, has to say why a forecast moves or why two countries differ, and must tell a reason with evidence from one that only the forecaster gives.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "family",
+        "label": "Explanation Faithfulness & Shortcut Audits",
+        "slot": "family",
+        "detail": "A reason is marked when two methods give it one sign in both members.",
+        "orbit": 2,
+        "provenance": "grouped",
+        "evidence": {
+          "quote": "A reason is confirmed when both methods give it one sign in both members",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "novelty",
+        "label": "Evidence from inside and outside the model",
+        "slot": "novelty",
+        "detail": "Each reason carries its confirmation by a second method and a second model, and the quote of a report or a recorded silence.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "The contribution is a way of explaining a forecast with evidence from inside and outside the model, and its test over 28 economies and 480 cases.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "contribution1",
+        "label": "Confirmed reasons in a two-model hybrid",
+        "slot": "contribution",
+        "detail": "Forecasts with trees and a transformer, divides the forecast with Shapley values, and marks a reason when integrated gradients and both members give it one sign.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Forecasts with trees and a transformer, divides the forecast with Shapley values, and marks a reason when integrated gradients and both members give it one sign",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "contribution2",
+        "label": "Level and movement",
+        "slot": "contribution",
+        "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast over the panel.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast over the panel",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "contribution3",
+        "label": "Documented reasons",
+        "slot": "contribution",
+        "detail": "Gives each last-year part the quote, document, date and quarters of the report that saw the movement behind it, or a recorded silence.",
+        "orbit": 1,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Gives each last-year part the quote, document, date and quarters of the report that saw the movement behind it, or a recorded silence",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "result1",
+        "label": "Among the most accurate of twelve",
+        "slot": "result",
+        "detail": "0.401 points over four quarters in 2023 to 2025; not separated from PSANH, SARIMA, TabICLv2 or Chronos-2.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "PTAH is among the most accurate of twelve, not the most accurate.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "result2",
+        "label": "Confirmed reasons keep their sign more often",
+        "slot": "result",
+        "detail": "By 0.064 over others of equal size; the largest reasons are more stable still.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Confirmed last-year reasons keep their sign more often than others of equal size, by 0.064 [0.020, 0.110]",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "result3",
+        "label": "Reports match their own economy more often",
+        "slot": "result",
+        "detail": "On labor inputs over 2008 to 2025; for 2022 to 2025 only with a second report and all the inputs.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "Own report less the others on labor inputs: 0.220 [0.133, 0.312] over 409 statements",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      },
+      {
+        "id": "conclusion1",
+        "label": "The forecast, not the causes",
+        "slot": "conclusion",
+        "detail": "A report documents how an input moved; it does not validate the part.",
+        "orbit": 3,
+        "provenance": "stated",
+        "evidence": {
+          "quote": "The reasons explain the forecast, not the causes of unemployment.",
+          "origin": "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md",
+          "retrieved": "2026-12-29"
+        }
+      }
+    ]
+  },
+  "links": [
+    {
+      "from": "contribution1",
+      "to_system": "rudin2019stop",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "lim2019tft",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution1",
+      "to_system": "monteromanso2020globallocal",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "turbe2023interpretabilityevaluation",
+      "to": "problem",
+      "rel": "addresses"
+    },
+    {
+      "from": "contribution2",
+      "to_system": "lee2026hrx",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "adebayo2018sanity",
+      "to": "topic_ai",
+      "rel": "extends"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "perez2025biplots",
+      "to": "topic_ai",
+      "rel": "about"
+    },
+    {
+      "from": "contribution3",
+      "to_system": "masood2026explanationaudits",
+      "to": "problem",
+      "rel": "about"
+    }
+  ],
+  "problem_tree": {
+    "central": {
+      "text": "Low traceability of multi-quarter unemployment forecasts to the inputs that move them and to published evidence, in each of 28 economies."
+    },
+    "causes": [
+      {
+        "id": "DC1",
+        "text": "Each explanation method and each model divides the same forecast in its own way."
+      },
+      {
+        "id": "DC2",
+        "text": "One number for each input mixes where the economy stands with what moved lately."
+      },
+      {
+        "id": "DC3",
+        "text": "The reasons of a forecast are given without the documents published about each economy."
+      }
+    ],
+    "effects": [
+      {
+        "id": "EF1",
+        "text": "The reason given for a forecast depends on how it was computed.",
+        "caused_by": [
+          "DC1"
+        ]
+      },
+      {
+        "id": "EF2",
+        "text": "Opposite movements inside one input cancel, and its relation with the forecast stays hidden.",
+        "caused_by": [
+          "DC2"
+        ]
+      },
+      {
+        "id": "EF3",
+        "text": "An analyst cannot tell a documented reason from one that only the forecaster gives.",
+        "caused_by": [
+          "DC3"
+        ]
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "id": "P1",
+      "label": "Confirmed reasons in a two-model hybrid",
+      "detail": "Forecasts with trees and a transformer, divides the forecast with Shapley values, and marks a reason when integrated gradients and both members give it one sign.",
+      "contribution": "contribution1"
+    },
+    {
+      "id": "P2",
+      "label": "Level and movement",
+      "detail": "Separates level, last-year changes and older changes of each input and reads their relation with the forecast over the panel.",
+      "contribution": "contribution2"
+    },
+    {
+      "id": "P3",
+      "label": "Documented reasons",
+      "detail": "Gives each last-year part the quote, document, date and quarters of the report that saw the movement behind it, or a recorded silence.",
+      "contribution": "contribution3"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Over four quarters, no paired test separates PTAH from the best of the other forecasters.",
+      "pillar": "P1",
+      "experiments": [
+        "E1",
+        "E7"
+      ]
+    },
+    {
+      "id": "H2",
+      "statement": "Reasons that two methods confirm in both members keep their sign under other choices of the explanation more often than other reasons of equal size.",
+      "pillar": "P1",
+      "experiments": [
+        "E2",
+        "E6"
+      ]
+    },
+    {
+      "id": "H3",
+      "statement": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two members.",
+      "pillar": "P2",
+      "experiments": [
+        "E3"
+      ]
+    },
+    {
+      "id": "H4",
+      "statement": "The weights of PTAH fall on the movements that the report of the economy documents more than weights made only from the size of each change do.",
+      "pillar": "P3",
+      "experiments": [
+        "E4"
+      ]
+    },
+    {
+      "id": "H5",
+      "statement": "The observed statements of the report of an economy match its data more often than the statements on the same input in the reports of other economies of the year do.",
+      "pillar": "P3",
+      "experiments": [
+        "E5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "decided_at": "2027-01-02T04:17:46+00:00",
+  "actor": "operator",
+  "rationale": "Operator, verbatim, 2027-01-01: \"ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas\". Evidence recorded in implementations/fg-tpl/PTAH-DLEA/Results/discussion.json: H1 and H2 supported, H3 and H5 partially supported, H4 not supported and stated so in the article. Novelty rests on joining a divided reason, its mark across two methods and dated report evidence, not on accuracy.",
+  "target_stage": "scaffolding",
+  "history": [],
+  "poc": {
+    "status": "approved",
+    "decided_at": "2027-01-02T04:17:46+00:00",
+    "actor": "operator",
+    "rationale": "Operator, verbatim, 2027-01-01: \"ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas\". Evidence recorded in implementations/fg-tpl/PTAH-DLEA/Results/discussion.json: H1 and H2 supported, H3 and H5 partially supported, H4 not supported and stated so in the article. Novelty rests on joining a divided reason, its mark across two methods and dated report evidence, not on accuracy.",
+    "target_stage": "full_experiments"
+  }
+}

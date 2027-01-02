@@ -1,0 +1,131 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\scriptsize,line cap=round]
+\node[anchor=east] at (-.05,0.000) {Total};
+\fill[cGreen] (0.000,-0.150) rectangle (2.169,0.150);
+\node[text=white] at (1.100,0.000) {116};
+\fill[cOrange] (2.199,-0.150) rectangle (3.193,0.150);
+\node[text=white] at (2.711,0.000) {54};
+\fill[cBlue!45] (3.223,-0.150) rectangle (7.667,0.150);
+\node[] at (5.460,0.000) {236};
+\fill[cGray!22] (7.697,-0.150) rectangle (9.070,0.150);
+\node[] at (8.399,0.000) {74};
+\node[anchor=east] at (-.05,-0.385) {Youth};
+\fill[cGreen] (0.000,-0.535) rectangle (0.046,-0.235);
+\fill[cOrange] (0.076,-0.535) rectangle (0.122,-0.235);
+\fill[cGray!22] (0.152,-0.535) rectangle (9.070,-0.235);
+\node[] at (4.626,-0.385) {472};
+\node[anchor=east] at (-.05,-0.770) {Adult};
+\fill[cOrange] (0.000,-0.920) rectangle (0.020,-0.620);
+\fill[cGray!22] (0.019,-0.920) rectangle (9.070,-0.620);
+\node[] at (4.559,-0.770) {479};
+\node[anchor=east] at (-.05,-1.155) {By education};
+\fill[cGray!22] (0.000,-1.305) rectangle (9.070,-1.005);
+\node[] at (4.550,-1.155) {480};
+\node[anchor=east] at (-.05,-1.540) {Participation};
+\fill[cGreen] (0.000,-1.690) rectangle (0.766,-1.390);
+\node[text=white] at (0.398,-1.540) {42};
+\fill[cOrange] (0.796,-1.690) rectangle (1.221,-1.390);
+\fill[cBlue!45] (1.251,-1.690) rectangle (1.809,-1.390);
+\node[] at (1.545,-1.540) {31};
+\fill[cGray!22] (1.839,-1.690) rectangle (9.070,-1.390);
+\node[] at (5.469,-1.540) {383};
+\node[anchor=east] at (-.05,-1.925) {Employment};
+\fill[cGreen] (0.000,-2.075) rectangle (2.378,-1.775);
+\node[text=white] at (1.204,-1.925) {127};
+\fill[cOrange] (2.408,-2.075) rectangle (3.288,-1.775);
+\node[text=white] at (2.863,-1.925) {48};
+\fill[cBlue!45] (3.318,-2.075) rectangle (7.459,-1.775);
+\node[] at (5.403,-1.925) {220};
+\fill[cGray!22] (7.489,-2.075) rectangle (9.070,-1.775);
+\node[] at (8.294,-1.925) {85};
+\node[anchor=east] at (-.05,-2.310) {Long-term};
+\fill[cGreen] (0.000,-2.460) rectangle (0.046,-2.160);
+\fill[cGray!22] (0.076,-2.460) rectangle (9.070,-2.160);
+\node[] at (4.588,-2.310) {476};
+\node[anchor=east] at (-.05,-2.695) {Composition};
+\fill[cGray!22] (0.000,-2.845) rectangle (9.070,-2.545);
+\node[] at (4.550,-2.695) {480};
+\node[anchor=east] at (-.05,-3.080) {Job loss};
+\fill[cGreen] (0.000,-3.230) rectangle (0.020,-2.930);
+\fill[cOrange] (0.038,-3.230) rectangle (0.058,-2.930);
+\fill[cBlue!45] (0.076,-3.230) rectangle (0.103,-2.930);
+\fill[cGray!22] (0.133,-3.230) rectangle (9.070,-2.930);
+\node[] at (4.616,-3.080) {473};
+\node[anchor=east] at (-.05,-3.465) {Job finding};
+\fill[cOrange] (0.000,-3.615) rectangle (0.020,-3.315);
+\fill[cBlue!45] (0.019,-3.615) rectangle (0.039,-3.315);
+\fill[cGray!22] (0.038,-3.615) rectangle (9.070,-3.315);
+\node[] at (4.569,-3.465) {478};
+\node[anchor=east] at (-.05,-3.850) {Inactivity};
+\fill[cOrange] (0.000,-4.000) rectangle (0.020,-3.700);
+\fill[cBlue!45] (0.019,-4.000) rectangle (0.046,-3.700);
+\fill[cGray!22] (0.076,-4.000) rectangle (9.070,-3.700);
+\node[] at (4.588,-3.850) {476};
+\node[anchor=east] at (-.05,-4.235) {GDP growth};
+\fill[cGreen] (0.000,-4.385) rectangle (1.961,-4.085);
+\node[text=white] at (0.995,-4.235) {105};
+\fill[cOrange] (1.991,-4.385) rectangle (3.022,-4.085);
+\node[text=white] at (2.521,-4.235) {56};
+\fill[cBlue!45] (3.052,-4.385) rectangle (6.492,-4.085);
+\node[] at (4.787,-4.235) {183};
+\fill[cGray!22] (6.522,-4.385) rectangle (9.070,-4.085);
+\node[] at (7.811,-4.235) {136};
+\node[anchor=east] at (-.05,-4.620) {Prices};
+\fill[cGreen] (0.000,-4.770) rectangle (2.378,-4.470);
+\node[text=white] at (1.204,-4.620) {127};
+\fill[cOrange] (2.408,-4.770) rectangle (3.212,-4.470);
+\node[text=white] at (2.825,-4.620) {44};
+\fill[cBlue!45] (3.242,-4.770) rectangle (6.511,-4.470);
+\node[] at (4.891,-4.620) {174};
+\fill[cGray!22] (6.541,-4.770) rectangle (9.070,-4.470);
+\node[] at (7.820,-4.620) {135};
+\node[anchor=east] at (-.05,-5.005) {Expected growth};
+\fill[cGreen] (0.000,-5.155) rectangle (0.179,-4.855);
+\fill[cOrange] (0.209,-5.155) rectangle (0.520,-4.855);
+\fill[cGray!22] (0.550,-5.155) rectangle (9.070,-4.855);
+\node[] at (4.825,-5.005) {451};
+\node[anchor=east] at (-.05,-5.390) {Sentiment};
+\fill[cGreen] (0.000,-5.540) rectangle (0.709,-5.240);
+\node[text=white] at (0.370,-5.390) {39};
+\fill[cOrange] (0.739,-5.540) rectangle (0.956,-5.240);
+\fill[cBlue!45] (0.986,-5.540) rectangle (1.032,-5.240);
+\fill[cGray!22] (1.062,-5.540) rectangle (9.070,-5.240);
+\node[] at (5.081,-5.390) {424};
+\node[anchor=east] at (-.05,-5.775) {Vacancies};
+\fill[cGreen] (0.000,-5.925) rectangle (0.122,-5.625);
+\fill[cOrange] (0.152,-5.925) rectangle (0.179,-5.625);
+\fill[cGray!22] (0.209,-5.925) rectangle (9.070,-5.625);
+\node[] at (4.654,-5.775) {469};
+\node[anchor=east] at (-.05,-6.160) {Protection};
+\fill[cGreen] (0.000,-6.310) rectangle (0.020,-6.010);
+\fill[cGray!22] (0.019,-6.310) rectangle (9.070,-6.010);
+\node[] at (4.559,-6.160) {479};
+\node[anchor=east] at (-.05,-6.545) {Union density};
+\fill[cGray!22] (0.000,-6.695) rectangle (9.070,-6.395);
+\node[] at (4.550,-6.545) {480};
+\node[anchor=east] at (-.05,-6.930) {Self-employment};
+\fill[cGreen] (0.000,-7.080) rectangle (0.065,-6.780);
+\fill[cOrange] (0.095,-7.080) rectangle (0.122,-6.780);
+\fill[cBlue!45] (0.152,-7.080) rectangle (0.172,-6.780);
+\fill[cGray!22] (0.171,-7.080) rectangle (9.070,-6.780);
+\node[] at (4.635,-6.930) {471};
+\fill[cGreen] (-1.9,-7.50) rectangle (-1.5999999999999999,-7.33);\node[anchor=west] at (-1.5699999999999998,-7.42) {A sentence described the movement};
+\fill[cOrange] (3.6,-7.50) rectangle (3.9,-7.33);\node[anchor=west] at (3.93,-7.42) {A sentence described another one};
+\fill[cBlue!45] (-1.9,-7.91) rectangle (-1.5999999999999999,-7.73);\node[anchor=west] at (-1.5699999999999998,-7.82) {Only an estimate or a table};
+\fill[cGray!22] (3.6,-7.91) rectangle (3.9,-7.73);\node[anchor=west] at (3.93,-7.82) {Another period, silence, or no data};
+\end{tikzpicture}
+\end{document}

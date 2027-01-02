@@ -1,0 +1,44 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,line cap=round]
+\node[font=\footnotesize\bfseries,align=center] at (0,3.05) {1. Fixed report};
+\node[font=\footnotesize\bfseries,align=center] at (3.75,3.05) {2. One form};
+\node[font=\footnotesize\bfseries,align=center] at (7.75,3.05) {3. Three readers};
+\node[font=\footnotesize\bfseries,align=center] at (11.75,3.05) {4. Program check};
+\node[font=\footnotesize\bfseries,align=center] at (15.5,3.05) {5. Vote and mark};
+\node[draw=cGray,rounded corners=2pt,fill=cGray!10,align=center,minimum height=3.2cm,text width=2.7cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (d) at (0,0.9) {\textbf{One for each}\\\textbf{economy and year}\\Germany, 2024:\\Commission, Nov.\\[3pt]read whole,\\nothing searched};
+\node[draw=cGray,rounded corners=2pt,fill=cGray!10,align=center,minimum height=3.2cm,text width=2.7cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (q) at (3.75,0.9) {\textbf{Same questions}\\economy, date,\\last four quarters,\\19 inputs in words\\[3pt]\textbf{Left out:} data,\\forecast, parts};
+\node[draw=cOrange,rounded corners=2pt,fill=cOrange!10,align=center,minimum height=1.0cm,text width=2.9cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (r1) at (7.75,2.1) {\textbf{Claude Opus 5.6}\\rise, 2023Q4--2024Q3,\\observed, quote};
+\node[draw=cOrange,rounded corners=2pt,fill=cOrange!10,align=center,minimum height=1.0cm,text width=2.9cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (r2) at (7.75,0.9) {\textbf{GPT-6.3 Astra}\\rise, 2023Q4--2024Q3,\\observed, quote};
+\node[draw=cOrange,rounded corners=2pt,fill=cOrange!10,align=center,minimum height=1.0cm,text width=2.9cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (r3) at (7.75,-0.3) {\textbf{Gemini Helium}\\rise, 2023Q4--2024Q3,\\observed, quote};
+\node[draw=cBlue,rounded corners=2pt,fill=cBlue!10,align=center,minimum height=3.2cm,text width=2.8cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (c) at (11.75,0.9) {\textbf{For each record}\\quote in the text?\\sentence or table?\\observed or estimate?\\[3pt]quarters shared\\with the last year:\\4 of 4};
+\node[draw=cBlue,rounded corners=2pt,fill=cBlue!10,align=center,minimum height=1.35cm,text width=2.7cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (v) at (15.5,1.75) {\textbf{Two of three}\\Eq.~(27)\\rise, four quarters};
+\node[draw=cGray,rounded corners=2pt,fill=cGray!10,align=center,minimum height=1.35cm,text width=2.7cm,inner sep=3pt,line width=.6pt,font=\scriptsize] (g) at (15.5,0.05) {\textbf{Data of the case}\\rise in the last year};
+\draw[cGreen,rounded corners=4pt,line width=.7pt] (-1.55,-3.35) rectangle (17.05,-1.45);\node[anchor=north west,cGreen!65!black,font=\footnotesize\bfseries] at (-1.47,-1.5) {What the explanation shows beside each last-year part, with the quote, the document, and its date};
+\node[draw=cGreen,rounded corners=2pt,fill=cGreen!35,align=center,text width=3.0cm,minimum height=1.0cm,inner sep=2pt,font=\scriptsize,line width=.6pt] at (0.25,-2.65) {\textbf{documented}\\the report describes\\the same movement};
+\node[draw=cGreen,rounded corners=2pt,fill=cGreen!8,align=center,text width=3.0cm,minimum height=1.0cm,inner sep=2pt,font=\scriptsize,line width=.6pt] at (4.0,-2.65) {\textbf{other movement}\\a sentence describes\\a different one};
+\node[draw=cGreen,rounded corners=2pt,fill=cGreen!8,align=center,text width=3.0cm,minimum height=1.0cm,inner sep=2pt,font=\scriptsize,line width=.6pt] at (7.75,-2.65) {\textbf{estimate or table}\\not an observed\\movement};
+\node[draw=cGreen,rounded corners=2pt,fill=cGreen!8,align=center,text width=3.0cm,minimum height=1.0cm,inner sep=2pt,font=\scriptsize,line width=.6pt] at (11.5,-2.65) {\textbf{other period}\\less than two\\quarters shared};
+\node[draw=cGreen,rounded corners=2pt,fill=cGreen!8,align=center,text width=3.0cm,minimum height=1.0cm,inner sep=2pt,font=\scriptsize,line width=.6pt] at (15.25,-2.65) {\textbf{silence}\\not stated, or no\\two readers agree};
+\begin{scope}[->,line width=.75pt,draw=cDark]
+\draw (d)--(q);
+\draw (q.east)--++(.25,0)|-(r1.west);\draw (r1.east)--++(.25,0)|-(c.west);
+\draw (q.east)--++(.25,0)|-(r2.west);\draw (r2.east)--++(.25,0)|-(c.west);
+\draw (q.east)--++(.25,0)|-(r3.west);\draw (r3.east)--++(.25,0)|-(c.west);
+\draw (c.east)--++(.2,0)|-(v.west);\draw (v)--(g);\draw (g.south)--(15.5,-1.45);
+\end{scope}
+\end{tikzpicture}
+\end{document}

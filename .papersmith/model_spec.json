@@ -385,27 +385,27 @@
   "contribution_type_revision": "r19",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "The use decides it: an analyst must say why a forecast moves and tell a documented reason from one only the forecaster gives. DLEA, H5, the documented share (9) and the contrast (10) serve that reader in 28 economies. Whether the display helps analysts is not tested (X4).",
+    "why": "r19 states its contribution as a way of explaining a forecast for an analyst who follows 28 economies, and says PTAH is not offered as more accurate. H2 to H5 test properties that this use needs: confirmed reasons (Eq. 5), level apart from movement (Eqs. 7-8) and a dated quote or a silence (Eq. 9). Shapley values, integrated gradients, boosted trees and TimeXer are known tools; what is new is their joining around the task and the evidence from reports.",
     "affinity": {
-      "General": {
-        "score": 50,
-        "why": "DLEA is tested in PTAH and four other forecasters, and 11 relations hold in all that read the input. But Shapley values (2) and integrated gradients (4) are known, the added series bring no established accuracy gain, and there is one panel."
-      },
-      "Theory": {
-        "score": 4,
-        "why": "Equations (2) to (4) apply known attributions, and (6), (10) and (11) are a rescaling, a difference and a least-squares fit. Neither r19 nor the paper offers a theorem or a proof."
-      },
       "Use-Inspired": {
-        "score": 82,
-        "why": "Public data on 28 economies, dated reports, SARIMA among the rivals and a four-step use section fit the type. Limits: no test with analysts (X4), revised data (X7), and only 4 of 1,176 held-out intervals exclude a change of zero."
+        "score": 86,
+        "why": "A named user and decision shape the design: level against last-year change, one report per economy and date, silences recorded. Data are specific to the task and non-ML rivals are compared. The reading task with analysts is still owed."
+      },
+      "General": {
+        "score": 66,
+        "why": "The confirmation rule across two methods and two model classes, and the tie of a part to an outside document, could serve other panels, but they are tested on one panel and the gain in stability is small (H2, 0.064)."
       },
       "Concept & Feasibility": {
-        "score": 55,
-        "why": "Joining each exact part to a verbatim quote or a recorded silence is shown on 480 cases. One report documents only 0.13 of the last-year weight, H4 is not established with observed sentences, and the human check of quotes missed its condition."
+        "score": 52,
+        "why": "Evidence from outside the model is a fresh way to check a reason, yet H4 is not established with observed sentences and only 0.13 of the last-year weight is documented, short of the strong support this type asks for."
       },
       "Negative Results": {
-        "score": 27,
-        "why": "H4 is not established, the eight added series bring no established accuracy gain, and the level parts do not tell a usual high rate from a recent one. These qualify the work; its main claims, H1, H2 and H5, are reported as holding with limits."
+        "score": 30,
+        "why": "It reports H4 as not established, no accuracy gain from eight added series and size beating confirmation for stability, but these qualify the method and are not its claim."
+      },
+      "Theory": {
+        "score": 10,
+        "why": "Equations 1 to 11 define the forecaster, the nested parts and the marks from known results; there is no theorem or proof, and every hypothesis is empirical."
       }
     }
   }

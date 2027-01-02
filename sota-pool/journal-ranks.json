@@ -1,0 +1,1169 @@
+{
+  "schema": 1,
+  "ranks": {
+    "10.3390/computation13050116": {
+      "work_type": "journal-article",
+      "issn": [
+        "2079-3197"
+      ],
+      "year": 2025,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1057/s41294-026-00286-4": {
+      "work_type": "journal-article",
+      "issn": [
+        "0888-7233",
+        "1478-3320"
+      ],
+      "year": 2026,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.15388/Ekon.2024.103.1.1": {
+      "work_type": "journal-article",
+      "issn": [
+        "2424-6166",
+        "1392-1258"
+      ],
+      "year": 2024,
+      "quartile": "Q3",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.3386/w18668": {
+      "work_type": "report",
+      "issn": [],
+      "year": 2013,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "10.3386/w28111": {
+      "work_type": "report",
+      "issn": [],
+      "year": 2020,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "10.1016/j.mlwa.2020.100001": {
+      "work_type": "journal-article",
+      "issn": [
+        "2666-8270"
+      ],
+      "year": 2020,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1145/2723372.2737793": {
+      "work_type": "proceedings-article",
+      "issn": [],
+      "year": 2015,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "1802.03426": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2018,
+      "lab": null,
+      "lab_source": null
+    },
+    "2603.05318": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2507.20840": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2409.12632": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2024,
+      "lab": null,
+      "lab_source": null
+    },
+    "2208.01152": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2022,
+      "lab": null,
+      "lab_source": null
+    },
+    "2512.01412": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "2603.27792": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "1901.09392": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2019,
+      "lab": null,
+      "lab_source": null
+    },
+    "1810.03292": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2018,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "2307.05104": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2402.12921": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "10.1038/s42256-019-0048-x": {
+      "work_type": "journal-article",
+      "issn": [
+        "2522-5839"
+      ],
+      "year": 2019,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "1806.10758": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2019,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "1705.08500": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2017,
+      "lab": null,
+      "lab_source": null
+    },
+    "1901.09192": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2019,
+      "lab": null,
+      "lab_source": null
+    },
+    "10.1198/106186005X59243": {
+      "work_type": "journal-article",
+      "issn": [
+        "1061-8600",
+        "1537-2715"
+      ],
+      "year": 2005,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "1007.1075": {
+      "work_type": "journal-article",
+      "issn": [
+        "1935-8237",
+        "1935-8245"
+      ],
+      "year": 2010,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10618-022-00894-5": {
+      "work_type": "journal-article",
+      "issn": [
+        "1384-5810",
+        "1573-756X"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10618-024-01045-8": {
+      "work_type": "journal-article",
+      "issn": [
+        "1384-5810",
+        "1573-756X"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ins.2023.119334": {
+      "work_type": "journal-article",
+      "issn": [
+        "0020-0255"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10489-022-04231-7": {
+      "work_type": "journal-article",
+      "issn": [
+        "0924-669X",
+        "1573-7497"
+      ],
+      "year": 2022,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1257/mac.20200312": {
+      "work_type": "journal-article",
+      "issn": [
+        "1945-7707",
+        "1945-7715"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.14778/3749646.3749700": {
+      "work_type": "journal-article",
+      "issn": [
+        "2150-8097"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.strueco.2022.11.009": {
+      "work_type": "journal-article",
+      "issn": [
+        "0954-349X"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s00357-025-09535-0": {
+      "work_type": "journal-article",
+      "issn": [
+        "0176-4268",
+        "1432-1343"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1002/env.70047": {
+      "work_type": "journal-article",
+      "issn": [
+        "1180-4009",
+        "1099-095X"
+      ],
+      "year": 2025,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.fss.2022.02.015": {
+      "work_type": "journal-article",
+      "issn": [
+        "0165-0114"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s00138-024-01620-5": {
+      "work_type": "journal-article",
+      "issn": [
+        "0932-8092",
+        "1432-1769"
+      ],
+      "year": 2024,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1109/LSP.2022.3224880": {
+      "work_type": "journal-article",
+      "issn": [
+        "1070-9908",
+        "1558-2361"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s44443-026-01530-8": {
+      "work_type": "journal-article",
+      "issn": [
+        "1319-1578",
+        "2213-1248"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.3390/app162110568": {
+      "work_type": "journal-article",
+      "issn": [
+        "2076-3417"
+      ],
+      "year": 2026,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1109/ACCESS.2026.3705102": {
+      "work_type": "journal-article",
+      "issn": [
+        "2169-3536"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1111/sjos.70017": {
+      "work_type": "journal-article",
+      "issn": [
+        "0303-6898",
+        "1467-9469"
+      ],
+      "year": 2025,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1038/s42256-023-00620-w": {
+      "work_type": "journal-article",
+      "issn": [
+        "2522-5839"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1038/s41598-025-09538-2": {
+      "work_type": "journal-article",
+      "issn": [
+        "2045-2322"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1111/jtsa.12638": {
+      "work_type": "journal-article",
+      "issn": [
+        "0143-9782",
+        "1467-9892"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1609/aaai.v36i8.20810": {
+      "work_type": "journal-article",
+      "issn": [
+        "2374-3468",
+        "2159-5399"
+      ],
+      "year": 2022,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ejor.2026.06.041": {
+      "work_type": "journal-article",
+      "issn": [
+        "0377-2217"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.3390/sym18091485": {
+      "work_type": "journal-article",
+      "issn": [
+        "2073-8994"
+      ],
+      "year": 2026,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10489-026-07278-y": {
+      "work_type": "journal-article",
+      "issn": [
+        "0924-669X",
+        "1573-7497"
+      ],
+      "year": 2026,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "2609.12639": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2509.23159": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2608.25080": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": "NVIDIA",
+      "lab_source": "openalex"
+    },
+    "2609.03937": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2610.16433": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2608.23221": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2106.10466": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2022,
+      "lab": "Microsoft",
+      "lab_source": "openalex"
+    },
+    "2006.08600": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2020,
+      "lab": null,
+      "lab_source": null
+    },
+    "1912.09363": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2021,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "10.3390/app11199243": {
+      "work_type": "journal-article",
+      "issn": [
+        "2076-3417"
+      ],
+      "year": 2021,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s44163-026-02012-6": {
+      "work_type": "journal-article",
+      "issn": [
+        "2731-0809"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "2510.21249": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "2508.12514": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "2201.12886": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2310.06625": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2024,
+      "lab": null,
+      "lab_source": null
+    },
+    "2205.13504": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2211.14730": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": "IBM",
+      "lab_source": "openalex"
+    },
+    "1903.10464": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2021,
+      "lab": null,
+      "lab_source": null
+    },
+    "2008.00444": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2021,
+      "lab": null,
+      "lab_source": null
+    },
+    "0811.1679": {
+      "work_type": "journal-article",
+      "issn": [
+        "1932-6157",
+        "1941-7330"
+      ],
+      "year": 2008,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1002/aisy.202400304": {
+      "work_type": "journal-article",
+      "issn": [
+        "2640-4567",
+        "2640-4567"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1002/jae.3030": {
+      "work_type": "journal-article",
+      "issn": [
+        "0883-7252",
+        "1099-1255"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10618-026-01267-y": {
+      "work_type": "journal-article",
+      "issn": [
+        "1384-5810",
+        "1573-756X"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s10994-023-06312-1": {
+      "work_type": "journal-article",
+      "issn": [
+        "0885-6125",
+        "1573-0565"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s12599-024-00922-2": {
+      "work_type": "journal-article",
+      "issn": [
+        "2363-7005",
+        "1867-0202"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.econmod.2023.106490": {
+      "work_type": "journal-article",
+      "issn": [
+        "0264-9993"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ejor.2023.06.036": {
+      "work_type": "journal-article",
+      "issn": [
+        "0377-2217"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.heliyon.2022.e08898": {
+      "work_type": "journal-article",
+      "issn": [
+        "2405-8440"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ijforecast.2022.05.005": {
+      "work_type": "journal-article",
+      "issn": [
+        "0169-2070"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ijforecast.2023.10.009": {
+      "work_type": "journal-article",
+      "issn": [
+        "0169-2070"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.jmoneco.2025.103766": {
+      "work_type": "journal-article",
+      "issn": [
+        "0304-3932"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1038/s41551-023-01034-0": {
+      "work_type": "journal-article",
+      "issn": [
+        "2157-846X"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1080/07350015.2024.2421279": {
+      "work_type": "journal-article",
+      "issn": [
+        "0735-0015",
+        "1537-2707"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1080/24694452.2024.2350982": {
+      "work_type": "journal-article",
+      "issn": [
+        "2469-4452",
+        "2469-4460"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1086/718588": {
+      "work_type": "journal-article",
+      "issn": [
+        "0889-3365",
+        "1537-2642"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1093/biomet/58.3.453": {
+      "work_type": "journal-article",
+      "issn": [
+        "0006-3444",
+        "1464-3510"
+      ],
+      "year": 1971,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1145/3767735": {
+      "work_type": "journal-article",
+      "issn": [
+        "1556-4681",
+        "1556-472X"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1214/24-STS937": {
+      "work_type": "journal-article",
+      "issn": [
+        "0883-4237",
+        "2168-8745"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1287/mnsc.2023.02025": {
+      "work_type": "journal-article",
+      "issn": [
+        "0025-1909",
+        "1526-5501"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.29338/wp2022-16": {
+      "work_type": "journal-issue",
+      "issn": [],
+      "year": 2022,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "10.3390/risks13120238": {
+      "work_type": "journal-article",
+      "issn": [
+        "2227-9091"
+      ],
+      "year": 2025,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "1703.01365": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2017,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "1705.07874": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2017,
+      "lab": null,
+      "lab_source": null
+    },
+    "1908.08474": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2019,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "2004.13912": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2021,
+      "lab": "Google",
+      "lab_source": "openalex"
+    },
+    "2106.12228": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2021,
+      "lab": null,
+      "lab_source": null
+    },
+    "2110.13369": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2202.01602": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2205.04216": {
+      "work_type": "journal-article",
+      "issn": [
+        "0169-2070"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "2208.06096": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2022,
+      "lab": null,
+      "lab_source": null
+    },
+    "2209.04012": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2211.06507": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2023,
+      "lab": null,
+      "lab_source": null
+    },
+    "2402.19072": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2024,
+      "lab": null,
+      "lab_source": null
+    },
+    "2408.16987": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2024,
+      "lab": null,
+      "lab_source": null
+    },
+    "2602.11139": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "10.1002/jae.2907": {
+      "work_type": "journal-article",
+      "issn": [
+        "0883-7252",
+        "1099-1255"
+      ],
+      "year": 2022,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/s12065-026-01145-y": {
+      "work_type": "journal-article",
+      "issn": [
+        "1864-5909",
+        "1864-5917"
+      ],
+      "year": 2026,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.ecoinf.2024.102892": {
+      "work_type": "journal-article",
+      "issn": [
+        "1574-9541"
+      ],
+      "year": 2024,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1016/j.techfore.2025.124094": {
+      "work_type": "journal-article",
+      "issn": [
+        "0040-1625"
+      ],
+      "year": 2025,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1073/pnas.2305016120": {
+      "work_type": "journal-article",
+      "issn": [
+        "0027-8424",
+        "1091-6490"
+      ],
+      "year": 2023,
+      "quartile": "Q1",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "2006.16234": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2020,
+      "lab": null,
+      "lab_source": null
+    },
+    "2402.05602": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2024,
+      "lab": null,
+      "lab_source": null
+    },
+    "2502.12525": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "2506.05035": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2025,
+      "lab": null,
+      "lab_source": null
+    },
+    "2608.08126": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2612.05165": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2202.07304": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2022,
+      "lab": null,
+      "lab_source": null
+    },
+    "2601.06114": {
+      "work_type": "proceedings-article",
+      "issn": [],
+      "year": 2026,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "2610.29036": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2610.33330": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "10.1002/for.3220": {
+      "work_type": "journal-article",
+      "issn": [
+        "0277-6693",
+        "1099-131X"
+      ],
+      "year": 2024,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    },
+    "10.1007/978-3-030-66891-4_3": {
+      "work_type": "book-chapter",
+      "issn": [],
+      "year": 2021,
+      "quartile": null,
+      "quartile_source": "unknown",
+      "sjr_year": 2025
+    },
+    "2607.18271": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2608.04547": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2603.15821": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2609.38869": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2601.12654": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "2601.02224": {
+      "work_type": "preprint",
+      "quartile": null,
+      "quartile_source": "unknown",
+      "year": 2026,
+      "lab": null,
+      "lab_source": null
+    },
+    "10.1007/s13132-024-02034-4": {
+      "work_type": "journal-article",
+      "issn": [
+        "1868-7873"
+      ],
+      "year": 2024,
+      "quartile": "Q2",
+      "quartile_source": "sjr",
+      "sjr_year": 2025
+    }
+  }
+}

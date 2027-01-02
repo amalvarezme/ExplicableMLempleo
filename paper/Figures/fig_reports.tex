@@ -1,0 +1,90 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,line cap=round]
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (0.0,.55) {(a) Against reports of other economies};
+\draw[cGray!25,line width=.4pt] (0.642,.35) -- (0.642,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (0.642,-3.45) {$-$0.2};
+\draw[cDark!70,line width=.6pt] (1.926,.35) -- (1.926,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (1.926,-3.45) {0};
+\draw[cGray!25,line width=.4pt] (3.211,.35) -- (3.211,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (3.211,-3.45) {0.2};
+\draw[cGray!25,line width=.4pt] (4.495,.35) -- (4.495,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (4.495,-3.45) {0.4};
+\draw[cGray!25,line width=.4pt] (5.779,.35) -- (5.779,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (5.779,-3.45) {0.6};
+\node[anchor=west] at (-3.5,0.00) {All years};
+\draw[cBlue,line width=.9pt] (2.779,0.130) -- (3.927,0.130);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.342,0.130) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.749,-0.130) -- (3.533,-0.130);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (3.044,-0.215) rectangle (3.214,-0.045);
+\node[anchor=west] at (-3.5,-0.75) {2008--2016};
+\draw[cBlue,line width=.9pt] (3.195,-0.620) -- (4.651,-0.620);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.941,-0.620) circle (0.085);
+\draw[cOrange,line width=.9pt] (3.135,-0.880) -- (4.094,-0.880);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (3.551,-0.965) rectangle (3.721,-0.795);
+\node[anchor=west] at (-3.5,-1.50) {2017--2025};
+\draw[cBlue,line width=.9pt] (2.061,-1.370) -- (3.610,-1.370);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (2.791,-1.370) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.215,-1.630) -- (3.228,-1.630);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (2.605,-1.715) rectangle (2.775,-1.545);
+\node[anchor=west] at (-3.5,-2.25) {\quad without 2020--2022};
+\draw[cBlue,line width=.9pt] (2.418,-2.120) -- (4.187,-2.120);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (3.302,-2.120) circle (0.085);
+\draw[cOrange,line width=.9pt] (2.439,-2.380) -- (3.563,-2.380);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (2.900,-2.465) rectangle (3.070,-2.295);
+\node[anchor=west] at (-3.5,-3.00) {2022--2025};
+\draw[cBlue,line width=.9pt] (1.484,-2.870) -- (3.467,-2.870);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (2.515,-2.870) circle (0.085);
+\draw[cOrange,line width=.9pt] (1.795,-3.130) -- (3.461,-3.130);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (2.557,-3.215) rectangle (2.727,-3.045);
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (6.9,.55) {(b) Against the commonest movement};
+\draw[cGray!25,line width=.4pt] (7.542,.35) -- (7.542,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (7.542,-3.45) {$-$0.2};
+\draw[cDark!70,line width=.6pt] (8.826,.35) -- (8.826,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (8.826,-3.45) {0};
+\draw[cGray!25,line width=.4pt] (10.111,.35) -- (10.111,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (10.111,-3.45) {0.2};
+\draw[cGray!25,line width=.4pt] (11.395,.35) -- (11.395,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (11.395,-3.45) {0.4};
+\draw[cGray!25,line width=.4pt] (12.679,.35) -- (12.679,-3.45);
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (12.679,-3.45) {0.6};
+\draw[cBlue,line width=.9pt] (9.008,0.130) -- (10.603,0.130);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (9.798,0.130) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.035,-0.130) -- (10.216,-0.130);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (9.525,-0.215) rectangle (9.695,-0.045);
+\draw[cBlue,line width=.9pt] (9.348,-0.620) -- (11.423,-0.620);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (10.501,-0.620) circle (0.085);
+\draw[cOrange,line width=.9pt] (9.407,-0.880) -- (10.982,-0.880);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (10.128,-0.965) rectangle (10.298,-0.795);
+\draw[cBlue,line width=.9pt] (8.259,-1.370) -- (10.173,-1.370);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (9.124,-1.370) circle (0.085);
+\draw[cOrange,line width=.9pt] (8.393,-1.630) -- (9.936,-1.630);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (8.993,-1.715) rectangle (9.163,-1.545);
+\draw[cBlue,line width=.9pt] (8.198,-2.120) -- (10.819,-2.120);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (9.495,-2.120) circle (0.085);
+\draw[cOrange,line width=.9pt] (8.364,-2.380) -- (10.411,-2.380);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (9.293,-2.465) rectangle (9.463,-2.295);
+\draw[cBlue,line width=.9pt] (7.387,-2.870) -- (9.835,-2.870);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (8.595,-2.870) circle (0.085);
+\draw[cOrange,line width=.9pt] (7.731,-3.130) -- (9.636,-3.130);
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (8.653,-3.215) rectangle (8.823,-3.045);
+\node[anchor=north] at (6.4,-3.8) {Difference in the share of right statements};
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (1.200,-4.600) circle (0.085);
+\node[anchor=west] at (1.3199999999999998,-4.6) {Observed sentences};
+\filldraw[fill=cOrange,draw=white,line width=.4pt] (5.515,-4.685) rectangle (5.685,-4.515);
+\node[anchor=west] at (5.72,-4.6) {Also estimates and tables};
+\end{tikzpicture}
+\end{document}

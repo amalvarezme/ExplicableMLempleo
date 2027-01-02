@@ -426,11 +426,6 @@
         "id": "10.1016/j.ecoinf.2024.102892",
         "why": "Precedent of a biplot to read predictions, with a measure of fit.",
         "quote": "biplots can provide meaningful interpretations for predictions"
-      },
-      {
-        "id": "10.1002/jae.2907",
-        "why": "Economic text holds information on unemployment.",
-        "quote": "can materially improve forecasts of macroeconomic variables including GDP, inflation and unemployment"
       }
     ],
     "pillar:P4": [
@@ -1075,22 +1070,17 @@
     ],
     "hypothesis:H3": [
       {
-        "id": "10.1086/718588",
-        "why": "Partial support for the level: in US recoveries the yearly fall depends on it.",
-        "quote": "the annual reduction in the unemployment rate is stable at around one tenth of the current level of unemployment"
+        "id": "10.1016/j.jmoneco.2025.103766",
+        "why": "Partial support for the level: in the United States a large rise of unemployment is followed by a fall of similar size. It does not speak of forecasters.",
+        "quote": "increases in unemployment are followed by decreases of similar amplitude"
       },
       {
-        "id": "10.1016/j.heliyon.2022.e08898",
-        "why": "Partial support for the recent rise: unemployment is persistent in the 27 EU members, so a movement lasts. It does not speak of forecasters.",
-        "quote": "The obtained evidence points to high levels of persistence in all cases"
+        "id": "10.1007/s13132-024-02034-4",
+        "why": "Partial support for the recent rise: unemployment is highly persistent in 38 OECD countries, so a movement lasts. Against the level half, it finds mean reversion only in Colombia and Costa Rica. It does not speak of forecasters.",
+        "quote": "highly persistent, especially the unemployment rate"
       }
     ],
     "hypothesis:H4": [
-      {
-        "id": "10.1002/jae.2907",
-        "quote": "timely economic signals from newspaper text",
-        "why": "Partial support: text carries timely signals on the economy. It speaks of newspapers."
-      },
       {
         "id": "10.1057/s41294-026-00286-4",
         "quote": "countries do not synchronize in their business cycle dynamics",
@@ -1103,11 +1093,6 @@
       }
     ],
     "hypothesis:H5": [
-      {
-        "id": "10.1002/jae.2907",
-        "why": "Partial support: economic text follows unemployment. It speaks of newspapers.",
-        "quote": "can materially improve forecasts of macroeconomic variables including GDP, inflation and unemployment"
-      },
       {
         "id": "10.1057/s41294-026-00286-4",
         "why": "Partial support: reports of another economy should fit worse, since countries do not move together. Counting right statements, own against others, is ours.",

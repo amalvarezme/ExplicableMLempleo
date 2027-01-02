@@ -73,6 +73,57 @@ backup/protocol/
 # Passages of third-party reports and the answers of a person
 validacion-citas/
 
-# Manuscript of the explained forecast: only the compiled PDF is shared
-paper-explained/*
-!paper-explained/main.pdf
+# Earlier folder of the manuscript, now in paper/
+paper-explained/
+
+# Shared content of this study: the article with its LaTeX sources, the current
+# proposal and experiment protocol, and the pool of references.
+!paper/main.tex
+!paper/refs.bib
+!paper/main.bbl
+!paper/main.pdf
+!paper/Figures/
+!paper/Figures/**
+!paper/arxiv/
+!paper/arxiv/**
+!paper/journal/
+!paper/journal/**
+!proposals/*-r19.md
+!proposals/*-r19.sky.json
+!experiments/*-v12.md
+!sota-pool/candidates.json
+!sota-pool/atlas.json
+!sota-pool/journal-ranks.json
+# Local records: conversations, accounts, the audit and the internal review.
+.papersmith/audit.json
+.papersmith/paper_review.json
+.papersmith/ai-history/
+.papersmith/team.json
+.papersmith/cache/
+.papersmith/runs_ledger.jsonl
+.papersmith/guidance.fts.sqlite
+# LaTeX build products
+*.aux
+*.log
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.spl
+# State of the current proposal and protocol, so that `smith status` recognises them in a clone.
+!.proposal-deliberation/
+.proposal-deliberation/*
+!.proposal-deliberation/state/
+.proposal-deliberation/state/*
+!.proposal-deliberation/state/*-r19.md.json
+!.proposal-deliberation/receipts/
+.proposal-deliberation/receipts/*
+!.proposal-deliberation/receipts/*-r19.md.json
+!.experimental-deliberation/
+.experimental-deliberation/*
+!.experimental-deliberation/state/
+.experimental-deliberation/state/*
+!.experimental-deliberation/state/*-v12.md.json
+!.experimental-deliberation/receipts/
+.experimental-deliberation/receipts/*
+!.experimental-deliberation/receipts/*-v12.md.json

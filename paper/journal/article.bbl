@@ -1,0 +1,1826 @@
+\begin{thebibliography}{}
+\renewcommand{\doi}[1]{\url{https://doi.org/#1}}
+\bibcommenthead
+
+\bibitem [\protect \citeauthoryear {%
+Aas%
+, Jullum%
+\BCBL {}\ \BBA {} L{\o}land%
+}{%
+Aas%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+aas2019explaining}
+\APACinsertmetastar {%
+aas2019explaining}%
+\begin{APACrefauthors}%
+Aas, K.%
+, Jullum, M.%
+\BCBL {} L{\o}land, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Explaining individual predictions when features are dependent: More accurate approximations to {Shapley} values} {Explaining individual predictions when features are dependent: More accurate approximations to {Shapley} values}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Artificial Intelligence}{298}{}{103502,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.artint.2021.103502} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Aickin%
+\ \BBA {} Gensler%
+}{%
+Aickin%
+\ \BBA {} Gensler%
+}{%
+{\protect \APACyear {1996}}%
+}]{%
+aickin1996holm}
+\APACinsertmetastar {%
+aickin1996holm}%
+\begin{APACrefauthors}%
+Aickin, M.G.%
+\BCBT {}\ \BBA {} Gensler, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1996}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Adjusting for multiple testing when reporting research results: the {Bonferroni} vs {Holm} methods.} {Adjusting for multiple testing when reporting research results: the {Bonferroni} vs {Holm} methods.}{\BBCQ}
+\newblock
+\APACjournalVolNumPages{American Journal of Public Health}{86}{5}{726--728,}
+\newblock
+\begin{APACrefDOI} \doi{10.2105/ajph.86.5.726} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ansari%
+\ \protect \BOthers {.}}{%
+Ansari%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+ansari2025chronos2}
+\APACinsertmetastar {%
+ansari2025chronos2}%
+\begin{APACrefauthors}%
+Ansari, A.F.%
+, Shchur, O.%
+, K{\"u}ken, J.%
+, Auer, A.%
+, Han, B.%
+, Mercado, P.%
+\BDBL {}Bohlke-Schneider, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+\APACrefbtitle {{Chronos-2: From Univariate to Universal Forecasting}.} {{Chronos-2: From Univariate to Universal Forecasting}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2510.15821}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ball%
+, Leigh%
+\BCBL {}\ \BBA {} Loungani%
+}{%
+Ball%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2013}}%
+}]{%
+ball2013okun}
+\APACinsertmetastar {%
+ball2013okun}%
+\begin{APACrefauthors}%
+Ball, L.M.%
+, Leigh, D.%
+\BCBL {} Loungani, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2013}{}{}.
+\newblock
+\APACrefbtitle {Okun's Law: Fit at Fifty?} {Okun's law: Fit at fifty?}\ \APACbVolEdTR{}{\BTR{}}.
+\newblock
+\APACaddressInstitution{}{National Bureau of Economic Research}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Blanchard%
+\ \BBA {} Wolfers%
+}{%
+Blanchard%
+\ \BBA {} Wolfers%
+}{%
+{\protect \APACyear {2000}}%
+}]{%
+blanchard2000shocks}
+\APACinsertmetastar {%
+blanchard2000shocks}%
+\begin{APACrefauthors}%
+Blanchard, O.%
+\BCBT {}\ \BBA {} Wolfers, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2000}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The Role of Shocks and Institutions in the Rise of European Unemployment: the Aggregate Evidence}} {{The Role of Shocks and Institutions in the Rise of European Unemployment: the Aggregate Evidence}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{The Economic Journal}{110}{462}{C1--C33,}
+\newblock
+\begin{APACrefDOI} \doi{10.1111/1468-0297.00518} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Borup%
+, {Goulet Coulombe}%
+, Rapach%
+\BCBL {}\ \BBA {} {Montes Sch{\"u}tte}%
+}{%
+Borup%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+borup2022anatomy}
+\APACinsertmetastar {%
+borup2022anatomy}%
+\begin{APACrefauthors}%
+Borup, D.%
+, {Goulet Coulombe}, P.%
+, Rapach, D.E.%
+\BCBL {} {Montes Sch{\"u}tte}, E.C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+\APACrefbtitle {The Anatomy of Out-of-Sample Forecasting Accuracy} {The anatomy of out-of-sample forecasting accuracy}\ \APACbVolEdTR {}{Working Paper\ \BNUM\ 2022-16}.
+\newblock
+\APACaddressInstitution{}{Federal Reserve Bank of Atlanta}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Buckmann%
+\ \BBA {} Joseph%
+}{%
+Buckmann%
+\ \BBA {} Joseph%
+}{%
+{\protect \APACyear {2023}}%
+}]{%
+buckmann2023workflow}
+\APACinsertmetastar {%
+buckmann2023workflow}%
+\begin{APACrefauthors}%
+Buckmann, M.%
+\BCBT {}\ \BBA {} Joseph, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Interpretable Machine Learning Workflow with an Application to Economic Forecasting} {An interpretable machine learning workflow with an application to economic forecasting}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Central Banking}{19}{4}{}
+\newblock
+\begin{APACrefURL} {https://www.ijcb.org/journal/v19n4/interpretable-machine-learning-workflow-application-economic-forecasting} \end{APACrefURL}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Buckmann%
+, Joseph%
+\BCBL {}\ \BBA {} Robertson%
+}{%
+Buckmann%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+buckmann2021opening}
+\APACinsertmetastar {%
+buckmann2021opening}%
+\begin{APACrefauthors}%
+Buckmann, M.%
+, Joseph, A.%
+\BCBL {} Robertson, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Opening the Black Box: Machine Learning Interpretability and Inference Tools with an Application to Economic Forecasting}} {{Opening the Black Box: Machine Learning Interpretability and Inference Tools with an Application to Economic Forecasting}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Data Science for Economics and Finance}} {{Data Science for Economics and Finance}}\ (\BPGS\ 43--63).
+\newblock
+\APACaddressPublisher{}{Springer}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Caporale%
+, Gil-Alana%
+\BCBL {}\ \BBA {} Trejo%
+}{%
+Caporale%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+persistence2022europe}
+\APACinsertmetastar {%
+persistence2022europe}%
+\begin{APACrefauthors}%
+Caporale, G.%
+, Gil-Alana, L.%
+\BCBL {} Trejo, P.V.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Unemployment persistence in Europe: evidence from the 27 EU countries}} {{Unemployment persistence in Europe: evidence from the 27 EU countries}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Heliyon}{8}{2}{e08898,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.heliyon.2022.e08898} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Carriero%
+, Pettenuzzo%
+\BCBL {}\ \BBA {} Shekhar%
+}{%
+Carriero%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+carriero2024macro}
+\APACinsertmetastar {%
+carriero2024macro}%
+\begin{APACrefauthors}%
+Carriero, A.%
+, Pettenuzzo, D.%
+\BCBL {} Shekhar, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {{Macroeconomic Forecasting with Large Language Models}.} {{Macroeconomic Forecasting with Large Language Models}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2407.00890}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+H.~Chen%
+, Janizek%
+, Lundberg%
+\BCBL {}\ \BBA {} Lee%
+}{%
+H.~Chen%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+chen2020true}
+\APACinsertmetastar {%
+chen2020true}%
+\begin{APACrefauthors}%
+Chen, H.%
+, Janizek, J.D.%
+, Lundberg, S.M.%
+\BCBL {} Lee, S\BHBI I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+\APACrefbtitle {{True to the Model or True to the Data?}} {{True to the Model or True to the Data?}}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2006.16234}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+S\BHBI A.~Chen%
+, Li%
+, Yoder%
+, Arik%
+\BCBL {}\ \BBA {} Pfister%
+}{%
+S\BHBI A.~Chen%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+chen2023tsmixer}
+\APACinsertmetastar {%
+chen2023tsmixer}%
+\begin{APACrefauthors}%
+Chen, S\BHBI A.%
+, Li, C\BHBI L.%
+, Yoder, N.%
+, Arik, S.O.%
+\BCBL {} Pfister, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{TSMixer: An All-MLP Architecture for Time Series Forecasting}} {{TSMixer: An All-MLP Architecture for Time Series Forecasting}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Transactions on Machine Learning Research}{}{}{}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2303.06053}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Diebold%
+\ \BBA {} Mariano%
+}{%
+Diebold%
+\ \BBA {} Mariano%
+}{%
+{\protect \APACyear {1995}}%
+}]{%
+diebold1995comparing}
+\APACinsertmetastar {%
+diebold1995comparing}%
+\begin{APACrefauthors}%
+Diebold, F.X.%
+\BCBT {}\ \BBA {} Mariano, R.S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1995}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Comparing Predictive Accuracy} {Comparing predictive accuracy}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Business \& Economic Statistics}{13}{3}{253--263,}
+\newblock
+\begin{APACrefDOI} \doi{10.1080/07350015.1995.10524599} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Engelberg%
+\ \protect \BOthers {.}}{%
+Engelberg%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+lookahead2026bias}
+\APACinsertmetastar {%
+lookahead2026bias}%
+\begin{APACrefauthors}%
+Engelberg, J.E.%
+, He, S\BHBI R.%
+, Lv, L\BHBI Y.%
+, Manela, A.%
+, Mullins, W.%
+, Vulicevic, L.%
+\BCBL {} Wu, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Lookahead Bias in Large Language Models: Measurement and Mitigation}.} {{Lookahead Bias in Large Language Models: Measurement and Mitigation}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2612.05165}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Friedman%
+}{%
+Friedman%
+}{%
+{\protect \APACyear {2001}}%
+}]{%
+friedman2001greedy}
+\APACinsertmetastar {%
+friedman2001greedy}%
+\begin{APACrefauthors}%
+Friedman, J.H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2001}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Greedy function approximation: A gradient boosting machine}} {{Greedy function approximation: A gradient boosting machine}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{The Annals of Statistics}{29}{5}{1189--1232,}
+\newblock
+\begin{APACrefDOI} \doi{10.1214/aos/1013203451} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gabriel%
+}{%
+Gabriel%
+}{%
+{\protect \APACyear {1971}}%
+}]{%
+gabriel1971biplot}
+\APACinsertmetastar {%
+gabriel1971biplot}%
+\begin{APACrefauthors}%
+Gabriel, K.R.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1971}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The Biplot Graphic Display of Matrices with Application to Principal Component Analysis}} {{The Biplot Graphic Display of Matrices with Application to Principal Component Analysis}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Biometrika}{58}{3}{453--467,}
+\newblock
+\begin{APACrefDOI} \doi{10.1093/biomet/58.3.453} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Gilardi%
+, Alizadeh%
+\BCBL {}\ \BBA {} Kubli%
+}{%
+Gilardi%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+gilardi2023annotation}
+\APACinsertmetastar {%
+gilardi2023annotation}%
+\begin{APACrefauthors}%
+Gilardi, F.%
+, Alizadeh, M.%
+\BCBL {} Kubli, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{ChatGPT outperforms crowd workers for text-annotation tasks}} {{ChatGPT outperforms crowd workers for text-annotation tasks}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Proceedings of the National Academy of Sciences of the United States of America}{120}{30}{e2305016120,}
+\newblock
+\begin{APACrefDOI} \doi{10.1073/pnas.2305016120} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Giupponi%
+, Landais%
+\BCBL {}\ \BBA {} Lapeyre%
+}{%
+Giupponi%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+giupponi2022insure}
+\APACinsertmetastar {%
+giupponi2022insure}%
+\begin{APACrefauthors}%
+Giupponi, G.%
+, Landais, C.%
+\BCBL {} Lapeyre, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Should We Insure Workers or Jobs During Recessions?}} {{Should We Insure Workers or Jobs During Recessions?}}{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Economic Perspectives}{36}{2}{29--54,}
+\newblock
+\begin{APACrefDOI} \doi{10.1257/jep.36.2.29} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{Goulet Coulombe}%
+}{%
+{Goulet Coulombe}%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+goulet2024forest}
+\APACinsertmetastar {%
+goulet2024forest}%
+\begin{APACrefauthors}%
+{Goulet Coulombe}, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The Macroeconomy as a Random Forest} {The macroeconomy as a random forest}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Applied Econometrics}{39}{3}{401--421,}
+\newblock
+\begin{APACrefDOI} \doi{10.1002/jae.3030} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hall%
+\ \BBA {} Kudlyak%
+}{%
+Hall%
+\ \BBA {} Kudlyak%
+}{%
+{\protect \APACyear {2022}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+hall2022recoveries}
+\APACinsertmetastar {%
+hall2022recoveries}%
+\begin{APACrefauthors}%
+Hall, R.E.%
+\BCBT {}\ \BBA {} Kudlyak, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022{\protect \BCnt {1}}}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The inexorable recoveries of unemployment}} {{The inexorable recoveries of unemployment}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Monetary Economics}{131}{}{15--25,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.jmoneco.2022.06.003} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hall%
+\ \BBA {} Kudlyak%
+}{%
+Hall%
+\ \BBA {} Kudlyak%
+}{%
+{\protect \APACyear {2022}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+hall2020consistently}
+\APACinsertmetastar {%
+hall2020consistently}%
+\begin{APACrefauthors}%
+Hall, R.E.%
+\BCBT {}\ \BBA {} Kudlyak, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022{\protect \BCnt {2}}}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Why Has the US Economy Recovered So Consistently from Every Recession in the Past 70 Years?}} {{Why Has the US Economy Recovered So Consistently from Every Recession in the Past 70 Years?}}{\BBCQ}
+\newblock
+\APACjournalVolNumPages{NBER Macroeconomics Annual}{36}{}{1--55,}
+\newblock
+\begin{APACrefDOI} \doi{10.1086/718588} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Harvey%
+, Leybourne%
+\BCBL {}\ \BBA {} Newbold%
+}{%
+Harvey%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1997}}%
+}]{%
+harvey1997testing}
+\APACinsertmetastar {%
+harvey1997testing}%
+\begin{APACrefauthors}%
+Harvey, D.%
+, Leybourne, S.%
+\BCBL {} Newbold, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1997}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Testing the equality of prediction mean squared errors} {Testing the equality of prediction mean squared errors}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Forecasting}{13}{2}{281--291,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/S0169-2070(96)00719-4} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hertel%
+\ \protect \BOthers {.}}{%
+Hertel%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+hertel2026load}
+\APACinsertmetastar {%
+hertel2026load}%
+\begin{APACrefauthors}%
+Hertel, M.%
+, Nikoltchovska, A.%
+, P{\"u}tz, S.%
+, Mikut, R.%
+, Sch{\"a}fer, B.%
+\BCBL {} Hagenmeyer, V.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Explainable Load Forecasting with Covariate-Informed Time Series Foundation Models}.} {{Explainable Load Forecasting with Covariate-Informed Time Series Foundation Models}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2604.28149}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Hewamalage%
+, Ackermann%
+\BCBL {}\ \BBA {} Bergmeir%
+}{%
+Hewamalage%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+hewamalage2022forecast}
+\APACinsertmetastar {%
+hewamalage2022forecast}%
+\begin{APACrefauthors}%
+Hewamalage, H.%
+, Ackermann, K.%
+\BCBL {} Bergmeir, C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Forecast evaluation for data scientists: common pitfalls and best practices} {Forecast evaluation for data scientists: common pitfalls and best practices}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Data Mining and Knowledge Discovery}{37}{2}{788--832,}
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s10618-022-00894-5} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Janzing%
+, Minorics%
+\BCBL {}\ \BBA {} Bl{\"o}baum%
+}{%
+Janzing%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+janzing2020causal}
+\APACinsertmetastar {%
+janzing2020causal}%
+\begin{APACrefauthors}%
+Janzing, D.%
+, Minorics, L.%
+\BCBL {} Bl{\"o}baum, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Feature Relevance Quantification in Explainable {AI}: A Causal Problem} {Feature relevance quantification in explainable {AI}: A causal problem}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS)}} {{Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS)}}\ (\BVOL~108, \BPGS\ 2907--2916).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Jullum%
+, Redelmeier%
+\BCBL {}\ \BBA {} Aas%
+}{%
+Jullum%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+jullum2021groupshapley}
+\APACinsertmetastar {%
+jullum2021groupshapley}%
+\begin{APACrefauthors}%
+Jullum, M.%
+, Redelmeier, A.%
+\BCBL {} Aas, K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+\APACrefbtitle {{groupShapley: Efficient prediction explanation with Shapley values for feature groups}.} {{groupShapley: Efficient prediction explanation with Shapley values for feature groups}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2106.12228}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Jutte%
+, Ahmed%
+, Linssen%
+\BCBL {}\ \BBA {} van Keulen%
+}{%
+Jutte%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+jutte2025cshap}
+\APACinsertmetastar {%
+jutte2025cshap}%
+\begin{APACrefauthors}%
+Jutte, A.%
+, Ahmed, F.%
+, Linssen, J.%
+\BCBL {} van Keulen, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+\APACrefbtitle {{C-SHAP} for Time Series: An Approach to High-Level Temporal Explanations.} {{C-SHAP} for time series: An approach to high-level temporal explanations.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2504.11159}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Kalamara%
+, Turrell%
+, Redl%
+, Kapetanios%
+\BCBL {}\ \BBA {} Kapadia%
+}{%
+Kalamara%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+kalamara2022text}
+\APACinsertmetastar {%
+kalamara2022text}%
+\begin{APACrefauthors}%
+Kalamara, E.%
+, Turrell, A.%
+, Redl, C.%
+, Kapetanios, G.%
+\BCBL {} Kapadia, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Making text count: Economic forecasting using newspaper text}} {{Making text count: Economic forecasting using newspaper text}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Applied Econometrics}{37}{5}{896--919,}
+\newblock
+\begin{APACrefDOI} \doi{10.1002/jae.2907} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+J.~Kim%
+\ \BBA {} Park%
+}{%
+J.~Kim%
+\ \BBA {} Park%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+groupsegment2026shap}
+\APACinsertmetastar {%
+groupsegment2026shap}%
+\begin{APACrefauthors}%
+Kim, J.%
+\BCBT {}\ \BBA {} Park, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{GroupSegment-SHAP: Shapley Value Explanations with Group-Segment Players for Multivariate Time Series}} {{GroupSegment-SHAP: Shapley Value Explanations with Group-Segment Players for Multivariate Time Series}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Proceedings of the 35th ACM International Conference on Information and Knowledge Management}{}{}{}
+\newblock
+\begin{APACrefDOI} \doi{10.1145/3799682.3840928} \end{APACrefDOI}
+\newblock
+{\href{https://arxiv.org/abs/2601.06114}{{arXiv:2601.06114}}}
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+S.~Kim%
+, Cho%
+, Park%
+\BCBL {}\ \BBA {} Kim%
+}{%
+S.~Kim%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+kim2026externalization}
+\APACinsertmetastar {%
+kim2026externalization}%
+\begin{APACrefauthors}%
+Kim, S.%
+, Cho, S\BHBI H.%
+, Park, S.%
+\BCBL {} Kim, Y\BHBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Reasoning Externalization for Faithful Large Language Model Narratives of Stock Return Predictions}.} {{Reasoning Externalization for Faithful Large Language Model Narratives of Stock Return Predictions}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2609.38869}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Krishna%
+\ \protect \BOthers {.}}{%
+Krishna%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+krishna2022disagreement}
+\APACinsertmetastar {%
+krishna2022disagreement}%
+\begin{APACrefauthors}%
+Krishna, S.%
+, Han, T.%
+, Gu, A.%
+, Pombra, J.%
+, Jabbari, S.%
+, Wu, S.Z.%
+\BCBL {} Lakkaraju, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The Disagreement Problem in Explainable Machine Learning: A Practitioner's Perspective}} {{The Disagreement Problem in Explainable Machine Learning: A Practitioner's Perspective}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Trans. Mach. Learn. Res.}{}{}{}
+\newblock
+{\href{https://arxiv.org/abs/2202.01602}{{arXiv:2202.01602}}}
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Laberge%
+, Pequignot%
+, Mathieu%
+, Khomh%
+\BCBL {}\ \BBA {} Marchand%
+}{%
+Laberge%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+laberge2021partial}
+\APACinsertmetastar {%
+laberge2021partial}%
+\begin{APACrefauthors}%
+Laberge, G.%
+, Pequignot, Y.%
+, Mathieu, A.%
+, Khomh, F.%
+\BCBL {} Marchand, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Partial Order in Chaos: Consensus on Feature Attributions in the {R}ashomon Set} {Partial order in chaos: Consensus on feature attributions in the {R}ashomon set}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Machine Learning Research}{24}{364}{1--50,}
+\newblock
+{\href{https://arxiv.org/abs/2110.13369}{{arXiv:2110.13369}}}
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lai%
+, Chang%
+, Yang%
+\BCBL {}\ \BBA {} Liu%
+}{%
+Lai%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+lai2017lstnet}
+\APACinsertmetastar {%
+lai2017lstnet}%
+\begin{APACrefauthors}%
+Lai, G.%
+, Chang, W\BHBI C.%
+, Yang, Y.%
+\BCBL {} Liu, H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks} {Modeling long- and short-term temporal patterns with deep neural networks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)}} {{International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)}}\ (\BPGS\ 95--104).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lee%
+\ \protect \BOthers {.}}{%
+Lee%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+horizon2026attribution}
+\APACinsertmetastar {%
+horizon2026attribution}%
+\begin{APACrefauthors}%
+Lee, S.%
+, Seo, J.%
+, Lee, J.%
+, Kang, J.%
+, Han, S.%
+, Yoo, S.%
+\BDBL {}Ahn, W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Explaining Time Series Forecasting with Horizon-Resolved Attribution}.} {{Explaining Time Series Forecasting with Horizon-Resolved Attribution}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2609.12639}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lewis%
+\ \protect \BOthers {.}}{%
+Lewis%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+lewis2020retrieval}
+\APACinsertmetastar {%
+lewis2020retrieval}%
+\begin{APACrefauthors}%
+Lewis, P.%
+, Perez, E.%
+, Piktus, A.%
+, Petroni, F.%
+, Karpukhin, V.%
+, Goyal, N.%
+\BDBL {}Kiela, D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+\APACrefbtitle {Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks.} {Retrieval-augmented generation for knowledge-intensive {NLP} tasks.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2005.11401}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lim%
+, Ar{\i}k%
+, Loeff%
+\BCBL {}\ \BBA {} Pfister%
+}{%
+Lim%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+lim2019temporal}
+\APACinsertmetastar {%
+lim2019temporal}%
+\begin{APACrefauthors}%
+Lim, B.%
+, Ar{\i}k, S.{\"O}.%
+, Loeff, N.%
+\BCBL {} Pfister, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Temporal Fusion Transformers for interpretable multi-horizon time series forecasting}} {{Temporal Fusion Transformers for interpretable multi-horizon time series forecasting}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Forecasting}{37}{4}{1748--1764,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.ijforecast.2021.03.012} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lucas%
+}{%
+Lucas%
+}{%
+{\protect \APACyear {1976}}%
+}]{%
+lucas1976critique}
+\APACinsertmetastar {%
+lucas1976critique}%
+\begin{APACrefauthors}%
+Lucas, R.E.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1976}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Econometric policy evaluation: A critique}} {{Econometric policy evaluation: A critique}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Carnegie-Rochester Conference Series on Public Policy}{1}{}{19--46,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/S0167-2231(76)80003-6} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lundberg%
+\ \BBA {} Lee%
+}{%
+Lundberg%
+\ \BBA {} Lee%
+}{%
+{\protect \APACyear {2017}}%
+}]{%
+lundberg2017unified}
+\APACinsertmetastar {%
+lundberg2017unified}%
+\begin{APACrefauthors}%
+Lundberg, S.M.%
+\BCBT {}\ \BBA {} Lee, S\BHBI I.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Unified Approach to Interpreting Model Predictions} {A unified approach to interpreting model predictions}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Advances in Neural Information Processing Systems 30}} {{Advances in Neural Information Processing Systems 30}}\ (\BPGS\ 4765--4774).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Manrique-Cabezas%
+, Mu{\~n}et{\'o}n-Santa%
+\BCBL {}\ \BBA {} {\'A}lvarez-Meza%
+}{%
+Manrique-Cabezas%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+manrique2026psanh}
+\APACinsertmetastar {%
+manrique2026psanh}%
+\begin{APACrefauthors}%
+Manrique-Cabezas, D.A.%
+, Mu{\~n}et{\'o}n-Santa, G.%
+\BCBL {} {\'A}lvarez-Meza, A.M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles}.} {{Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2612.42420}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+McInnes%
+, Healy%
+\BCBL {}\ \BBA {} Melville%
+}{%
+McInnes%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+mcinnes2018umap}
+\APACinsertmetastar {%
+mcinnes2018umap}%
+\begin{APACrefauthors}%
+McInnes, L.%
+, Healy, J.%
+\BCBL {} Melville, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+\APACrefbtitle {{UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction}.} {{UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:1802.03426}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mei%
+\ \BBA {} Lin%
+}{%
+Mei%
+\ \BBA {} Lin%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+attributing2026differences}
+\APACinsertmetastar {%
+attributing2026differences}%
+\begin{APACrefauthors}%
+Mei, X.%
+\BCBT {}\ \BBA {} Lin, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Attributing Differences Between Forecast Runs to Input Changes, With Applications to CCAR and CECL Exercises}.} {{Attributing Differences Between Forecast Runs to Input Changes, With Applications to CCAR and CECL Exercises}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2608.04547}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Menadjiev%
+, Shen%
+, Choi%
+\BCBL {}\ \BBA {} Stoyanovich%
+}{%
+Menadjiev%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+menadjiev2026grail}
+\APACinsertmetastar {%
+menadjiev2026grail}%
+\begin{APACrefauthors}%
+Menadjiev, E.%
+, Shen, Y.%
+, Choi, J.%
+\BCBL {} Stoyanovich, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{GRAIL: From Saliency to Semantics in Time-Series Explanation}.} {{GRAIL: From Saliency to Semantics in Time-Series Explanation}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2610.29036}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Montero-Manso%
+\ \BBA {} Hyndman%
+}{%
+Montero-Manso%
+\ \BBA {} Hyndman%
+}{%
+{\protect \APACyear {2021}}%
+}]{%
+monteromanso2020principles}
+\APACinsertmetastar {%
+monteromanso2020principles}%
+\begin{APACrefauthors}%
+Montero-Manso, P.%
+\BCBT {}\ \BBA {} Hyndman, R.J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Principles and algorithms for forecasting groups of time series: Locality and globality} {Principles and algorithms for forecasting groups of time series: Locality and globality}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Forecasting}{37}{4}{1632--1653,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.ijforecast.2021.03.004} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Mundhra%
+, dos Santos%
+\BCBL {}\ \BBA {} Benedikt%
+}{%
+Mundhra%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+insight2026}
+\APACinsertmetastar {%
+insight2026}%
+\begin{APACrefauthors}%
+Mundhra, R.%
+, dos Santos, G.S.%
+\BCBL {} Benedikt, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Using LLMs for Explainable, Data-Driven Insight Generation from Time Series}.} {{Using LLMs for Explainable, Data-Driven Insight Generation from Time Series}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2607.18271}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Nayebi%
+, Tipirneni%
+, Reddy%
+, Foreman%
+\BCBL {}\ \BBA {} Subbian%
+}{%
+Nayebi%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+windowshap2022}
+\APACinsertmetastar {%
+windowshap2022}%
+\begin{APACrefauthors}%
+Nayebi, A.%
+, Tipirneni, S.%
+, Reddy, C.K.%
+, Foreman, B.%
+\BCBL {} Subbian, V.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{WindowSHAP: An Efficient Framework for Explaining Time-series Classifiers based on Shapley Values}} {{WindowSHAP: An Efficient Framework for Explaining Time-series Classifiers based on Shapley Values}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of biomedical informatics}{144}{}{104438,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.jbi.2023.104438} \end{APACrefDOI}
+\newblock
+{\href{https://arxiv.org/abs/2211.06507}{{arXiv:2211.06507}}}
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+A.~Owen%
+}{%
+A.~Owen%
+}{%
+{\protect \APACyear {2007}}%
+}]{%
+owen2007pigeonhole}
+\APACinsertmetastar {%
+owen2007pigeonhole}%
+\begin{APACrefauthors}%
+Owen, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2007}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The Pigeonhole Bootstrap}} {{The Pigeonhole Bootstrap}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{The Annals of Applied Statistics}{1}{}{386--411,}
+\newblock
+\begin{APACrefDOI} \doi{10.1214/07-AOAS122} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+G.~Owen%
+}{%
+G.~Owen%
+}{%
+{\protect \APACyear {1977}}%
+}]{%
+owen1977unions}
+\APACinsertmetastar {%
+owen1977unions}%
+\begin{APACrefauthors}%
+Owen, G.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1977}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Values of Games with a Priori Unions} {Values of games with a priori unions}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Mathematical Economics and Game Theory}} {{Mathematical Economics and Game Theory}}\ (\BPGS\ 76--88).
+\newblock
+\APACaddressPublisher{}{Springer}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pearl%
+}{%
+Pearl%
+}{%
+{\protect \APACyear {2009}}%
+}]{%
+pearl2009causality}
+\APACinsertmetastar {%
+pearl2009causality}%
+\begin{APACrefauthors}%
+Pearl, J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2009}.
+\newblock
+\APACrefbtitle {Causality: Models, Reasoning, and Inference} {Causality: Models, reasoning, and inference}\ (\PrintOrdinal{2}\ \BEd).
+\newblock
+\APACaddressPublisher{}{Cambridge University Press}.
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+P{\'e}rez-Rosero%
+, Manrique-Cabezas%
+, Triana-Martinez%
+, {\'A}lvarez-Meza%
+\BCBL {}\ \BBA {} Castellanos-Dom{\'i}nguez%
+}{%
+P{\'e}rez-Rosero%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+}]{%
+perezrosero2025explainable}
+\APACinsertmetastar {%
+perezrosero2025explainable}%
+\begin{APACrefauthors}%
+P{\'e}rez-Rosero, D.A.%
+, Manrique-Cabezas, D.A.%
+, Triana-Martinez, J.%
+, {\'A}lvarez-Meza, A.%
+\BCBL {} Castellanos-Dom{\'i}nguez, G.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {An Explainable Framework Integrating Local Biplots and {Gaussian} Processes for Unemployment Rate Prediction in {Colombia}} {An explainable framework integrating local biplots and {Gaussian} processes for unemployment rate prediction in {Colombia}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Computation}{13}{5}{116,}
+\newblock
+\begin{APACrefDOI} \doi{10.3390/computation13050116} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+P{\'e}rez-Rosero%
+\ \protect \BOthers {.}}{%
+P{\'e}rez-Rosero%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+perezrosero2026papersmith}
+\APACinsertmetastar {%
+perezrosero2026papersmith}%
+\begin{APACrefauthors}%
+P{\'e}rez-Rosero, D.A.%
+, P{\'e}rez-Aguirre, C.A.%
+, Iturriago-Salas, L.M.%
+, M{\'e}ndez-Rond{\'o}n, J.S.%
+, Canamejoy-Alegr{\'i}a, C.A.%
+, Caicedo-Ultengo, A.F.%
+\BDBL {}{\'A}lvarez-Meza, A.M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {Papersmith: Agent Tutors and Workspace Orchestration for Researcher-Led Scientific Paper Production.} {Papersmith: Agent tutors and workspace orchestration for researcher-led scientific paper production.}
+\newblock
+\begin{APACrefURL} {https://arxiv.org/abs/2612.04686} \end{APACrefURL}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2612.04686}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Porras-Arena%
+\ \BBA {} Mart{\'i}n-Rom{\'a}n%
+}{%
+Porras-Arena%
+\ \BBA {} Mart{\'i}n-Rom{\'a}n%
+}{%
+{\protect \APACyear {2023}}%
+}]{%
+okun2023heterogeneity}
+\APACinsertmetastar {%
+okun2023heterogeneity}%
+\begin{APACrefauthors}%
+Porras-Arena, M.S.%
+\BCBT {}\ \BBA {} Mart{\'i}n-Rom{\'a}n, {\'A}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The heterogeneity of Okun's law: A metaregression analysis}} {{The heterogeneity of Okun's law: A metaregression analysis}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Economic Modelling}{128}{}{106490,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.econmod.2023.106490} \end{APACrefDOI}
+\newblock
+
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Pratama%
+\ \BBA {} Tseng%
+}{%
+Pratama%
+\ \BBA {} Tseng%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+pratama2026narratives}
+\APACinsertmetastar {%
+pratama2026narratives}%
+\begin{APACrefauthors}%
+Pratama, G.R.%
+\BCBT {}\ \BBA {} Tseng, K\BHBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Accurate Ensembles, Fragile Narratives: Multi-Scale Stacking and a Fidelity Audit of LLM-Generated Explanations for Credit Risk}.} {{Accurate Ensembles, Fragile Narratives: Multi-Scale Stacking and a Fidelity Audit of LLM-Generated Explanations for Credit Risk}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2608.08126}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Qu%
+, Holzm{\"u}ller%
+, Varoquaux%
+\BCBL {}\ \BBA {} Le~Morvan%
+}{%
+Qu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+qu2026tabiclv2}
+\APACinsertmetastar {%
+qu2026tabiclv2}%
+\begin{APACrefauthors}%
+Qu, J.%
+, Holzm{\"u}ller, D.%
+, Varoquaux, G.%
+\BCBL {} Le~Morvan, M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model}} {{TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model}}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{Proceedings of the 43rd International Conference on Machine Learning}} {{Proceedings of the 43rd International Conference on Machine Learning}}\ (\BVOL~306, \BPGS\ 102477--102555).
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Rieger%
+\ \BBA {} Hansen%
+}{%
+Rieger%
+\ \BBA {} Hansen%
+}{%
+{\protect \APACyear {2019}}%
+}]{%
+rieger2019aggregating}
+\APACinsertmetastar {%
+rieger2019aggregating}%
+\begin{APACrefauthors}%
+Rieger, L.%
+\BCBT {}\ \BBA {} Hansen, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+\APACrefbtitle {{Aggregating explanation methods for stable and robust explainability}.} {{Aggregating explanation methods for stable and robust explainability}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:1903.00519}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Romano%
+, Patterson%
+\BCBL {}\ \BBA {} Cand{\`e}s%
+}{%
+Romano%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+romano2019conformalized}
+\APACinsertmetastar {%
+romano2019conformalized}%
+\begin{APACrefauthors}%
+Romano, Y.%
+, Patterson, E.%
+\BCBL {} Cand{\`e}s, E.J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+\APACrefbtitle {Conformalized Quantile Regression.} {Conformalized quantile regression.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:1905.03222}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Sundararajan%
+\ \BBA {} Najmi%
+}{%
+Sundararajan%
+\ \BBA {} Najmi%
+}{%
+{\protect \APACyear {2019}}%
+}]{%
+sundararajan2019many}
+\APACinsertmetastar {%
+sundararajan2019many}%
+\begin{APACrefauthors}%
+Sundararajan, M.%
+\BCBT {}\ \BBA {} Najmi, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+\APACrefbtitle {{The many Shapley values for model explanation}.} {{The many Shapley values for model explanation}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:1908.08474}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Sundararajan%
+, Taly%
+\BCBL {}\ \BBA {} Yan%
+}{%
+Sundararajan%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2017}}%
+}]{%
+sundararajan2017axiomatic}
+\APACinsertmetastar {%
+sundararajan2017axiomatic}%
+\begin{APACrefauthors}%
+Sundararajan, M.%
+, Taly, A.%
+\BCBL {} Yan, Q.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2017}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Axiomatic Attribution for Deep Networks} {Axiomatic attribution for deep networks}.{\BBCQ}
+\newblock
+ \APACrefbtitle {{International Conference on Machine Learning (ICML)}.} {{International Conference on Machine Learning (ICML)}.}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Thackshanaramana%
+}{%
+Thackshanaramana%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+hypothesis2026class}
+\APACinsertmetastar {%
+hypothesis2026class}%
+\begin{APACrefauthors}%
+Thackshanaramana, B.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {{Hypothesis Class Determines Explanation: Why Accurate Models Disagree on Feature Attribution}.} {{Hypothesis Class Determines Explanation: Why Accurate Models Disagree on Feature Attribution}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2603.15821}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Verga%
+\ \protect \BOthers {.}}{%
+Verga%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+verga2024juries}
+\APACinsertmetastar {%
+verga2024juries}%
+\begin{APACrefauthors}%
+Verga, P.%
+, Hofst{\"a}tter, S.%
+, Althammer, S.%
+, Su, Y.%
+, Piktus, A.%
+, Arkhangorodsky, A.%
+\BDBL {}Lewis, P.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {Replacing Judges with Juries: Evaluating {LLM} Generations with a Panel of Diverse Models.} {Replacing judges with juries: Evaluating {LLM} generations with a panel of diverse models.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2404.18796}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Wallat%
+, Heuss%
+, de Rijke%
+\BCBL {}\ \BBA {} Anand%
+}{%
+Wallat%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+wallat2024faithfulness}
+\APACinsertmetastar {%
+wallat2024faithfulness}%
+\begin{APACrefauthors}%
+Wallat, J.%
+, Heuss, M.%
+, de Rijke, M.%
+\BCBL {} Anand, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {Correctness is not Faithfulness in {RAG} Attributions.} {Correctness is not faithfulness in {RAG} attributions.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2412.18004}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+X\BHBI Q.~Wang%
+, Hyndman%
+, Li%
+\BCBL {}\ \BBA {} Kang%
+}{%
+X\BHBI Q.~Wang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2023}}%
+}]{%
+wang2022combinations}
+\APACinsertmetastar {%
+wang2022combinations}%
+\begin{APACrefauthors}%
+Wang, X\BHBI Q.%
+, Hyndman, R.J.%
+, Li, F.%
+\BCBL {} Kang, Y\BHBI F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2023}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Forecast combinations: An over 50-year review}} {{Forecast combinations: An over 50-year review}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{International Journal of Forecasting}{39}{4}{1518--1547,}
+\newblock
+\begin{APACrefDOI} \doi{10.1016/j.ijforecast.2022.11.005} \end{APACrefDOI}
+\newblock
+{\href{https://arxiv.org/abs/2205.04216}{{arXiv:2205.04216}}}
+\newblock
+
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Y.~Wang%
+\ \protect \BOthers {.}}{%
+Y.~Wang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+wang2024timexer}
+\APACinsertmetastar {%
+wang2024timexer}%
+\begin{APACrefauthors}%
+Wang, Y.%
+, Wu, H.%
+, Dong, J.%
+, Qin, G.%
+, Zhang, H\BHBI R.%
+, Liu, Y.%
+\BDBL {}Long, M\BHBI S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+\APACrefbtitle {{TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables}.} {{TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables}.}
+\newblock
+\APACrefnote{arXiv preprint arXiv:2402.19072}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Zeng%
+, Chen%
+, Zhang%
+\BCBL {}\ \BBA {} Xu%
+}{%
+Zeng%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+zeng2022transformers}
+\APACinsertmetastar {%
+zeng2022transformers}%
+\begin{APACrefauthors}%
+Zeng, A.%
+, Chen, M\BHBI H.%
+, Zhang, L.%
+\BCBL {} Xu, Q.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Are Transformers Effective for Time Series Forecasting?} {Are transformers effective for time series forecasting?}{\BBCQ}
+\newblock
+ \APACrefbtitle {{AAAI Conference on Artificial Intelligence}.} {{AAAI Conference on Artificial Intelligence}.}
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}

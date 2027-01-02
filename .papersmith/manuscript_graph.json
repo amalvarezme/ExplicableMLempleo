@@ -114,19 +114,60 @@
       "from": "sota:perez2025biplots",
       "rel": "about",
       "to": "pillar:P3"
+    },
+    {
+      "from": "experiment:E1",
+      "rel": "yields",
+      "to": "finding:H1",
+      "verdict": "supported"
+    },
+    {
+      "from": "finding:H1",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
+    },
+    {
+      "from": "experiment:E2",
+      "rel": "yields",
+      "to": "finding:H2",
+      "verdict": "supported"
+    },
+    {
+      "from": "experiment:E3",
+      "rel": "yields",
+      "to": "finding:H3",
+      "verdict": "supported"
+    },
+    {
+      "from": "experiment:E4",
+      "rel": "yields",
+      "to": "finding:H4",
+      "verdict": "refuted"
+    },
+    {
+      "from": "experiment:E5",
+      "rel": "yields",
+      "to": "finding:H5",
+      "verdict": "supported"
+    },
+    {
+      "from": "finding:H5",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "aba8c68e5aaad199a1748abd3615642c8af302e96e29fb9d5bf73e4860e699f4",
+    ".papersmith/model_spec.json": "3c3d268cd3a927495090d78656a6359d9ea07a57f9467c0fde470435a7a9130b",
     "experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md": "da0722011191e54204008f6c8987ebbbe7de0db00394694d15e270f12a81b9df",
+    "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json": "96adcf1aa24052dfd6f21c02f1fcfe59bf3ef906e716cc1442d1d7afc0d94b08",
     "implementations/gctf-falsification/GCTF-Falsification/Results/discussion.json": "53d8a0e15a833cf9a3c53b7d2f38364e579a837ba429293f4bb4437e5ae89e67",
-    "paper/main.tex": "6b90c98d77f7b10c1dce589ed5991aade7acbb8fc2e878c097749d7e7cff2205",
+    "paper/main.tex": "fbebd239ea22112ec30e5c99c5bbe809325caf3a768602f5395cad5496f9d9c7",
     "paper/refs.bib": "3bc466ec216f50c4c78f7ec225db287bcdbb21c6e2b1c415a7dcc7bb15e11708",
     "papersmith.yaml": "ebc6f8b9ebc5a193d74370399ae1d900b04787c5bcfb9ea8bc4489455c59224f",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.md": "457464b2f0373240f9691821ec4a356bb397e3970c4b4e916b8699ba59467e0d",
     "proposals/research-concept-faithfulness-gated-temporal-prototype-learning-r19.sky.json": "0226a51e7c3ac2c76e14ee0b445ae69c1cada254f385c960f116b86d4fd86d3a",
     "sota-pool/atlas.json": "d5dce6fe39923374cbb081ff8925e3d17cac237251846f408bc197b58777aab3",
-    "sota-pool/candidates.json": "7c112970922f430c0962ef326366ae9837a769879b7006c2023bcb3669fce1b1"
+    "sota-pool/candidates.json": "5d9fd77d4e58ae5bcb05ad60e4f7ef2f1a3b4acdee88ba8387577571889d247d"
   },
   "nodes": [
     {
@@ -2540,20 +2581,154 @@
       "type": "experiment"
     },
     {
-      "detail": "",
-      "id": "finding:missing",
-      "label": "",
+      "detail": "Over four quarters, no paired test separates PTAH from the best of the other forecasters.; Observed: Path: PTAH 0.401, PSANH 0.416 (corrected p 0.724), TabICLv2 0.429 (0.161), SARIMA 0.449 (0.724), Chronos-2 0.477 (0.284), persistence 0.531 (0.011). Next quarter: TabICLv2 0.290, PTAH 0.299. When the others read only the 18 labor series, PSANH has 0.399 and TabICLv2 0.408 (paper, Table 20). Over the paths up to 2022 PSANH was nominally more accurate, by 0.033 [-0.001, 0.071] (paper, Section 5.2). In E7 the eight added series change the error by -0.049 [-0.113, 0.015] over the origins of 2012-2021 and by -0.002 [-0.047, 0.051] over those of 2022-2025.",
+      "discussion_ids": [
+        "H1"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E1",
+      "experiments": [
+        "E1"
+      ],
+      "id": "finding:H1",
+      "label": "H1: supported",
+      "observed": "Path: PTAH 0.401, PSANH 0.416 (corrected p 0.724), TabICLv2 0.429 (0.161), SARIMA 0.449 (0.724), Chronos-2 0.477 (0.284), persistence 0.531 (0.011). Next quarter: TabICLv2 0.290, PTAH 0.299. When the others read only the 18 labor series, PSANH has 0.399 and TabICLv2 0.408 (paper, Table 20). Over the paths up to 2022 PSANH was nominally more accurate, by 0.033 [-0.001, 0.071] (paper, Section 5.2). In E7 the eight added series change the error by -0.049 [-0.113, 0.015] over the origins of 2012-2021 and by -0.002 [-0.047, 0.051] over those of 2022-2025.",
+      "outcome": "supported",
       "paper_blocks": [],
       "source": {
-        "locator": "",
-        "path": ""
+        "locator": "hypotheses[0]",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
       },
       "status": {
-        "phase": "proposal-implementation / experimental-implementation (Results/discussion.json)",
-        "reason": "no Results/discussion.json for the current protocol experiments/experiments-reliable-unemployment-analogies-and-four-quarter-corrections-v12.md yet; 1 product(s) answer an older protocol",
-        "state": "missing"
+        "state": "present"
       },
-      "type": "finding"
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "supported"
+    },
+    {
+      "detail": "Reasons that two methods confirm in both members keep their sign under other choices of the explanation more often than other reasons of equal size.; Observed: Last year: 0.69 of the confirmed reasons and 0.39 of the others keep their sign; at equal size the difference is 0.064 [0.020, 0.110]. Levels: 0.61 and 0.35, with 0.103 [0.059, 0.145]. The same number of last-year reasons chosen only by size is more stable, by 0.085 [0.050, 0.122]. Among the reasons with at least 0.01 points from each member and one Shapley sign the difference is 0.014 [-0.128, 0.178] (paper, Table 7). In E6 the stability of PTAH is higher than that of PSANH and LSTNet, and no difference is established from SARIMA or the ridge regression (paper, Section 5.4).",
+      "discussion_ids": [
+        "H2"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E2",
+      "experiments": [
+        "E2"
+      ],
+      "id": "finding:H2",
+      "label": "H2: supported",
+      "observed": "Last year: 0.69 of the confirmed reasons and 0.39 of the others keep their sign; at equal size the difference is 0.064 [0.020, 0.110]. Levels: 0.61 and 0.35, with 0.103 [0.059, 0.145]. The same number of last-year reasons chosen only by size is more stable, by 0.085 [0.050, 0.122]. Among the reasons with at least 0.01 points from each member and one Shapley sign the difference is 0.014 [-0.128, 0.178] (paper, Table 7). In E6 the stability of PTAH is higher than that of PSANH and LSTNet, and no difference is established from SARIMA or the ridge regression (paper, Section 5.4).",
+      "outcome": "supported",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[1]",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "supported"
+    },
+    {
+      "detail": "A high level of total unemployment lowers the forecast and a rise of it during the last year raises it, in each of the two members.; Observed: Over the panel the 16 slopes have the expected sign. Four quarters ahead the level gives -0.20 [-0.36, -0.10] in the trees and -0.24 [-0.45, -0.07] in the transformer, and the recent rise 0.29 [0.18, 0.43] and 0.39 [0.22, 0.56]. In the transformer the interval of the level includes zero at one quarter, -0.055 [-0.150, 0.003], and at two, -0.113 [-0.262, 0.003]. Inside economies the recent rise remains, 0.27 [0.17, 0.40] and 0.35 [0.18, 0.51], and the level is clear in neither member, -0.08 [-0.35, 0.10] and -0.08 [-0.44, 0.26].",
+      "discussion_ids": [
+        "H3"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E3",
+      "experiments": [
+        "E3"
+      ],
+      "id": "finding:H3",
+      "label": "H3: partially_supported",
+      "observed": "Over the panel the 16 slopes have the expected sign. Four quarters ahead the level gives -0.20 [-0.36, -0.10] in the trees and -0.24 [-0.45, -0.07] in the transformer, and the recent rise 0.29 [0.18, 0.43] and 0.39 [0.22, 0.56]. In the transformer the interval of the level includes zero at one quarter, -0.055 [-0.150, 0.003], and at two, -0.113 [-0.262, 0.003]. Inside economies the recent rise remains, 0.27 [0.17, 0.40] and 0.35 [0.18, 0.51], and the level is clear in neither member, -0.08 [-0.35, 0.10] and -0.08 [-0.44, 0.26].",
+      "outcome": "supported",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[2]",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "partially_supported"
+    },
+    {
+      "detail": "The weights of PTAH fall on the movements that the report of the economy documents more than weights made only from the size of each change do.; Observed: Observed rule: 0.051 with the weights of PTAH and 0.051 with the others, a difference of 0.000 [-0.025, 0.026] (paper, Table 24). Wide rule, which also counts estimates and tables: 0.040 [0.007, 0.071].",
+      "discussion_ids": [
+        "H4"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E4",
+      "experiments": [
+        "E4"
+      ],
+      "id": "finding:H4",
+      "label": "H4: not_supported",
+      "observed": "Observed rule: 0.051 with the weights of PTAH and 0.051 with the others, a difference of 0.000 [-0.025, 0.026] (paper, Table 24). Wide rule, which also counts estimates and tables: 0.040 [0.007, 0.071].",
+      "outcome": "refuted",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[3]",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "not_supported"
+    },
+    {
+      "detail": "The observed statements of the report of an economy match its data more often than the statements on the same input in the reports of other economies of the year do.; Observed: Labor inputs, 409 statements of 2008-2025: 0.220 [0.133, 0.312]. GDP and prices: 0.151 [0.078, 0.221], established for prices and not for GDP (paper, Section 5.5). Last six inputs: 0.093 [-0.083, 0.264]. For 2022-2025 alone: 0.092 [-0.069, 0.240] on labor inputs with all the first reports, 0.147 [0.003, 0.286] with the 88 statements of those issued by December (paper, Table 24), and 0.128 [0.022, 0.228] with the second documents and all the inputs. Against the commonest movement of the year the advantage is 0.151 [0.028, 0.277], and it is not established for the European Commission alone, 0.074 [-0.055, 0.215] (paper, Section 5.5).",
+      "discussion_ids": [
+        "H5"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E5",
+      "experiments": [
+        "E5"
+      ],
+      "id": "finding:H5",
+      "label": "H5: partially_supported",
+      "observed": "Labor inputs, 409 statements of 2008-2025: 0.220 [0.133, 0.312]. GDP and prices: 0.151 [0.078, 0.221], established for prices and not for GDP (paper, Section 5.5). Last six inputs: 0.093 [-0.083, 0.264]. For 2022-2025 alone: 0.092 [-0.069, 0.240] on labor inputs with all the first reports, 0.147 [0.003, 0.286] with the 88 statements of those issued by December (paper, Table 24), and 0.128 [0.022, 0.228] with the second documents and all the inputs. Against the commonest movement of the year the advantage is 0.151 [0.028, 0.277], and it is not established for the European Commission alone, 0.07",
+      "outcome": "supported",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[4]",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "partially_supported"
+    },
+    {
+      "detail": "A forecast of unemployment explained by input and by level, last year and older changes, in which a reason is marked when two attribution methods agree in two classes of model, and is set beside a dated quote from a public report or a recorded silence.; Observed: The comparison at equal size shows that the mark carries information beyond size, and the reports describe their own economy on labor inputs. Two comparisons limit the claim: reasons chosen only by size are more stable, and PTAH is not shown to favor documented movements under the observed rule. Its accuracy is not claimed as new, and the use of the display by analysts has not been tested.",
+      "discussion_status": "complete",
+      "experiment": "",
+      "experiments": [],
+      "id": "finding:novelty",
+      "label": "novelty: partially_justified",
+      "observed": "The comparison at equal size shows that the mark carries information beyond size, and the reports describe their own economy on labor inputs. Two comparisons limit the claim: reasons chosen only by size are more stable, and PTAH is not shown to favor documented movements under the observed rule. Its accuracy is not claimed as new, and the use of the display by analysts has not been tested.",
+      "outcome": "supported",
+      "paper_blocks": [],
+      "source": {
+        "locator": "novelty",
+        "path": "implementations/fg-tpl/PTAH-DLEA/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "verdict": "partially_justified"
     },
     {
       "detail": "This work presented PTAH, a mean of boosted trees and a transformer that forecasts unemployment over four quarters in 28 economies, and DLEA, which says what its forecasts rest on. DLEA responds to three problems of current explanations, which change with the method and the model, mix where an economy stands with what moved lately, and cite no document about the economy. PTAH was among the most accurate of twelve forecasters, and its error is not separated from those of PSANH, SARIMA, and the pre-trained TabICLv2 and Chronos-2, also when PSANH and the pre-trained models read only the labor series. DLEA divides the forecast by input and by level, last year, and older changes, confirms the sign of a reason with a second method in both members, attaches to it a dated quote or a recorded silence, and sets it beside the other economies and the past cases that resemble it.",
@@ -2572,7 +2747,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters explained over the years that read the input, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series brought no established gain in accuracy; sentiment gives the clearest new reason, and the relations of GDP are not firm when its figure arrives one quarter late. The level parts do not tell a rate that is usually high from one that has just risen, although the forecast as a whole expects a larger fall where the rate is usually high. PTAH answers to a past slowdown of GDP in the direction of Okun's law, with a size well below that of the panel. The reports fit their own economy better than those of others do, an advantage not established for 2022--2025 alone with the first report of each case. Their advantage over a guess from the common movement of the year comes from the first half of the period and is not established for the European Commission alone. They document a minority of the reasons, even with a second document, and agreement among forecasters did not bring more support from them. The quotes still need a check from outside, since the only one made by a person, an author, did not meet the condition set beforehand. Precedents common to both members were nearer to the outcome than the others of the same case up to 2022, which is not established in the held-out years.",
+      "detail": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters explained over the years that read the input, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series brought no established gain in accuracy; sentiment gives the clearest new reason, and the relations of GDP are not firm when its figure arrives one quarter late. The level parts do not tell a rate that is usually high from one that has just risen, although the forecast as a whole expects a larger fall where the rate is usually high. PTAH answers to a past slowdown of GDP in the direction of Okun's law, with a size well below that of the panel. The reports fit their own economy better than those of others do, an advantage that, for 2022--2025 alone, is not established over all the first reports. Their advantage over a guess from the common movement of the year comes from the first half of the period and is not established for the European Commission alone. It is not established that PTAH favors the movements that they document over others of similar size. They document a minority of the reasons, even with a second document, and agreement among forecasters did not bring more support from them. The quotes still need a check from outside, since the only person who read them is an author, and the condition set beforehand was met only for the first labor inputs, once the chapter was shown. Precedents common to both members were nearer to the outcome than the others of the same case up to 2022, which is not established in the held-out years.",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both.",
       "paper_blocks": [
@@ -2604,7 +2779,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Future work can take two directions. The first improves the explanation itself. DLEA could also divide the width of the interval and say which inputs make a forecast uncertain. The parts of tied inputs could respect their identity, so that the reasons of PSANH, whose error is close to that of PTAH, are delivered without large parts that cancel, and causal Shapley values would offer another division of the forecast. The reading of TabICLv2 should be extended to more origins. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. The data of each date should be used in place of the revised ones, in the forecaster and in the contrast with the reports. The three readers should be compared with several independent annotators, who see the title of the chapter beside each passage, and a reading task with analysts would show whether documented reasons improve their judgment. The second direction goes from explaining the forecast to identifying causes of unemployment, which this work does not do and which needs assumptions or variation that a forecaster does not supply. A causal graph of the labor market would state those assumptions , and reforms that reach economies at different dates, or shocks identified outside the panel, would supply the variation. Models that join the labor series with reports, news, and legal texts could date those reforms and measure their intensity, with text acting as treatment, outcome, or control . Such a study would have to fix its design before looking at outcomes and use only text published before each event, since a language model may remember what happened later .",
+      "detail": "Future work can take two directions. The first improves the explanation itself. DLEA could also divide the width of the interval and say which inputs make a forecast uncertain. The parts of tied inputs could respect their identity, so that the reasons of PSANH, whose error is close to that of PTAH, are delivered without large parts that cancel, and causal Shapley values would offer another division of the forecast. The reading of TabICLv2 should be extended to more origins. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. The data of each date should be used in place of the revised ones, in the forecaster and in the contrast with the reports. The three readers should be compared with several independent annotators, who see the title of the chapter beside each passage, and a reading task with analysts would show whether documented reasons improve their judgment. The contrast with the reports should also be repeated on economies outside the panel, with its rule fixed before reading them. None of these experiments has been run. The second direction goes from explaining the forecast to identifying causes of unemployment, which this work does not do and which needs assumptions or variation that a forecaster does not supply. A causal graph of the labor market would state those assumptions , and reforms that reach economies at different dates, or shocks identified outside the panel, would supply the variation. Models that join the labor series with reports, news, and legal texts could date those reforms and measure their intensity, with text acting as treatment, outcome, or control . Such a study would have to fix its design before looking at outcomes and use only text published before each event, since a language model may remember what happened later .",
       "id": "conclusion:conclusions.concl-block-4",
       "label": "Future work can take two directions.",
       "paper_blocks": [
@@ -2627,7 +2802,7 @@
       "base_concept": 11,
       "conclusion": 4,
       "experiment": 8,
-      "finding": 0,
+      "finding": 6,
       "hypothesis": 6,
       "novelty_concept": 19,
       "pillar": 3,
@@ -2635,10 +2810,8 @@
       "sota": 92,
       "topic": 1
     },
-    "edges": 23,
-    "missing": [
-      "finding"
-    ]
+    "edges": 30,
+    "missing": []
   },
   "superseded": [
     {

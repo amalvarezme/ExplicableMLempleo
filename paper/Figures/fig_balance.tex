@@ -1,0 +1,142 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,line cap=round]
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (0.0,4.4799999999999995) {(a) One output: next quarter};
+\draw[cGray!25,line width=.4pt] (0.0,0.323) -- (6.6,0.323);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,0.323) {0.3};
+\draw[cGray!25,line width=.4pt] (0.0,1.397) -- (6.6,1.397);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,1.397) {0.35};
+\draw[cGray!25,line width=.4pt] (0.0,2.473) -- (6.6,2.473);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,2.473) {0.4};
+\draw[cGray!25,line width=.4pt] (0.0,3.548) -- (6.6,3.548);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,3.548) {0.45};
+\node[rotate=90,anchor=south,font=\scriptsize] at (-0.75,2.15) {Mean error (points)};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (0.639,-.05) {$10^{3}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (1.703,-.05) {$10^{4}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (2.768,-.05) {$10^{5}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (3.832,-.05) {$10^{6}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (4.897,-.05) {$10^{7}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (5.961,-.05) {$10^{8}$};
+\node[anchor=north,font=\scriptsize] at (3.30,-.42) {Parameters};
+\draw[cDark!60,densely dashed,line width=.7pt] (0.371,4.300) -- (0.371,0.929) -- (2.080,0.929) -- (2.080,0.644) -- (2.636,0.644) -- (2.636,0.388) -- (2.794,0.388) -- (2.794,0.306) -- (5.382,0.306) -- (5.382,0.118) -- (6.600,0.118);
+\node[anchor=north west,fill=white,font=\scriptsize\bfseries,inner sep=1pt] at (2.914,0.186) {PTAH};
+\node[anchor=east,fill=white,font=\scriptsize,inner sep=1pt] at (2.476,0.388) {PSANH};
+\node[anchor=east,fill=white,font=\scriptsize,inner sep=1pt] at (5.222,0.118) {TabICLv2};
+\node[anchor=south,fill=white,font=\scriptsize,inner sep=1pt] at (6.044,0.870) {Chronos-2};
+\node[anchor=south,fill=white,font=\scriptsize,inner sep=1pt] at (2.080,0.804) {TSMixer};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (2.659,2.406) {LSTNet};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (2.781,1.254) {Boosting};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (1.196,2.375) {Ridge};
+\draw[->,cGray,line width=.8pt] (0.908,3.75) -- (0.908,4.2);
+\node[anchor=west,font=\scriptsize,inner sep=1pt] at (1.028,3.9699999999999998) {Local linear, 0.49};
+\node[anchor=north,fill=white,font=\scriptsize,inner sep=1pt] at (0.371,0.769) {SARIMA};
+\draw[white,line width=2.4pt] (2.669,0.206) -- (2.919,0.206) -- (2.794,0.441) -- cycle;\filldraw[fill=cBlue,draw=cBlue,line width=.8pt] (2.669,0.206) -- (2.919,0.206) -- (2.794,0.441) -- cycle;
+\draw[white,line width=2.4pt] (2.511,0.288) -- (2.761,0.288) -- (2.636,0.523) -- cycle;\filldraw[fill=cOrange,draw=cOrange,line width=.8pt] (2.511,0.288) -- (2.761,0.288) -- (2.636,0.523) -- cycle;
+\draw[white,line width=2.4pt] (5.282,0.018) rectangle (5.482,0.218);\filldraw[fill=white,draw=cGray,line width=.8pt] (5.282,0.018) rectangle (5.482,0.218);
+\draw[white,line width=2.4pt] (6.044,0.710) circle (0.1);\filldraw[fill=white,draw=cGray,line width=.8pt] (6.044,0.710) circle (0.1);
+\draw[white,line width=2.4pt] (2.080,0.644) circle (0.1);\filldraw[fill=white,draw=cGray,line width=.8pt] (2.080,0.644) circle (0.1);
+\draw[white,line width=2.4pt] (2.499,2.406) circle (0.1);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (2.499,2.406) circle (0.1);
+\draw[white,line width=2.4pt] (2.521,1.154) rectangle (2.721,1.354);\filldraw[fill=white,draw=cGray,line width=.8pt] (2.521,1.154) rectangle (2.721,1.354);
+\draw[white,line width=2.4pt] (0.936,2.275) rectangle (1.136,2.475);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (0.936,2.275) rectangle (1.136,2.475);
+\draw[white,line width=2.4pt] (0.241,0.929) -- (0.371,1.059) -- (0.501,0.929) -- (0.371,0.799) -- cycle;\filldraw[fill=cGray,draw=cGray,line width=.8pt] (0.241,0.929) -- (0.371,1.059) -- (0.501,0.929) -- (0.371,0.799) -- cycle;
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (8.3,4.4799999999999995) {(b) Four outputs: whole path};
+\draw[cGray!25,line width=.4pt] (8.3,0.379) -- (14.9,0.379);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,0.379) {0.4};
+\draw[cGray!25,line width=.4pt] (8.3,1.012) -- (14.9,1.012);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,1.012) {0.45};
+\draw[cGray!25,line width=.4pt] (8.3,1.644) -- (14.9,1.644);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,1.644) {0.5};
+\draw[cGray!25,line width=.4pt] (8.3,2.276) -- (14.9,2.276);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,2.276) {0.55};
+\draw[cGray!25,line width=.4pt] (8.3,2.909) -- (14.9,2.909);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,2.909) {0.6};
+\draw[cGray!25,line width=.4pt] (8.3,3.541) -- (14.9,3.541);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.25,3.541) {0.65};
+\node[rotate=90,anchor=south,font=\scriptsize] at (7.550000000000001,2.15) {Mean error (points)};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (8.939,-.05) {$10^{3}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (10.003,-.05) {$10^{4}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (11.068,-.05) {$10^{5}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (12.132,-.05) {$10^{6}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (13.197,-.05) {$10^{7}$};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (14.261,-.05) {$10^{8}$};
+\node[anchor=north,font=\scriptsize] at (11.60,-.42) {Parameters};
+\draw[cDark!60,densely dashed,line width=.7pt] (8.671,4.300) -- (8.671,0.999) -- (10.936,0.999) -- (10.936,0.587) -- (11.094,0.587) -- (11.094,0.389) -- (14.900,0.389);
+\node[anchor=north west,fill=white,font=\scriptsize\bfseries,inner sep=1pt] at (11.214,0.269) {PTAH};
+\node[anchor=east,fill=white,font=\scriptsize,inner sep=1pt] at (10.776,0.587) {PSANH};
+\node[anchor=south,fill=white,font=\scriptsize,inner sep=1pt] at (13.682,0.907) {TabICLv2};
+\node[anchor=south,fill=white,font=\scriptsize,inner sep=1pt] at (14.344,1.510) {Chronos-2};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (10.540,1.367) {TSMixer};
+\node[anchor=east,fill=white,font=\scriptsize,inner sep=1pt] at (10.639,1.780) {LSTNet};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (11.081,1.874) {Boosting};
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (9.496,2.085) {Ridge};
+\draw[->,cGray,line width=.8pt] (9.208,3.75) -- (9.208,4.2);
+\node[anchor=west,font=\scriptsize,inner sep=1pt] at (9.328,3.9699999999999998) {Local linear, 1.12};
+\node[anchor=north,fill=white,font=\scriptsize,inner sep=1pt] at (8.671,0.839) {SARIMA};
+\draw[white,line width=2.4pt] (10.969,0.289) -- (11.219,0.289) -- (11.094,0.524) -- cycle;\filldraw[fill=cBlue,draw=cBlue,line width=.8pt] (10.969,0.289) -- (11.219,0.289) -- (11.094,0.524) -- cycle;
+\draw[white,line width=2.4pt] (10.811,0.487) -- (11.061,0.487) -- (10.936,0.722) -- cycle;\filldraw[fill=cOrange,draw=cOrange,line width=.8pt] (10.811,0.487) -- (11.061,0.487) -- (10.936,0.722) -- cycle;
+\draw[white,line width=2.4pt] (13.582,0.647) rectangle (13.782,0.847);\filldraw[fill=white,draw=cGray,line width=.8pt] (13.582,0.647) rectangle (13.782,0.847);
+\draw[white,line width=2.4pt] (14.344,1.350) circle (0.1);\filldraw[fill=white,draw=cGray,line width=.8pt] (14.344,1.350) circle (0.1);
+\draw[white,line width=2.4pt] (10.380,1.367) circle (0.1);\filldraw[fill=white,draw=cGray,line width=.8pt] (10.380,1.367) circle (0.1);
+\draw[white,line width=2.4pt] (10.799,1.780) circle (0.1);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (10.799,1.780) circle (0.1);
+\draw[white,line width=2.4pt] (10.821,1.774) rectangle (11.021,1.974);\filldraw[fill=white,draw=cGray,line width=.8pt] (10.821,1.774) rectangle (11.021,1.974);
+\draw[white,line width=2.4pt] (9.236,1.985) rectangle (9.436,2.185);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (9.236,1.985) rectangle (9.436,2.185);
+\draw[white,line width=2.4pt] (8.541,0.999) -- (8.671,1.129) -- (8.801,0.999) -- (8.671,0.869) -- cycle;\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.541,0.999) -- (8.671,1.129) -- (8.801,0.999) -- (8.671,0.869) -- cycle;
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (0,-1.9200000000000006) {(c) Error and stable reasons};
+\draw[cGray!25,line width=.4pt] (0,-6.400) -- (6.6,-6.400);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,-6.400) {0.4};
+\draw[cGray!25,line width=.4pt] (0,-4.746) -- (6.6,-4.746);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,-4.746) {0.5};
+\draw[cGray!25,line width=.4pt] (0,-3.092) -- (6.6,-3.092);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,-3.092) {0.6};
+\node[rotate=90,anchor=south,font=\scriptsize] at (-0.75,-4.25) {Share of stable reasons};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (0.990,-6.45) {0.4};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (2.640,-6.45) {0.45};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (4.290,-6.45) {0.5};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (5.940,-6.45) {0.55};
+\node[anchor=north,font=\scriptsize] at (3.30,-6.82) {Mean error over the path (points)};
+\draw[cDark!60,densely dashed,line width=.7pt] (1.014,-6.400) -- (1.014,-4.264) -- (2.607,-4.264) -- (2.607,-4.006) -- (6.600,-4.006);
+\draw[cBlue,line width=.9pt] (1.014,-4.635) -- (1.014,-3.942);
+\draw[white,line width=2.4pt] (0.889,-4.364) -- (1.139,-4.364) -- (1.014,-4.129) -- cycle;\filldraw[fill=cBlue,draw=cBlue,line width=.8pt] (0.889,-4.364) -- (1.139,-4.364) -- (1.014,-4.129) -- cycle;
+\node[anchor=east,fill=white,font=\scriptsize\bfseries,inner sep=1pt] at (0.854,-4.264) {PTAH};
+\draw[cOrange,line width=.9pt] (1.531,-5.730) -- (1.531,-4.986);
+\draw[white,line width=2.4pt] (1.406,-5.430) -- (1.656,-5.430) -- (1.531,-5.195) -- cycle;\filldraw[fill=cOrange,draw=cOrange,line width=.8pt] (1.406,-5.430) -- (1.656,-5.430) -- (1.531,-5.195) -- cycle;
+\node[anchor=north west,fill=white,font=\scriptsize,inner sep=1pt] at (1.651,-5.450) {PSANH};
+\draw[cGray,line width=.9pt] (4.645,-6.050) -- (4.645,-5.409);
+\draw[white,line width=2.4pt] (4.645,-5.719) circle (0.1);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (4.645,-5.719) circle (0.1);
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (4.805,-5.719) {LSTNet};
+\draw[cGray,line width=.9pt] (5.439,-5.169) -- (5.439,-4.506);
+\draw[white,line width=2.4pt] (5.339,-4.932) rectangle (5.539,-4.732);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (5.339,-4.932) rectangle (5.539,-4.732);
+\node[anchor=west,fill=white,font=\scriptsize,inner sep=1pt] at (5.599,-4.832) {Ridge};
+\draw[cGray,line width=.9pt] (2.607,-4.991) -- (2.607,-3.138);
+\draw[white,line width=2.4pt] (2.477,-4.006) -- (2.607,-3.876) -- (2.737,-4.006) -- (2.607,-4.136) -- cycle;\filldraw[fill=cGray,draw=cGray,line width=.8pt] (2.477,-4.006) -- (2.607,-3.876) -- (2.737,-4.006) -- (2.607,-4.136) -- cycle;
+\node[anchor=south west,fill=white,font=\scriptsize,inner sep=1pt] at (2.727,-3.886) {SARIMA};
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (8.3,-1.9200000000000006) {How to read the marks};
+\draw[white,line width=2.4pt] (8.450,-2.370) circle (0.1);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.450,-2.370) circle (0.1);
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-2.37) {One model gives the four quarters};
+\draw[white,line width=2.4pt] (8.350,-2.970) rectangle (8.550,-2.770);\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.350,-2.970) rectangle (8.550,-2.770);
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-2.87) {One model or fit for each quarter};
+\draw[white,line width=2.4pt] (8.325,-3.470) -- (8.575,-3.470) -- (8.450,-3.235) -- cycle;\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.325,-3.470) -- (8.575,-3.470) -- (8.450,-3.235) -- cycle;
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-3.37) {Mean of two ways};
+\draw[white,line width=2.4pt] (8.320,-3.870) -- (8.450,-3.740) -- (8.580,-3.870) -- (8.450,-4.000) -- cycle;\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.320,-3.870) -- (8.450,-3.740) -- (8.580,-3.870) -- (8.450,-4.000) -- cycle;
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-3.87) {One quarter after another};
+\filldraw[fill=cGray,draw=cGray,line width=.8pt] (8.450000000000001,-4.47) circle (.1);
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-4.47) {Filled: explained with DLEA on 350 cases};
+\filldraw[fill=white,draw=cGray,line width=.8pt] (8.450000000000001,-4.97) circle (.1);
+\node[anchor=west,font=\scriptsize] at (8.700000000000001,-4.97) {Hollow: compared only in its forecasts};
+\draw[cDark!60,densely dashed,line width=.7pt] (8.25,-5.57) -- (8.65,-5.57);
+\node[anchor=north west,font=\scriptsize,align=left,inner sep=1pt] at (8.72,-5.44) {Frontier: no other forecaster is better\\ in one quantity and as good in the other};
+\end{tikzpicture}
+\end{document}

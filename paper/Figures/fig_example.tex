@@ -1,0 +1,113 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\footnotesize,line cap=round]
+\fill[cGray!10] (4.486,0) rectangle (7.2,3.9);
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (0.0,4.08) {(a) Germany, origin 2024Q3};
+\draw[cGray!25,line width=.4pt] (0.0,0.000) -- (7.2,0.000);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,0.000) {2.5};
+\draw[cGray!25,line width=.4pt] (0.0,0.780) -- (7.2,0.780);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,0.780) {3};
+\draw[cGray!25,line width=.4pt] (0.0,1.560) -- (7.2,1.560);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,1.560) {3.5};
+\draw[cGray!25,line width=.4pt] (0.0,2.340) -- (7.2,2.340);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,2.340) {4};
+\draw[cGray!25,line width=.4pt] (0.0,3.120) -- (7.2,3.120);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,3.120) {4.5};
+\draw[cGray!25,line width=.4pt] (0.0,3.900) -- (7.2,3.900);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (-0.05,3.900) {5};
+\node[rotate=90,anchor=south,font=\scriptsize] at (-0.75,1.95) {Unemployment rate (\%)};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (0.941,-.05) {2023Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (2.123,-.05) {2023Q3};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (3.305,-.05) {2024Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (4.486,-.05) {2024Q3};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (5.668,-.05) {2025Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (6.850,-.05) {2025Q3};
+\fill[cBlue,opacity=.16] (4.486,1.650) -- (5.077,0.991) -- (5.668,1.217) -- (6.259,0.559) -- (6.850,0.184) -- (6.850,3.651) -- (6.259,3.170) -- (5.668,2.927) -- (5.077,2.385) -- cycle;
+\draw[cDark,line width=1.1pt] (0.350,0.888) -- (0.941,1.006) -- (1.532,0.892) -- (2.123,0.883) -- (2.714,0.886) -- (3.305,1.270) -- (3.895,1.399) -- (4.486,1.650);
+\draw[cGray,line width=1.1pt,dashed] (4.486,1.650) -- (5.077,1.355) -- (5.668,1.786) -- (6.259,1.448) -- (6.850,1.407);
+\draw[cDark,line width=1.1pt,] (4.486,1.650) -- (5.077,1.151) -- (5.668,2.028) -- (6.259,2.028) -- (6.850,2.340);
+\draw[cBlue,line width=1.1pt,] (4.486,1.650) -- (5.077,1.550) -- (5.668,2.007) -- (6.259,1.761) -- (6.850,1.906);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (4.992,1.270) rectangle (5.162,1.440);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (5.583,1.701) rectangle (5.753,1.871);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (6.174,1.363) rectangle (6.344,1.533);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (6.765,1.322) rectangle (6.935,1.492);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (5.077,1.151) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (5.668,2.028) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (6.259,2.028) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (6.850,2.340) circle (0.085);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.975,1.465) -- (5.179,1.465) -- (5.077,1.657) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (5.566,1.922) -- (5.770,1.922) -- (5.668,2.113) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (6.157,1.676) -- (6.361,1.676) -- (6.259,1.867) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (6.748,1.821) -- (6.952,1.821) -- (6.850,2.012) -- cycle;
+\fill[cGray!10] (13.086,0) rectangle (15.8,3.9);
+\node[anchor=south west,font=\footnotesize\bfseries,inner sep=0pt] at (8.6,4.08) {(b) Cyprus, origin 2024Q3};
+\draw[cGray!25,line width=.4pt] (8.6,0.000) -- (15.8,0.000);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,0.000) {2};
+\draw[cGray!25,line width=.4pt] (8.6,0.390) -- (15.8,0.390);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,0.390) {2.5};
+\draw[cGray!25,line width=.4pt] (8.6,0.780) -- (15.8,0.780);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,0.780) {3};
+\draw[cGray!25,line width=.4pt] (8.6,1.170) -- (15.8,1.170);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,1.170) {3.5};
+\draw[cGray!25,line width=.4pt] (8.6,1.560) -- (15.8,1.560);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,1.560) {4};
+\draw[cGray!25,line width=.4pt] (8.6,1.950) -- (15.8,1.950);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,1.950) {4.5};
+\draw[cGray!25,line width=.4pt] (8.6,2.340) -- (15.8,2.340);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,2.340) {5};
+\draw[cGray!25,line width=.4pt] (8.6,2.730) -- (15.8,2.730);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,2.730) {5.5};
+\draw[cGray!25,line width=.4pt] (8.6,3.120) -- (15.8,3.120);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,3.120) {6};
+\draw[cGray!25,line width=.4pt] (8.6,3.510) -- (15.8,3.510);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,3.510) {6.5};
+\draw[cGray!25,line width=.4pt] (8.6,3.900) -- (15.8,3.900);
+\node[anchor=east,font=\scriptsize,cGray!80!black] at (8.549999999999999,3.900) {7};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (9.541,-.05) {2023Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (10.723,-.05) {2023Q3};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (11.905,-.05) {2024Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (13.086,-.05) {2024Q3};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (14.268,-.05) {2025Q1};
+\node[anchor=north,font=\scriptsize,cGray!80!black] at (15.450,-.05) {2025Q3};
+\fill[cBlue,opacity=.16] (13.086,1.868) -- (13.677,1.091) -- (14.268,1.184) -- (14.859,0.427) -- (15.450,0.207) -- (15.450,3.261) -- (14.859,3.186) -- (14.268,3.395) -- (13.677,2.583) -- cycle;
+\draw[cDark,line width=1.1pt] (8.950,3.437) -- (9.541,3.642) -- (10.132,2.838) -- (10.723,2.752) -- (11.314,2.690) -- (11.905,2.856) -- (12.495,2.027) -- (13.086,1.868);
+\draw[cGray,line width=1.1pt,dashed] (13.086,1.868) -- (13.677,1.921) -- (14.268,2.426) -- (14.859,1.660) -- (15.450,1.602);
+\draw[cDark,line width=1.1pt,] (13.086,1.868) -- (13.677,1.991) -- (14.268,2.418) -- (14.859,1.794) -- (15.450,1.638);
+\draw[cBlue,line width=1.1pt,] (13.086,1.868) -- (13.677,1.772) -- (14.268,2.162) -- (14.859,1.117) -- (15.450,1.317);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (13.592,1.836) rectangle (13.762,2.006);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (14.183,2.341) rectangle (14.353,2.511);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (14.774,1.575) rectangle (14.944,1.745);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (15.365,1.517) rectangle (15.535,1.687);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (13.677,1.991) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (14.268,2.418) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (14.859,1.794) circle (0.085);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (15.450,1.638) circle (0.085);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (13.575,1.687) -- (13.779,1.687) -- (13.677,1.878) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (14.166,2.077) -- (14.370,2.077) -- (14.268,2.268) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (14.757,1.032) -- (14.961,1.032) -- (14.859,1.223) -- cycle;
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (15.348,1.232) -- (15.552,1.232) -- (15.450,1.423) -- cycle;
+\fill[cBlue,opacity=.16] (7.35,-1.06) rectangle (8.05,-.84);\node[anchor=west] at (8.1,-.95) {PTAH, 90\% interval};
+\draw[cDark,line width=1.1pt] (1.65,-.95)--(2.35,-.95);
+\filldraw[fill=cDark,draw=white,line width=.4pt] (2.000,-0.950) circle (0.085);
+\node[anchor=west] at (2.4,-.95) {Observed};
+\draw[cBlue,line width=1.1pt] (4.550000000000001,-.95)--(5.25,-.95);
+\filldraw[fill=cBlue,draw=white,line width=.4pt] (4.798,-1.035) -- (5.002,-1.035) -- (4.900,-0.844) -- cycle;
+\node[anchor=west] at (5.300000000000001,-.95) {PTAH};
+\draw[cGray,line width=1.1pt] (12.25,-.95)--(12.95,-.95);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (12.515,-1.035) rectangle (12.685,-0.865);
+\node[anchor=west] at (13.0,-.95) {PSANH};
+\end{tikzpicture}
+\end{document}

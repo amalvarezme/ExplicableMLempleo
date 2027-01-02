@@ -1,0 +1,96 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,fit,backgrounds}
+\definecolor{cBlue}{HTML}{0072B2}
+\definecolor{cOrange}{HTML}{D55E00}
+\definecolor{cGreen}{HTML}{009E73}
+\definecolor{cPurple}{HTML}{CC79A7}
+\definecolor{cSky}{HTML}{56B4E9}
+\definecolor{cGold}{HTML}{E69F00}
+\definecolor{cDark}{HTML}{2B2B2B}
+\definecolor{cGray}{HTML}{7A7A7A}
+\definecolor{cLight}{HTML}{F2F4F7}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\scriptsize,line cap=round]
+\draw[cBlue,rounded corners=3pt,line width=.8pt,fill=cBlue!4] (0,5.05) rectangle (5.7,9.6);
+\node[align=center,text width=5.4cm,inner sep=0pt] at (2.85,9.35) {\textbf{1. Nested parts}};
+\node[align=center,text width=5.4cm,inner sep=0pt] at (2.85,8.82) {\itshape How much does each input weigh,\\and through what?};
+\draw[cSky,rounded corners=3pt,line width=.8pt,fill=cSky!4] (6.0,5.05) rectangle (11.7,9.6);
+\node[align=center,text width=5.4cm,inner sep=0pt] at (8.85,9.35) {\textbf{2. Confirmed reasons}};
+\node[align=center,text width=5.4cm,inner sep=0pt] at (8.85,8.82) {\itshape Does the reason depend on the\\method or the model?};
+\draw[cOrange,rounded corners=3pt,line width=.8pt,fill=cOrange!4] (0,0) rectangle (5.7,4.55);
+\node[align=center,text width=5.4cm,inner sep=0pt] at (2.85,4.30) {\textbf{3. Documented reasons}};
+\node[align=center,text width=5.4cm,inner sep=0pt] at (2.85,3.77) {\itshape Did anyone outside PTAH see\\the movement?};
+\draw[cGreen,rounded corners=3pt,line width=.8pt,fill=cGreen!4] (6.0,0) rectangle (11.7,4.55);
+\node[align=center,text width=5.4cm,inner sep=0pt] at (8.85,4.30) {\textbf{4. Economies side by side}};
+\node[align=center,text width=5.4cm,inner sep=0pt] at (8.85,3.77) {\itshape Why do two economies differ?};
+\draw[cGray!45,line width=.5pt] (0.4,6.3) rectangle (1.5,7.4);
+\draw[->,cBlue,line width=1pt] (0.4,6.3)--(1.5,6.3)--(1.5,7.32);\draw[->,cBlue,line width=1pt] (0.4,6.3)--(0.4,7.4)--(1.42,7.4);
+\filldraw[fill=white,draw=cDark,line width=.6pt] (0.4,6.3) circle (.07);\filldraw[cDark] (1.5,7.4) circle (.07);\node[anchor=north] at (0.6000000000000001,6.24) {reference};\node[anchor=south] at (1.5,7.42) {case};
+\node[align=center,text width=2.6cm,inner sep=0pt] at (1.35,5.40) {Shapley values};
+\filldraw[fill=cGray!55,draw=white] (2.55,6.10) rectangle (3.00,6.65);\node[anchor=north,align=center,inner sep=2pt] at (2.77,6.08) {$b$};
+\filldraw[fill=cBlue!80,draw=white] (3.16,6.65) rectangle (3.61,7.65);\node[anchor=north,align=center,inner sep=2pt] at (3.38,6.08) {level};
+\filldraw[fill=cGold!85,draw=white] (3.77,7.10) rectangle (4.22,7.65);\node[anchor=north,align=center,inner sep=2pt] at (3.99,6.08) {last\\year};
+\filldraw[fill=cBlue!30,draw=white] (4.38,7.10) rectangle (4.83,7.30);\node[anchor=north,align=center,inner sep=2pt] at (4.60,6.08) {older};
+\filldraw[fill=cPurple!75,draw=white] (4.99,6.10) rectangle (5.44,7.30);\node[anchor=north,align=center,inner sep=2pt] at (5.21,6.08) {$f$};
+\draw[cDark!70,line width=.5pt] (2.45,6.1)--(5.55,6.1);
+\node[align=center,text width=3cm,inner sep=0pt] at (4.00,5.25) {parts add up to $f$};
+\draw[cGray!45,line width=.5pt] (6.4,6.3) rectangle (7.5,7.4);
+\draw[->,cOrange,line width=1pt] (6.4,6.3)--(7.44,7.340000000000001);
+\filldraw[fill=white,draw=cDark,line width=.6pt] (6.4,6.3) circle (.07);\filldraw[cDark] (7.5,7.4) circle (.07);\node[anchor=north] at (6.6000000000000005,6.24) {reference};\node[anchor=south] at (7.5,7.42) {case};
+\node[align=center,text width=2.8cm,inner sep=0pt] at (7.35,5.40) {integrated gradients};
+\node at (9.75,7.55) {trees};\node at (10.9,7.55) {transf.};
+\node[anchor=east] at (9.3,7.10) {Shapley};
+\node[draw=white,fill=cSky!45,minimum width=.95cm,minimum height=.4cm,inner sep=0pt] at (9.75,7.10) {$+$};
+\node[draw=white,fill=cSky!45,minimum width=.95cm,minimum height=.4cm,inner sep=0pt] at (10.9,7.10) {$+$};
+\node[anchor=east] at (9.3,6.62) {gradients};
+\node[draw=white,fill=cSky!45,minimum width=.95cm,minimum height=.4cm,inner sep=0pt] at (9.75,6.62) {$+$};
+\node[draw=white,fill=cSky!45,minimum width=.95cm,minimum height=.4cm,inner sep=0pt] at (10.9,6.62) {$+$};
+\node[align=center,text width=2.9cm,inner sep=0pt] at (10.20,5.80) {one sign in the four:\\\textbf{confirmed}};
+\draw[cDark!70,fill=white,line width=.6pt] (0.2,1.45)--(3.1,1.45)--(3.1,3.0)--(2.8,3.3)--(0.2,3.3)--cycle;\draw[cDark!70,line width=.6pt] (2.8,3.3)--(2.8,3.0)--(3.1,3.0);
+\node[align=center,text width=2.6cm,inner sep=0pt] at (1.50,3.05) {public report, dated};
+\node[align=center,text width=2.8cm,inner sep=0pt] at (1.65,2.15) {\itshape ``the unemployment\\rate increased by 0.5\\pps \dots\ by September\\2024''};
+\filldraw[fill=cOrange!60,draw=white,line width=.8pt] (3.35,2.3) rectangle ++(.54,.36);\node at (3.62,2.1) {Q4};
+\filldraw[fill=cOrange!60,draw=white,line width=.8pt] (3.89,2.3) rectangle ++(.54,.36);\node at (4.16,2.1) {Q1};
+\filldraw[fill=cOrange!60,draw=white,line width=.8pt] (4.43,2.3) rectangle ++(.54,.36);\node at (4.70,2.1) {Q2};
+\filldraw[fill=cOrange!60,draw=white,line width=.8pt] (4.97,2.3) rectangle ++(.54,.36);\node at (5.24,2.1) {Q3};
+\node[align=center,text width=2.4cm,inner sep=0pt] at (4.43,2.95) {quarters covered};
+\node[align=center,text width=5.4cm,inner sep=0pt] at (2.85,0.70) {same movement as the data: \textbf{documented};\\if not, another mark or a silence;\\set against the reports of other economies};
+\fill[cGray!12,rounded corners=4pt] (6.2,1.2) rectangle (7.5,2.25);
+\fill[cGray!12,rounded corners=4pt] (6.2,2.4) rectangle (7.5,3.45);
+\fill[cGray!12,rounded corners=4pt] (7.65,2.3) rectangle (8.95,3.45);
+\fill[cGray!12,rounded corners=4pt] (7.65,1.2) rectangle (8.95,2.15);
+\draw[->,cDark,line width=.7pt] (6.85,1.7) -- ++(0.1,0.42);
+\draw[->,cDark,line width=.7pt] (6.85,1.7) -- ++(-0.5,0.1);
+\draw[->,cDark,line width=.7pt] (6.85,2.9) -- ++(0.5,0.25);
+\draw[->,cDark,line width=.7pt] (6.85,2.9) -- ++(0.3,-0.33);
+\draw[->,cDark,line width=.7pt] (8.25,2.85) -- ++(-0.45,0.3);
+\draw[->,cDark,line width=.7pt] (8.25,2.85) -- ++(0.35,-0.33);
+\draw[->,cDark,line width=.7pt] (8.35,1.65) -- ++(0.5,0.28);
+\draw[->,cDark,line width=.7pt] (8.35,1.65) -- ++(-0.5,0.22);
+\filldraw[fill=cBlue!70,draw=white,line width=.4pt] (6.50,1.45) circle (.08);
+\filldraw[fill=cBlue!70,draw=white,line width=.4pt] (6.65,2.05) circle (.08);
+\filldraw[fill=cSky,draw=white,line width=.4pt] (6.50,2.75) circle (.08);
+\filldraw[fill=cSky,draw=white,line width=.4pt] (6.70,3.25) circle (.08);
+\filldraw[fill=cGold,draw=white,line width=.4pt] (8.00,2.5) circle (.08);
+\filldraw[fill=cGold,draw=white,line width=.4pt] (8.50,3.0) circle (.08);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (8.10,1.4) circle (.08);
+\filldraw[fill=cGray,draw=white,line width=.4pt] (8.45,1.45) circle (.08);
+\filldraw[fill=cOrange,draw=cDark,line width=.6pt] (7.2,1.75) circle (.09) node[anchor=north,inner sep=3pt] {$i$};\filldraw[fill=cGreen,draw=cDark,line width=.6pt] (8.55,3.25) circle (.09) node[anchor=west,inner sep=3pt] {$i'$};
+\node[align=center,text width=2.6cm,inner sep=0pt] at (7.55,0.75) {local biplots};
+\filldraw[fill=cBlue!80,draw=white] (10.25,2.6) rectangle (11.45,2.90);\node[anchor=east] at (10.19,2.75) {level};
+\filldraw[fill=cGold!85,draw=white] (10.25,2.1) rectangle (9.45,2.40);\node[anchor=west] at (10.31,2.25) {last year};
+\filldraw[fill=cBlue!30,draw=white] (10.25,1.6) rectangle (10.60,1.90);\node[anchor=east] at (10.19,1.75) {older};
+\draw[cDark!70,line width=.5pt] (10.25,1.45)--(10.25,3.05);
+\node[align=center,text width=2.7cm,inner sep=0pt] at (10.30,0.75) {contrast $f_i-f_{i'}$,\\part by part};
+\node[draw=cGray,rounded corners=2pt,fill=cGray!10,align=center,minimum height=.85cm,text width=3.1cm,inner sep=2pt,line width=.6pt] (x) at (1.65,10.549999999999999) {\textbf{19 inputs}, 26 series,\\eight quarters};
+\node[draw=cPurple,rounded corners=2pt,fill=cPurple!10,align=center,minimum height=.85cm,text width=3.5cm,inner sep=2pt,line width=.6pt] (f) at (5.85,10.549999999999999) {\textbf{PTAH}: trees and transformer,\\forecast $f$};
+\node[draw=cGray,rounded corners=2pt,fill=cGray!10,align=center,minimum height=.85cm,text width=3.1cm,inner sep=2pt,line width=.6pt] (t) at (10.0,10.549999999999999) {\textbf{Public reports}, one for\\each economy and year};
+\begin{scope}[->,line width=.75pt,draw=cDark]
+\draw (x)--(f);\draw (f.south)--(5.85,9.82)-|(2.85,9.6);\draw (5.85,9.82)-|(8.85,9.6);
+\draw (t.east)--(11.95,10.549999999999999)--(11.95,4.8)-|(2.85,4.55);
+\end{scope}
+\end{tikzpicture}
+\end{document}

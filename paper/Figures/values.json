@@ -1,0 +1,925 @@
+{
+ "example": {
+  "DEU": {
+   "window": [
+    3.07,
+    3.14,
+    3.07,
+    3.07,
+    3.07,
+    3.31,
+    3.4,
+    3.56
+   ],
+   "observed": [
+    3.24,
+    3.8,
+    3.8,
+    4.0
+   ],
+   "forecast": [
+    3.49,
+    3.79,
+    3.63,
+    3.72
+   ],
+   "psanh": [
+    3.37,
+    3.64,
+    3.43,
+    3.4
+   ],
+   "interval": [
+    [
+     3.14,
+     3.28,
+     2.86,
+     2.62
+    ],
+    [
+     4.03,
+     4.38,
+     4.53,
+     4.84
+    ]
+   ]
+  },
+  "CYP": {
+   "window": [
+    6.41,
+    6.67,
+    5.64,
+    5.53,
+    5.45,
+    5.66,
+    4.6,
+    4.39
+   ],
+   "observed": [
+    4.55,
+    5.1,
+    4.3,
+    4.1
+   ],
+   "forecast": [
+    4.27,
+    4.77,
+    3.43,
+    3.69
+   ],
+   "psanh": [
+    4.46,
+    5.11,
+    4.13,
+    4.05
+   ],
+   "interval": [
+    [
+     3.4,
+     3.52,
+     2.55,
+     2.27
+    ],
+    [
+     5.31,
+     6.35,
+     6.08,
+     6.18
+    ]
+   ]
+  }
+ },
+ "differences": {
+  "one quarter PSANH": [
+   -0.004,
+   -0.025,
+   0.017,
+   -0.021,
+   0.011
+  ],
+  "one quarter TabICLv2": [
+   0.009,
+   -0.009,
+   0.026,
+   -0.008,
+   0.026
+  ],
+  "one quarter Chronos-2": [
+   -0.019,
+   -0.043,
+   0.006,
+   -0.052,
+   0.015
+  ],
+  "one quarter TSMixer": [
+   -0.016,
+   -0.042,
+   0.006,
+   -0.048,
+   0.012
+  ],
+  "one quarter SARIMA": [
+   -0.031,
+   -0.068,
+   0.001,
+   -0.055,
+   -0.009
+  ],
+  "one quarter Gradient boosting": [
+   -0.044,
+   -0.066,
+   -0.024,
+   -0.08,
+   -0.011
+  ],
+  "one quarter Pooled LSTNet": [
+   -0.098,
+   -0.159,
+   -0.044,
+   -0.172,
+   -0.035
+  ],
+  "one quarter Pooled ridge": [
+   -0.096,
+   -0.154,
+   -0.047,
+   -0.163,
+   -0.039
+  ],
+  "one quarter Local linear": [
+   -0.19,
+   -0.257,
+   -0.128,
+   -0.3,
+   -0.101
+  ],
+  "one quarter Seasonal naive": [
+   -0.243,
+   -0.341,
+   -0.163,
+   -0.278,
+   -0.21
+  ],
+  "one quarter Persistence": [
+   -0.149,
+   -0.228,
+   -0.082,
+   -0.209,
+   -0.094
+  ],
+  "one quarter Trees alone": [
+   -0.013,
+   -0.024,
+   -0.001,
+   -0.024,
+   0.0
+  ],
+  "one quarter Transformer alone": [
+   -0.008,
+   -0.021,
+   0.003,
+   -0.02,
+   0.002
+  ],
+  "path PSANH": [
+   -0.016,
+   -0.059,
+   0.024,
+   -0.034,
+   0.001
+  ],
+  "path TabICLv2": [
+   -0.028,
+   -0.052,
+   -0.003,
+   -0.07,
+   0.008
+  ],
+  "path Chronos-2": [
+   -0.076,
+   -0.155,
+   -0.008,
+   -0.115,
+   -0.029
+  ],
+  "path TSMixer": [
+   -0.077,
+   -0.138,
+   -0.029,
+   -0.149,
+   -0.016
+  ],
+  "path SARIMA": [
+   -0.047,
+   -0.132,
+   0.022,
+   -0.081,
+   -0.012
+  ],
+  "path Gradient boosting": [
+   -0.117,
+   -0.176,
+   -0.06,
+   -0.17,
+   -0.057
+  ],
+  "path Pooled LSTNet": [
+   -0.11,
+   -0.149,
+   -0.073,
+   -0.176,
+   -0.044
+  ],
+  "path Pooled ridge": [
+   -0.134,
+   -0.195,
+   -0.081,
+   -0.189,
+   -0.079
+  ],
+  "path Local linear": [
+   -0.717,
+   -0.998,
+   -0.475,
+   -1.055,
+   -0.404
+  ],
+  "path Seasonal naive": [
+   -0.13,
+   -0.232,
+   -0.044,
+   -0.166,
+   -0.096
+  ],
+  "path Persistence": [
+   -0.131,
+   -0.207,
+   -0.062,
+   -0.196,
+   -0.076
+  ],
+  "path Trees alone": [
+   -0.017,
+   -0.032,
+   -0.003,
+   -0.022,
+   -0.011
+  ],
+  "path Transformer alone": [
+   -0.014,
+   -0.026,
+   -0.001,
+   -0.024,
+   -0.006
+  ]
+ },
+ "balance": {
+  "one quarter PTAH": [
+   105752,
+   0.299
+  ],
+  "one quarter PSANH": [
+   75152,
+   0.303
+  ],
+  "one quarter TabICLv2": [
+   28544991,
+   0.29
+  ],
+  "one quarter Chronos-2": [
+   119477664,
+   0.318
+  ],
+  "one quarter TSMixer": [
+   22608,
+   0.315
+  ],
+  "one quarter Pooled LSTNet": [
+   55944,
+   0.397
+  ],
+  "one quarter Gradient boosting": [
+   72800,
+   0.343
+  ],
+  "one quarter Pooled ridge": [
+   2360,
+   0.395
+  ],
+  "one quarter Local linear": [
+   1792,
+   0.489
+  ],
+  "one quarter SARIMA": [
+   560,
+   0.328
+  ],
+  "path PTAH": [
+   105752,
+   0.401
+  ],
+  "path PSANH": [
+   75152,
+   0.416
+  ],
+  "path TabICLv2": [
+   28544991,
+   0.429
+  ],
+  "path Chronos-2": [
+   119477664,
+   0.477
+  ],
+  "path TSMixer": [
+   22608,
+   0.478
+  ],
+  "path Pooled LSTNet": [
+   55944,
+   0.511
+  ],
+  "path Gradient boosting": [
+   72800,
+   0.518
+  ],
+  "path Pooled ridge": [
+   2360,
+   0.535
+  ],
+  "path Local linear": [
+   1792,
+   1.118
+  ],
+  "path SARIMA": [
+   560,
+   0.449
+  ],
+  "stable PTAH": [
+   0.529,
+   0.507,
+   0.549
+  ],
+  "stable PSANH": [
+   0.465,
+   0.44,
+   0.485
+  ],
+  "stable Pooled LSTNet": [
+   0.441,
+   0.421,
+   0.46
+  ],
+  "stable Pooled ridge": [
+   0.495,
+   0.474,
+   0.515
+  ],
+  "stable SARIMA": [
+   0.545,
+   0.485,
+   0.597
+  ]
+ },
+ "precedents": {
+  "DEU": {
+   "youth": 0.003,
+   "education": -0.01,
+   "participation": -0.002,
+   "employment": -0.003,
+   "long_term": -0.011,
+   "adult": -0.001,
+   "composition": -0.043,
+   "output": -0.004,
+   "prices": -0.011,
+   "expected growth": -0.015,
+   "sentiment": 0.051,
+   "vacancies": 0.012,
+   "protection": -0.002,
+   "union density": -0.002,
+   "self-employment": -0.001,
+   "job loss": -0.017,
+   "job finding": -0.002,
+   "inactivity": 0.058
+  },
+  "CYP": {
+   "youth": 0.021,
+   "education": 0.001,
+   "participation": -0.019,
+   "employment": 0.0,
+   "long_term": 0.03,
+   "adult": 0.01,
+   "composition": -0.047,
+   "output": -0.006,
+   "prices": -0.041,
+   "expected growth": -0.02,
+   "sentiment": -0.003,
+   "vacancies": 0.061,
+   "protection": -0.011,
+   "union density": -0.001,
+   "self-employment": -0.005,
+   "job loss": 0.03,
+   "job finding": -0.016,
+   "inactivity": 0.017
+  }
+ },
+ "slopes": {
+  "level Trees 1": [
+   -0.05,
+   -0.12,
+   -0.01
+  ],
+  "level Transformer 1": [
+   -0.06,
+   -0.15,
+   0.0
+  ],
+  "level PSANH 1": [
+   -0.02,
+   -0.19,
+   0.06
+  ],
+  "level LSTNet 1": [
+   -0.04,
+   -0.16,
+   0.03
+  ],
+  "level SARIMA 1": [
+   0.03,
+   -0.2,
+   0.14
+  ],
+  "level Ridge 1": [
+   -0.01,
+   -0.09,
+   0.04
+  ],
+  "level Observed change 1": [
+   -0.09,
+   -0.19,
+   -0.03
+  ],
+  "level Trees 2": [
+   -0.11,
+   -0.24,
+   -0.05
+  ],
+  "level Transformer 2": [
+   -0.11,
+   -0.26,
+   0.0
+  ],
+  "level PSANH 2": [
+   -0.01,
+   -0.18,
+   0.09
+  ],
+  "level LSTNet 2": [
+   -0.05,
+   -0.2,
+   0.08
+  ],
+  "level SARIMA 2": [
+   0.06,
+   -0.16,
+   0.21
+  ],
+  "level Ridge 2": [
+   -0.04,
+   -0.14,
+   0.04
+  ],
+  "level Observed change 2": [
+   -0.18,
+   -0.36,
+   -0.09
+  ],
+  "level Trees 3": [
+   -0.19,
+   -0.35,
+   -0.09
+  ],
+  "level Transformer 3": [
+   -0.19,
+   -0.39,
+   -0.04
+  ],
+  "level PSANH 3": [
+   -0.05,
+   -0.24,
+   0.08
+  ],
+  "level LSTNet 3": [
+   -0.1,
+   -0.29,
+   0.08
+  ],
+  "level SARIMA 3": [
+   0.05,
+   -0.2,
+   0.25
+  ],
+  "level Ridge 3": [
+   -0.1,
+   -0.22,
+   0.02
+  ],
+  "level Observed change 3": [
+   -0.27,
+   -0.5,
+   -0.14
+  ],
+  "level Trees 4": [
+   -0.2,
+   -0.36,
+   -0.1
+  ],
+  "level Transformer 4": [
+   -0.24,
+   -0.45,
+   -0.07
+  ],
+  "level PSANH 4": [
+   -0.17,
+   -0.38,
+   -0.03
+  ],
+  "level LSTNet 4": [
+   -0.22,
+   -0.48,
+   0.02
+  ],
+  "level SARIMA 4": [
+   -0.07,
+   -0.35,
+   0.15
+  ],
+  "level Ridge 4": [
+   -0.19,
+   -0.34,
+   -0.05
+  ],
+  "level Observed change 4": [
+   -0.36,
+   -0.66,
+   -0.19
+  ],
+  "last year Trees 1": [
+   0.05,
+   0.01,
+   0.11
+  ],
+  "last year Transformer 1": [
+   0.12,
+   0.06,
+   0.18
+  ],
+  "last year PSANH 1": [
+   0.06,
+   -0.05,
+   0.17
+  ],
+  "last year LSTNet 1": [
+   0.07,
+   -0.05,
+   0.18
+  ],
+  "last year SARIMA 1": [
+   0.01,
+   -0.18,
+   0.18
+  ],
+  "last year Ridge 1": [
+   0.16,
+   0.1,
+   0.22
+  ],
+  "last year Observed change 1": [
+   0.1,
+   -0.05,
+   0.22
+  ],
+  "last year Trees 2": [
+   0.14,
+   0.05,
+   0.24
+  ],
+  "last year Transformer 2": [
+   0.23,
+   0.15,
+   0.33
+  ],
+  "last year PSANH 2": [
+   0.09,
+   -0.09,
+   0.28
+  ],
+  "last year LSTNet 2": [
+   0.14,
+   -0.03,
+   0.33
+  ],
+  "last year SARIMA 2": [
+   0.05,
+   -0.24,
+   0.32
+  ],
+  "last year Ridge 2": [
+   0.26,
+   0.17,
+   0.35
+  ],
+  "last year Observed change 2": [
+   0.18,
+   -0.11,
+   0.42
+  ],
+  "last year Trees 3": [
+   0.17,
+   0.07,
+   0.31
+  ],
+  "last year Transformer 3": [
+   0.31,
+   0.19,
+   0.46
+  ],
+  "last year PSANH 3": [
+   0.14,
+   -0.09,
+   0.4
+  ],
+  "last year LSTNet 3": [
+   0.24,
+   0.03,
+   0.49
+  ],
+  "last year SARIMA 3": [
+   0.14,
+   -0.21,
+   0.49
+  ],
+  "last year Ridge 3": [
+   0.32,
+   0.18,
+   0.43
+  ],
+  "last year Observed change 3": [
+   0.25,
+   -0.14,
+   0.58
+  ],
+  "last year Trees 4": [
+   0.29,
+   0.18,
+   0.43
+  ],
+  "last year Transformer 4": [
+   0.39,
+   0.22,
+   0.56
+  ],
+  "last year PSANH 4": [
+   0.2,
+   -0.12,
+   0.51
+  ],
+  "last year LSTNet 4": [
+   0.32,
+   0.04,
+   0.62
+  ],
+  "last year SARIMA 4": [
+   0.28,
+   -0.12,
+   0.7
+  ],
+  "last year Ridge 4": [
+   0.37,
+   0.17,
+   0.5
+  ],
+  "last year Observed change 4": [
+   0.31,
+   -0.17,
+   0.74
+  ]
+ },
+ "marks": {
+  "total": [
+   116,
+   54,
+   236,
+   74
+  ],
+  "youth": [
+   4,
+   4,
+   0,
+   472
+  ],
+  "adult": [
+   0,
+   1,
+   0,
+   479
+  ],
+  "education": [
+   0,
+   0,
+   0,
+   480
+  ],
+  "participation": [
+   42,
+   24,
+   31,
+   383
+  ],
+  "employment": [
+   127,
+   48,
+   220,
+   85
+  ],
+  "long_term": [
+   4,
+   0,
+   0,
+   476
+  ],
+  "composition": [
+   0,
+   0,
+   0,
+   480
+  ],
+  "job loss": [
+   2,
+   2,
+   3,
+   473
+  ],
+  "job finding": [
+   0,
+   1,
+   1,
+   478
+  ],
+  "inactivity": [
+   0,
+   1,
+   3,
+   476
+  ],
+  "output": [
+   105,
+   56,
+   183,
+   136
+  ],
+  "prices": [
+   127,
+   44,
+   174,
+   135
+  ],
+  "expected growth": [
+   11,
+   18,
+   0,
+   451
+  ],
+  "sentiment": [
+   39,
+   13,
+   4,
+   424
+  ],
+  "vacancies": [
+   8,
+   3,
+   0,
+   469
+  ],
+  "protection": [
+   1,
+   0,
+   0,
+   479
+  ],
+  "union density": [
+   0,
+   0,
+   0,
+   480
+  ],
+  "self-employment": [
+   5,
+   3,
+   1,
+   471
+  ]
+ },
+ "reports": {
+  "others all observed": [
+   0.22,
+   0.133,
+   0.312
+  ],
+  "others all wider rule": [
+   0.187,
+   0.128,
+   0.25
+  ],
+  "others all, 2008-2016 observed": [
+   0.314,
+   0.198,
+   0.424
+  ],
+  "others all, 2008-2016 wider rule": [
+   0.266,
+   0.188,
+   0.338
+  ],
+  "others all, 2017-2025 observed": [
+   0.135,
+   0.021,
+   0.262
+  ],
+  "others all, 2017-2025 wider rule": [
+   0.119,
+   0.045,
+   0.203
+  ],
+  "others all, 2017-2025 without 2020-2022 observed": [
+   0.214,
+   0.077,
+   0.352
+  ],
+  "others all, 2017-2025 without 2020-2022 wider rule": [
+   0.165,
+   0.08,
+   0.255
+  ],
+  "others all, 2022-2025 observed": [
+   0.092,
+   -0.069,
+   0.24
+  ],
+  "others all, 2022-2025 wider rule": [
+   0.111,
+   -0.02,
+   0.239
+  ],
+  "rival all observed": [
+   0.151,
+   0.028,
+   0.277
+  ],
+  "rival all wider rule": [
+   0.122,
+   0.032,
+   0.216
+  ],
+  "rival all, 2008-2016 observed": [
+   0.261,
+   0.081,
+   0.404
+  ],
+  "rival all, 2008-2016 wider rule": [
+   0.216,
+   0.09,
+   0.336
+  ],
+  "rival all, 2017-2025 observed": [
+   0.046,
+   -0.088,
+   0.21
+  ],
+  "rival all, 2017-2025 wider rule": [
+   0.039,
+   -0.067,
+   0.173
+  ],
+  "rival all, 2017-2025 without 2020-2022 observed": [
+   0.104,
+   -0.098,
+   0.31
+  ],
+  "rival all, 2017-2025 without 2020-2022 wider rule": [
+   0.086,
+   -0.072,
+   0.247
+  ],
+  "rival all, 2022-2025 observed": [
+   -0.036,
+   -0.224,
+   0.157
+  ],
+  "rival all, 2022-2025 wider rule": [
+   -0.014,
+   -0.171,
+   0.126
+  ]
+ }
+}

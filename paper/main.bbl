@@ -1,0 +1,517 @@
+\begin{thebibliography}{92}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ball et~al.(2013)Ball, Leigh, and Loungani]{ball2013okun}
+Laurence~M. Ball, Daniel Leigh, and Prakash Loungani.
+\newblock Okun's law: Fit at fifty?
+\newblock Technical report, National Bureau of Economic Research, 2013.
+
+\bibitem[Porras-Arena and Martín-Román(2023)]{okun2023heterogeneity}
+M.~S. Porras-Arena and Á. Martín-Román.
+\newblock {The heterogeneity of Okun's law: A metaregression analysis}.
+\newblock \emph{Economic Modelling}, 2023.
+\newblock \doi{10.1016/j.econmod.2023.106490}.
+
+\bibitem[Hall and Kudlyak(2022{\natexlab{a}})]{hall2022recoveries}
+Robert~Ernest Hall and Marianna Kudlyak.
+\newblock {The inexorable recoveries of unemployment}.
+\newblock \emph{Journal of Monetary Economics}, 131:\penalty0 15--25, 2022{\natexlab{a}}.
+\newblock \doi{10.1016/j.jmoneco.2022.06.003}.
+
+\bibitem[Caporale et~al.(2022)Caporale, Gil-Alana, and Trejo]{persistence2022europe}
+G.~Caporale, L.~Gil-Alana, and Pablo~Vicente Trejo.
+\newblock {Unemployment persistence in Europe: evidence from the 27 EU countries}.
+\newblock \emph{Heliyon}, 2022.
+\newblock \doi{10.1016/j.heliyon.2022.e08898}.
+
+\bibitem[Blanchard and Wolfers(2000)]{blanchard2000shocks}
+Olivier Blanchard and Justin Wolfers.
+\newblock {The Role of Shocks and Institutions in the Rise of European Unemployment: the Aggregate Evidence}.
+\newblock \emph{The Economic Journal}, 110\penalty0 (462):\penalty0 C1--C33, 2000.
+\newblock \doi{10.1111/1468-0297.00518}.
+
+\bibitem[Mortensen and Pissarides(1994)]{mortensen1994job}
+Dale~T. Mortensen and Christopher~A. Pissarides.
+\newblock {Job Creation and Job Destruction in the Theory of Unemployment}.
+\newblock \emph{The Review of Economic Studies}, 61\penalty0 (3):\penalty0 397--415, 1994.
+\newblock \doi{10.2307/2297896}.
+
+\bibitem[Elsby et~al.(2013)Elsby, Hobijn, and {\c{S}}ahin]{elsby2013dynamics}
+Michael W.~L. Elsby, Bart Hobijn, and Ay{\c{s}}eg{\"u}l {\c{S}}ahin.
+\newblock {Unemployment Dynamics in the OECD}.
+\newblock \emph{Review of Economics and Statistics}, 95\penalty0 (2):\penalty0 530--548, 2013.
+\newblock \doi{10.1162/REST_a_00277}.
+
+\bibitem[Lim et~al.(2021)Lim, Ar{\i}k, Loeff, and Pfister]{lim2019temporal}
+Bryan Lim, Sercan~{\"O}. Ar{\i}k, Nicolas Loeff, and Tomas Pfister.
+\newblock {Temporal Fusion Transformers for interpretable multi-horizon time series forecasting}.
+\newblock \emph{International Journal of Forecasting}, 37\penalty0 (4):\penalty0 1748--1764, 2021.
+\newblock \doi{10.1016/j.ijforecast.2021.03.012}.
+
+\bibitem[Lundberg and Lee(2017)]{lundberg2017unified}
+Scott~M. Lundberg and Su-In Lee.
+\newblock A unified approach to interpreting model predictions.
+\newblock In \emph{Advances in Neural Information Processing Systems 30}, pages 4765--4774, 2017.
+\newblock \doi{10.48550/arXiv.1705.07874}.
+
+\bibitem[Buckmann et~al.(2021)Buckmann, Joseph, and Robertson]{buckmann2021opening}
+Marcus Buckmann, Andreas Joseph, and Helena Robertson.
+\newblock {Opening the Black Box: Machine Learning Interpretability and Inference Tools with an Application to Economic Forecasting}.
+\newblock In \emph{Data Science for Economics and Finance}, pages 43--63. Springer, 2021.
+\newblock \doi{10.1007/978-3-030-66891-4_3}.
+
+\bibitem[Hall and Kudlyak(2022{\natexlab{b}})]{hall2020consistently}
+Robert~E. Hall and Marianna Kudlyak.
+\newblock {Why Has the US Economy Recovered So Consistently from Every Recession in the Past 70 Years?}
+\newblock \emph{NBER Macroeconomics Annual}, 36:\penalty0 1--55, 2022{\natexlab{b}}.
+\newblock \doi{10.1086/718588}.
+
+\bibitem[Jullum et~al.(2021)Jullum, Redelmeier, and Aas]{jullum2021groupshapley}
+Martin Jullum, Annabelle Redelmeier, and Kjersti Aas.
+\newblock {groupShapley: Efficient prediction explanation with Shapley values for feature groups}.
+\newblock \emph{arXiv preprint arXiv:2106.12228}, 2021.
+
+\bibitem[Buckmann and Joseph(2023)]{buckmann2023workflow}
+Marcus Buckmann and Andreas Joseph.
+\newblock An interpretable machine learning workflow with an application to economic forecasting.
+\newblock \emph{International Journal of Central Banking}, 19\penalty0 (4), 2023.
+\newblock URL \url{https://www.ijcb.org/journal/v19n4/interpretable-machine-learning-workflow-application-economic-forecasting}.
+
+\bibitem[Chen et~al.(2020)Chen, Janizek, Lundberg, and Lee]{chen2020true}
+Hugh Chen, J.~D. Janizek, Scott~M. Lundberg, and Su-In Lee.
+\newblock {True to the Model or True to the Data?}
+\newblock \emph{arXiv preprint arXiv:2006.16234}, 2020.
+
+\bibitem[Sundararajan and Najmi(2019)]{sundararajan2019many}
+M.~Sundararajan and A.~Najmi.
+\newblock {The many Shapley values for model explanation}.
+\newblock \emph{arXiv preprint arXiv:1908.08474}, 2019.
+
+\bibitem[Nayebi et~al.(2022)Nayebi, Tipirneni, Reddy, Foreman, and Subbian]{windowshap2022}
+Amin Nayebi, Sindhu Tipirneni, Chandan~K. Reddy, B.~Foreman, and V.~Subbian.
+\newblock {WindowSHAP: An Efficient Framework for Explaining Time-series Classifiers based on Shapley Values}.
+\newblock \emph{Journal of biomedical informatics}, 2022.
+
+\bibitem[Kim and Park(2026)]{groupsegment2026shap}
+Jinwoong Kim and Sangjin Park.
+\newblock {GroupSegment-SHAP: Shapley Value Explanations with Group-Segment Players for Multivariate Time Series}.
+\newblock \emph{Proceedings of the 35th ACM International Conference on Information and Knowledge Management}, 2026.
+\newblock \doi{10.1145/3799682.3840928}.
+
+\bibitem[Lee et~al.(2026)Lee, Seo, Lee, Kang, Han, Yoo, Kim, Lim, Kang, Choi, Lee, and Ahn]{horizon2026attribution}
+Seunghan Lee, Jun Seo, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Sungdong Yoo, Minjae Kim, Tae~Yoon Lim, Dongwan Kang, Hwanil Choi, Soonyoung Lee, and Wonbin Ahn.
+\newblock {Explaining Time Series Forecasting with Horizon-Resolved Attribution}.
+\newblock \emph{arXiv preprint arXiv:2609.12639}, 2026.
+
+\bibitem[Krishna et~al.(2022)Krishna, Han, Gu, Pombra, Jabbari, Wu, and Lakkaraju]{krishna2022disagreement}
+Satyapriya Krishna, Tessa Han, Alex Gu, Javin Pombra, Shahin Jabbari, Steven~Z. Wu, and Himabindu Lakkaraju.
+\newblock {The Disagreement Problem in Explainable Machine Learning: A Practitioner's Perspective}.
+\newblock \emph{Trans. Mach. Learn. Res.}, 2022.
+
+\bibitem[Thackshanaramana(2026)]{hypothesis2026class}
+B.~Thackshanaramana.
+\newblock {Hypothesis Class Determines Explanation: Why Accurate Models Disagree on Feature Attribution}.
+\newblock \emph{arXiv preprint arXiv:2603.15821}, 2026.
+
+\bibitem[Rieger and Hansen(2019)]{rieger2019aggregating}
+L.~Rieger and L.~Hansen.
+\newblock {Aggregating explanation methods for stable and robust explainability}.
+\newblock \emph{arXiv preprint arXiv:1903.00519}, 2019.
+
+\bibitem[Laberge et~al.(2023)Laberge, Pequignot, Mathieu, Khomh, and Marchand]{laberge2021partial}
+Gabriel Laberge, Yann Pequignot, Alexandre Mathieu, Foutse Khomh, and Mario Marchand.
+\newblock Partial order in chaos: Consensus on feature attributions in the {R}ashomon set.
+\newblock \emph{Journal of Machine Learning Research}, 24\penalty0 (364):\penalty0 1--50, 2023.
+
+\bibitem[Mundhra et~al.(2026)Mundhra, dos Santos, and Benedikt]{insight2026}
+Ria Mundhra, Gustavo~Sato dos Santos, and M.~Benedikt.
+\newblock {Using LLMs for Explainable, Data-Driven Insight Generation from Time Series}.
+\newblock \emph{arXiv preprint arXiv:2607.18271}, 2026.
+
+\bibitem[Kim et~al.(2026)Kim, Cho, Park, and Kim]{kim2026externalization}
+Sujung Kim, Seung-Hwan Cho, Sangjin Park, and Young-Min Kim.
+\newblock {Reasoning Externalization for Faithful Large Language Model Narratives of Stock Return Predictions}.
+\newblock \emph{arXiv preprint arXiv:2609.38869}, 2026.
+
+\bibitem[Pratama and Tseng(2026)]{pratama2026narratives}
+Gregorius~Reynaldi Pratama and Kuo-Kun Tseng.
+\newblock {Accurate Ensembles, Fragile Narratives: Multi-Scale Stacking and a Fidelity Audit of LLM-Generated Explanations for Credit Risk}.
+\newblock \emph{arXiv preprint arXiv:2608.08126}, 2026.
+
+\bibitem[Manrique-Cabezas et~al.(2026)Manrique-Cabezas, Mu{\~n}et{\'o}n-Santa, and {\'A}lvarez-Meza]{manrique2026psanh}
+Diego~Alejandro Manrique-Cabezas, Guberney Mu{\~n}et{\'o}n-Santa, and Andr{\'e}s~Marino {\'A}lvarez-Meza.
+\newblock {Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles}.
+\newblock \emph{arXiv preprint arXiv:2612.42420}, 2026.
+
+\bibitem[Sundararajan et~al.(2017)Sundararajan, Taly, and Yan]{sundararajan2017axiomatic}
+Mukund Sundararajan, Ankur Taly, and Qiqi Yan.
+\newblock Axiomatic attribution for deep networks.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2017.
+
+\bibitem[Qu et~al.(2026)Qu, Holzm{\"u}ller, Varoquaux, and Le~Morvan]{qu2026tabiclv2}
+Jingang Qu, David Holzm{\"u}ller, Ga{\"e}l Varoquaux, and Marine Le~Morvan.
+\newblock {TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model}.
+\newblock In \emph{Proceedings of the 43rd International Conference on Machine Learning}, volume 306 of \emph{Proceedings of Machine Learning Research}, pages 102477--102555, 2026.
+
+\bibitem[Ansari et~al.(2025)Ansari, Shchur, K{\"u}ken, Auer, Han, Mercado, Rangapuram, Shen, Stella, Zhang, Goswami, Kapoor, Maddix, Guerron, Hu, Yin, Erickson, Desai, Wang, Rangwala, Karypis, Wang, and Bohlke-Schneider]{ansari2025chronos2}
+Abdul~Fatir Ansari, Oleksandr Shchur, Jaris K{\"u}ken, Andreas Auer, Boran Han, Pedro Mercado, Syama~Sundar Rangapuram, Huibin Shen, Lorenzo Stella, Xiyuan Zhang, Mononito Goswami, Shubham Kapoor, Danielle~C. Maddix, Pablo Guerron, Tony Hu, Junming Yin, Nick Erickson, Prateek~Mutalik Desai, Hao Wang, Huzefa Rangwala, George Karypis, Yuyang Wang, and Michael Bohlke-Schneider.
+\newblock {Chronos-2: From Univariate to Universal Forecasting}, 2025.
+\newblock arXiv preprint arXiv:2510.15821.
+
+\bibitem[Chen et~al.(2023)Chen, Li, Yoder, Arik, and Pfister]{chen2023tsmixer}
+Si-An Chen, Chun-Liang Li, Nate Yoder, Sercan~O. Arik, and Tomas Pfister.
+\newblock {TSMixer: An All-MLP Architecture for Time Series Forecasting}.
+\newblock \emph{Transactions on Machine Learning Research}, 2023.
+\newblock arXiv preprint arXiv:2303.06053.
+
+\bibitem[Lai et~al.(2018)Lai, Chang, Yang, and Liu]{lai2017lstnet}
+Guokun Lai, Wei-Cheng Chang, Yiming Yang, and Hanxiao Liu.
+\newblock Modeling long- and short-term temporal patterns with deep neural networks.
+\newblock In \emph{International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)}, pages 95--104, 2018.
+\newblock \doi{10.1145/3209978.3210006}.
+
+\bibitem[Sharpe et~al.(2023)Sharpe, Sinha, and Hollrah]{sharpe2023narrative}
+Steven~A. Sharpe, Nitish~R. Sinha, and Christopher~A. Hollrah.
+\newblock {The power of narrative sentiment in economic forecasts}.
+\newblock \emph{International Journal of Forecasting}, 39\penalty0 (3):\penalty0 1097--1121, 2023.
+\newblock \doi{10.1016/j.ijforecast.2022.04.008}.
+
+\bibitem[{Goulet Coulombe}(2024)]{goulet2024forest}
+Philippe {Goulet Coulombe}.
+\newblock The macroeconomy as a random forest.
+\newblock \emph{Journal of Applied Econometrics}, 39\penalty0 (3):\penalty0 401--421, 2024.
+\newblock \doi{10.1002/jae.3030}.
+
+\bibitem[Montero-Manso and Hyndman(2021)]{monteromanso2020principles}
+Pablo Montero-Manso and Rob~J. Hyndman.
+\newblock Principles and algorithms for forecasting groups of time series: Locality and globality.
+\newblock \emph{International Journal of Forecasting}, 37\penalty0 (4):\penalty0 1632--1653, 2021.
+\newblock \doi{10.1016/j.ijforecast.2021.03.004}.
+
+\bibitem[Wang et~al.(2024{\natexlab{a}})Wang, Wu, Dong, Qin, Zhang, Liu, Qiu, Wang, and Long]{wang2024timexer}
+Yuxuan Wang, Haixu Wu, Jiaxiang Dong, Guo Qin, Hao-Ran Zhang, Yong Liu, Yun-Zhong Qiu, Jian-Min Wang, and Ming-Sheng Long.
+\newblock {TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables}.
+\newblock \emph{arXiv preprint arXiv:2402.19072}, 2024{\natexlab{a}}.
+
+\bibitem[Zeng et~al.(2022)Zeng, Chen, Zhang, and Xu]{zeng2022transformers}
+Ailing Zeng, Mu-Hwa Chen, L.~Zhang, and Qiang Xu.
+\newblock Are transformers effective for time series forecasting?
+\newblock In \emph{AAAI Conference on Artificial Intelligence}, 2022.
+\newblock \doi{10.48550/arXiv.2205.13504}.
+
+\bibitem[Hewamalage et~al.(2022)Hewamalage, Ackermann, and Bergmeir]{hewamalage2022forecast}
+Hansika Hewamalage, K.~Ackermann, and C.~Bergmeir.
+\newblock Forecast evaluation for data scientists: common pitfalls and best practices.
+\newblock \emph{Data Mining and Knowledge Discovery}, 2022.
+\newblock \doi{10.1007/s10618-022-00894-5}.
+
+\bibitem[Ben~Taieb et~al.(2012)Ben~Taieb, Bontempi, Atiya, and Sorjamaa]{taieb2012review}
+Souhaib Ben~Taieb, Gianluca Bontempi, Amir~F. Atiya, and Antti Sorjamaa.
+\newblock {A review and comparison of strategies for multi-step ahead time series forecasting based on the NN5 forecasting competition}.
+\newblock \emph{Expert Systems with Applications}, 39\penalty0 (8):\penalty0 7067--7083, 2012.
+\newblock \doi{10.1016/j.eswa.2012.01.039}.
+
+\bibitem[Marcellino et~al.(2006)Marcellino, Stock, and Watson]{marcellino2006direct}
+Massimiliano Marcellino, James~H. Stock, and Mark~W. Watson.
+\newblock {A comparison of direct and iterated multistep AR methods for forecasting macroeconomic time series}.
+\newblock \emph{Journal of Econometrics}, 135\penalty0 (1--2):\penalty0 499--526, 2006.
+\newblock \doi{10.1016/j.jeconom.2005.07.020}.
+
+\bibitem[Carriero et~al.(2024)Carriero, Pettenuzzo, and Shekhar]{carriero2024macro}
+Andrea Carriero, Davide Pettenuzzo, and Shubhranshu Shekhar.
+\newblock {Macroeconomic Forecasting with Large Language Models}, 2024.
+\newblock arXiv preprint arXiv:2407.00890.
+
+\bibitem[Carriero et~al.(2026)Carriero, Pettenuzzo, and Shekhar]{carriero2026macrocast}
+Andrea Carriero, Davide Pettenuzzo, and Shubhranshu Shekhar.
+\newblock {MACROCAST: A Vintage-Consistent Time Series Foundation Model for Real-Time Macroeconomic Forecasting}, 2026.
+\newblock arXiv preprint arXiv:2606.28670.
+
+\bibitem[Wang et~al.(2022)Wang, Hyndman, Li, and Kang]{wang2022combinations}
+Xiao-Qian Wang, Rob~J Hyndman, Feng Li, and Yan-Fei Kang.
+\newblock {Forecast combinations: An over 50-year review}.
+\newblock \emph{International Journal of Forecasting}, 2022.
+\newblock \doi{10.1016/j.ijforecast.2022.11.005}.
+
+\bibitem[Owen(1977)]{owen1977unions}
+Guillermo Owen.
+\newblock Values of games with a priori unions.
+\newblock In \emph{Mathematical Economics and Game Theory}, pages 76--88. Springer, 1977.
+\newblock \doi{10.1007/978-3-642-45494-3_7}.
+
+\bibitem[Winter(1989)]{winter1989levels}
+Eyal Winter.
+\newblock A value for cooperative games with levels structure of cooperation.
+\newblock \emph{International Journal of Game Theory}, 18\penalty0 (2):\penalty0 227--240, 1989.
+\newblock \doi{10.1007/BF01268161}.
+
+\bibitem[Borup et~al.(2022)Borup, {Goulet Coulombe}, Rapach, and {Montes Sch{\"u}tte}]{borup2022anatomy}
+Daniel Borup, Philippe {Goulet Coulombe}, David~E. Rapach, and Erik~Christian {Montes Sch{\"u}tte}.
+\newblock The anatomy of out-of-sample forecasting accuracy.
+\newblock Working Paper 2022-16, Federal Reserve Bank of Atlanta, 2022.
+
+\bibitem[Pérez-Rosero et~al.(2025)Pérez-Rosero, Manrique-Cabezas, Triana-Martinez, Álvarez Meza, and Castellanos-Domínguez]{perezrosero2025explainable}
+Diego~Armando Pérez-Rosero, Diego~Alejandro Manrique-Cabezas, J.~Triana-Martinez, A.~Álvarez Meza, and G.~Castellanos-Domínguez.
+\newblock An explainable framework integrating local biplots and {Gaussian} processes for unemployment rate prediction in {Colombia}.
+\newblock \emph{Computation}, 2025.
+\newblock \doi{10.3390/computation13050116}.
+
+\bibitem[Zhao et~al.(2026)Zhao, Chelnokova, Liu, and Parilina]{zhao2026tempshap}
+Chi Zhao, Anastasiia Chelnokova, Jing Liu, and Elena Parilina.
+\newblock {TempShap: When and How Much a Feature Matters in Time-Series Forecasting}.
+\newblock \emph{arXiv preprint arXiv:2610.33330}, 2026.
+
+\bibitem[Menadjiev et~al.(2026)Menadjiev, Shen, Choi, and Stoyanovich]{menadjiev2026grail}
+Enver Menadjiev, Yiqiu Shen, Jaesik Choi, and Julia Stoyanovich.
+\newblock {GRAIL: From Saliency to Semantics in Time-Series Explanation}.
+\newblock \emph{arXiv preprint arXiv:2610.29036}, 2026.
+
+\bibitem[Jutte et~al.(2025)Jutte, Ahmed, Linssen, and van Keulen]{jutte2025cshap}
+Annemarie Jutte, Faizan Ahmed, Jeroen Linssen, and Maurice van Keulen.
+\newblock {C-SHAP} for time series: An approach to high-level temporal explanations.
+\newblock \emph{arXiv preprint arXiv:2504.11159}, 2025.
+
+\bibitem[Mei and Lin(2026)]{attributing2026differences}
+Xuan Mei and Junze Lin.
+\newblock {Attributing Differences Between Forecast Runs to Input Changes, With Applications to CCAR and CECL Exercises}.
+\newblock \emph{arXiv preprint arXiv:2608.04547}, 2026.
+
+\bibitem[Bach et~al.(2015)Bach, Binder, Montavon, Klauschen, M{\"u}ller, and Samek]{bach2015relevance}
+Sebastian Bach, Alexander Binder, Gr{\'e}goire Montavon, Frederick Klauschen, Klaus-Robert M{\"u}ller, and Wojciech Samek.
+\newblock On pixel-wise explanations for non-linear classifier decisions by layer-wise relevance propagation.
+\newblock \emph{PLOS ONE}, 10\penalty0 (7):\penalty0 e0130140, 2015.
+\newblock \doi{10.1371/journal.pone.0130140}.
+
+\bibitem[Ali et~al.(2022)Ali, Schnake, Eberle, Montavon, M{\"u}ller, and Wolf]{ali2022xai}
+Ameen Ali, Thomas Schnake, Oliver Eberle, Gr{\'e}goire Montavon, Klaus-Robert M{\"u}ller, and Lior Wolf.
+\newblock {XAI} for transformers: Better explanations through conservative propagation.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, volume 162 of \emph{PMLR}, pages 435--451, 2022.
+
+\bibitem[Jain and Wallace(2019)]{jain2019attention}
+Sarthak Jain and Byron~C. Wallace.
+\newblock {Attention is not Explanation}.
+\newblock In \emph{Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies}, pages 3543--3556, 2019.
+\newblock \doi{10.18653/v1/N19-1357}.
+
+\bibitem[Wiegreffe and Pinter(2019)]{wiegreffe2019attention}
+Sarah Wiegreffe and Yuval Pinter.
+\newblock {Attention is not not Explanation}.
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing}, pages 11--20, 2019.
+\newblock \doi{10.18653/v1/D19-1002}.
+
+\bibitem[Kobayashi et~al.(2020)Kobayashi, Kuribayashi, Yokoi, and Inui]{kobayashi2020norms}
+Goro Kobayashi, Tatsuki Kuribayashi, Sho Yokoi, and Kentaro Inui.
+\newblock {Attention is Not Only a Weight: Analyzing Transformers with Vector Norms}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing}, pages 7057--7075, 2020.
+\newblock \doi{10.18653/v1/2020.emnlp-main.574}.
+
+\bibitem[{Goulet Coulombe} et~al.(2024){Goulet Coulombe}, Goebel, and Klieber]{goulet2024dual}
+Philippe {Goulet Coulombe}, Maximilian Goebel, and Karin Klieber.
+\newblock {Dual Interpretation of Machine Learning Forecasts}.
+\newblock \emph{arXiv preprint arXiv:2412.13076}, 2024.
+
+\bibitem[Oreshkin et~al.(2019)Oreshkin, Carpov, Chapados, and Bengio]{oreshkin2019nbeats}
+Boris~N. Oreshkin, Dmitri Carpov, Nicolas Chapados, and Yoshua Bengio.
+\newblock {N-BEATS: Neural basis expansion analysis for interpretable time series forecasting}, 2019.
+\newblock arXiv preprint arXiv:1905.10437.
+
+\bibitem[Rundel et~al.(2024)Rundel, Kobialka, von Crailsheim, Feurer, Nagler, and R{\"u}gamer]{rundel2024tabpfn}
+David Rundel, Julius Kobialka, Constantin von Crailsheim, Matthias Feurer, Thomas Nagler, and David R{\"u}gamer.
+\newblock {Interpretable Machine Learning for TabPFN}.
+\newblock In \emph{Explainable Artificial Intelligence}, Communications in Computer and Information Science, pages 465--476, 2024.
+\newblock \doi{10.1007/978-3-031-63797-1_23}.
+
+\bibitem[Hertel et~al.(2026)Hertel, Nikoltchovska, P{\"u}tz, Mikut, Sch{\"a}fer, and Hagenmeyer]{hertel2026load}
+Matthias Hertel, Alexandra Nikoltchovska, Sebastian P{\"u}tz, Ralf Mikut, Benjamin Sch{\"a}fer, and Veit Hagenmeyer.
+\newblock {Explainable Load Forecasting with Covariate-Informed Time Series Foundation Models}, 2026.
+\newblock arXiv preprint arXiv:2604.28149.
+
+\bibitem[Benihaddadene et~al.(2026)Benihaddadene, Bhan, Dugelay, Jawhar, Wong, Chesneau, and Nguyen]{benihaddadene2026ticda}
+Yacine Benihaddadene, Milan Bhan, Eliot Dugelay, Mohammed Jawhar, Benjamin Wong, Nicolas Chesneau, and Duong Nguyen.
+\newblock {TICDA: Tabular In-Context Data Attribution}, 2026.
+\newblock arXiv preprint arXiv:2610.07996.
+
+\bibitem[Aas et~al.(2021)Aas, Jullum, and L{\o}land]{aas2019explaining}
+Kjersti Aas, Martin Jullum, and Anders L{\o}land.
+\newblock Explaining individual predictions when features are dependent: More accurate approximations to {Shapley} values.
+\newblock \emph{Artificial Intelligence}, 298:\penalty0 103502, 2021.
+\newblock \doi{10.1016/j.artint.2021.103502}.
+
+\bibitem[Wang et~al.(2024{\natexlab{b}})Wang, Ragodos, Feng, and Hu]{wang2024misinterpretation}
+Tong Wang, Ronilo Ragodos, Lu~Feng, and Yu~Hu.
+\newblock From model explanation to data misinterpretation: A cautionary analysis of post hoc explainers in business research.
+\newblock \emph{arXiv preprint arXiv:2408.16987}, 2024{\natexlab{b}}.
+
+\bibitem[Kalamara et~al.(2022)Kalamara, Turrell, Redl, Kapetanios, and Kapadia]{kalamara2022text}
+Eleni Kalamara, Arthur Turrell, Chris Redl, George Kapetanios, and Sujit Kapadia.
+\newblock {Making text count: Economic forecasting using newspaper text}.
+\newblock \emph{Journal of Applied Econometrics}, 2022.
+\newblock \doi{10.1002/jae.2907}.
+
+\bibitem[Lewis et~al.(2020)Lewis, Perez, Piktus, Petroni, Karpukhin, Goyal, K{\"u}ttler, Lewis, Yih, Rockt{\"a}schel, Riedel, and Kiela]{lewis2020retrieval}
+Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K{\"u}ttler, Mike Lewis, {Wen-tau} Yih, Tim Rockt{\"a}schel, Sebastian Riedel, and Douwe Kiela.
+\newblock Retrieval-augmented generation for knowledge-intensive {NLP} tasks, 2020.
+\newblock arXiv preprint arXiv:2005.11401.
+
+\bibitem[Asai et~al.(2023)Asai, Wu, Wang, Sil, and Hajishirzi]{asai2023selfrag}
+Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, and Hannaneh Hajishirzi.
+\newblock {Self-RAG}: Learning to retrieve, generate, and critique through self-reflection, 2023.
+\newblock arXiv preprint arXiv:2310.11511.
+
+\bibitem[Edge et~al.(2024)Edge, Trinh, Cheng, Bradley, Chao, Mody, Truitt, Metropolitansky, Ness, and Larson]{edge2024graphrag}
+Darren Edge, Ha~Trinh, Newman Cheng, Joshua Bradley, Alex Chao, Apurva Mody, Steven Truitt, Dasha Metropolitansky, Robert~Osazuwa Ness, and Jonathan Larson.
+\newblock From local to global: A {Graph RAG} approach to query-focused summarization, 2024.
+\newblock arXiv preprint arXiv:2404.16130.
+
+\bibitem[Singh et~al.(2025)Singh, Ehtesham, Kumar, Khoei, and Vasilakos]{singh2025agentic}
+Aditi Singh, Abul Ehtesham, Saket Kumar, Tala~Talaei Khoei, and Athanasios~V. Vasilakos.
+\newblock Agentic retrieval-augmented generation: A survey on agentic {RAG}, 2025.
+\newblock arXiv preprint arXiv:2501.09136.
+
+\bibitem[Wallat et~al.(2024)Wallat, Heuss, de~Rijke, and Anand]{wallat2024faithfulness}
+Jonas Wallat, Maria Heuss, Maarten de~Rijke, and Avishek Anand.
+\newblock Correctness is not faithfulness in {RAG} attributions, 2024.
+\newblock arXiv preprint arXiv:2412.18004.
+
+\bibitem[Gilardi et~al.(2023)Gilardi, Alizadeh, and Kubli]{gilardi2023annotation}
+F.~Gilardi, Meysam Alizadeh, and M.~Kubli.
+\newblock {ChatGPT outperforms crowd workers for text-annotation tasks}.
+\newblock \emph{Proceedings of the National Academy of Sciences of the United States of America}, 2023.
+\newblock \doi{10.1073/pnas.2305016120}.
+
+\bibitem[Verga et~al.(2024)Verga, Hofst{\"a}tter, Althammer, Su, Piktus, Arkhangorodsky, Xu, White, and Lewis]{verga2024juries}
+Pat Verga, Sebastian Hofst{\"a}tter, Sophia Althammer, Yixuan Su, Aleksandra Piktus, Arkady Arkhangorodsky, Minjie Xu, Naomi White, and Patrick Lewis.
+\newblock Replacing judges with juries: Evaluating {LLM} generations with a panel of diverse models, 2024.
+\newblock arXiv preprint arXiv:2404.18796.
+
+\bibitem[Engelberg et~al.(2026)Engelberg, He, Lv, Manela, Mullins, Vulicevic, and Wu]{lookahead2026bias}
+Joseph~E. Engelberg, Song-Run He, Lin-Ying Lv, Asaf Manela, William Mullins, Luka Vulicevic, and Jimmy Wu.
+\newblock {Lookahead Bias in Large Language Models: Measurement and Mitigation}.
+\newblock \emph{arXiv preprint arXiv:2612.05165}, 2026.
+
+\bibitem[Barnichon and Garda(2016)]{barnichon2016inouts}
+Regis Barnichon and Paula Garda.
+\newblock {Forecasting unemployment across countries: The ins and outs}.
+\newblock \emph{European Economic Review}, 84:\penalty0 165--183, 2016.
+\newblock \doi{10.1016/j.euroecorev.2015.10.006}.
+
+\bibitem[Friedman(2001)]{friedman2001greedy}
+Jerome~H. Friedman.
+\newblock {Greedy function approximation: A gradient boosting machine}.
+\newblock \emph{The Annals of Statistics}, 29\penalty0 (5):\penalty0 1189--1232, 2001.
+\newblock \doi{10.1214/aos/1013203451}.
+
+\bibitem[Romano et~al.(2019)Romano, Patterson, and Cand{\`e}s]{romano2019conformalized}
+Yaniv Romano, Evan Patterson, and Emmanuel~J. Cand{\`e}s.
+\newblock Conformalized quantile regression, 2019.
+\newblock arXiv preprint arXiv:1905.03222.
+
+\bibitem[Barber et~al.(2023)Barber, Cand{\`e}s, Ramdas, and Tibshirani]{barber2023conformal}
+Rina~Foygel Barber, Emmanuel~J. Cand{\`e}s, Aaditya Ramdas, and Ryan~J. Tibshirani.
+\newblock Conformal prediction beyond exchangeability.
+\newblock \emph{The Annals of Statistics}, 51\penalty0 (2):\penalty0 816--845, 2023.
+\newblock \doi{10.1214/23-AOS2276}.
+
+\bibitem[McInnes et~al.(2018)McInnes, Healy, and Melville]{mcinnes2018umap}
+Leland McInnes, John Healy, and James Melville.
+\newblock {UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction}.
+\newblock \emph{arXiv preprint arXiv:1802.03426}, 2018.
+
+\bibitem[Gabriel(1971)]{gabriel1971biplot}
+K.~Ruben Gabriel.
+\newblock {The Biplot Graphic Display of Matrices with Application to Principal Component Analysis}.
+\newblock \emph{Biometrika}, 1971.
+\newblock \doi{10.1093/biomet/58.3.453}.
+
+\bibitem[Hoerl and Kennard(1970)]{hoerl1970ridge}
+Arthur~E. Hoerl and Robert~W. Kennard.
+\newblock Ridge regression: Biased estimation for nonorthogonal problems.
+\newblock \emph{Technometrics}, 12\penalty0 (1):\penalty0 55--67, 1970.
+\newblock \doi{10.1080/00401706.1970.10488634}.
+
+\bibitem[Cohen(1960)]{cohen1960kappa}
+Jacob Cohen.
+\newblock {A Coefficient of Agreement for Nominal Scales}.
+\newblock \emph{Educational and Psychological Measurement}, 20:\penalty0 37--46, 1960.
+\newblock \doi{10.1177/001316446002000104}.
+
+\bibitem[Aickin and Gensler(1996)]{aickin1996holm}
+Mikel~G. Aickin and H~Gensler.
+\newblock Adjusting for multiple testing when reporting research results: the {Bonferroni} vs {Holm} methods.
+\newblock \emph{American Journal of Public Health}, 86\penalty0 (5):\penalty0 726--728, 1996.
+\newblock \doi{10.2105/ajph.86.5.726}.
+
+\bibitem[Diebold and Mariano(1995)]{diebold1995comparing}
+Francis~X. Diebold and Roberto~S. Mariano.
+\newblock Comparing predictive accuracy.
+\newblock \emph{Journal of Business \& Economic Statistics}, 13\penalty0 (3):\penalty0 253--263, 1995.
+\newblock \doi{10.1080/07350015.1995.10524599}.
+
+\bibitem[Harvey et~al.(1997)Harvey, Leybourne, and Newbold]{harvey1997testing}
+David Harvey, Stephen Leybourne, and Paul Newbold.
+\newblock Testing the equality of prediction mean squared errors.
+\newblock \emph{International Journal of Forecasting}, 13\penalty0 (2):\penalty0 281--291, 1997.
+\newblock \doi{10.1016/S0169-2070(96)00719-4}.
+
+\bibitem[Gneiting and Raftery(2007)]{gneiting2007scoring}
+Tilmann Gneiting and Adrian~E. Raftery.
+\newblock Strictly proper scoring rules, prediction, and estimation.
+\newblock \emph{Journal of the American Statistical Association}, 102\penalty0 (477):\penalty0 359--378, 2007.
+\newblock \doi{10.1198/016214506000001437}.
+
+\bibitem[Owen(2007)]{owen2007pigeonhole}
+A.~Owen.
+\newblock {The Pigeonhole Bootstrap}.
+\newblock \emph{The Annals of Applied Statistics}, 1:\penalty0 386--411, 2007.
+\newblock \doi{10.1214/07-AOAS122}.
+
+\bibitem[Giupponi et~al.(2022)Giupponi, Landais, and Lapeyre]{giupponi2022insure}
+Giulia Giupponi, Camille Landais, and Alice Lapeyre.
+\newblock {Should We Insure Workers or Jobs During Recessions?}
+\newblock \emph{Journal of Economic Perspectives}, 36\penalty0 (2):\penalty0 29--54, 2022.
+\newblock \doi{10.1257/jep.36.2.29}.
+
+\bibitem[Janzing et~al.(2020)Janzing, Minorics, and Bl{\"o}baum]{janzing2020causal}
+Dominik Janzing, Lenon Minorics, and Patrick Bl{\"o}baum.
+\newblock Feature relevance quantification in explainable {AI}: A causal problem.
+\newblock In \emph{Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS)}, volume 108 of \emph{PMLR}, pages 2907--2916, 2020.
+
+\bibitem[Lucas(1976)]{lucas1976critique}
+Robert~E. Lucas.
+\newblock {Econometric policy evaluation: A critique}.
+\newblock \emph{Carnegie-Rochester Conference Series on Public Policy}, 1:\penalty0 19--46, 1976.
+\newblock \doi{10.1016/S0167-2231(76)80003-6}.
+
+\bibitem[Heskes et~al.(2020)Heskes, Sijben, Bucur, and Claassen]{heskes2020causal}
+Tom Heskes, Evi Sijben, Ioan~Gabriel Bucur, and Tom Claassen.
+\newblock Causal {Shapley} values: Exploiting causal knowledge to explain individual predictions of complex models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~33, 2020.
+
+\bibitem[Pearl(2009)]{pearl2009causality}
+Judea Pearl.
+\newblock \emph{Causality: Models, Reasoning, and Inference}.
+\newblock Cambridge University Press, 2 edition, 2009.
+\newblock \doi{10.1017/CBO9780511803161}.
+
+\bibitem[Feder et~al.(2022)Feder, Keith, Manzoor, Pryzant, Sridhar, Wood-Doughty, Eisenstein, Grimmer, Reichart, Roberts, Stewart, Veitch, and Yang]{feder2022causal}
+Amir Feder, Katherine~A. Keith, Emaad Manzoor, Reid Pryzant, Dhanya Sridhar, Zach Wood-Doughty, Jacob Eisenstein, Justin Grimmer, Roi Reichart, Margaret~E. Roberts, Brandon~M. Stewart, Victor Veitch, and Diyi Yang.
+\newblock Causal inference in natural language processing: Estimation, prediction, interpretation and beyond.
+\newblock \emph{Transactions of the Association for Computational Linguistics}, 10:\penalty0 1138--1158, 2022.
+\newblock \doi{10.1162/tacl_a_00511}.
+
+\bibitem[Pérez-Rosero et~al.(2026)Pérez-Rosero, Pérez-Aguirre, Iturriago-Salas, Méndez-Rondón, Canamejoy-Alegría, Caicedo-Ultengo, Montes-Monsalve, Castellanos-Domínguez, and Álvarez Meza]{perezrosero2026papersmith}
+D.~A. Pérez-Rosero, C.~A. Pérez-Aguirre, L.~M. Iturriago-Salas, J.~S. Méndez-Rondón, C.~A. Canamejoy-Alegría, A.~F. Caicedo-Ultengo, J.~I. Montes-Monsalve, G.~Castellanos-Domínguez, and A.~M. Álvarez Meza.
+\newblock Papersmith: Agent tutors and workspace orchestration for researcher-led scientific paper production, 2026.
+\newblock URL \url{https://arxiv.org/abs/2612.04686}.
+\newblock arXiv preprint arXiv:2612.04686.
+
+\bibitem[Gibbs and Cand{\`e}s(2021)]{gibbs2021adaptive}
+Isaac Gibbs and Emmanuel Cand{\`e}s.
+\newblock Adaptive conformal inference under distribution shift, 2021.
+\newblock arXiv preprint arXiv:2106.00170.
+
+\end{thebibliography}

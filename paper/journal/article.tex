@@ -1,0 +1,553 @@
+\documentclass[pdflatex,sn-apa]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,main=english]{babel}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xurl}
+\graphicspath{{Figures/}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\title[Unemployment Forecasting and Explainability]{Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports}
+\author*[1]{\fnm{Diego Alejandro} \sur{Manrique-Cabezas}}\email{dimanriquec@unal.edu.co}
+\author[2]{\fnm{Guberney} \sur{Mu\~{n}et\'{o}n-Santa}}\email{guberney.muneton@udea.edu.co}
+\author[1]{\fnm{Andr\'{e}s Marino} \sur{\'{A}lvarez-Meza}}\email{amalvarezme@unal.edu.co}
+\affil[1]{\orgdiv{Laboratorio de Inteligencia Artificial (LIA-UNAL) and Signal Processing and Recognition Group}, \orgname{Universidad Nacional de Colombia, Sede Manizales}, \orgaddress{\city{Manizales}, \country{Colombia}}}
+\affil[2]{\orgdiv{Instituto de Estudios Regionales (INER)}, \orgname{Universidad de Antioquia}, \orgaddress{\city{Medell\'{i}n}, \country{Colombia}}}
+\abstract{\unboldmath Analysts who monitor unemployment must say why a forecast changes and why two countries differ. Current explanations give one number for each input, change with the method and the model, and cite no document. We propose the Pooled Tree--Attention Hybrid (PTAH), which forecasts unemployment one to four quarters ahead from 26 labor and economic series, and Document-Linked Evidence and Attribution (DLEA), which explains it. Shapley values divide each forecast among the level, the last-year change, and the older changes of every input; integrated gradients confirm the sign of each reason; and a quote from a public report documents the movement. On 28 economies and 480 reports read by three language models, PTAH was among the most accurate of twelve forecasters in 2023--2025, with a mean error of 0.401 points over four quarters, and was not separated from a companion hybrid, a seasonal autoregressive model, or two pre-trained models. Confirmed last-year reasons kept their sign under other choices of the explanation more often than others of equal size, by 0.064 (95\% interval 0.020 to 0.110). High unemployment by education and better economic sentiment lower the forecast in all four forecasters that read them and were explained over many years. On labor inputs, reports matched their own economy more often than other reports, by 0.220 (0.133 to 0.312), but over all inputs they documented only 0.13 of the size of the last-year reasons. That PTAH favors what they document is not established. The reasons explain the forecast, not the causes of unemployment.}
+\keywords{Explainable forecasting, Shapley values, Integrated gradients, Labor market, Local biplots, Language models}
+\pacs[JEL Classification]{C45, C53, E24, E27, J64}
+\maketitle
+\section{Introduction}\label{sec:introduction}
+Unemployment differs widely across economies, both in its level and in the way it responds to output, and part of those differences lasts for decades \citep{ball2013okun,okun2023heterogeneity}. After a recession it usually falls by a fairly stable share of its level each year, while in several economies shocks are slow to fade \citep{hall2022recoveries,persistence2022europe}. A high rate can thus be structural, when it is the usual one of the country and reflects its institutions \citep{blanchard2000shocks}, or cyclical, when a recession has raised it, and the two call for different policies. Ministries, central banks, and international organizations therefore follow many countries at once and revise their outlook every quarter. Beyond the forecast itself, the analyst must say why the rate of a country is expected to rise, which side of the labor market the expectation leans on, and why two countries with similar rates have different outlooks.
+
+Machine learning forecasts several quarters at once from the histories of many economies, and post hoc methods then assign a number to each input \citep{lim2019temporal,lundberg2017unified,buckmann2021opening}. For the analyst above, those numbers fall short in three ways. Each explanation method and each model divides the same forecast in its own way, so the reason offered depends on how it was computed. A single number also mixes where the economy stands with what moved lately, two facts that can push the forecast in opposite directions and cancel. And the number arrives without the documents published about the economy, so a reason that an institution reported looks the same as one that only the forecaster gives.
+
+Several families of methods meet part of these needs. Shapley values divide a forecast into parts that add up, for inputs or for groups of them \citep{jullum2021groupshapley}, and have been applied to unemployment in one country \citep{buckmann2023workflow}, although their values depend on how an absent input is replaced \citep{chen2020true,sundararajan2019many}. Aggregating methods, or keeping what good models share, reduces the disagreement among explanations \citep{rieger2019aggregating,laberge2021partial}, but what is shared can still be wrong. Language models turn attributions into text \citep{insight2026,kim2026externalization}, which can contradict the attributions that it receives \citep{pratama2026narratives}. Closest to this paper is a companion study by the same authors, whose pooled seasonal autoregressive--neural hybrid (PSANH) forecasts the same 28 economies and divides each forecast among nine groups of inputs \citep{manrique2026psanh}. It leaves open whether a group acts through its level or through its recent movement, whether another method or model would give the same reason, and whether any institution reported it.
+
+We propose a forecaster and its explanation, built for each other. The Pooled Tree--Attention Hybrid (PTAH) forecasts the next four quarters of 28 economies with boosted trees and a transformer, so that every reason can be asked of two models that learn in different ways. Document-Linked Evidence and Attribution (DLEA) then says what the forecast rests on, and each method has one role: Shapley values give the amount, integrated gradients \citep{sundararajan2017axiomatic} confirm its sign and date it, and a public report is evidence from outside the forecaster. The contribution is this way of explaining a forecast and its test over a panel; PTAH is not offered as more accurate than the best forecasters. DLEA has four components:
+\begin{itemize}
+\item \emph{Nested parts.} The forecast is divided among the inputs and, inside each one, into its level, its last-year changes, and its older changes, with no residual.
+\item \emph{Confirmed reasons and firm relations.} A reason is confirmed when two methods give it one sign in two models of different families, and a relation between an input and its part is firm when it keeps one clear sign over the panel.
+\item \emph{Documented reasons.} Three language models label the same public report independently, a program checks their quotes, and each last-year part carries the quote that describes the movement behind it or a recorded silence.
+\item \emph{Comparison between economies.} Local biplots gather the forecasts explained alike and show the inputs that set each cluster apart, and the difference between two forecasts is divided into the same parts, each with its evidence.
+\end{itemize}
+
+PTAH is among the most accurate of twelve forecasters and is not separated from PSANH, a seasonal autoregressive model, or two pre-trained models. Reasons confirmed by the second method keep their sign more often than others of equal size. The reports describe their own economy better than other reports do, but they state the movement behind only a small part of the recent reasons. Section~\ref{sec:related-work} reviews related work, Section~\ref{sec:methods} presents the data, PTAH, and DLEA, Section~\ref{sec:setup} the evaluation, and Section~\ref{sec:results} the results; Section~\ref{sec:discussion} discusses their use and limits, and Section~\ref{sec:conclusions} concludes. Full definitions, settings, and further results are in the Supplementary Information (Online Resource 1), whose sections, tables, and figures are cited here with an S before the number.
+
+\section{Related Work}\label{sec:related-work}
+The oldest line of work explains unemployment itself, through its relation with output \citep{ball2013okun}, the pace at which it falls in recoveries \citep{hall2020consistently,hall2022recoveries}, and the time that shocks to it take to fade \citep{persistence2022europe}. Two quantities recur in these accounts, how high the rate stands and how it moved lately. The studies do not tell how much weight a given forecaster puts on each of them, in one country and one quarter.
+
+Some forecasters show that weight by design, such as a random forest whose coefficients change over time, tested on one economy \citep{goulet2024forest}. In a panel of short histories the usual remedy is to train one model on all the series \citep{monteromanso2020principles}, and transformers with exogenous inputs extend the idea to several variables \citep{wang2024timexer,lim2019temporal}, although simple baselines and careful evaluation reduce the advantage claimed for such networks \citep{zeng2022transformers,hewamalage2022forecast}. Pre-trained models learn outside the panel and are used without training: Chronos-2 reads a series with its covariates \citep{ansari2025chronos2}, and TabICLv2 reads a table of solved examples \citep{qu2026tabiclv2}. On macroeconomic data their accuracy varies with the variable and its persistence \citep{carriero2024macro}. With no family clearly ahead, the mean of several models remains a robust choice \citep{wang2022combinations}, but its members may lean on different inputs, and the mean does not say which of them supports a reason.
+
+Additive explanations put such members on a common scale. If the groups of inputs are known beforehand, the value of a game with a priori unions divides first among them and then inside each one \citep{owen1977unions}. In economics Shapley values have served to read forecasts of unemployment in the United States \citep{buckmann2023workflow} and to show that the predictors on which a model relies are not always those that make it accurate \citep{borup2022anatomy}. A study of unemployment in Colombia joined local biplots with Gaussian processes \citep{perezrosero2025explainable}. All of them say how much a variable weighs, and none says whether it does so through its level or through its movement. Attributions for time series come closer, but their units are positions in time \citep{windowshap2022,groupsegment2026shap,horizon2026attribution} or components of a single series \citep{jutte2025cshap}. DLEA uses pieces that a labor report states: the last value and the changes of the last year.
+
+Explanations of one model disagree often enough for practitioners to need a rule of choice \citep{krishna2022disagreement}, and accurate models of different classes give the credit to different inputs \citep{hypothesis2026class}. Part of the disagreement comes from asking different questions: replacing an input without conditioning on the rest describes the model, and conditioning describes the data \citep{chen2020true,aas2019explaining}. A mean of methods is more stable but loses the meaning of its amount \citep{rieger2019aggregating}; a stricter rule reports only the statements shared by all the accurate models of one class \citep{laberge2021partial}. DLEA asks for a shared sign of two methods and two classes of model at once and leaves the amount to a single method, so that the sum is kept.
+
+Agreement of this kind remains inside the models. Evidence from outside has mostly entered as one more input, as when newspaper text improves a macroeconomic forecast \citep{kalamara2022text}, and a text that feeds the forecast can no longer serve to check it. Retrieval-augmented generation (RAG) reads documents afterwards, by searching a collection for passages that a language model then uses to write \citep{lewis2020retrieval}. For checking a reason both steps are a risk. A search that goes on until it finds support favors the reason under test and erases a silence that the reader should know about, and generated citations often do not reflect what the model used \citep{wallat2024faithfulness}. A second line uses language models as annotators of a given text, where in some tasks they are more accurate than crowd workers \citep{gilardi2023annotation} and a panel of different models is less biased than a single one \citep{verga2024juries}. DLEA belongs to this line: it asks one fixed question of a document known beforehand. Table~\ref{tab:related} compares the closest works by the properties that this paper pursues. None of them holds more than two in full.
+
+\begin{table}[t]
+\caption{Closest works by property}\label{tab:related}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.55\textwidth}cccc@{}}
+\toprule
+Work & Complete & Level/move & Families & Outside \\
+\midrule
+Recoveries \citep{hall2022recoveries} & -- & $\circ$ & -- & -- \\
+Economic workflow \citep{buckmann2023workflow} & $\circ$ & -- & $\circ$ & -- \\
+Biplots, Gaussian process \citep{perezrosero2025explainable} & -- & -- & -- & -- \\
+PSANH, groups of inputs \citep{manrique2026psanh} & $\bullet$ & -- & $\circ$ & -- \\
+Forecast differences \citep{attributing2026differences} & $\bullet$ & -- & -- & -- \\
+Segments of time \citep{groupsegment2026shap} & -- & $\circ$ & -- & -- \\
+Named regions of a signal \citep{menadjiev2026grail} & $\circ$ & -- & -- & -- \\
+Concepts of one series \citep{jutte2025cshap} & $\bullet$ & $\bullet$ & -- & -- \\
+Pre-trained forecasters \citep{hertel2026load} & $\bullet$ & $\circ$ & $\circ$ & -- \\
+Class of the model \citep{hypothesis2026class} & $\circ$ & -- & $\bullet$ & -- \\
+Shared sign and order \citep{laberge2021partial} & $\circ$ & -- & $\circ$ & -- \\
+Insight generation \citep{insight2026} & -- & -- & -- & $\bullet$ \\
+Grounded narratives \citep{kim2026externalization} & -- & -- & -- & $\circ$ \\
+\midrule
+PTAH with DLEA (this work) & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+\botrule
+\end{tabular}
+\footnotetext{$\bullet$: present; $\circ$: in part; --: absent or not applicable. Complete: parts computed over all sets of inputs. Level/move: level of an input apart from its recent movement. Families: reasons read in more than one family of models. Outside: evidence from documents, not from the forecaster}
+\end{table}
+
+\section{Data and Methods}\label{sec:methods}
+\subsection{Data and Reports}\label{sec:data}
+The data are quarterly labor-force indicators for 28 economies from 2000 to 2026: 19 in Europe, three in the Balkans, and six in Latin America. PTAH reads 26 series, joined in $J=19$ inputs and eight groups (Table~\ref{tab:inputs}). Eighteen are the labor series of the companion study, from ILOSTAT and Eurostat. The other eight are added here so that an explanation can also name demand, prices, expectations, and institutions, and not for accuracy: growth of real GDP and of consumer prices; the growth that the World Economic Outlook of the International Monetary Fund (IMF) expected over the next four quarters, as published by the end of the origin quarter; economic sentiment and vacancies; and three slow institutional series. All the series but expected growth are the values published today, after revisions, and not those known at each origin. Coverage is uneven: the worker flows exist for 22 economies, and sentiment and vacancies for 20, none in Latin America. A forecast made without a series has no reason from it.
+
+\begin{table}[t]
+\caption{The 19 inputs of PTAH, their 26 series, and the eight groups}\label{tab:inputs}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.23\textwidth}>{\raggedright\arraybackslash}p{.73\textwidth}@{}}
+\toprule
+Group & Inputs (series, in percent unless noted) \\
+\midrule
+Own history & Total unemployment rate, ages 15 and over \\
+Age & Youth unemployment, ages 15--24; adult unemployment, 25 and over \\
+Education & Unemployment by education (basic, intermediate, advanced; slopes use basic) \\
+Activity & Participation rate; employment-to-population ratio \\
+Duration & Long-term share of the unemployed, a year or more \\
+Composition and institutions & Composition of the labor force by education (three shares); employment protection (index, 0 to 6); union density; share of self-employment \\
+Output, prices, and outlook & GDP growth and consumer price growth over four quarters; expected growth of GDP; economic sentiment (index, mean 100) \\
+Flows and vacancies & Job loss, job finding, and inactivity (two flows each); vacancy rate \\
+\botrule
+\end{tabular}
+\end{table}
+
+Let $u_{i,t}$ be the total unemployment rate of economy $i$ in quarter $t$, in percent. At an origin $t$ the target is the change of the rate over each of the next four quarters,
+\begin{equation}\label{eq:target}
+y_{i,t,h}=u_{i,t+h}-u_{i,t},\qquad h\in\{1,2,3,4\},
+\end{equation}
+in percentage points (points from here on). The input $\mathbf{X}\in\mathbb{R}^{8\times 26}$ holds the last eight quarters of the series, and the context $\mathbf{c}$ the economy, its region, the quarter of the year, survey breaks, and the usual size $s_i$ of the changes of the economy in the training period.
+
+The second source is one public report for each economy and year, published after the third quarter had closed: the autumn European Economic Forecast of the European Commission, the Preliminary Overview of the Economic Commission for Latin America and the Caribbean (ECLAC), or a national report where both are missing. They cover the 480 third-quarter origins of 2008--2025, and 421 were issued by December of the origin year. A second document, issued up to a year after the forecast, is available for 433 of the cases and is kept apart.
+
+\subsection{PTAH: Pooled Tree--Attention Hybrid Forecaster}\label{sec:ptah}
+PTAH is the mean of two models of different families, each trained on all the economies at once,
+\begin{equation}\label{eq:forecaster}
+f_h(\mathbf{X},\mathbf{c})=\tfrac12\bigl[f^{\mathrm{tree}}_h(\mathbf{X},\mathbf{c})+f^{\mathrm{att}}_h(\mathbf{X},\mathbf{c})\bigr],\qquad h\in\{1,2,3,4\}.
+\end{equation}
+Both read the same window on a common scale: each series enters as its last value and the differences from it, standardized over the training period, with marks for the quarters that were not observed, and the target is divided by $s_i$, so that volatile economies do not dominate the cost. Figure~\ref{fig:architecture} joins the parts.
+
+The first member adds small regression trees one after another \citep{friedman2001greedy}, with a separate sequence for each horizon. Its input $\mathbf{w}$ joins the differences and the level of the 26 series with the region, the quarter of the year, a mark for a survey break, and $\log s_i$. Starting from the median of the targets, step $k$ adds a tree with at most eight leaves $B_{kb}$,
+\begin{equation}\label{eq:trees}
+F^{(k)}_h(\mathbf{w})=F^{(k-1)}_h(\mathbf{w})+\eta\sum_{b=1}^{8}\gamma_{kb}\,\mathbf{1}[\mathbf{w}\in B_{kb}],\qquad f^{\mathrm{tree}}_h=s_i\,F^{(200)}_h,
+\end{equation}
+with the learning rate $\eta=0.05$ and $\mathbf{1}[\cdot]$ equal to one when its condition holds and zero otherwise. The sequence lowers the absolute error, so $\gamma_{kb}$ is the median of the residuals in the leaf, and a few exceptional quarters move the fit little.
+
+The second member is a transformer with exogenous inputs in the design of TimeXer \citep{wang2024timexer}. It turns the window into vectors of size 32, called tokens. The total rate gives five, one for each patch of two quarters and a global one for the whole window, and each of the other 25 series gives one. Attention lets a token gather information from others in proportion to their affinity. For queries $\mathbf{Q}$ and a source $\mathbf{S}$, each of the four heads computes
+\begin{equation}\label{eq:attention}
+\operatorname{head}_a(\mathbf{Q},\mathbf{S})=\operatorname{softmax}\!\Bigl(\tfrac{1}{\sqrt{8}}\,\mathbf{Q}\mathbf{W}^{q}_a\bigl(\mathbf{S}\mathbf{W}^{k}_a\bigr)^{\top}\Bigr)\mathbf{S}\mathbf{W}^{v}_a,\qquad a=1,\dots,4,
+\end{equation}
+with learned matrices $\mathbf{W}^{q}_a$, $\mathbf{W}^{k}_a$, and $\mathbf{W}^{v}_a$. In each of two layers the tokens of the total rate exchange information by self-attention, and the global token then queries the other 25 series by cross-attention, so what participation, GDP, or the worker flows contribute reaches the forecast through one token. The output adds to this a linear path on the total rate and a seasonal term of each economy, gives the four horizons at once, and is averaged over three networks with different seeds. While a network trains, each series is hidden as a whole with probability 0.15. It thus learns to forecast without any one series, which is also the situation in which an explanation places it when an input is replaced.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_architecture.pdf}
+\caption{Architecture of PTAH. Both members read the same scaled window. Dark squares are the tokens of the total rate, the outlined one is the global token, and light bars are the other 25 series. The interval repeats the design for two quantiles}\label{fig:architecture}
+\end{figure}
+
+PTAH also gives an interval with a nominal level of 90\%. The two members are trained again for the 5\% and 95\% quantiles of the target, whose means over the members are the limits $\underline f_h$ and $\overline f_h$. They are corrected with the errors already seen, as in conformalized quantile regression \citep{romano2019conformalized},
+\begin{equation}\label{eq:interval}
+\xi_{i,t,h}=\max\bigl\{\underline f_h-y_{i,t,h},\;y_{i,t,h}-\overline f_h\bigr\},\qquad
+\mathcal{I}_{i,t,h}=\bigl[\underline f_h-\hat q,\;\overline f_h+\hat q\,\bigr],
+\end{equation}
+where $\hat q$ is the $\lceil 0.9(n+1)\rceil$-th smallest of the $n$ earlier values of $\xi$ at the same horizon and in the same group of economies. Quarters that share a shock are not exchangeable, so the coverage is measured and not assumed. Section~S2 gives the other equations and Table~S2 the settings.
+
+\subsection{DLEA: Attribution}\label{sec:attribution}
+DLEA answers four questions about a forecast (Fig.~\ref{fig:method}): how much each input weighs and through what, whether the reason depends on the method or the model, whether anyone outside PTAH saw the movement, and why two economies differ. None of its steps changes the forecast.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_method.pdf}
+\caption{DLEA on the forecast of PTAH, with schematic values. The Shapley route follows the edges between a reference and the case, one input at a time, and integrated gradients follow the diagonal}\label{fig:method}
+\end{figure}
+
+\textbf{Nested parts.} The coordinates of the explanation are the last value of each series and its seven quarterly changes. The scaled window is made of these quantities, so PTAH can be written as a function $f$ of them without altering the forecaster. Each input $j$ has three pieces, $W=\{\text{level},\text{last year},\text{older}\}$: the last value, the last four changes, and the three before them. Shapley values share the forecast among players as the mean gain over all the orders in which they arrive \citep{lundberg2017unified}. DLEA plays this game at three nested levels: the groups of Table~\ref{tab:inputs}, the inputs of a group, and the pieces of an input. Let $g$ be the group of input $j$, with $n_g$ inputs, and let $v_j(S,K,T)$ be the mean forecast when the groups in $S$, the inputs $K\subseteq g\setminus\{j\}$ of the same group, and the pieces $T\subseteq W$ of input $j$ are those of the case, and everything else comes from $R=64$ past origins of the same quarter of the year, in four random draws of 16. The part of piece $m$ of input $j$ is the value of a game with a priori unions \citep{owen1977unions},
+\begin{equation}\label{eq:nested}
+\begin{split}
+\phi_{jm}=\sum_{S\not\ni g}&\frac{|S|!\,(7-|S|)!}{8!}\sum_{K\subseteq g\setminus\{j\}}\frac{|K|!\,(n_g-1-|K|)!}{n_g!}\\
+&\times\sum_{T\subseteq W\setminus\{m\}}\frac{|T|!\,(2-|T|)!}{3!}\bigl[v_j(S,K,T\cup\{m\})-v_j(S,K,T)\bigr].
+\end{split}
+\end{equation}
+With $b$, the base, the mean forecast when all the inputs come from the past origins and the context stays that of the case,
+\begin{equation}\label{eq:sum}
+f=b+\sum_{j=1}^{J}\sum_{m\in W}\phi_{jm}.
+\end{equation}
+All the sets are evaluated, so the division has no sampling error over them and leaves no residual. Since Shapley values are linear, each part of PTAH is the mean of the parts of its two members, which can thus be compared.
+
+\textbf{Confirmed reasons.} Integrated gradients follow another route \citep{sundararajan2017axiomatic}. All the entries $\mathbf{z}$ of the window move at once along the straight line from a reference $\mathbf{z}^{\circ}$ to the case, and each entry $e$ is credited with the slope of the forecast in its direction,
+\begin{equation}\label{eq:ig}
+\psi_e(\mathbf{z},\mathbf{z}^{\circ})=(z_e-z^{\circ}_e)\int_0^1\frac{\partial f}{\partial z_e}\bigl(\mathbf{z}^{\circ}+\alpha(\mathbf{z}-\mathbf{z}^{\circ})\bigr)\,d\alpha .
+\end{equation}
+Added over the entries of a piece and averaged over the same past origins, they give a second division $\psi_{jm}$ of the same distance $f-b$. In the trees, which have no gradient, the line is walked in 16 steps. When inputs interact the two divisions can differ, and a sign found on both routes does not depend on the route chosen. A \emph{reason} is the part of one piece of one input in one forecast, when it is not zero. It is \emph{confirmed} when both methods give it one sign in both members,
+\begin{equation}\label{eq:confirmed}
+\operatorname{sign}\phi^{\mathrm{tree}}_{jm}=\operatorname{sign}\phi^{\mathrm{att}}_{jm}=\operatorname{sign}\psi^{\mathrm{tree}}_{jm}=\operatorname{sign}\psi^{\mathrm{att}}_{jm}.
+\end{equation}
+Confirmation is a mark beside the amount, which is always $\phi_{jm}$. Integrated gradients are defined for every quarterly change, so they also date the last-year part.
+
+\textbf{Firm relations.} To state what PTAH does with an input in general, DLEA reads the slope of the part on the quantity behind it,
+\begin{equation}\label{eq:slope}
+\beta^{k}_{jm,h}=\operatorname{Cov}\bigl(\phi^{k}_{jm,h},z_{jm}\bigr)/\operatorname{Var}\bigl(z_{jm}\bigr),\qquad k\in\{\mathrm{tree},\mathrm{att}\},
+\end{equation}
+where $z_{jm}$ is the level of input $j$, or its change over the last four quarters, in standard deviations of the panel. A relation is \emph{firm} when the slopes of the two members have one sign and 95\% intervals that exclude zero in four conditions: with the mean of the four draws of past origins; with each draw alone; with a near replacement, which takes the absent values from the 16 past origins most similar to the case, an approximation to conditional estimates \citep{aas2019explaining}; and with the origins of the four quarters of the year after removing the season.
+
+\textbf{Economies side by side.} DLEA draws local biplots \citep{perezrosero2025explainable} of the vectors of parts. UMAP \citep{mcinnes2018umap} places the cases in two dimensions so that those explained alike are near, $K$-means divides the layout into clusters, and each cluster receives a biplot of its own \citep{gabriel1971biplot}, whose arrows, one for each of its three leading inputs, start at its center. For two economies $i$ and $i'$, the contrast divides the difference of their forecasts into the same parts,
+\begin{equation}\label{eq:contrast}
+f_i-f_{i'}=(b_i-b_{i'})+\sum_{j=1}^{J}\sum_{m\in W}\bigl(\phi_{i,jm}-\phi_{i',jm}\bigr).
+\end{equation}
+Two inner readings accompany the parts: the past cases that each member finds closest to the present one, called precedents, and the share of attention that each series receives. Section~S3 defines and Section~S5.3 tests them.
+
+\subsection{DLEA: Evidence from Public Reports}\label{sec:reading}
+A confirmed reason still rests on PTAH alone. To learn whether anyone outside the model saw the movement behind a last-year part, DLEA turns to the report on that economy, which is fixed by the economy and the year before any model is called. Three frontier language models of different providers read it as independent annotators. Each one receives the whole text and a form with the name of the economy, the date of the report, the quarters of the last year, and the meaning of each input in plain words. The form leaves out the data, the forecast, and the parts. For each input the reader returns the direction of the movement (rise, fall, stable, or not stated), its first and last quarter, whether it was observed or estimated, and one passage copied word for word.
+
+A program then checks every record, with no model involved. A quote that is not found in the text, letter by letter, is discarded, and a quote made of the figures of a table is marked as such. The program also counts how many quarters of the statement fall within the last year of the case, so that a true sentence about another period is not taken for the movement of interest. The direction $s_{ij}$ given by at least two readers in valid sentences about an observed movement is the statement of the report, and $n_{ij}$ is the median number of quarters that it covers. Without two such readers the result is silence, which the explanation also shows.
+
+Let $d^{\circ}_{ij}\in\{\text{rise},\text{fall},\text{stable}\}$ be the movement of input $j$ in the data over the last four quarters, stable when it is within 0.3 points or, for inputs on another scale, a threshold in proportion to it. A reason is \emph{documented} when $s_{ij}=d^{\circ}_{ij}$ and $n_{ij}\ge 2$, and the documented share of the last-year weight of a case is
+\begin{equation}\label{eq:share}
+D_i=\sum_{j=1}^{J}w_{ij}\,\mathbf{1}\bigl[s_{ij}=d^{\circ}_{ij},\,n_{ij}\ge 2\bigr],\qquad w_{ij}=\frac{|\phi_{i,j,\text{last year}}|}{\sum_{l}|\phi_{i,l,\text{last year}}|}.
+\end{equation}
+A quote is worth little if the report of any other country would fit as well. For each statement with $n_{ij}\ge2$ DLEA therefore takes the advantage of the own report,
+\begin{equation}\label{eq:own}
+\Delta_{ij}=\mathbf{1}\bigl[s_{ij}=d^{\circ}_{ij}\bigr]-\frac{1}{|P_{ij}|}\sum_{k\in P_{ij}}\mathbf{1}\bigl[s_{kj}=d^{\circ}_{ij}\bigr],
+\end{equation}
+where $P_{ij}$ are the other economies of the same year whose reports state a movement of the same input. A document supports that the input moved as the data say; it cannot tell whether the size or the sign of the part is right. Unlike RAG, this design has no search and no writing. The price is a narrower tool, which answers only the questions of its form.
+
+\section{Evaluation}\label{sec:setup}
+\textbf{Periods.} Each year from 2008 to 2025 is forecast by models trained only on targets dated before that year. Choices of design were made on the origins of 2012--2021. Accuracy is scored on the held-out targets of the companion study, 2023Q1 to 2025Q4: 336 forecasts of the next quarter and 252 whole paths of four quarters. The explanations use the 480 third-quarter origins of 2008--2025 that have a report.
+
+\textbf{Comparison forecasters.} Eleven are set beside PTAH. Eight come from the companion study: PSANH, which averages a pooled network built on LSTNet \citep{lai2017lstnet} and a seasonal autoregressive model with lagged participation and employment (SARIMA); that SARIMA; a pooled LSTNet; gradient boosting; a ridge regression; a local linear model; the seasonal naive forecast; and persistence. Three are recent designs: TabICLv2 and Chronos-2, pre-trained and used without further training, and TSMixer \citep{chen2023tsmixer}, in a compact version written for this study. Those that can read all the series receive the 26 of PTAH. The comparison is not blind, since the three recent designs had been run in the exploration that led to PTAH, and TabICLv2 and Chronos-2 had been scored on the origins of 2022--2025. PSANH, SARIMA, LSTNet, and the ridge regression are also explained with DLEA over the years, and TabICLv2 at one origin, because of its cost.
+
+\textbf{Readers.} The three readers were Claude Opus 5.6, GPT-6.3 Astra, and Gemini Helium, without tools, web search, or memory of other cases. The inputs were asked in four sets of questions, each with its rule fixed before the reading: the first six labor inputs (total and youth unemployment, unemployment by education, participation, employment, and the long-term share), the other five, GDP and prices, and the last six (expected growth, sentiment, vacancies, and the three institutions). Depending on the set, between 0.91 and 1.00 of the quotes of each model were found word for word. Agreement on the direction, measured by Cohen's kappa, was 0.91 to 0.95 between pairs of readers in the first set and at least 0.56 in the others. No reader stated a movement in 20 decoys in each set that paired one economy with the report of another. One author also read 100 quotes of the first set, and that check did not reach the condition fixed for it, 0.80 at the lower end of the interval: 0.46 [0.34, 0.59] of the quotes were right. The loss is almost entirely in 52 quotes whose economy was left in doubt, because the passage does not name the country: the report gives it in the title of the chapter, which the reviewer was not shown. The input was confirmed in all the quotes and the direction in 0.98. When the question on the economy was asked again with the beginning of the chapter in view, 0.93 [0.87, 0.98] were right, a repetition made after knowing the first result. New quotes on GDP and inflation, 0.86 [0.79, 0.93], and on the last six inputs, 0.83 [0.73, 0.92], did not reach the condition. Section~S4.2 gives the details and Section~S9 the instructions.
+
+\textbf{Measures.} With $f^{\mathsf{A}}$ the forecast of $\mathsf{A}$, the error at an origin is, for one quarter and for the path,
+\begin{equation}\label{eq:loss}
+\ell^{\mathsf{A},1}_{i,t}=\bigl|y_{i,t,1}-f^{\mathsf{A}}_{i,t,1}\bigr|,\qquad
+\ell^{\mathsf{A},1:4}_{i,t}=\frac14\sum_{h=1}^{4}\bigl|y_{i,t,h}-f^{\mathsf{A}}_{i,t,h}\bigr|,
+\end{equation}
+and accuracy is its mean. The forecasters are ranked within each economy and compared with the Friedman test and with paired Wilcoxon signed-rank tests of PTAH against each of the others, with Holm's correction \citep{aickin1996holm}. Two forecasters are \emph{separated} when the corrected $p$-value is below 0.05, and two that are not separated are not read as equal. These tests take the economies as independent, although they share shocks, so a test over quarters \citep{diebold1995comparing,harvey1997testing} was added as a check.
+
+No true explanation exists to compare with, so a reason is judged by whether it survives other ways of computing it. The sign of every part is asked again in six of them: with each of the four draws of past origins alone, with the near replacement, and with the past of the same economy. A part is \emph{stable}, $Z=1$, when its sign is the same in all of them. Large parts are both more stable and more often confirmed, so confirmed reasons, $M=1$, are compared with the rest, $M=0$, within groups of the same input, horizon, and tenth of size,
+\begin{equation}\label{eq:stable}
+\Delta^{\mathrm{stable}}=\frac{\sum_{i,j,h}\bigl(M_{ijh}-\bar M\bigr)\bigl(Z_{ijh}-\bar Z\bigr)}{\sum_{i,j,h}\bigl(M_{ijh}-\bar M\bigr)^2},
+\end{equation}
+with $\bar M$ and $\bar Z$ the means in the group of each reason. Values in brackets are 95\% intervals from 2{,}000 draws of whole economies and whole years \citep{owen2007pigeonhole}; differences in error draw economies, except those between versions of PTAH fitted with other inputs and those with the IMF, which draw both. An effect is called established, and a slope clear, when its interval excludes zero. These intervals are not corrected for the number of comparisons. Section~S4.3 defines the other measures.
+
+\section{Results}\label{sec:results}
+\subsection{Forecasts Explained}\label{sec:example}
+Figure~\ref{fig:example} shows two forecasts made with data up to the third quarter of 2024. In Germany unemployment had been rising, and the forecast placed it 0.16 points higher a year later; in Cyprus it had fallen quickly, and the forecast placed it 0.71 points lower. The rate then rose by 0.44 points in Germany and fell by 0.29 in Cyprus: both directions were right and both sizes were not.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_example.pdf}
+\caption{Unemployment rate of Germany and Cyprus: the quarters given to PTAH, the four quarters forecast (gray area) with the 90\% intervals of PTAH, the outcome, and the forecast of PSANH. The vertical scales differ}\label{fig:example}
+\end{figure}
+
+Figure~\ref{fig:contrast} divides the difference. Relative to the current rates, the forecast for Germany is 0.87 points above that for Cyprus. Of these, 0.24 are the base, which holds what PTAH expects from the season and the context of each economy. Among the inputs, the largest parts are two last-year changes, that of total unemployment, which pushes the two apart by 0.25 points, and that of vacancies, by 0.22. The level of the total acts against them, by 0.11 points: one input holds the two signs, which a single number would hide.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_contrast.pdf}
+\caption{Forecast of Germany minus that of Cyprus by part, in points, four quarters after 2024Q3. The older changes complete the sum and are not drawn. Small marks: last-year part of each member. Columns: what the report of each economy says of the last-year movement, framed if the reason is confirmed}\label{fig:contrast}
+\end{figure}
+
+The reports document the main reason on both sides. For Germany, ``the unemployment rate increased by 0.5 pps y-o-y to 3.5\% by September 2024''; for Cyprus, ``the unemployment rate fell by one pp., reaching 4.9\% by the end of the second quarter'' (both European Commission, November 2024). The two methods confirm it in both countries. The change of vacancies is confirmed in both as well, but a report states it only in Germany. An analyst can therefore defend the first reason with a dated sentence and two methods on each side, and must present the second, for Cyprus, as resting on PTAH alone. 
+
+The example is a favorable one, chosen with the first version of the model. Among all the pairs of economies that share an origin, only 0.19 have a reason that is confirmed and documented in this way on both sides. An ordinary pair, taken by a rule fixed in advance, is Mexico and Chile: among the pairs in which no report issued by December documents a reason, their forecasts differ by the median amount. The forecast for Mexico is 0.25 points above that for Chile. The levels add 0.19 points and the last-year parts 0.10, and the base and the older changes complete the sum. Of the last-year parts, 0.08 are the change in expected growth, confirmed in both countries and stated by no report. A year later the rate had fallen by 0.15 points in Mexico and by 0.05 in Chile, so the outcome did not follow the forecast. The parts of a wrong forecast add up as well as those of a right one: DLEA says what a forecast rests on and not whether it will hold.
+
+Figure~\ref{fig:biplots} places the 28 economies of this origin among all the cases of 2008--2025. In the last-year parts (a), cluster A holds the cases that these parts lower, by 0.27 points on average, and C those that they raise, by 0.44, mostly through sentiment. T\"urkiye, the only economy of this origin in C, lies toward the arrow of sentiment. In A, Lithuania lies toward the arrow of the total rate and Montenegro on the opposite side: the first has the largest part of that change among the 28 economies, 0.13 points, and the second the smallest, $-$0.40. In the levels (b), cluster A gathers the four economies whose own rate lowers the forecast most, Montenegro, North Macedonia, Greece, and Colombia. Not all the arrows can be trusted alike: inside a cluster, the part of an input and the position along its arrow correlate by 0.63 to 0.90 for the solid arrows and by less than 0.5 for the dashed ones. The biplots serve to find economies explained alike; the exact parts of every economy are in Fig.~S3, and Section~S5.1 gives the checks of the layout.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{fig_biplots.pdf}
+\caption{Local biplots of the parts of 480 cases of 2008--2025, four quarters ahead (gray points), with the 28 economies of 2024Q3: (a) last-year parts; (b) parts of the levels. Color and shape follow the signs of the sums of the two kinds of part. Near points are explained alike. From the center of a cluster (A to C), an economy toward the head of an arrow has a larger part of that input than the mean of the cluster, and one on the opposite side a smaller part. Only directions are read, and the axes have no unit. Dashed arrows are read with a correlation below 0.5}\label{fig:biplots}
+\end{figure}
+
+\subsection{Accuracy and Uncertainty}\label{sec:accuracy}
+Table~\ref{tab:accuracy} compares the twelve forecasters. Their ranks differ in both views (Friedman test, $p<0.001$). At one quarter TabICLv2 has the lowest mean error, 0.290 points, and PTAH the second, 0.299. Over the path PTAH has the lowest error and the lowest mean rank, 0.401 points and 4.36. In each view PTAH is separated from six forecasters, and in neither from PSANH, TabICLv2, Chronos-2, or SARIMA. The test over quarters has 12 values at one quarter and nine over the path, and it separates PTAH from fewer forecasters. At one quarter these are the two naive forecasts and the local linear model, the latter only when no correlation in time is allowed; over the path, only the seasonal naive one.
+
+\begin{table}[t]
+\caption{Held-out mean absolute error in points, targets of 2023--2025, with the mean rank over economies and the $p$-values of the paired tests of PTAH against each forecaster}\label{tab:accuracy}
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{One quarter} & \multicolumn{4}{c}{Path of four quarters} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-8}
+Forecaster & Error & Rank & $p$-value & Error & Rank & $p$-value & Fourth \\
+\midrule
+PTAH & 0.299 & 4.39 & -- & \textbf{0.401} & 4.36 & -- & \textbf{0.468} \\
+PSANH & 0.303 & 4.82 & 1.000 & 0.416 & 4.61 & 0.724 & 0.517 \\
+TabICLv2 & \textbf{0.290} & 3.43 & 1.000 & 0.429 & 5.18 & 0.161 & 0.551 \\
+Chronos-2 & 0.318 & 4.82 & 1.000 & 0.477 & 5.61 & 0.284 & 0.608 \\
+TSMixer & 0.315 & 4.61 & 1.000 & 0.478 & 5.82 & 0.022 & 0.618 \\
+SARIMA & 0.328 & 5.54 & 0.387 & 0.449 & 5.50 & 0.724 & 0.571 \\
+Gradient boosting & 0.343 & 6.86 & 0.004 & 0.518 & 7.18 & 0.006 & 0.649 \\
+Pooled LSTNet & 0.397 & 7.93 & 0.004 & 0.511 & 7.86 & $<$0.001 & 0.535 \\
+Pooled ridge & 0.395 & 7.82 & 0.002 & 0.535 & 7.86 & $<$0.001 & 0.579 \\
+Local linear & 0.489 & 9.39 & $<$0.001 & 1.118 & 10.50 & $<$0.001 & 1.736 \\
+Seasonal naive & 0.543 & 9.54 & $<$0.001 & 0.531 & 6.32 & 0.124 & 0.527 \\
+Persistence & 0.449 & 8.86 & $<$0.001 & 0.531 & 7.21 & 0.011 & 0.527 \\
+\midrule
+PTAH, trees alone & 0.312 & -- & -- & 0.418 & -- & -- & 0.480 \\
+PTAH, transformer alone & 0.308 & -- & -- & 0.415 & -- & -- & 0.485 \\
+\botrule
+\end{tabular}
+\footnotetext{336 forecasts of the next quarter and 252 paths (SARIMA: 324 and 240, which the ranks use). Every forecaster reads the 26 series where it can. The $p$-values are those of Wilcoxon signed-rank tests over economies with Holm's correction. Fourth: error at the fourth quarter of the path. Bold: lowest error above the rule. A dash: not computed}
+\end{table}
+
+Three facts qualify the lead of PTAH over the path. It depends on what the others read: when they keep the 18 labor series, PSANH has 0.399 points and TabICLv2 0.408, and neither difference from PTAH is established. Part of the lead thus comes from the others, whose mean errors rise with the added series. The lead also belongs to the most recent years (Table~\ref{tab:periods}): over the paths up to 2022 PSANH was nominally the more accurate, by 0.033 [$-$0.001, 0.071] points, and so was TabICLv2, by 0.019 [0.000, 0.040]. The pandemic was the hardest test: over the paths of 2020 and 2021 PTAH was nominally worse than repeating the last rate, by 0.074 [$-$0.025, 0.186] points. Finally, the lead depends on the model used for the fourth-quarter origins. Here, as in the companion study, it is fitted on targets dated up to the origin itself, and never later; with the model of a year earlier, PTAH would have 0.420 points, above the 0.416 of PSANH, which was not computed that way.
+
+\begin{table}[t]
+\caption{Mean absolute error over the path of four quarters by period of the targets, in points}\label{tab:periods}
+\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Forecaster & 2012--2013 & 2014--2019 & 2020--2021 & 2022 & 2023--2025 \\
+\midrule
+PTAH & 0.652 & 0.513 & 1.258 & 0.491 & \textbf{0.402} \\
+PSANH & \textbf{0.616} & \textbf{0.491} & 1.186$^{-}$ & 0.465 & 0.416 \\
+TabICLv2 & 0.637 & 0.494 & 1.268 & \textbf{0.454} & 0.431$^{+}$ \\
+Chronos-2 & 0.784$^{+}$ & 0.623$^{+}$ & 1.252 & 0.535 & 0.480$^{+}$ \\
+TSMixer & 0.673 & 0.542$^{+}$ & 1.356 & 0.513 & 0.482$^{+}$ \\
+SARIMA & 0.695 & 0.563 & 1.282 & 0.773$^{+}$ & 0.449 \\
+Gradient boosting & 0.706 & 0.540 & 1.263 & 0.496 & 0.523$^{+}$ \\
+Pooled LSTNet & 0.664 & 0.560$^{+}$ & 1.210 & 0.469 & 0.508$^{+}$ \\
+Pooled ridge & 0.694 & 0.621$^{+}$ & 1.387$^{+}$ & 0.529 & 0.532$^{+}$ \\
+Seasonal naive & 1.120$^{+}$ & 0.872$^{+}$ & 1.446$^{+}$ & 1.046$^{+}$ & 0.530$^{+}$ \\
+Persistence & 0.904$^{+}$ & 0.806$^{+}$ & \textbf{1.183} & 0.551 & 0.525$^{+}$ \\
+\midrule
+Cases & 122 & 530 & 103 & 20 & 240 \\
+\botrule
+\end{tabular}
+\footnotetext{Forecasts common to the eleven forecasters, which read the 26 series where they can. A path counts in a period when its four targets fall in it. $+$: PTAH is better than the forecaster of the row; $-$: it is worse; in both, the 95\% interval over economies excludes zero, without correction for several comparisons. Bold: lowest error of the column. The local linear model is not compared before 2023. Table~S5 gives one quarter ahead}
+\end{table}
+
+An advantage over an institutional forecast is not established either. The April release of the IMF gives the mean rate of the year. On the change of that mean, the error of PTAH less that of the IMF is $-$0.220 [$-$0.595, 0.016] points over 27 economies and 2013--2025, much of it from the pandemic, and $-$0.009 [$-$0.199, 0.244] in 2023--2025; PTAH reads revised series, which the IMF did not have (Section~S6).
+
+The advantage of PTAH over the pre-trained models grows with the horizon. Against TabICLv2 it goes from $-$0.007 points at the first quarter of the path to 0.083 [0.030, 0.140] at the fourth, and against Chronos-2 from 0.025 to 0.140 [0.015, 0.290]; a forecaster chosen by its next quarter alone may thus be a poor choice for a year ahead.
+
+The mean of the two members is more accurate than either of them over the path, by 0.017 [0.003, 0.032] points than the trees and by 0.014 [0.001, 0.026] than the transformer. Part of this gain could come from averaging more models: added to a mean of ten networks of the transformer, the trees lowered the error by an amount that is not established, 0.010 [$-$0.007, 0.026] points. Both members are kept for the explanation, since each reason can then be asked of two models. The eight added series, adopted with the held-out errors known, bring no established gain: against the version with the 18 labor series the error over the path changes by $-$0.002 [$-$0.047, 0.051] points over the origins of 2022--2025 (Table~S10).
+
+On the targets up to 2022 the intervals of PTAH held 0.879 of the outcomes, and in 2020 and 2021 only 0.718, since nothing in the earlier data announced a shock of that size. In the held-out years they held 0.979, with a mean width of 2.99 points, because the errors of the pandemic stay in the calibration. The band for the path held the four outcomes at once in 0.864 of the 824 paths up to 2022 and in 0.996 of the 252 held-out ones. The pre-trained models give intervals of the same quality or better without any correction. In the two cases of Fig.~\ref{fig:example} the band contains a change of zero at every horizon, so neither forecast gives a direction by itself, and the reasons should be read with that width in view. Only 4 of the 1{,}176 held-out intervals exclude a change of zero. The order of the economies holds better: the rank correlation of forecast and outcome across them is 0.65 at one quarter and 0.52 at four. Section~S5.2 gives the errors by economy and the size of each model.
+
+\subsection{Parts and Confirmed Reasons}\label{sec:inside}
+The nested parts add up to the forecast. They show what one number for each input leaves out: depending on the input, 0.16 to 0.44 of the size of the parts canceled between its level, its last year, and its older changes. The level and the last year are distinct quantities, and one says little about the sign of the other. Over all inputs they had opposite signs in 0.47 of the cases, against 0.50 when the last-year part came from another economy of the same year.
+
+Shapley values and integrated gradients gave one sign in both members to 0.50 of the last-year reasons and 0.55 of the level reasons, four quarters ahead. With the parts of another economy of the same year the shares are 0.43 and 0.42, so the mark carries information about the case beyond chance, by 0.076 [0.058, 0.094] and 0.133 [0.111, 0.153]. Confirmed reasons are also more stable (Table~\ref{tab:confirmed}). Size explains only part of the difference, and the agreement of the two members does not explain the rest.
+
+\begin{table}[t]
+\caption{Share of reasons that keep their sign under the other choices of the explanation, confirmed and not}\label{tab:confirmed}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Reasons & Confirmed & Others & Difference at equal size \\
+\midrule
+Last year, four quarters ahead & 0.69 & 0.39 & 0.064 [0.020, 0.110] \\
+\quad one Shapley sign in both members & 0.69 & 0.37 & 0.118 [0.048, 0.193] \\
+\quad at least 0.01 points in each member & 0.84 & 0.46 & 0.078 [0.004, 0.164] \\
+\quad both conditions & 0.84 & 0.77 & 0.014 [$-$0.128, 0.178] \\
+Last year, all horizons & 0.71 & 0.40 & 0.065 [0.042, 0.091] \\
+Level, four quarters ahead & 0.61 & 0.35 & 0.103 [0.059, 0.145] \\
+Level, all horizons & 0.58 & 0.32 & 0.079 [0.048, 0.106] \\
+\botrule
+\end{tabular}
+\footnotetext{Difference at equal size: Eq.~\eqref{eq:stable}, with 95\% intervals. The indented rows keep only the reasons that meet the condition}
+\end{table}
+
+The mark has limits. In 0.54 of the confirmed reasons one member gives less than 0.01 points, and the mark rests almost entirely on the other. When both members give at least 0.01 points and the same Shapley sign, what integrated gradients add is not established, 0.014 [$-$0.128, 0.178]. Nor does confirmation replace size: the same number of last-year reasons chosen only for being the largest was more stable, by 0.085 [0.050, 0.122]. The size of each member should therefore be read beside the mark, as in Fig.~\ref{fig:contrast}. The added series also have a cost, since the last-year reasons of the first six labor inputs keep their sign in 0.52 of the cases, against 0.61 when PTAH reads only those six.
+
+Three further checks support the roles given to each method (Section~S5.3). Integrated gradients date the last-year part with an error of 0.53 of the mean size in the trees and 0.30 in the transformer, against 0.93 and 0.95 for an equal split over the quarters. A third method, layer-wise relevance propagation, improved neither the mark nor the dates. Up to 2022 the precedents named by both members were nearer to the outcome than the others of the same case, by 0.092 [0.049, 0.136] in units of the usual change of each economy. This is not established in the held-out years, and precedents only illustrate a forecast.
+
+The agreement of the two methods depends on the model. At the one origin where TabICLv2 was explained, they give one sign to 0.83 to 0.90 of its last-year reasons, against 0.91 to 0.94 in PTAH, both read on the mean forecast, a weaker condition than confirmation (Section~S7).
+
+\subsection{Firm Relations Across Forecasters}\label{sec:relations}
+Of the 152 relations between an input and its part (19 inputs, level or last-year change, four horizons), 37 are firm, and all of them lower the forecast. Twenty are levels: unemployment by education and economic sentiment at every horizon, and the total, youth, and adult rates and the long-term share from two quarters on. The other 17 are slopes on a last-year change: a rise of sentiment and of vacancies at every horizon, a faster growth of GDP at one to three, a rise of employment at one, two, and four, of participation at one and two, and of inflation at one. Most are the signs that an economist would expect: where confidence, vacancies, output, or jobs improve, less unemployment is forecast, and a high rate is forecast to come down. With intervals wide enough to hold for the 152 at once, only five are clear in both members, the level of unemployment by education at every horizon and that of sentiment at two quarters, so the count is a description of this panel.
+
+Table~\ref{tab:relations} gives the firm slopes at four quarters. Sentiment has the largest effect that the two members share: one standard deviation more of its last-year change lowers the forecast by 0.25 points in the trees and 0.16 in the transformer. The members can also disagree. The last-year change of the total rate has almost no slope in the trees and a positive one in the transformer, and at two and three quarters the two signs are opposite and clear. Expected growth and the three institutions have no firm relation at any horizon. The relations of GDP depend on when its figure is known: with GDP one quarter late, as an analyst would have it, none of its three firm relations remains, whereas 32 of the other 34 do.
+
+\begin{table}[t]
+\caption{Slope of each part on the level or the last-year change of its input, four quarters ahead, in points for each standard deviation, with 95\% intervals}\label{tab:relations}
+\footnotesize
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Piece & Input & Trees & Transformer \\
+\midrule
+Level & Total unemployment & $-$0.04 [$-$0.08, $-$0.03] & $-$0.35 [$-$0.51, $-$0.26] \\
+ & Youth unemployment & $-$0.02 [$-$0.04, $-$0.01] & $-$0.02 [$-$0.03, $-$0.02] \\
+ & Adult unemployment & $-$0.02 [$-$0.04, $-$0.01] & $-$0.02 [$-$0.03, $-$0.02] \\
+ & Unemployment by education & $-$0.12 [$-$0.16, $-$0.09] & $-$0.05 [$-$0.07, $-$0.03] \\
+ & Long-term share & $-$0.03 [$-$0.05, $-$0.02] & $-$0.02 [$-$0.03, $-$0.01] \\
+ & Sentiment & $-$0.06 [$-$0.09, $-$0.04] & $-$0.15 [$-$0.19, $-$0.10] \\
+Last-year change & Employment & $-$0.02 [$-$0.04, $-$0.01] & $-$0.03 [$-$0.05, $-$0.02] \\
+ & Sentiment & $-$0.25 [$-$0.37, $-$0.17] & $-$0.16 [$-$0.25, $-$0.08] \\
+ & Vacancies & $-$0.08 [$-$0.13, $-$0.04] & $-$0.05 [$-$0.08, $-$0.02] \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Not firm at this horizon}} \\
+Last-year change & Total unemployment & 0.01 [0.00, 0.01] & 0.24 [0.15, 0.36] \\
+ & Unemployment by education & 0.07 [0.04, 0.10] & $-$0.04 [$-$0.08, 0.00] \\
+ & GDP growth & $-$0.02 [$-$0.03, 0.00] & $-$0.09 [$-$0.14, $-$0.05] \\
+\botrule
+\end{tabular}
+\footnotetext{All the relations above the second rule are firm. Table~S7 gives the 19 inputs}
+\end{table}
+
+Read as a whole, the forecast expects high unemployment to come down and part of a recent increase to go on. With the two taken together, a higher level lowers the forecast and a rise during the last year raises it, in both members (Table~\ref{tab:inside}, panel rows), although the 95\% interval of the transformer's slope on the level includes zero at one and two quarters. The observed changes have the same signs. Their slope on the level is steeper, $-$0.36 [$-$0.66, $-$0.19], in line with the stable recoveries described for many countries \citep{hall2022recoveries}, and that on the rise is not established, 0.31 [$-$0.17, 0.74]. Figure~\ref{fig:relations} sets these responses beside those of other forecasters: one year ahead they point the same way in all of them, but both are clear only in the two members of PTAH and in the ridge regression.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_relations.pdf}
+\caption{Slope of the whole forecast on (a) the level and (b) the last-year change of total unemployment, taken together, by horizon, with 95\% intervals. The diamonds are the same slopes for the observed changes. The two members use the origins of the four quarters, without season, and the other forecasters those of the first three quarters of 2012--2025}\label{fig:relations}
+\end{figure}
+
+These slopes join two comparisons, between economies and inside each one over time (Table~\ref{tab:inside}). Inside economies the response to the recent rise remains, and that to the level is clear in neither member. The level still lowers the forecast through the inputs, but the base moves the opposite way, and part of that movement is common to all the economies of a year. The expectation that high unemployment comes down thus sets economies with high rates apart from those with low ones, and neither member supports it for one economy as its own rate rises.
+
+\begin{table}[t]
+\caption{Slope of the forecast and of its base over the panel and inside economies, four quarters ahead, in points for each standard deviation, with 95\% intervals}\label{tab:inside}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Slope & Comparison & Trees & Transformer \\
+\midrule
+Forecast on the recent rise & Panel & 0.29 [0.18, 0.43] & 0.39 [0.22, 0.56] \\
+ & Inside economies & 0.27 [0.17, 0.40] & 0.35 [0.18, 0.51] \\
+Forecast on the level & Panel & $-$0.20 [$-$0.36, $-$0.10] & $-$0.24 [$-$0.45, $-$0.07] \\
+ & Inside economies & $-$0.08 [$-$0.35, 0.10] & $-$0.08 [$-$0.44, 0.26] \\
+ & and without yearly means & $-$0.11 [$-$0.35, 0.06] & $-$0.07 [$-$0.38, 0.20] \\
+Base on the level & Inside economies & 0.26 [0.13, 0.41] & 0.32 [0.13, 0.56] \\
+ & and without yearly means & 0.13 [0.05, 0.24] & 0.21 [0.05, 0.42] \\
+\botrule
+\end{tabular}
+\footnotetext{Season and identity are removed inside economies, so the base moves only with what changes from year to year: the models, the past origins, and the usual size of the changes}
+\end{table}
+
+To see how much of this belongs to PTAH, DLEA was applied without change to four other forecasters (Table~\ref{tab:others}). Eleven relations hold with one sign in every forecaster that reads the input, and all of them lower the forecast: the level of unemployment by education at every horizon, that of the long-term share at three quarters, that of sentiment at one and two, a rise of sentiment from two quarters on, and a rise of inflation at one. None of these inputs is read by SARIMA, so they are common to four forecasters. Beyond them, forecasters of the same series with similar accuracy give different reasons: four quarters ahead the parts of the two members of PTAH agree with those of the others no better than with each other. Part of the distance comes from the explanation and not from the model. In the origins of 2023--2025 the rank correlation between PTAH and PSANH was 0.300 when an absent input was replaced in the same way in both, and 0.205 with the replacement of the companion study, a difference of 0.095 [0.015, 0.173].
+
+\begin{table}[t]
+\caption{The parts of DLEA in five forecasters, four quarters ahead unless noted}\label{tab:others}
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & PTAH & PSANH & SARIMA & LSTNet & Ridge \\
+\midrule
+Firm relations, all horizons: level, last year & 20, 17 & 44, 25 & 12, 0 & 50, 25 & 57, 37 \\
+\quad also firm in PTAH & -- & 10, 5 & 3, 0 & 16, 4 & 14, 12 \\
+\quad firm in PTAH, opposite sign & -- & 2, 0 & 0, 0 & 0, 1 & 4, 2 \\
+Rank correlation of the parts by group & 0.38 & 0.31, 0.21 & 0.38, 0.33 & 0.29, 0.18 & 0.30, 0.23 \\
+Size of all parts, points & 1.41 & 7.06 & 10.67 & 2.99 & 3.24 \\
+\quad with the tied inputs joined & 1.36 & 2.46 & 1.53 & 2.90 & 3.07 \\
+Net change that they add to, points & 0.53 & 0.82 & 1.26 & 0.60 & 0.58 \\
+Stable last-year reasons, share & 0.53 & 0.46 & 0.54 & 0.44 & 0.49 \\
+\botrule
+\end{tabular}
+\footnotetext{350 cases of 2012--2025 that the five forecast; the relations use all those of each one. Outside PTAH, a relation is firm when the single slope of the forecaster meets the same conditions, which is weaker than asking it of two slopes. Rank correlation: with the trees and with the transformer; in PTAH, trees against transformer. Tied inputs: total unemployment, participation, and employment, linked by an identity. SARIMA reads only these three}
+\end{table}
+
+The size of the parts needs a further caution. Unemployment is one minus the ratio of employment to participation, and the method replaces one input while it keeps the others. SARIMA answers that broken identity with large parts that cancel, 10.7 points in size for a net change of 1.3, and PSANH inherits them. With the three tied inputs added in one part the size falls to 1.5 and 2.5 points. The large separate parts of participation and employment in these forecasters should therefore not be read as reliance on them.
+
+\subsection{Economic Reading}\label{sec:economic}
+A high rate may be the usual one of a country or the mark of a recession. As a simple stand-in for the first, each rate was divided into the mean of the same quarter in the earlier years of the economy and the distance to that mean. The level parts do not tell the two apart. Through the level of the total, one point more of the usual rate and one point more of distance lower the forecast almost alike, by 0.040 and 0.039 points (Table~\ref{tab:economic}). Theory would expect the distance to close sooner than the usual rate falls. The forecast as a whole does the opposite: it falls by 0.050 points for each point of the usual rate and shows no established change for each point of distance. The outcomes do not settle the matter, since no difference between the two slopes is established in them. Before a level part is read as a return to equilibrium, the rate should therefore be compared with the usual one of the country.
+
+\begin{table}[t]
+\caption{Economic readings of PTAH, in points, with 95\% intervals}\label{tab:economic}
+\footnotesize
+\setlength{\tabcolsep}{1.8pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+High unemployment & Usual rate & Distance to it & Distance less usual \\
+\midrule
+Outcome & $-$0.069 [$-$0.146, $-$0.023] & $-$0.042 [$-$0.173, 0.064] & 0.027 [$-$0.063, 0.131] \\
+Forecast of PTAH & $-$0.050 [$-$0.111, $-$0.030] & 0.003 [$-$0.046, 0.050] & 0.053 [0.021, 0.123] \\
+Level part, total rate & $-$0.040 [$-$0.060, $-$0.030] & $-$0.039 [$-$0.059, $-$0.023] & 0.001 [$-$0.009, 0.021] \\
+Level parts, all the rates & $-$0.064 [$-$0.093, $-$0.050] & $-$0.065 [$-$0.094, $-$0.042] & $-$0.001 [$-$0.014, 0.026] \\
+\midrule
+Growth of GDP & One quarter ahead & Two quarters & Four quarters \\
+\midrule
+2 points lower & 0.044 [0.034, 0.058] & 0.049 [0.035, 0.065] & 0.032 [0.021, 0.045] \\
+1 point lower & 0.020 [0.015, 0.025] & 0.023 [0.017, 0.028] & 0.016 [0.011, 0.022] \\
+2 points higher & $-$0.029 [$-$0.037, $-$0.022] & $-$0.040 [$-$0.050, $-$0.031] & $-$0.030 [$-$0.040, $-$0.021] \\
+\botrule
+\end{tabular}
+\footnotetext{Above: change for each point of the usual rate of the economy and of the distance to it, four quarters ahead, over 451 third-quarter origins (425 for the outcome). Below: change of the forecast when the growth of GDP is lowered or raised step by step over the last four quarters and nothing else moves, over 332 origins of 2023--2025}
+\end{table}
+
+Central banks and ministries often ask what happens if the economy slows down. When the growth of GDP is lowered by steps over the last four quarters, down to 2 points less, with every other input as it was, the forecast rises at the three horizons of Table~\ref{tab:economic}, most at two quarters, by 0.049 points. The direction is that of Okun's law. In the panel of 2012--2019, 2 points less of growth came with 0.17 [0.02, 0.34] points more of unemployment one quarter later, 0.28 [0.05, 0.48] after two, and 0.24 [$-$0.11, 0.47] after four. The response of PTAH is between an eighth and a quarter of the observed one; it lies inside the observed interval at one and four quarters and just below it at two. The gap may come in part from sentiment, vacancies, and expected growth, which are held where they were and would fall too in a real slowdown. The relation is not fixed either. In 2020 European governments paid firms to keep their workers \citep{giupponi2022insure}. In the economies of Europe and the Balkans the slope of the yearly change of unemployment on the growth of GDP over the same year went from $-$0.354 in 2012--2019 to $-$0.043 in 2020--2021, a difference of 0.311 [0.017, 0.484], which is consistent with job retention and does not prove it. In Latin America no change is established.
+
+\subsection{Documented Reasons and Silences}\label{sec:documented}
+Of the 9{,}120 pairs of a case and an input, a sentence described the movement behind 591, which hold 0.13 of the last-year weight, and in 315 of the 480 cases at least one reason is documented (Fig.~\ref{fig:marks}). The documents speak of what institutions follow: prices and employment have 127 documented reasons each, total unemployment 116, GDP 105, and participation 42. Sentiment, the clearest new relation of the panel, has 39. The reports almost never speak of youth, adult, or long-term unemployment and never of the unemployment of people with low education, although both members rely on them. Every reader was asked about these inputs by name, so the silence shows which reasons of a forecast these documents would not let an analyst defend.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_marks.pdf}
+\caption{Marks of the last-year reasons by input, 480 cases for each}\label{fig:marks}
+\end{figure}
+
+Table~\ref{tab:evidence} joins the two kinds of evidence. About half of the last-year reasons have at least one, 0.53, and those hold 0.76 of the weight, most of it from the mark of the two methods. The 339 reasons that are both confirmed and documented are the ones that an analyst can defend from inside and from outside PTAH. A report is not a second confirmation of the sign: in the first set of questions, confirmed reasons agreed with the report of their own economy more than with those of others, by 0.193 [0.092, 0.306], but so did the other reasons, by 0.125 [0.006, 0.245], and the difference between the two groups is not established.
+
+\begin{table}[t]
+\caption{Evidence of the last-year reasons, four quarters ahead, and statements of the reports by source}\label{tab:evidence}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Grade of the reason & Reasons & Weight & Stable \\
+\midrule
+Confirmed and documented & 339 & 0.099 & 0.84 \\
+Confirmed only & 3{,}772 & 0.631 & 0.68 \\
+Documented only & 252 & 0.030 & 0.48 \\
+Open & 3{,}824 & 0.240 & 0.39 \\
+\midrule
+Reports, first set of questions & Cases & Right & Own minus others \\
+\midrule
+All & 480 & 0.69 & 0.220 [0.133, 0.312] \\
+European Commission & 381 & 0.68 & 0.196 [0.107, 0.297] \\
+ECLAC and national & 99 & 0.71 & 0.252 [0.130, 0.390] \\
+Issued by December & 421 & 0.70 & 0.248 [0.152, 0.354] \\
+\botrule
+\end{tabular}
+\footnotetext{Weight: share of the size of the last-year parts of a case, mean of the 480 cases. Stable: share that keeps its sign under the other choices of the explanation. Right: share of the observed statements that match the data of the economy. Own minus others: Eq.~\eqref{eq:own}}
+\end{table}
+
+When a report speaks, it describes its own economy. Over 2008--2025 its observed statements on the first six labor inputs matched the data of that economy more often than those of other reports did, by 0.220 [0.133, 0.312]. The advantage appears in both kinds of source and in the reports at hand when the forecast is made. On GDP and prices it is 0.151 [0.078, 0.221], established for prices and not for GDP, whose growth moves together in many economies, and on the last six inputs it is not established, 0.093 [$-$0.083, 0.264]. The reports also beat a guess made without them, the commonest movement of the year in the other economies, by 0.151 [0.028, 0.277], although not by an established amount in those of the European Commission alone. For 2022--2025 alone the advantage over other reports is not established with all the first documents, 0.092 [$-$0.069, 0.240], although it is with those issued by December, 0.147 [0.003, 0.286]. A quote is most informative when economies move apart.
+
+A second document narrows part of the silence. With it, 965 reasons are documented instead of 591, and they hold 0.20 of the last-year weight instead of 0.13, a gain of 0.072 [0.051, 0.097]. In these second documents the advantage over other reports is 0.155 [0.106, 0.203] with the 19 inputs together, and it is established for 2022--2025 too, 0.128 [0.022, 0.228]. Youth, adult, and long-term unemployment and unemployment by education together still reach only 17 documented reasons, so the silence on them is not an accident of one report. Section~S5.5 gives further counts and checks.
+
+It is not established that PTAH favors documented movements. The weight that the own report documents beyond what other reports do was computed with the weights of PTAH and with weights made only from the size of each change. Counting only sentences on an observed movement, the rule that decides, the difference is 0.000 [$-$0.025, 0.026]. When estimates and tables also count, it is 0.040 [0.007, 0.071] (Table~S8).
+
+The reports were read whole and not searched. A search is harmless when it returns almost everything and loses evidence when it selects. In a reproduction of the first step of RAG on the same collection, the ten passages ranked first left out the quote of 0.62 of the 423 statements of the first set when the search was not told the report. With the report given, the first five left out 0.21 and the first ten 0.03, but ten passages are nearly the whole report, since the median one has 12.
+
+The reports are also a record of how institutions explain what they see. At least two readers found a cause named in 265 of the 591 documented quotes: activity or demand in 106, prices, energy, or interest rates in 71, policy in 21, migration or labor supply in 17, and the pandemic in 13. The cause named is the reading of the institution, and DLEA does not test it.
+
+\section{Discussion}\label{sec:discussion}
+\subsection{Use in Labor-Market Analysis}\label{sec:use}
+The choice of a forecaster depends on the use. For the number alone PSANH or TabICLv2 is enough. PTAH suits a number that must be defended reason by reason: its error is among the lowest, a second method in a second family can confirm its reasons, and a report documents some of them.
+
+An analyst who follows the 28 economies could use PTAH and DLEA in four steps each quarter. First, one run gives the next four quarters of every economy with their intervals, which orders the economies that need attention. The direction of a single forecast is rarely safe, but the order of the economies holds better (Section~\ref{sec:accuracy}). Second, the parts tell whether an economy stands out for its level or for what moved in the last year, and through which input. Third, the marks decide how each reason is written: one that is confirmed and documented can enter the outlook with its quote and its date, one that is only confirmed is a reading of the model, and an open one is a question for national sources. Fourth, the contrast answers why this country and not its neighbor.
+
+The findings also suggest some rules for explaining forecasts of other panels, still to be tested. The level of an input should be read apart from its recent movement, whereas the parts of inputs tied by an identity should be added, since apart they can be several times larger than the change that they explain. When two models are compared, an absent input should be replaced alike in both. Agreement between models speaks only of the models, so an explanation should also show which reasons a document supports and which none does, and set each quote against what the reports of other economies say.
+
+\subsection{Limitations}\label{sec:limitations}
+DLEA explains the forecast of unemployment and not unemployment itself. A part says how much the forecast changes when an input takes other past values, which is an intervention on the forecaster and not on the economy \citep{janzing2020causal}. No confirmed, firm, or documented reason shows that the movement caused what followed. The relations that a forecaster learns also belong to the policies and institutions under which its data arose \citep{lucas1976critique}, so they are not levers of policy. Unemployment insurance and the minimum wage are not among the inputs, since no source at hand covers the 28 economies.
+
+Even as a description of the forecaster, the parts depend on how they are computed. They hold for a set of past origins, for a way of replacing an input, and for the inputs that the model reads, and about three in ten of the confirmed last-year reasons change sign under other choices (Table~\ref{tab:confirmed}). The study is also exploratory. The data and the reports were used to design the method, some definitions, among them the rule for observed statements and the mark with two methods, were set with results at hand, and the eight added series entered at the end. The held-out years were known when the forecasters were compared, so the comparison is not an independent test, and it rests on 28 economies that share shocks. The panel is the revised one, which weighs most on GDP, and the effect of the revisions was not measured.
+
+The reports bring evidence from outside the forecaster, but that evidence is partial and not independent of the inputs. Institutions often restate the labor force surveys from which the series are made, so a quote shows that an institution published the movement and is not a second measurement of it. Of the 591 documented reasons, 100 rest on a report issued after December of that year, too late to be at hand for the forecast. Only 220 of the quotes were read by a person, an author of this work, and the condition set for that check was met only on the first labor inputs, in a repetition (Section~\ref{sec:setup}), and at least 16 of the 295 documented quotes on labor inputs fit their mark only loosely. The language models may also remember an economy or a year \citep{lookahead2026bias} or share an error. Nor is it established that PTAH gives more weight to what the reports document than the size of each change would. Whether these explanations help analysts has not been tested. Section~S8 adds further limits.
+
+\section{Conclusions}\label{sec:conclusions}
+This work presented PTAH, a mean of boosted trees and a transformer that forecasts unemployment over four quarters in 28 economies, and DLEA, which says what its forecasts rest on. PTAH was among the most accurate of twelve forecasters, and its error is not separated from those of PSANH, SARIMA, TabICLv2, and Chronos-2. DLEA divides the forecast by input and by level, last year, and older changes, confirms the sign of a reason with a second method in both members, and attaches to it a dated quote or a recorded silence.
+
+Level and movement, usually read as one, are distinct quantities, and a single value for an input hides both. Reasons confirmed by the second method keep their sign more often than others of the same size, although the largest reasons are the most stable of all. Forecasters of the same panel give different reasons, and part of the difference is made by the explanation. Eleven relations are nevertheless common to all the forecasters that read the input and were explained over many years, and in most of them high unemployment by education or a better economic sentiment lowers the forecast. The eight added series brought no established gain in accuracy, but sentiment gives the clearest new reason. The reports fit their own economy better than those of others do, although this is not established for 2022--2025 alone over all the first reports. They document a minority of the reasons, even with a second document, and it is not established that PTAH favors what they document.
+
+For an analyst, the practical outcome is a forecast that can be presented reason by reason, where those supported by two methods and by a dated sentence are set apart from those with one support and from the open ones. The recorded silences point to information that the yearly outlooks could add, above all on the unemployment of young people and of people with little education. Future work should use the data known at each date, compare the three readers with several independent annotators, test with analysts whether documented reasons improve their judgment, and repeat the contrast with reports on economies outside the panel, with its rule fixed beforehand. None of these experiments has been run. An estimate of the equilibrium rate of each economy would let DLEA divide a level into its structural and its cyclical part. Identifying causes of unemployment needs a causal graph of the labor market \citep{pearl2009causality} or reforms that reach economies at different dates.
+
+\backmatter
+\bmhead{Supplementary information}
+Online Resource 1 (PDF): full definitions of PTAH and DLEA, settings, instructions given to the readers, further results, and the reports by economy.
+
+\section*{Statements and Declarations}
+\textbf{Funding} This work was funded by Universidad Nacional de Colombia under grant code Hermes 68557, through the project ``\foreignlanguage{spanish}{Apropiación de ecosistemas de agentes inteligentes autónomos para el desarrollo de software con IA}'' (\foreignlanguage{spanish}{Semillero de Investigación en Ciencia de Datos e Inteligencia Artificial, convocatoria de semilleros de investigación, Universidad Nacional de Colombia, Sede Manizales, 2026}).
+
+\textbf{Competing interests} The authors declare no conflicts of interest.
+
+\textbf{Author contributions} Conceptualization, D.A.M.-C. and A.M.\'{A}.-M.; methodology, G.M.-S. and A.M.\'{A}.-M.; software, D.A.M.-C. and G.M.-S.; validation, G.M.-S.; formal analysis, G.M.-S.; investigation, D.A.M.-C.; resources, A.M.\'{A}.-M.; data curation, D.A.M.-C.; writing -- original draft, D.A.M.-C. and G.M.-S.; writing -- review and editing, G.M.-S. and A.M.\'{A}.-M.; visualization, D.A.M.-C.; supervision, A.M.\'{A}.-M.; project administration, A.M.\'{A}.-M. All authors read and approved the final manuscript.
+
+\textbf{Ethics approval} Not applicable; the study uses only public aggregate statistics (ILOSTAT, Eurostat, the IMF, the World Bank, and the OECD) and public institutional reports and involves no human participants, no animals and no personal data, so no ethics approval was required.
+
+\textbf{Data availability} The ILOSTAT (CC BY 4.0) and Eurostat data are public at \url{https://github.com/amalvarezme/hamiltonianEconomia/tree/ec84d4640b684625c37666adc53b4f289c8439fd/datasets/mixed-panel} (accessed December 21, 2026). The reports are public documents of the European Commission, ECLAC, and national offices; \href{https://github.com/amalvarezme/ptah-dlea/blob/4b4348ff83da94710e840d6cf7129df7c662c0a7/FG-TPL/Reports/report_sources.csv}{\texttt{report\_sources.csv}} gives the economy, the year, and the download link of the 480 that were read and of 431 other documents that were examined and not used. \href{https://github.com/amalvarezme/ptah-dlea/blob/4b4348ff83da94710e840d6cf7129df7c662c0a7/FG-TPL/Reports/quote_review.csv}{\texttt{quote\_review.csv}} gives the 2{,}426 pairs of a case and an input on which some reader gave a statement, with the quote, the record of each of the three, and the answers of the person who read 100 of them. Both files are public with the code, together with \texttt{second\_sources.csv} and \texttt{second\_quotes.csv}, which give the same for the second documents. The held-out forecasts of PSANH and of its comparators with the labor series alone are those of the companion study \citep{manrique2026psanh}, stored at \url{https://github.com/amalvarezme/unemployment-forecast} (commit 749e261); those for 2012--2022 come from its working files. GDP comes from Eurostat (\texttt{namq\_10\_gdp}), from the Global Economic Monitor of the World Bank (\texttt{NYGDPMKTPSAKD}), and, for the Dominican Republic, from the International Financial Statistics of the International Monetary Fund. Consumer prices come from the harmonized index of Eurostat (\texttt{prc\_hicp\_minr}), from the same collection of the World Bank (\texttt{CPTOTNSXN}), and, for Montenegro, from the consumer price data of the Fund (\texttt{PCPI\_IX}). The two series of the Fund were read through DBnomics (\url{https://db.nomics.world}), and all were taken in December 2026. The other six added series come from the World Economic Outlook of the IMF (releases of 2008 to April 2025, through DBnomics), Eurostat (\texttt{ei\_bssi\_m\_r2}, \texttt{jvs\_q\_nace2}), the OECD (employment protection), the ILO (union density), and the World Bank (self-employment). All other forecasts, tests, and intervals are stored with the code of this paper.
+
+\textbf{Code availability} The code of PTAH, of the explanations, of the checks, and of the reading of the reports is public at \url{https://github.com/amalvarezme/ptah-dlea}, with the stored results behind the tables and the figures.
+
+\textbf{Use of generative AI} During the preparation of this work, the authors used AI agents orchestrated by the papersmith framework \citep{perezrosero2026papersmith} (versions 0.92.12 to 0.92.16, \url{https://github.com/LIAUNAL/papersmith-ai}), run in Claude Code with Claude Opus 5.5 and 5.6, Claude Sonnet 5.5 and 5.6, and Claude Haiku 5.5, to screen and ingest the literature, deliberate the proposal and the experimental protocol, implement, review and run the experiments, and draft and audit the sections of the manuscript. Separately, and as part of the method, Claude Opus 5.6, GPT-6.3 Astra and Gemini Helium read the public reports, as described in Section~\ref{sec:reading}. After using papersmith, the authors reviewed and edited the generated text of the manuscript at its approval gates and take full responsibility for the content of the published article.
+
+\bibliography{refs}
+\end{document}
